@@ -1,0 +1,17 @@
+name: Check cloud connections
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install beautifulsoup4==4.13.5
+      - run: python3 scripts/check_connections.py
+        env:
+          ALPHAXIV_API_KEY: ${{ secrets.ALPHAXIV_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
