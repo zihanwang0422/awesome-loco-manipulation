@@ -66,3 +66,8 @@ header,button,select,.repo,.search,article{background:var(--surface)}
   #pagination button span{display:none}
   #pagination>span{width:18px}
 }
+
+.project details{margin-top:12px}
+.project summary{cursor:pointer;color:var(--green);font-size:.87rem;font-weight:600;min-height:26px}
+.project details[open] summary{margin-bottom:12px}
+#projectDate{height:40px;border:1px solid var(--line);color:var(--ink);background:var(--surface);border-radius:10px;padding:0 8px;font:inherit;font-size:.88rem;max-width:42%}

@@ -2,7 +2,17 @@
 
 [全部文献](https://zihanwang0422.github.io/awesome-loco-manipulation/) · [每周 Paper](WEEKLY.md) · [每周开源项目](PROJECTS.md)
 
-每周视图按北京时间保留今天和前六个自然日，依据事件日期筛选，源记录按运行日归档。正式清单以原论文表格为准。每日抓到的候选不会自动入库。全部文献隐藏卡片分类标签，周报和月报保留，所有视图都支持分类筛选。
+每周论文视图按北京时间保留今天和前六个自然日，依据事件日期筛选，源记录按运行日归档。正式清单以原论文表格为准。每日抓到的候选不会自动入库。全部文献隐藏卡片分类标签，周报和月报保留，所有视图都支持分类筛选。
+
+## 每周开源项目
+
+[全部仓库](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects) · [RUA](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=RUA) · [Dex Hand](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=Dex%20Hand) · [Humanoid](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=Humanoid)
+
+每天北京时间 09:00，两份日报和 GitHub Actions 的 Scan public robotics projects 独立查找公开仓库。GitHub 主窗口是昨天 00:00 到今天 00:00 之前，补漏按事件实际日期记录。论文原有时间范围不变。
+
+- 网页和 PROJECTS.md 保留最近七个自然日。通常截止昨天，手动补扫有今天的更新时截止今天。历史数据按日归档，过期退出展示。网页可按方向和日期筛选，每页 50 个仓库。
+- 扫描器对创建和推送时间分组分页查询，包含当天继续推送的仓库。追踪正式清单和日报已知仓库，复查近七天提交和发布。按提交者时间及 Release 的公开时间归日，跳过纯文档、自动维护和无独立改动的 Fork。GitHub 搜索索引、分支可见性与 API 配额会影响覆盖范围。
+- `projects/scan/` 按事件日期保存自动扫描结果。每个仓库每天保留有代码变动的代表提交和版本发布，展示提交原文摘要与涉及的目录或文件。两份日报继续独立核实其他分支、权重、数据集和延迟开源。相同事件合并证据，优先展示日报说明。公开可访问不代表授予开源许可，使用前请核对各仓库的许可证。
 
 ## 项目主页和代码
 

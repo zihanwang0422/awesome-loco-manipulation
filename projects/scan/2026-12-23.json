@@ -1,0 +1,6307 @@
+[
+  {
+    "repo": "rokbenko/roboglot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:59",
+    "kind": "代码更新",
+    "summary": "robolab: push counts what pushes back from what the hand read in fr… · robolab、tests",
+    "evidence": [
+      "https://github.com/rokbenko/roboglot/commit/139840fd8f8fe541c415865c3c80f4ab45bb469a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "integrarobot/whyhumanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:58",
+    "kind": "代码更新",
+    "summary": "Cierre WH-20261223-1658: editorial semanal del 23 de diciembre publicada · ops",
+    "evidence": [
+      "https://github.com/integrarobot/whyhumanoid/commit/e74efe0f023a0e913f974b463487c654c9f2bde7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rua-index/ShareRUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "23:57",
+    "kind": "代码更新",
+    "summary": "style(portal): simplify org table, remove card converter button, and … · portal",
+    "evidence": [
+      "https://github.com/rua-index/ShareRUA/commit/243d77a962c6b0e4446a41e45b8982806b5b2177"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Francesco-Vitale/fleet-commander",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:57",
+    "kind": "新仓库提交",
+    "summary": "CPU-only mission pipeline · fleet、tests",
+    "evidence": [
+      "https://github.com/Francesco-Vitale/fleet-commander/commit/1297a0ca6311048efea2bf5a471af10c21f02770"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bit-bots/bitbots_main",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:56",
+    "kind": "代码更新",
+    "summary": "feat(sim): add option to use fake localization (#1098) · src",
+    "evidence": [
+      "https://github.com/bit-bots/bitbots_main/commit/ac746ce842ca3381903747a2d729783e59230187"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "beamiter/ReproduceEverything",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:55",
+    "kind": "代码更新",
+    "summary": "Bound GridWorld detours per start and replay selected checkpoints off… · evidence、examples、scripts",
+    "evidence": [
+      "https://github.com/beamiter/ReproduceEverything/commit/362cb4cbc3870d83659779727501640151bba4c0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "AI4Anything-Lab/robo-harness",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "23:54",
+    "kind": "代码更新",
+    "summary": "Preserve Robo plans on negated cancellations and clarify ambiguous co… · tests、vibe",
+    "evidence": [
+      "https://github.com/AI4Anything-Lab/robo-harness/commit/18c89ec93cfa4af05e4e11821ec49de577f4fbf2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "chrisantuseze/skylark_labs_takehome",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:53",
+    "kind": "新仓库提交",
+    "summary": "Day 6: technical report (+PDF), architecture diagram, sim-to-real pla… · Makefile、checkpoints、report",
+    "evidence": [
+      "https://github.com/chrisantuseze/skylark_labs_takehome/commit/a0a855f0af4a0c1ba40b7a4f702f36a87a276d9c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "JannoLouwrens/JackTheLearner",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:50",
+    "kind": "代码更新",
+    "summary": "Next-up 2 done: the window plays brain B; L7 home about 02Z, not 22Z;… · dashboard、experiments",
+    "evidence": [
+      "https://github.com/JannoLouwrens/JackTheLearner/commit/8df3301b603b65f142603ca8d8a98d8ce857cac4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "R2R-CMU/Nissan_Unitree_Rack_Transfer_Simulation_Validation",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:48",
+    "kind": "代码更新",
+    "summary": "Findings: pillar cover pull on own legs, approach path of walk 21 wit… · validation",
+    "evidence": [
+      "https://github.com/R2R-CMU/Nissan_Unitree_Rack_Transfer_Simulation_Validation/commit/3c31b58db5d9255037d6bbae45bf9ceb1bfb6db8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "laddermoon/combatbench",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:48",
+    "kind": "代码更新",
+    "summary": "skilluse trackers: implement virtual reference stream clock · envs",
+    "evidence": [
+      "https://github.com/laddermoon/combatbench/commit/878905066a66bb400e4498eed633b2f6712be0d6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Lecrapouille/Robotik",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:45",
+    "kind": "代码更新",
+    "summary": "Move a mobile base and its arm together to reach a target · demos、include、src",
+    "evidence": [
+      "https://github.com/Lecrapouille/Robotik/commit/5fda87f8b7f02aba1fbcdf7b8bf0b72f755727d1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Hebbian-Robotics/rua",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "23:45",
+    "kind": "代码更新",
+    "summary": "Update mcap-tools to fix playback jumps after pause and seek (#566) · package.json、pnpm-lock.yaml",
+    "evidence": [
+      "https://github.com/Hebbian-Robotics/rua/commit/1f7f65b0b86d883cc44a81f5b733c141947bb15c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "gabrielbosse1/zion-agent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "23:44",
+    "kind": "新仓库提交",
+    "summary": "Teach the reBot to reach with more practice and a clearer reward · src",
+    "evidence": [
+      "https://github.com/gabrielbosse1/zion-agent/commit/139b64bda3f1a6cf94a4b96131a44fe413e17f7e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ajeet-krish/robotic-hand",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:43",
+    "kind": "代码更新",
+    "summary": "feat(animation): render 11.5s Rev D stealth_red dexterity reel and ad… · animation",
+    "evidence": [
+      "https://github.com/ajeet-krish/robotic-hand/commit/ffe71ee9f65047bae1f09d50e66454df341a91cd"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Roboparty/roboparty_rp_server",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:41",
+    "kind": "代码更新",
+    "summary": "feat(skill): forward active and available deploy policies in SkillState · proto、src、tests",
+    "evidence": [
+      "https://github.com/Roboparty/roboparty_rp_server/commit/6d1b4b086635b882da88caaca3b806e284c44e91"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "nguyenhau442001/YuHou-Humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:41",
+    "kind": "代码更新",
+    "summary": "fix(rl): --symmetry as a mirror loss instead of batch augmentation (N… · software",
+    "evidence": [
+      "https://github.com/nguyenhau442001/YuHou-Humanoid/commit/88b69ad04af5d3f8e117fd1e1a7ede60c8f133af"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "muni-works/rook",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:40",
+    "kind": "代码更新",
+    "summary": "head/shell: cooling isn't solved, rear half closed, stress repeated (… · head",
+    "evidence": [
+      "https://github.com/muni-works/rook/commit/ff8ee9c92b1535dd1b48dc5d5d5567dbd007583c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "akin941/Biped-LAB",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:40",
+    "kind": "代码更新",
+    "summary": "v3: twice as many turning commands in training (WP8-02) · src",
+    "evidence": [
+      "https://github.com/akin941/Biped-LAB/commit/9796258946658ca3e412da4ccba38a0d199d572b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "danipaa/DIP",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:39",
+    "kind": "新仓库提交",
+    "summary": "Show a picture and the case study when a browser has no 3D support · src",
+    "evidence": [
+      "https://github.com/danipaa/DIP/commit/a76aeb421abdc6fb9d2df99f302f0810f891c1a8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "orbitalteapot/human-brain-project",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:37",
+    "kind": "代码更新",
+    "summary": "Run the awareness battery live (/aware) and harden its controls · brain、selfcheck.py、talk.py",
+    "evidence": [
+      "https://github.com/orbitalteapot/human-brain-project/commit/0e4e0d77e37f281d868cd60f83b138f584147d37"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kuds/courtside-dynamics",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:37",
+    "kind": "代码更新",
+    "summary": "Publish the runs whose learning rate falls after 1M steps · tests",
+    "evidence": [
+      "https://github.com/kuds/courtside-dynamics/commit/dee5fe96b5433b8defc5903e99c6b2d4a5352227"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rokorobot/RoboLang",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:35",
+    "kind": "代码更新",
+    "summary": "I17 L3: pre-register benchmark set 22 'teach' (24 tasks, 2.12 baselin… · bench、tests",
+    "evidence": [
+      "https://github.com/rokorobot/RoboLang/commit/d8530cea67849d5fad4aa632974c9d71509f6066"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lishen2004328/Biped-Sim2Sim-Locomotion",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:34",
+    "kind": "新仓库提交",
+    "summary": "feat(09): add Skydive/RUA async dual-brain layer with Freefall & PyRU… · algorithms",
+    "evidence": [
+      "https://github.com/lishen2004328/Biped-Sim2Sim-Locomotion/commit/c276e323e9b383e26d1ae05a56031be6f906e064"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Asfailman/Workshop-2",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:33",
+    "kind": "代码更新",
+    "summary": "更新 AI、app、module_1_back_end、tests",
+    "evidence": [
+      "https://github.com/Asfailman/Workshop-2/commit/e139aac3a136f27be7635da71cb7373f24e1079e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "daboji11/rua-lab",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "23:29",
+    "kind": "新仓库提交",
+    "summary": "Publish RUA Lab with four agent demos, simulator, tests and action tr… · src、tests、traces",
+    "evidence": [
+      "https://github.com/daboji11/rua-lab/commit/fe2ca5f92fcd913f5a9de33b00a36039cd325730"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "wdjoyner/pam",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:25",
+    "kind": "代码更新",
+    "summary": "11a staging: David's decisions 3, 4 and 6 applied · fountain2pam.py、library、pam",
+    "evidence": [
+      "https://github.com/wdjoyner/pam/commit/ffd387964bc6bc9eb9b9a2aae60f37977146f198"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "withpompom/pompom",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:24",
+    "kind": "新仓库提交",
+    "summary": "Pompom 0.1.0-rc.5 · apps、bench、biome.json",
+    "evidence": [
+      "https://github.com/withpompom/pompom/commit/acf1de5cbf5655d3fdb3fbc3f72764cd741a0ce8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "pikachu8240/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:24",
+    "kind": "代码更新",
+    "summary": "Write the Windows program to 08_GUI/dist whatever the start folder is · 08_GUI",
+    "evidence": [
+      "https://github.com/pikachu8240/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/commit/c1f01bb07d8e8b74226bc97d82cffbfa144656ae"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "allwinlucious/verified-trajectories",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:24",
+    "kind": "代码更新",
+    "summary": "Lock the proved statements: CI fails when a contract or a spec change… · statements、tests、tools",
+    "evidence": [
+      "https://github.com/allwinlucious/verified-trajectories/commit/448b8e3c07741eee578cce0e147803f969573faf"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "GHLists/new-huggingface-models",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:23",
+    "kind": "代码更新",
+    "summary": "Add new Hugging Face models up to 2026-12-23T15-23-27-844174Z · data、latest.json",
+    "evidence": [
+      "https://github.com/GHLists/new-huggingface-models/commit/2004388b3164c730a82907228fe73d7c7ce218aa"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "syw-robotics/acrobatics_locolab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:21",
+    "kind": "代码更新",
+    "summary": "Quadrupedal robot learns to do acrobatics through reinforcement learn… · 更新 motions、source",
+    "evidence": [
+      "https://github.com/syw-robotics/acrobatics_locolab/commit/2f4c80022b0c6259e4e0daeb4094642ecb381a26"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "tomwhipple/biped-robot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:16",
+    "kind": "代码更新",
+    "summary": "Record: which legs-only verdicts change when plant C replaces the run… · experiments",
+    "evidence": [
+      "https://github.com/tomwhipple/biped-robot/commit/67db270111da85d4b9c86cf73d83dceb2107c9ae"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "InzLukaszFuszara/RbMuJoCoGym_AI",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:14",
+    "kind": "新仓库提交",
+    "summary": "Wersja 1.0.1: zgodność z Ruby od 3.1 do 4.0 sprawdzana w CI · lib、test、tools",
+    "evidence": [
+      "https://github.com/InzLukaszFuszara/RbMuJoCoGym_AI/commit/b6e2dcbd1a6565c4c47be3cc5955445ac361ab48"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "exclusive011009-cmd/Lya",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:13",
+    "kind": "新仓库提交",
+    "summary": "Publish Unitree G1 simulation trajectories and training performance r… · tracking、training",
+    "evidence": [
+      "https://github.com/exclusive011009-cmd/Lya/commit/d2c65771b4643cea4e24b092eff66b162d4655cb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "LeowayZC/RUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "23:11",
+    "kind": "新仓库提交",
+    "summary": "Distribute remaining 9B DFlash trials across two independent single-G… · experiments",
+    "evidence": [
+      "https://github.com/LeowayZC/RUA/commit/9fe4e03db3681fe109ac207a05d5372946fffc93"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "KayxiaongLee/hand-mimic-robot",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:11",
+    "kind": "代码更新",
+    "summary": "Add a servo power test and record that the supply sags under five servos · robot",
+    "evidence": [
+      "https://github.com/KayxiaongLee/hand-mimic-robot/commit/831f27d7f61bad1507831bf0cef413b4b5eba511"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "BenHuHuan/Xmimic_sdk3",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:08",
+    "kind": "代码更新",
+    "summary": "fix(safety,scalebfm,docs): add SCALEBFM calibrated power_limit covera… · scripts、sdk",
+    "evidence": [
+      "https://github.com/BenHuHuan/Xmimic_sdk3/commit/faa1f8bd9cfb575850b88764bd79ba8f3a228ec6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ZaynLeung/TransRetarget",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "23:07",
+    "kind": "代码更新",
+    "summary": "增加对wuji的支持 · main..py、main_h5_simulate.py、scripts",
+    "evidence": [
+      "https://github.com/ZaynLeung/TransRetarget/commit/67fd22da9d57a7f7d6e8687d16f2bdb8ab6951a8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "EzeCombina/LiDAR-RobotHumanoide",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:03",
+    "kind": "代码更新",
+    "summary": "test: resultados de la prueba de navegación con grabación (Humble) y … · resultados",
+    "evidence": [
+      "https://github.com/EzeCombina/LiDAR-RobotHumanoide/commit/2c29fd0073b6ca1a225b5509d4e16e7cc75d545a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bashfulpeanut/agentic-robotics-notes",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "23:03",
+    "kind": "代码更新",
+    "summary": "优化 Task04 学习笔记表述与实验分析 · Task04",
+    "evidence": [
+      "https://github.com/bashfulpeanut/agentic-robotics-notes/commit/0a6ba054507df083077f220c1f7c24ff4472d21e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kkmjj0721/HT_Quadruped_mjlab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:02",
+    "kind": "代码更新",
+    "summary": "feat(ri4438): 优化 Parkour v7 高台与梅花桩训练 · src",
+    "evidence": [
+      "https://github.com/kkmjj0721/HT_Quadruped_mjlab/commit/2f476d6eefe2c14ba1fddc21eb2bb1a1551aab13"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ebgenius/robot_descriptions",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:01",
+    "kind": "Fork 独立更新",
+    "summary": "Zerith H1: left_joint5 gets the right arm's limits (#2) · humanoid",
+    "evidence": [
+      "https://github.com/ebgenius/robot_descriptions/commit/b7da4a6301cf0a682f9b05aca54187c5c7900356"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bede-lau/Morpheus",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "23:01",
+    "kind": "代码更新",
+    "summary": "Require registered kitchen evidence before semantic grasp motion · pipeline、scripts、tests",
+    "evidence": [
+      "https://github.com/bede-lau/Morpheus/commit/8f00472d292475ae9101cc395ea31880928f6c85"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "benholland1024/pluggybot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:59",
+    "kind": "代码更新",
+    "summary": "#817 stage 1: where a path ends, beside the bars; the results in SimN… · scripts、tests",
+    "evidence": [
+      "https://github.com/benholland1024/pluggybot/commit/bec1612262913f4a21dcc9e9390d0a74b1a33ea0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "KuNaL8103/embodied_agent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "22:58",
+    "kind": "代码更新",
+    "summary": "feat(system): add unified bringup, instruction CLI and benchmark infr… · benchmarks、scripts、src",
+    "evidence": [
+      "https://github.com/KuNaL8103/embodied_agent/commit/a37266fbee708524bd3c09b8bc667f94386f9e53"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "jellyho/busybox-viewer",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:54",
+    "kind": "代码更新",
+    "summary": "Twister rev 2 (3 wires) to Print now · assets",
+    "evidence": [
+      "https://github.com/jellyho/busybox-viewer/commit/fed514e24c3910934d1e1f2ab47e2be236d2245d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "luckyeven/supermimic",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:53",
+    "kind": "Fork 独立更新",
+    "summary": "more motions · B93.ps1、checkpoints、data",
+    "evidence": [
+      "https://github.com/luckyeven/supermimic/commit/23875f311aa9ce45a14c4616f986a43e614c99d6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kite-ml/kite-examples",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:53",
+    "kind": "新仓库提交",
+    "summary": "Thirteen examples of the Kite API, each a script you can copy alone · check-a-dataset、compare-evaluations、datasets-from-a-link",
+    "evidence": [
+      "https://github.com/kite-ml/kite-examples/commit/10597e4445ced0bdb2fc8d9090458bee863d1dfa"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "thenguyentrong/sitebots",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:51",
+    "kind": "代码更新",
+    "summary": "New robots · data、lib",
+    "evidence": [
+      "https://github.com/thenguyentrong/sitebots/commit/a7e35560d29585c898ae8993380ada84d74822cd"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "666888999000/SafeLoop-WBC",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:51",
+    "kind": "代码更新",
+    "summary": "style: restore color 300-DPI figures with improved fig3 label spacing · plot_results.py、results",
+    "evidence": [
+      "https://github.com/666888999000/SafeLoop-WBC/commit/8b3479d0aca296ae52ca1716e59377d171f75f12"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "cyclotr0nzxj/ora-g1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:49",
+    "kind": "代码更新",
+    "summary": "Archive Track 1 S1-S9 review reports, 5d0c validation, and clean reco… · recordings",
+    "evidence": [
+      "https://github.com/cyclotr0nzxj/ora-g1/commit/694717d3572e8a94de1b7c58838dbf941a442baa"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "psukphranee/EEC289A_Final_Project",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:48",
+    "kind": "代码更新",
+    "summary": "added notebook from colab · _Humanoid_Jab_EEC289A_Final_Project_v5.ipynb",
+    "evidence": [
+      "https://github.com/psukphranee/EEC289A_Final_Project/commit/aa8cd3a0821e8d7091c3ce0c3b56f656c29e4397"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "MengzhenWang123/BeyondAMP-G1-Punch",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:42",
+    "kind": "新仓库提交",
+    "summary": "Add P2 MuJoCo Sim2Sim suite and v5.3 chest-guard/speed-cap/AMP-abs-an… · continuous_v5",
+    "evidence": [
+      "https://github.com/MengzhenWang123/BeyondAMP-G1-Punch/commit/b6f056c82010cdfa868e95e189e41fe9b6df5779"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "OpenDriveLab/Dive2Rise",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:37",
+    "kind": "代码更新",
+    "summary": "Web demo: the goal is solid, balls no longer pass through frame or net · web_demo",
+    "evidence": [
+      "https://github.com/OpenDriveLab/Dive2Rise/commit/e5977fc3f1016c2e67d6c62fe1d1d54a63ddd283"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rabbitdobi/Rits_arm",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "22:33",
+    "kind": "代码更新",
+    "summary": "Keep the thumb near the fingers while the hand is half closed · teleop",
+    "evidence": [
+      "https://github.com/rabbitdobi/Rits_arm/commit/a977471b8b7fc06c4d208772ecbec1d82ae89437"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bennytay/rua_local_vlms",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "22:32",
+    "kind": "代码更新",
+    "summary": "SO-101: tell the bowl from the plate, and stop when every script fail… · rua_vlm、tests",
+    "evidence": [
+      "https://github.com/bennytay/rua_local_vlms/commit/b9907f1bc46adc9875e832c379b45c72c8b43f77"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Island-Machines/island-studio",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:24",
+    "kind": "代码更新",
+    "summary": "fix(robot): never stamp a robot reading in the future · python",
+    "evidence": [
+      "https://github.com/Island-Machines/island-studio/commit/a4cb8f7cc56255c5a8fe00a5d23bea99b2a5bf55"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "WSY-symxmyz/g1_control_ws",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:17",
+    "kind": "代码更新",
+    "summary": "Compare teleoperation modes on all models and use position-first rela… · src",
+    "evidence": [
+      "https://github.com/WSY-symxmyz/g1_control_ws/commit/1bfc2f228c3ac7683a2fa1bcf04a3f46e8b74e95"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "minihydro/factory-robot-costs",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:16",
+    "kind": "代码更新",
+    "summary": "Add SoftBank and ABB Robotics deal model · softbank-abb-robotics",
+    "evidence": [
+      "https://github.com/minihydro/factory-robot-costs/commit/a681adab60c414852d3c605b071c5470300cdbf1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-booster-t1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:15",
+    "kind": "版本发布",
+    "summary": "发布 v4.6.0 · livingproof_booster_t1-4.6.0-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.6.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ruili3/auro-rua",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "22:14",
+    "kind": "代码更新",
+    "summary": "code release · assets、aurorua、evalsets",
+    "evidence": [
+      "https://github.com/ruili3/auro-rua/commit/3a022ec9941cdb15661231fe8615948e4a8ea4e0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Dexterous-Hand-Manipulation-Benchmarks/reppo",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "22:11",
+    "kind": "Fork 独立更新",
+    "summary": "Trainer: no global patch of torch.load, and DexMachina's logger only … · src",
+    "evidence": [
+      "https://github.com/Dexterous-Hand-Manipulation-Benchmarks/reppo/commit/5a30dbbd703b11e3159e10b34959595a48fca1e8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Dexterous-Hand-Manipulation-Benchmarks/dexhand-ppo",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "22:11",
+    "kind": "代码更新",
+    "summary": "Comments: dexmachina no longer reseeds the global RNGs when an env is… · dexhand_ppo、tests",
+    "evidence": [
+      "https://github.com/Dexterous-Hand-Manipulation-Benchmarks/dexhand-ppo/commit/aa1368733b06d52c0a2472e33422fce2c3a4b53b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-booster-t1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:09",
+    "kind": "代码更新",
+    "summary": "feat: add Phase B real-world scenario configs (stairs, ramps, uneven … · manifest.json、pyproject.toml、tests",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-booster-t1/commit/9e7e341a7022b720f5d5122db21b2fa7eb2b7e49"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "changxuanfan/RoboAide",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "22:09",
+    "kind": "代码更新",
+    "summary": "Release RoboAide 0.4.5 with data90 and consistent portable AC pairing · NOTICE、accelerators、benchmark",
+    "evidence": [
+      "https://github.com/changxuanfan/RoboAide/commit/703c31a7a4a77a6f1f0478dd24d09b10431b5ae1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "jmazyar/Robo-Sim",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:04",
+    "kind": "代码更新",
+    "summary": "open project check · crates",
+    "evidence": [
+      "https://github.com/jmazyar/Robo-Sim/commit/45280f1fd926a7dc8fad02859ef6f4951ab83954"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "joshua2031/HAIC-Humanoid-AI-Challenge",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "22:03",
+    "kind": "新仓库提交",
+    "summary": "Import HAIC project with Team 16 competition controllers and policies · SHA256SUMS、choose_route.py、custom_16.zip",
+    "evidence": [
+      "https://github.com/joshua2031/HAIC-Humanoid-AI-Challenge/commit/03fa6f0df75df68faa89e2400baf0560a3aac0bd"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Dexterous-Hand-Manipulation-Benchmarks/dexjoco",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "22:03",
+    "kind": "代码更新",
+    "summary": "Pool: report a worker that exits before it reads its job like any los… · src、tests",
+    "evidence": [
+      "https://github.com/Dexterous-Hand-Manipulation-Benchmarks/dexjoco/commit/d4cf1eb69aa4bd6ba630e412ba20e3135f5f6c8a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "HexaFuture/HexaShell",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "21:59",
+    "kind": "代码更新",
+    "summary": "Update RoboDojo and RoboColiseum execution, add the local board and E… · NOTICE、config、hexashell",
+    "evidence": [
+      "https://github.com/HexaFuture/HexaShell/commit/36986f401a055fb7d73adb23172b2e8aa42878df"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "yediong/Movens-Live",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:53",
+    "kind": "代码更新",
+    "summary": "Publish Movens-Duplex benchmark scoring scripts for motion and speech · evaluation、pyproject.toml、scripts",
+    "evidence": [
+      "https://github.com/yediong/Movens-Live/commit/a879cdd5a564323c96eb5943732dff9a23cf56ba"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "dasteve101/blade-bots",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:52",
+    "kind": "新仓库提交",
+    "summary": "Publish only the generations that are kept; Latest is the newest of them · combat",
+    "evidence": [
+      "https://github.com/dasteve101/blade-bots/commit/5ca051493b65af349afe6bc1472589ce3b8e369a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "autonomous-ai/physical-ai",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "21:49",
+    "kind": "版本发布",
+    "summary": "发布 lampOS lampos-lamp-voice-25045",
+    "evidence": [
+      "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-lamp-voice-25045"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Junshan-Huang/SimpleRUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "21:45",
+    "kind": "代码更新",
+    "summary": "Keep an unfinished action in replay when a timed-out batch reports it… · src、tests",
+    "evidence": [
+      "https://github.com/Junshan-Huang/SimpleRUA/commit/7cd2fe8e385c5b97b1f6bcbb4b6aa143ab1cfbb0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "autonomous-ai/physical-ai",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "21:45",
+    "kind": "代码更新",
+    "summary": "Carry #12716 update: a HAT v2 lamp a live gate grant names is not hel… · os",
+    "evidence": [
+      "https://github.com/autonomous-ai/physical-ai/commit/547f29bf44d68fc52c8bb6669a54b9edfa61f889"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "srijitasarkar2007-sketch/Robotic-hand-with-esp-32",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "21:42",
+    "kind": "新仓库提交",
+    "summary": "I know its not something new i made, i would say its basic but i lear… · 更新 robotichandesp32code.ino",
+    "evidence": [
+      "https://github.com/srijitasarkar2007-sketch/Robotic-hand-with-esp-32/commit/8621a2e8bb0f8910ceb548758f30731805c31b02"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "HuMorphicLabs/xerxes",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:39",
+    "kind": "代码更新",
+    "summary": "new work done · src",
+    "evidence": [
+      "https://github.com/HuMorphicLabs/xerxes/commit/ef7a83e49157613ef2b1d500eee56b720f22000a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "CyberOrigin2077/CyberStudio",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "21:39",
+    "kind": "代码更新",
+    "summary": "Add a physics level anyone can play with a policy of their own · CyberStudioAgent",
+    "evidence": [
+      "https://github.com/CyberOrigin2077/CyberStudio/commit/1b5250794c61464ea17efa7e8e833b6d649db0fa"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bally65/aster-humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:38",
+    "kind": "版本发布",
+    "summary": "发布 ASTER Humanoid v0.1.0 · R2 + H01 · ASTER-R2-H01-Full.zip、ASTER-Source.zip、ASTER-Skill.zip",
+    "evidence": [
+      "https://github.com/bally65/aster-humanoid/releases/tag/v0.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bally65/aster-humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:37",
+    "kind": "新仓库提交",
+    "summary": "Release ASTER R2 and H01 with editable hardware, Newton studies, 3D v… · checks、hardware、sim",
+    "evidence": [
+      "https://github.com/bally65/aster-humanoid/commit/b24018f8594a5272a7b33acb2aa9bf411c46e26f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "jastijayakrishna/Specimen",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:31",
+    "kind": "代码更新",
+    "summary": "Stage AM: training work dealt out in small tasks, same scores; no tra… · robot",
+    "evidence": [
+      "https://github.com/jastijayakrishna/Specimen/commit/a774945dffded08843309b83896222c5059c07a8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "AmbarishGK/lab",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "21:31",
+    "kind": "代码更新",
+    "summary": "Fix the Go2 LiDAR text and the dead buttons without 3D (#43) · assets、robots、tools",
+    "evidence": [
+      "https://github.com/AmbarishGK/lab/commit/b74d8e4d2e9cf81deb8f64a3619a23bbe1cfe70f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "wookkim1031/g1-stair-training",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:29",
+    "kind": "代码更新",
+    "summary": "First runs of the camera walkers on the real robot, standing test, AM… · make_report.py、summary_page.py",
+    "evidence": [
+      "https://github.com/wookkim1031/g1-stair-training/commit/a0b11dea90b0ef9a4538024c1125480958174988"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kingkeanu-shirani/house",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "21:27",
+    "kind": "代码更新",
+    "summary": "fix(speech): \"isn't damaged\" denies the damage, and a dent or a tool'… · house_sim、tests",
+    "evidence": [
+      "https://github.com/kingkeanu-shirani/house/commit/ea193ef8a44e6f0a480585b287d6bc07f381c4a4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Beat-in-our-hearts/EMR",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:24",
+    "kind": "版本发布",
+    "summary": "发布 v0.2.10: BrainCo Revo3 Hand & Explicit local_offset Error",
+    "evidence": [
+      "https://github.com/Beat-in-our-hearts/EMR/releases/tag/v0.2.10"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "theguysaccount/open-robotics-nexus",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:20",
+    "kind": "代码更新",
+    "summary": "Generate the AI crawler rules in robots.txt from ops/build.py (#6) · ops",
+    "evidence": [
+      "https://github.com/theguysaccount/open-robotics-nexus/commit/eda91837b5dbab93510432d86d6f77935f5b13b4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "StanfordASL/asl_rl",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:15",
+    "kind": "代码更新",
+    "summary": "Match extras to the core library's style · asl_rl",
+    "evidence": [
+      "https://github.com/StanfordASL/asl_rl/commit/1ebe6c033e4eb43e7f5b1bfef0d97b9551a393dc"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-booster-t1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:14",
+    "kind": "版本发布",
+    "summary": "发布 v4.5.1 · livingproof_booster_t1-4.5.1-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.5.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "yzm671/sugar-fusion",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:07",
+    "kind": "代码更新",
+    "summary": "feat(v3.5): add omnidirectional generalization upgrade (Tracker decou… · scripts、source、tests",
+    "evidence": [
+      "https://github.com/yzm671/sugar-fusion/commit/9c35e0552d3247f784899c8e6f4470d9a582910e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Beat-in-our-hearts/EMR",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:07",
+    "kind": "代码更新",
+    "summary": "Release 0.2.10: BrainCo Revo3 hand and explicit local_offset error · pyproject.toml、src、tests",
+    "evidence": [
+      "https://github.com/Beat-in-our-hearts/EMR/commit/0fe882a498618c096c76ed56aa8296e94be064af"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "AungKaung1928/microduck-rl",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:07",
+    "kind": "代码更新",
+    "summary": "Push metric: a push counts only if the robot is upright at the end of… · eval_gap.py、eval_policy.py、metrics.py",
+    "evidence": [
+      "https://github.com/AungKaung1928/microduck-rl/commit/ff300ff7f8fc0ef43480e1f48f6f56f3f7bf99cc"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Triforceninja420/Unit-1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "21:05",
+    "kind": "代码更新",
+    "summary": "Roadmap Step 11 (index 1/2): index Step 11 write-up, sim files and te… · sim、test",
+    "evidence": [
+      "https://github.com/Triforceninja420/Unit-1/commit/f03167708e22dadc90a85f2c9cfebd46d0e03336"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "S-han33/my_xiaoshanshan33",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "20:58",
+    "kind": "代码更新",
+    "summary": "auto: 每日新闻刷新 2026-12-23 · News_Project",
+    "evidence": [
+      "https://github.com/S-han33/my_xiaoshanshan33/commit/59d93e24bf4c5d4d43bdb377e8bb6aabf3711835"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rsasaki0109/RobotNativeEngine",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:58",
+    "kind": "代码更新",
+    "summary": "Example 165: say what blocks the way back · examples",
+    "evidence": [
+      "https://github.com/rsasaki0109/RobotNativeEngine/commit/6a2bb9e65189fd482c383985d5db9652eb1f1016"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "JENESUISPERSONNE-cr/mecanthrope-open",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:58",
+    "kind": "代码更新",
+    "summary": "Synchronisation (main 8c7868b) · content、data",
+    "evidence": [
+      "https://github.com/JENESUISPERSONNE-cr/mecanthrope-open/commit/aeb1b249bab1175af0f8b8f0a30784161c8f57e8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Leo-6-maker/RUA4Loco-Manipulation",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "20:55",
+    "kind": "代码更新",
+    "summary": "Document the stale-window counterexample, historical physics and rema… · reports、scripts",
+    "evidence": [
+      "https://github.com/Leo-6-maker/RUA4Loco-Manipulation/commit/dea773b673f45ce1a70d07b9a73e8e557648120c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "solarian-dev/solarian-agibot-x2",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:52",
+    "kind": "代码更新",
+    "summary": "Depend on solarian-move for the gestures and poses it seeds · pyproject.toml、solarian_agibot_x2",
+    "evidence": [
+      "https://github.com/solarian-dev/solarian-agibot-x2/commit/45a739a84e17d029c98509d26010f3ddf85f0ca0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "solarian-dev/solarian-agibot-a3",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:52",
+    "kind": "代码更新",
+    "summary": "Depend on solarian-move for the gestures and poses it seeds · pyproject.toml、solarian_agibot_a3、tests",
+    "evidence": [
+      "https://github.com/solarian-dev/solarian-agibot-a3/commit/ab41afa8883f6854334a2813e1f5c974ba5f7d81"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "solarian-dev/solarian-agibot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:52",
+    "kind": "代码更新",
+    "summary": "Move the gesture and body-language skills out to solarian-move and so… · pyproject.toml、solarian_agibot、tests",
+    "evidence": [
+      "https://github.com/solarian-dev/solarian-agibot/commit/21a89a49cfe167ec3d33ed9ce0fe9575b88059fd"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "xlmys2022/revo_dex",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "20:51",
+    "kind": "新仓库提交",
+    "summary": "Dexterous manipulation with Revo2 robotic hand, from simulation to re… · 更新 assets、config.yaml、env.py、eval.py",
+    "evidence": [
+      "https://github.com/xlmys2022/revo_dex/commit/8501808703ccdfb84290a7dc918b3fa885d60583"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "blackholeinfiverse90/bhiv-abhiruchi",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:48",
+    "kind": "代码更新",
+    "summary": "feat(institutes): add institute DB, admin manager, SNDT default, manu… · client、server",
+    "evidence": [
+      "https://github.com/blackholeinfiverse90/bhiv-abhiruchi/commit/dfdc708f316634b97adea9c516f2803cac9fc685"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "AAB-I-XES/ROBU_SQ-V1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:47",
+    "kind": "代码更新",
+    "summary": "更新 firmware、ros2、sim",
+    "evidence": [
+      "https://github.com/AAB-I-XES/ROBU_SQ-V1/commit/3bbb6157043b0f90a621973a9d26e939271f014f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Abderrahmane-BOULAMI/unknown-passenger",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:45",
+    "kind": "新仓库提交",
+    "summary": "Add tests · tests",
+    "evidence": [
+      "https://github.com/Abderrahmane-BOULAMI/unknown-passenger/commit/6b57d251b3eb6822ce89fabc8d0fd57e198726ed"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "BobrZol/Main_logic_neurohumanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:43",
+    "kind": "代码更新",
+    "summary": "Record timestamped MainLogic interactions from rosout for manual lab … · src",
+    "evidence": [
+      "https://github.com/BobrZol/Main_logic_neurohumanoid/commit/98fa44f4321bd2d56ae7049d40ca6452f742f95f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "4paradigm/phanthymotus-driver",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:43",
+    "kind": "代码更新",
+    "summary": "refactor(camera): share camera_contract between franka and piper ext_… · agilex、common、franka",
+    "evidence": [
+      "https://github.com/4paradigm/phanthymotus-driver/commit/80278daa0c970317d2efd9f0a336379d5a8a6611"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "xwzhang221/RUA-Arena",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "20:42",
+    "kind": "代码更新",
+    "summary": "Resolve realmobility_gtask USD paths relative to RUA_ASSETS_ROOT · rua_arena",
+    "evidence": [
+      "https://github.com/xwzhang221/RUA-Arena/commit/672fa2498804def6e803787fcb345eacdd474b5c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Lamport-Robotics/instar",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:40",
+    "kind": "代码更新",
+    "summary": "mind: notes from lamport in the brief · instar",
+    "evidence": [
+      "https://github.com/Lamport-Robotics/instar/commit/eec6a751c6fa0ae1d931a06125e05453e7ff5093"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "duongbill/my-bipedal-knowledge",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:40",
+    "kind": "新仓库提交",
+    "summary": "Refactor code structure for improved readability and maintainability · anh、css、js",
+    "evidence": [
+      "https://github.com/duongbill/my-bipedal-knowledge/commit/85d485e71042b0e236c0f7127a6f5008f0496e77"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Ramahabir/SignMotion",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "20:39",
+    "kind": "新仓库提交",
+    "summary": "Add the full bill of materials · Procurement",
+    "evidence": [
+      "https://github.com/Ramahabir/SignMotion/commit/c22db677a750972e41505f083c014aa2223398ba"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "MukilanKarthikeyan/dexterity_rl",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "20:38",
+    "kind": "代码更新",
+    "summary": "v4 at halfway: wide test on 77 held-out pieces, three-way scores · runs",
+    "evidence": [
+      "https://github.com/MukilanKarthikeyan/dexterity_rl/commit/319c532c72ad68888040efbc3eca36b707653686"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "cavedunissin/cavedu-physical-ai-playground",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "20:30",
+    "kind": "代码更新",
+    "summary": "Slim homepage to hero + 4 domains + 50-lab catalog, unify six-site na… · landing.js、thermal.js",
+    "evidence": [
+      "https://github.com/cavedunissin/cavedu-physical-ai-playground/commit/ad40ff3d30c41bcaae245b92164394f896c7dad6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "sevenworm7/bipedal_robot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:28",
+    "kind": "代码更新",
+    "summary": "Record g2t4 turning telemetry and test settings · deploy、outputs",
+    "evidence": [
+      "https://github.com/sevenworm7/bipedal_robot/commit/abe86a76ed7970915baffb7228f7f0875fd22de7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "LHappyCureall/isaac-sim-fluid-lab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:28",
+    "kind": "代码更新",
+    "summary": "Update H1 PointNet FiLM world model showcase (R360 wide_clear_v3: 674… · results",
+    "evidence": [
+      "https://github.com/LHappyCureall/isaac-sim-fluid-lab/commit/dfee47bb1b47d72afa6c157235a2d089ea2fd22e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Island-Team/isos-aether",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "20:27",
+    "kind": "代码更新",
+    "summary": "feat: add Workbench text size and shortcut hints (#73) · docs_cn、tests、ui",
+    "evidence": [
+      "https://github.com/Island-Team/isos-aether/commit/0a889a338ac977d991ce895f5ce4f5b910cf8018"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "zitongbai/legged_ros2",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:26",
+    "kind": "代码更新",
+    "summary": "test: move deployed policy checks to the integration suite · core、test",
+    "evidence": [
+      "https://github.com/zitongbai/legged_ros2/commit/4902b4f4e979c3f727ed403c600dbf27f6e3dd25"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RA-CAELUM/GNDM",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:26",
+    "kind": "代码更新",
+    "summary": "Kneel stations: face the target group and pre-rotate for the kneel's … · policies",
+    "evidence": [
+      "https://github.com/RA-CAELUM/GNDM/commit/341818edc55547ef28fc534bbc78bc159a55d758"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "HumanoidAppLab/GDG-Hackathon",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:26",
+    "kind": "代码更新",
+    "summary": "latest mh3 code · assets",
+    "evidence": [
+      "https://github.com/HumanoidAppLab/GDG-Hackathon/commit/61dc8559067e5022a8b936e1281a80599dd0a7ec"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "autonomous-ai/physical-ai",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "20:24",
+    "kind": "版本发布",
+    "summary": "发布 physical-ai-sdk-0.1.113rc13 · physical_ai_sdk-0.1.113rc13-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/autonomous-ai/physical-ai/releases/tag/physical-ai-sdk-0.1.113rc13"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "MesutHakanTaskiner/Wireless-network-project",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "20:21",
+    "kind": "代码更新",
+    "summary": "Use English throughout the dashboard, scheduler, documentation, tests… · puzzlelink、scripts、tests",
+    "evidence": [
+      "https://github.com/MesutHakanTaskiner/Wireless-network-project/commit/c1bb7a989cb23a68389a9349a18b11839ad4a2d6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "autonomous-ai/physical-ai",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "20:20",
+    "kind": "版本发布",
+    "summary": "发布 lampOS lampos-lamp-voice-25008",
+    "evidence": [
+      "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-lamp-voice-25008"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Adorno-Lab/sas_unitree_g1_control_template",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:19",
+    "kind": "新仓库提交",
+    "summary": "Added the kinematic model of the G1 to control_template, and the fram… · software",
+    "evidence": [
+      "https://github.com/Adorno-Lab/sas_unitree_g1_control_template/commit/24150a5ef45e76b9c6cf4d4e0b387c8a930e693c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "orvane-sys/ROCO",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:12",
+    "kind": "代码更新",
+    "summary": "Keep the connection words readable with large text · scripts、src",
+    "evidence": [
+      "https://github.com/orvane-sys/ROCO/commit/1d0ba4adff04d58dec855dba5db8a17eec7dd7f7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "VitaDynamics/humanoid-sdk",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:08",
+    "kind": "版本发布",
+    "summary": "发布 Humanoid SDK 1.0.4 RC1",
+    "evidence": [
+      "https://github.com/VitaDynamics/humanoid-sdk/releases/tag/v1.0.4-rc.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Bhavarth257/Rubik_Cube_VLA",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "20:07",
+    "kind": "新仓库提交",
+    "summary": "Phase 2: 78% on the Gate 2 test; config to resume · configs",
+    "evidence": [
+      "https://github.com/Bhavarth257/Rubik_Cube_VLA/commit/6df7a5caa3ee2c4fd04ae29d10eb9e20acf36018"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "XiaoPengYouCode/surprise-mimic",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:06",
+    "kind": "代码更新",
+    "summary": "feat(train): add fwd_climb straight-forward recording clip preset · crates",
+    "evidence": [
+      "https://github.com/XiaoPengYouCode/surprise-mimic/commit/f07216f5d2207f7aeff2286030c11f1cf84690be"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "berkeley-humanoids/lite-motion-retargeting",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:06",
+    "kind": "代码更新",
+    "summary": "feat(mmd): add camera and audio layers, and use the authored floor (#21) · src、tests",
+    "evidence": [
+      "https://github.com/berkeley-humanoids/lite-motion-retargeting/commit/c724ffc8a1db170b1ae122c96dfb6d387df73d0b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "JoseChanP/humanoid-tossingbot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "20:04",
+    "kind": "新仓库提交",
+    "summary": "Humanoid TossingBot: ECE 276C final project · analyze.py、analyze_vision.py、ballistics.py",
+    "evidence": [
+      "https://github.com/JoseChanP/humanoid-tossingbot/commit/228fe1f7368c9fc200de5b567dbe766f7c77590a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "4paradigm/phanthymotus",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "20:04",
+    "kind": "代码更新",
+    "summary": "fix(pr-review): send no temperature to Claude models · agents",
+    "evidence": [
+      "https://github.com/4paradigm/phanthymotus/commit/1a8621e050252d5be4de8e36e14f519c7d2abb99"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "cps-test-lab/roqsim",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:58",
+    "kind": "代码更新",
+    "summary": "A surface's metallic and roughness reach MuJoCo's material and the gl… · roqsim、roqsim_scenes",
+    "evidence": [
+      "https://github.com/cps-test-lab/roqsim/commit/68666ad329c4e1824715b4f5c31eeb60803520b5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-unitree-g1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:57",
+    "kind": "版本发布",
+    "summary": "发布 v5.6.0 · livingproof_unitree_g1-5.6.0-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.6.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "SII-ESILab/SkydivetoLab",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:56",
+    "kind": "代码更新",
+    "summary": "Publish SkydivetoLab tasks, demonstrations and technical report data · adapters、data、evidence",
+    "evidence": [
+      "https://github.com/SII-ESILab/SkydivetoLab/commit/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ZacharyZcR/efferent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:55",
+    "kind": "版本发布",
+    "summary": "发布 Efferent 0.15.0",
+    "evidence": [
+      "https://github.com/ZacharyZcR/efferent/releases/tag/v0.15.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "VitaDynamics/humanoid-sdk",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:52",
+    "kind": "代码更新",
+    "summary": "feat(sdk): prepare 1.0.4rc1 with humanoid schema 0.1.10 (#42) · compatibility.json、demo_onnx、examples",
+    "evidence": [
+      "https://github.com/VitaDynamics/humanoid-sdk/commit/06c6e9dd059f60528498a8f6d663b87dea248ed1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ZacharyZcR/efferent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:50",
+    "kind": "代码更新",
+    "summary": "Release 0.15.0 · Cargo.toml、src",
+    "evidence": [
+      "https://github.com/ZacharyZcR/efferent/commit/f1b3884a5171c90e17ff168c434848b7b011a8cb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "wangsy1999/t1_deploy",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:49",
+    "kind": "新仓库提交",
+    "summary": "Add C++ t1_monitor_bridge for Booster DDS web monitoring · apps",
+    "evidence": [
+      "https://github.com/wangsy1999/t1_deploy/commit/bbef2840c9096f74730130e4b4638eb1edc1aef1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lms199909/Humanoid-robot-embodied-intelligence",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:49",
+    "kind": "代码更新",
+    "summary": "Update project plan: freeze framework and move to advisor mode · Project",
+    "evidence": [
+      "https://github.com/lms199909/Humanoid-robot-embodied-intelligence/commit/2c27a0f156fdbaba38bb0c849ee605105e292ff6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-unitree-g1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:49",
+    "kind": "代码更新",
+    "summary": "feat: add Phase B real-world scenario configs (stairs, ramps, uneven … · manifest.json、tests、verifier",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/commit/248bfe183cffad892592bf47612db9391123d021"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Fanxing-LI/RUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:41",
+    "kind": "版本发布",
+    "summary": "发布 RUA v0.1.0 · RUA-source.zip",
+    "evidence": [
+      "https://github.com/Fanxing-LI/RUA/releases/tag/v0.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "EdwardOptimization/basic-mind",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:40",
+    "kind": "代码更新",
+    "summary": "feat(living-embodied): add B4 & B4b zero-PRIMS 320-352B high-dynamic … · results",
+    "evidence": [
+      "https://github.com/EdwardOptimization/basic-mind/commit/bbf7fae3103362c6de993b0a817f5c9e4fa517dd"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "williamthescuter/locomotion",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:39",
+    "kind": "新仓库提交",
+    "summary": "Add Team 3 final locomotion presentation with embedded demo · presentation",
+    "evidence": [
+      "https://github.com/williamthescuter/locomotion/commit/7464f24d5f63cbcdec74aff4312e07d79e9532fc"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Fanxing-LI/RUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:39",
+    "kind": "新仓库提交",
+    "summary": "Initial RUA release with dual-arm simulation, ROS 2 nodes and monitoring · agent_keypoint_node.py、arm_manager.py、arm_manager_node.py",
+    "evidence": [
+      "https://github.com/Fanxing-LI/RUA/commit/b9c56be3124481bd4b9dae881b42ce6e8d6ec0d5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Nishina-N/Physics-Informed-Touch-Selection",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:35",
+    "kind": "代码更新",
+    "summary": "Fix overlapping labels in the calibration figure; make the figure and… · pyproject.toml",
+    "evidence": [
+      "https://github.com/Nishina-N/Physics-Informed-Touch-Selection/commit/2b044d10ae395b4a73ef950c80c9bab17ca71ea5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "AkuOO4/dance2humanoid",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:34",
+    "kind": "代码更新",
+    "summary": "Studio: Inspire hands for existing runs, MuJoCo check in every evalua… · scripts、studio、tests",
+    "evidence": [
+      "https://github.com/AkuOO4/dance2humanoid/commit/50f50d0cb3d3d5ec7873788964021eb10c35ec157ea35a998bdc9ab5a0bfe4d9"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-booster-t1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:33",
+    "kind": "版本发布",
+    "summary": "发布 v4.5.0 · livingproof_booster_t1-4.5.0-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.5.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lorenzopen/robotic-hand-mechanical-design",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:32",
+    "kind": "新仓库提交",
+    "summary": "Add actuated robotic hand CAD files, technical manual, and README · Parts",
+    "evidence": [
+      "https://github.com/lorenzopen/robotic-hand-mechanical-design/commit/4232d5f9043fb6fdf1fec0281f42fe8b53d79d29"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Roboparty/roboparty_dexhand",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:28",
+    "kind": "代码更新",
+    "summary": "fix(host): lazy-import numpy in vision_sidecar for stdlib-only startup · host",
+    "evidence": [
+      "https://github.com/Roboparty/roboparty_dexhand/commit/4d42f6dd868ae34be12fbef129be20f78056233c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "JACKCHENGFENG/g1-real-robot-debug",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:28",
+    "kind": "代码更新",
+    "summary": "I-62/I-63: forward pre-grasp branch continuity + descent nullspace gu… · src、tools",
+    "evidence": [
+      "https://github.com/JACKCHENGFENG/g1-real-robot-debug/commit/42ec4dcd7f4b48c65dd396795ad13e2fea4dd652"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Asmit-Singh-01/SwarmX",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:26",
+    "kind": "代码更新",
+    "summary": "Add core mission sequencer for automated swarm lifecycle state machin… · core",
+    "evidence": [
+      "https://github.com/Asmit-Singh-01/SwarmX/commit/cb8da506499db04a28a307b3e8318b5ab23eea62"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-unitree-g1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:25",
+    "kind": "版本发布",
+    "summary": "发布 v5.5.0 · livingproof_unitree_g1-5.5.0-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.5.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lnscq/SP-RUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:24",
+    "kind": "代码更新",
+    "summary": "Publish G1/O6 feedback pipeline, 720-scene metrics and independent su… · examples、scripts、tests",
+    "evidence": [
+      "https://github.com/lnscq/SP-RUA/commit/3c14a7f62954023f3a4bb3d35c3518d5599802de"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Cap-capon/Momo-Dashboard",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:24",
+    "kind": "代码更新",
+    "summary": "Gesicht beim ersten Einrichten über den Jetson aufs Display spielen, … · anleitung、gesicht_aufspielen.sh、gesicht_erstes_mal.py",
+    "evidence": [
+      "https://github.com/Cap-capon/Momo-Dashboard/commit/f148ee23ff6f659a3d3a4175b02ef5d167a1b6d2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "seanmayer/open-duck-mini-build",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:23",
+    "kind": "代码更新",
+    "summary": "Log first TNKR walking trials and shell progress · servo-controller-bench",
+    "evidence": [
+      "https://github.com/seanmayer/open-duck-mini-build/commit/8c83c958c022742e27bbf07370316ec5e5d9b4e1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "howdymary/mochi-demo",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:22",
+    "kind": "代码更新",
+    "summary": "Publish market-state forecasting validation · results",
+    "evidence": [
+      "https://github.com/howdymary/mochi-demo/commit/2934c48cb4fb0c116367bfe42151c6d69339caca"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kevinlasnh/ORA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:14",
+    "kind": "Fork 独立更新",
+    "summary": "修正人形复合动作的阶段回执 · ora、tests",
+    "evidence": [
+      "https://github.com/kevinlasnh/ORA/commit/ecf5a242530fd3b76f49315324ea2519c738c0b7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "YanK1n9/robot-agent-runtime",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:13",
+    "kind": "新仓库提交",
+    "summary": "Work in progress: open-ended tasks experiment, README and media · robot_agent、runs、tests",
+    "evidence": [
+      "https://github.com/YanK1n9/robot-agent-runtime/commit/2a70a7c566701feaa3043ee99707eefe19e996e0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "HYUNHONOH98/g1-depth-deploy",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "19:08",
+    "kind": "代码更新",
+    "summary": "Add wireless button control for dual-camera experiments · deploy、scripts、tests",
+    "evidence": [
+      "https://github.com/HYUNHONOH98/g1-depth-deploy/commit/c94db14c94c9d74cbc2fcf9a00a8a13d7fdce372"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "faresmongy/five-servo-robotic-hand",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:05",
+    "kind": "代码更新",
+    "summary": "test: cover the mapping, the protocol, the config and the serial handler · roput_arm、tests",
+    "evidence": [
+      "https://github.com/faresmongy/five-servo-robotic-hand/commit/c7b7fe320af57a90a2e6a892c75798790b9c75d5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "royouan/agentic-robotics-wm-lam",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "19:02",
+    "kind": "新仓库提交",
+    "summary": "Add RoboLab adapter and runner for the TinyAstral tools · robolab",
+    "evidence": [
+      "https://github.com/royouan/agentic-robotics-wm-lam/commit/e4975ec444997cc8d33bfd31f9de4f372a565e22"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bshx2024/guihand",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "19:00",
+    "kind": "代码更新",
+    "summary": "feat(ui): refresh GuiHand brand icon and cockpit/sidepanel styling · app、extension、orca-plugin.json",
+    "evidence": [
+      "https://github.com/bshx2024/guihand/commit/53e95967b9a7538cf0a6db9267cd57e0bd852dce"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "UwUchi/RL_in_hand_screwing",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "18:58",
+    "kind": "代码更新",
+    "summary": "feat: 添加mujoco后端的策略回放 · src",
+    "evidence": [
+      "https://github.com/UwUchi/RL_in_hand_screwing/commit/131b89885194c946ea5b482a9e500c17645a68ce"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "JonTofant/EmbeddedRecurrentBalance",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:57",
+    "kind": "版本发布",
+    "summary": "发布 v1.0 — paper code release",
+    "evidence": [
+      "https://github.com/JonTofant/EmbeddedRecurrentBalance/releases/tag/v1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "autonomous-ai/physical-ai",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "18:48",
+    "kind": "版本发布",
+    "summary": "发布 lampOS lampos-lamp-voice-24945",
+    "evidence": [
+      "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-lamp-voice-24945"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "xxxxxray/PM01-AME2",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:41",
+    "kind": "代码更新",
+    "summary": "refactor(teacher): 升级两层 MoE Critic 并清理旧 ame2_teacher 任务 · pm01_ame2",
+    "evidence": [
+      "https://github.com/xxxxxray/PM01-AME2/commit/a01fd1e6a30f05addcd75ce8405413ee23d4964d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "BenHuHuan/MLAB4_Fast",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:38",
+    "kind": "代码更新",
+    "summary": "chore(scalebfm): fix ruff formatting and pyright/ty type narrowing fo… · src、tests",
+    "evidence": [
+      "https://github.com/BenHuHuan/MLAB4_Fast/commit/e660bc57a6645d7831c079e3b973428e5c6be552"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kayanaut/humanoid-logistics",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:36",
+    "kind": "版本发布",
+    "summary": "发布 v2.0.0: boxes delivered around unknown obstacles in 50 of 50 trials",
+    "evidence": [
+      "https://github.com/kayanaut/humanoid-logistics/releases/tag/v2.0.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kayanaut/humanoid-logistics",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:36",
+    "kind": "代码更新",
+    "summary": "Add: G2 gate, 50 of 50 deliveries and 65 of 65 faults as expected · scripts、src",
+    "evidence": [
+      "https://github.com/kayanaut/humanoid-logistics/commit/ac8adb179d9cb6ecec460e998dcff254f077e0e2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Zhanyw98/DexPerBench",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "18:34",
+    "kind": "新仓库提交",
+    "summary": "Add DexPerBench project page · assets",
+    "evidence": [
+      "https://github.com/Zhanyw98/DexPerBench/commit/f7f9b6e02ca420ff38cc9e30822bbbe60acfbf69"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "autonomous-ai/physical-ai",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "18:28",
+    "kind": "版本发布",
+    "summary": "发布 lampOS lampos-lamp-voice-24934",
+    "evidence": [
+      "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-lamp-voice-24934"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "hakoniwalab/hakoniwa-mbody-registry",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "18:26",
+    "kind": "代码更新",
+    "summary": "Ackermann tools: MuJoCo 4.2.0 · tools",
+    "evidence": [
+      "https://github.com/hakoniwalab/hakoniwa-mbody-registry/commit/48cf0d7312c0000131c63a232dd9cd73bc620e90"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "DLY-23221/LightRUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "18:26",
+    "kind": "代码更新",
+    "summary": "更新LightRUA 3.5架构 · as2w_lightnav.py、lightRUA、test_as2w_lightnav.py",
+    "evidence": [
+      "https://github.com/DLY-23221/LightRUA/commit/99d60a2eb7fbcd513f6fc4c1b14fc321122201ee"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ansh1113/g1-loco-manipulation",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:18",
+    "kind": "新仓库提交",
+    "summary": "Fix the falls on rushed steps, narrow stairs and small ledges · results、scripts、src",
+    "evidence": [
+      "https://github.com/ansh1113/g1-loco-manipulation/commit/9069358bdfe05dec881a2807294941261486f597"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "yingjian-peng/humanoid_rl_locomotion",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:16",
+    "kind": "代码更新",
+    "summary": "增加g1的感控一体的tasks · scripts、source、tests",
+    "evidence": [
+      "https://github.com/yingjian-peng/humanoid_rl_locomotion/commit/7a34253eb6993d59f4d76045c491444b387d9314"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rua-index/starRUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "18:12",
+    "kind": "新仓库提交",
+    "summary": "refactor: reorganize StarRUA v2 VLM layout, add OpenAI VLM service cl… · benchmarks、configs、pyproject.toml",
+    "evidence": [
+      "https://github.com/rua-index/starRUA/commit/f2d6e69541a651688af2325f42da963080b6d142"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Najongs/Make_kirotoo",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:11",
+    "kind": "代码更新",
+    "summary": "무릎 한계는 실물에 일어나기를 처음 올릴 때 kc2 와 같이 켬(소유자 91 a): 할 일 차례 한 절 · 걷기 · 닿음 결… · robot",
+    "evidence": [
+      "https://github.com/Najongs/Make_kirotoo/commit/ec346003cc146a3c6334c5298c010f94db9b9951"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "X-Square-Robot/twindex-3f-plus-firmware",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "18:10",
+    "kind": "版本发布",
+    "summary": "发布 v26.12.03.00 · camera.zip、mcu.zip、motor.zip",
+    "evidence": [
+      "https://github.com/X-Square-Robot/twindex-3f-plus-firmware/releases/tag/v26.12.03.00"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ROBOTIS-GIT/ai_sapiens",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:09",
+    "kind": "版本发布",
+    "summary": "发布 0.8.0",
+    "evidence": [
+      "https://github.com/ROBOTIS-GIT/ai_sapiens/releases/tag/0.8.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Hiwonder/rdk-dino_studio",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:08",
+    "kind": "代码更新",
+    "summary": "chore(studio): update feedback repository links to rdkdino/rdkdino_st… · console",
+    "evidence": [
+      "https://github.com/Hiwonder/rdk-dino_studio/commit/b79febe1ea172825456708a71b826beb3bb988e0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Hiwonder/rdk-dino",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:08",
+    "kind": "代码更新",
+    "summary": "chore(studio): bump rdkdino_studio submodule to b79febe (rdkdino feed… · extensions",
+    "evidence": [
+      "https://github.com/Hiwonder/rdk-dino/commit/cd45ffc665e2eaeed76a6cffb010a039b82ff690"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Haiendro/Nexus_usb_can",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "18:04",
+    "kind": "代码更新",
+    "summary": "Lead review 23 Dec: barrier DRC rules fixed and proved, 2 layers (P1-… · USB_adapter、tools",
+    "evidence": [
+      "https://github.com/Haiendro/Nexus_usb_can/commit/6fb7899487057575d93d5a6d0f50dab646dd3593"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Roboparty/roboparty_joystick",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:58",
+    "kind": "代码更新",
+    "summary": "feat(screen): apply screen timeout directly to system settings · app",
+    "evidence": [
+      "https://github.com/Roboparty/roboparty_joystick/commit/709cb599ffd7aff8a960b737f081c4f316a8a571"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-unitree-g1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:49",
+    "kind": "版本发布",
+    "summary": "发布 v5.4.1 · livingproof_unitree_g1-5.4.1-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.4.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Julien5451/DexFlow-RL",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "17:49",
+    "kind": "代码更新",
+    "summary": "Sync P0 empirical results (Exp 2, 3-seed Exp 3, Exp 1 Stage 1) and ha… · configs、extensions、results",
+    "evidence": [
+      "https://github.com/Julien5451/DexFlow-RL/commit/c56699e07ba2dddf2438c94e732dd6b2d9868c97"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "dayeon-yang-dev/humanoid-goal-scoring",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:46",
+    "kind": "新仓库提交",
+    "summary": "更新 examples、tests",
+    "evidence": [
+      "https://github.com/dayeon-yang-dev/humanoid-goal-scoring/commit/c7de1244e645c73415edba5015cd63d8374cfd92"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "aws-deepracer-community/deepracer-simapp",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "17:46",
+    "kind": "代码更新",
+    "summary": "Upstream v1.4.7 · VERSION、docker",
+    "evidence": [
+      "https://github.com/aws-deepracer-community/deepracer-simapp/commit/948b931193433690857ac4741eedcbe7571d6b65"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RLinf/RPent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "17:40",
+    "kind": "代码更新",
+    "summary": "refactor(code_policy): replace nono CodeSession with pydantic-monty (… · pyproject.toml、rpent、tests",
+    "evidence": [
+      "https://github.com/RLinf/RPent/commit/ef4495a5f8b725d817a3d3a8856912e8d2a00f42"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Robit-humanoid-final-project/navigation",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:39",
+    "kind": "代码更新",
+    "summary": "🔧 chore: 꼬깔 기억 빼고 지금 보이는 꼬깔만 쓰기 · robit_navigation",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/navigation/commit/b9cb00d73f03efb9ca091d422392e4dbff30300a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "weilai-robot/F1_weilai",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:37",
+    "kind": "代码更新",
+    "summary": "fix: 诊断抓包脚本去set -m修复Ctrl+C + tee改-i防断管 + 清理sleep 1800孤儿进程 + 透传退出码 + 终… · src",
+    "evidence": [
+      "https://github.com/weilai-robot/F1_weilai/commit/9aeb9521908839192b3d8c83a6a0618ca435e20e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "remote-controlled-man/roborundiff",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "17:37",
+    "kind": "版本发布",
+    "summary": "发布 RoboRunDiff v0.2.1 · roborundiff-0.2.1-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/remote-controlled-man/roborundiff/releases/tag/v0.2.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "25f3002792/Humanoid-Badminton-RL",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:37",
+    "kind": "新仓库提交",
+    "summary": "Integrated badminton court, racket and validated G1 forehand returns · g1_badminton、tests_controller、twist_baseline",
+    "evidence": [
+      "https://github.com/25f3002792/Humanoid-Badminton-RL/commit/d543c750cfd7369b7b8e16ce830fb9e1e4fff22e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "remote-controlled-man/roborundiff",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "17:36",
+    "kind": "新仓库提交",
+    "summary": "Report claim coverage, distinguish first observations and flag lost c… · pyproject.toml、src、tests",
+    "evidence": [
+      "https://github.com/remote-controlled-man/roborundiff/commit/8590a75522d3cdd61a1e7a7d7f4ffe22842ac412"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "DexRobot/gcm4dexrobot",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "17:36",
+    "kind": "代码更新",
+    "summary": "Fixed leaking sockets and mutex resources opened by NIC-open re-attem… · gecm",
+    "evidence": [
+      "https://github.com/DexRobot/gcm4dexrobot/commit/412920109b73fc45872be5069befbb24fe30d66b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "spacemit-robotics/humanoid_unitree_g1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:35",
+    "kind": "代码更新",
+    "summary": "feat(g1): 通过专用热点连接名启用 Android 直连 (#51) · config、tests",
+    "evidence": [
+      "https://github.com/spacemit-robotics/humanoid_unitree_g1/commit/b019d455f00ea8da4cd7b9935488a15eb68fdfdf"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "libsxm-dev/unitree-wbt",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "17:35",
+    "kind": "代码更新",
+    "summary": "Add imu data to mcap datasets. · include、src",
+    "evidence": [
+      "https://github.com/libsxm-dev/unitree-wbt/commit/b1aa9ddbeb456d4e1bbf598723300ca832938bd6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "XboticsTech/xbotics_rl_mjlab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:33",
+    "kind": "代码更新",
+    "summary": "Update Xbotics branding and repository references · deploy",
+    "evidence": [
+      "https://github.com/XboticsTech/xbotics_rl_mjlab/commit/55e2b00247dc15d1206a30145e7b60293ee2a7fc"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Robit-humanoid-final-project/task_planner",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:33",
+    "kind": "代码更新",
+    "summary": "🚧 test: kick 관련 파라미터 수정22 · config",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/task_planner/commit/8aa7019e622eddbd53ad4414dcb9c6d39d5f5d9e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NickG-NZ/elbows",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "17:33",
+    "kind": "代码更新",
+    "summary": "Fix catch_righting warm-start std explosion and add fading floor-reco… · elbows_learn",
+    "evidence": [
+      "https://github.com/NickG-NZ/elbows/commit/3900507fc2b1f95b8fdaf37c74ad0e75926c6eae"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Tanzil-Alam/Walking-Bot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:28",
+    "kind": "新仓库提交",
+    "summary": "更新 bom.csv",
+    "evidence": [
+      "https://github.com/Tanzil-Alam/Walking-Bot/commit/c21c936acf5c64fe212e008e403a6e786ce89760"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-booster-t1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:25",
+    "kind": "版本发布",
+    "summary": "发布 v4.4.1 · livingproof_booster_t1-4.4.1-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.4.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Junshan-Huang/as-pictured-bench",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "17:24",
+    "kind": "代码更新",
+    "summary": "Use reviewed Set B layouts for export, Newton launch and score audits… · scripts、src、tests",
+    "evidence": [
+      "https://github.com/Junshan-Huang/as-pictured-bench/commit/459cd530cfac00b7e86b3a802ad6305905c684cc"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "henry753951/jbot",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "17:24",
+    "kind": "代码更新",
+    "summary": "ci: build the iOS tests without running them · justfile",
+    "evidence": [
+      "https://github.com/henry753951/jbot/commit/254f46662db96466e1e71efa27d9817ff8f5a1c2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "spacemit-robotics/humanoid_common",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:21",
+    "kind": "代码更新",
+    "summary": "feat(operator): resolve a dedicated Wi-Fi hotspot by NetworkManager c… · example、src",
+    "evidence": [
+      "https://github.com/spacemit-robotics/humanoid_common/commit/03d755f700ef77962b1e7d6e3f6f120bab472ee7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "DongyangLin/TriView-WM-RL",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:20",
+    "kind": "代码更新",
+    "summary": "TriView v1.13: train with a bounded online critic and optimize GPU me… · pyproject.toml、scripts、tests",
+    "evidence": [
+      "https://github.com/DongyangLin/TriView-WM-RL/commit/96b7837e4d9e27a024334fe592a63ec8d6dc5814"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RobotzLd-lab/HoneyBee_Tree",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:19",
+    "kind": "代码更新",
+    "summary": "Align planner identifiers and MoveIt configuration with HBT · HBTstar.cpp、HBTstar.h、configs",
+    "evidence": [
+      "https://github.com/RobotzLd-lab/HoneyBee_Tree/commit/5a1fe4ac9346ae54633ffef511c0700528c0ae22"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "shreyanshkansal/OpenHomie",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:17",
+    "kind": "Fork 独立更新",
+    "summary": "Merge dev into main: 0.1 s policy blend at handoff, docs · HomieDeploy、MujocoDeploy",
+    "evidence": [
+      "https://github.com/shreyanshkansal/OpenHomie/commit/a7aba6f868e34da5960989a18bd01be997794ef5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "wKair0s/agentic-robotic-assembly",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "17:15",
+    "kind": "代码更新",
+    "summary": "Revalidate live text reviews across stable observations · live_observe.py、live_review.py、plan_freshness.py",
+    "evidence": [
+      "https://github.com/wKair0s/agentic-robotic-assembly/commit/aaebbb2a74b5a39ead0aff9e201846deb9ea0787"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Nyarlathoteppppp/unitree-g1-mapping-and-navigation",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:13",
+    "kind": "代码更新",
+    "summary": "支持跨场地复用雷达与视频融合流程，保留全图和照片来源 · examples、fusion",
+    "evidence": [
+      "https://github.com/Nyarlathoteppppp/unitree-g1-mapping-and-navigation/commit/23a9099d325f14612f8cf1e094910ebdbb18cc7a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "sravyasunki5/Robo-Genious",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:12",
+    "kind": "新仓库提交",
+    "summary": "Robo genius — Humanoid Robot Simulation Game • Built a humanoid robot… · 更新 robo_energy_hunt.py",
+    "evidence": [
+      "https://github.com/sravyasunki5/Robo-Genious/commit/7141801305f9cf11ccdf2d6ac5417facb93137dd"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ROBOTIS-GIT/ai_sapiens",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:08",
+    "kind": "代码更新",
+    "summary": "Fix remaining clang-tidy errors in behavior config and gap monitor test · ai_sapiens_sim2real",
+    "evidence": [
+      "https://github.com/ROBOTIS-GIT/ai_sapiens/commit/fee8e449e691e0a2d33c6733cb936d3c119df69c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "PabloKevin/dex3_rl_manipulation",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "17:08",
+    "kind": "代码更新",
+    "summary": "Changes on the env to be more realistic · envs、scripts",
+    "evidence": [
+      "https://github.com/PabloKevin/dex3_rl_manipulation/commit/f1c7c727cb348e21f4a85968d9f5e5a4975e053b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "oney-erge/Creature-Lab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:08",
+    "kind": "代码更新",
+    "summary": "Fix setup paths: launcher lock, MCP Python, action version, web bundl… · actions、creature_lab、examples",
+    "evidence": [
+      "https://github.com/oney-erge/Creature-Lab/commit/d544b9fef35aa0ed4c809dacab377bc439212d3b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "linkerbot-org/DexGauge",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "17:08",
+    "kind": "代码更新",
+    "summary": "feat(envs): open-source LinkerHand L20 S1/S5 Residual PPO training en… · baselines、envs、tests",
+    "evidence": [
+      "https://github.com/linkerbot-org/DexGauge/commit/d24e82277b308a0ed22e922a627448c993269996"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lms199909/hierarchical-hybrid-action-ladder-climbing",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "17:04",
+    "kind": "代码更新",
+    "summary": "Redraw proprioceptive-state connector in Figure 1b as right-angle pol… · figures_en、tools",
+    "evidence": [
+      "https://github.com/lms199909/hierarchical-hybrid-action-ladder-climbing/commit/04c8020969463d94e7e804bcbf9e0c75918e93aa"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Wineryzh/g1-visual-navigation",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:59",
+    "kind": "新仓库提交",
+    "summary": "Publish 15 hallway orientation simulation trials · experiments",
+    "evidence": [
+      "https://github.com/Wineryzh/g1-visual-navigation/commit/57136b945b9898a1a1b335bfb4050a305c651acc"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lmz1201/BiDexBag",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "16:57",
+    "kind": "代码更新",
+    "summary": "V4: add optional LEAP current logging and per-finger MANUS haptics wi… · rigid_v4",
+    "evidence": [
+      "https://github.com/lmz1201/BiDexBag/commit/ccf2c967293738838e38adf1e12f13348f254339"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "LeZheng-x/RUA-mm",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "16:54",
+    "kind": "新仓库提交",
+    "summary": "Spread out basket and cubes across tabletop to prevent grasp-time bas… · grasp、grasp_agent、model.py",
+    "evidence": [
+      "https://github.com/LeZheng-x/RUA-mm/commit/748c77792e0414fa8169dcbfc1e6f64b11730858"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "datawhalechina/dive-into-embodied-ai",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:52",
+    "kind": "代码更新",
+    "summary": "chore: update star history · assets",
+    "evidence": [
+      "https://github.com/datawhalechina/dive-into-embodied-ai/commit/9f3e264b50efe687815c363c418a0f6fe37087a0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Roboparty/robopi_TUI",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:48",
+    "kind": "代码更新",
+    "summary": "Merge main into feat/assembly-sku and prepare TUI 1.1.13 · debian、loader、plugins",
+    "evidence": [
+      "https://github.com/Roboparty/robopi_TUI/commit/099ce40bb743c765601a2dfe146f611a1fafb370"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "remote-controlled-man/roborundiff",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "16:42",
+    "kind": "版本发布",
+    "summary": "发布 RoboRunDiff v0.2.0 · roborundiff-0.2.0-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/remote-controlled-man/roborundiff/releases/tag/v0.2.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "nomadhu007/SiamDuck",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:40",
+    "kind": "新仓库提交",
+    "summary": "Remove assistant instruction files (CLAUDE.md, AGENTS.md) · Training",
+    "evidence": [
+      "https://github.com/nomadhu007/SiamDuck/commit/3eee843f85bb38a44bc1633929ae489d0c1d92e0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NVlabs/DexScale",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "16:39",
+    "kind": "版本发布",
+    "summary": "发布 DexScale 1.1.0",
+    "evidence": [
+      "https://github.com/NVlabs/DexScale/releases/tag/v1.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NVlabs/Dex",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "16:39",
+    "kind": "版本发布",
+    "summary": "发布 Dex 1.1.0",
+    "evidence": [
+      "https://github.com/NVlabs/Dex/releases/tag/v1.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NVlabs/DexScale",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "16:38",
+    "kind": "版本发布",
+    "summary": "发布 DexScale 1.0.0",
+    "evidence": [
+      "https://github.com/NVlabs/DexScale/releases/tag/v1.0.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NVlabs/Dex",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "16:38",
+    "kind": "版本发布",
+    "summary": "发布 Dex 1.0.0",
+    "evidence": [
+      "https://github.com/NVlabs/Dex/releases/tag/v1.0.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "HsuWayne7/g1-table-stand",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:37",
+    "kind": "代码更新",
+    "summary": "record_clip.py: record one robot of any task (ball or walk with a com… · src",
+    "evidence": [
+      "https://github.com/HsuWayne7/g1-table-stand/commit/3e0d876630cda070026ccd7c077f622ba2fda2eb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "dorobot-org/aisle-studio",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:37",
+    "kind": "代码更新",
+    "summary": "fix(rsi): uniform width-adaptive pinch, zero-contact furniture placem… · crates、tools",
+    "evidence": [
+      "https://github.com/dorobot-org/aisle-studio/commit/719e132f41bc6aabc789d334973b693858804b78"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "openJiuwen-ai/jiuwensymbiosis",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "16:34",
+    "kind": "代码更新",
+    "summary": "!146 fix: align planning, joint control and runtime behavior with doc… · design、examples、jiuwensymbiosis",
+    "evidence": [
+      "https://github.com/openJiuwen-ai/jiuwensymbiosis/commit/b6a7243e862e11aab661f42cd5c94dec6377eb86"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ioai-tech/rosview",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "16:34",
+    "kind": "版本发布",
+    "summary": "发布 v2.8.7",
+    "evidence": [
+      "https://github.com/ioai-tech/rosview/releases/tag/v2.8.7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Robit-humanoid-final-project/udp",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:31",
+    "kind": "代码更新",
+    "summary": "🚧 temp: teamdata.msg 변경사항 적용 · src",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/udp/commit/ef4fe35e7d90ea5c803d317c1a109b0f562b98ff"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ioai-tech/rosview",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "16:30",
+    "kind": "代码更新",
+    "summary": "chore: release v2.8.7 · package.json",
+    "evidence": [
+      "https://github.com/ioai-tech/rosview/commit/e3e9b9cc727261f43e53c90d4a7b8bc8bbc949eb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "google-deepmind/mujoco_playground",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "16:30",
+    "kind": "代码更新",
+    "summary": "Fix breaking ZeroRewardProvider, validate_spec, and config replace bugs. · third_party",
+    "evidence": [
+      "https://github.com/google-deepmind/mujoco_playground/commit/e050fd87b8aefac7dbfd3b725c543c01fe04c5d0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Robit-humanoid-final-project/humanoid_interfaces",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:28",
+    "kind": "代码更新",
+    "summary": "🚧 temp: 패스 플레이를 위한 정보 추가 · msg",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/humanoid_interfaces/commit/b44a7c0967888a274723f2a9b066021f515b34af"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rfguo1203-bit/AgenticRobotics",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "16:27",
+    "kind": "代码更新",
+    "summary": "Update PEAR for selectable 2B VQA self-distillation · src",
+    "evidence": [
+      "https://github.com/rfguo1203-bit/AgenticRobotics/commit/8d960806d898927ecfd970ea0e516fe212b0086a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "chengjianglong/InfiniteLoop",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:27",
+    "kind": "新仓库提交",
+    "summary": "Re-shoot the demo video in 4K at 60 fps, with captions · demo",
+    "evidence": [
+      "https://github.com/chengjianglong/InfiniteLoop/commit/19174c492fbe459fe571d1dc8eb00eda55a51fb9"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "tourobotics/robot-hardware-specs",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:21",
+    "kind": "代码更新",
+    "summary": "Verified 2026 robot & component hardware specifications index maintai… · 更新 data",
+    "evidence": [
+      "https://github.com/tourobotics/robot-hardware-specs/commit/67a927fcefd921d77af14d7f7cea6a258d806724"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "fiveages-sim/arms_ros2_control",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:20",
+    "kind": "版本发布",
+    "summary": "发布 Pre-release (main)",
+    "evidence": [
+      "https://github.com/fiveages-sim/arms_ros2_control/releases/tag/pre-release"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "KongJipeng/motion-atlas",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:17",
+    "kind": "新仓库提交",
+    "summary": "Switch viewer languages in place and demonstrate BONES-SEED and LAFAN… · tests",
+    "evidence": [
+      "https://github.com/KongJipeng/motion-atlas/commit/970ed0c4d94d2edf8650e5a3d9a84b7928cfbccb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "autonomous-ai/physical-ai",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "16:17",
+    "kind": "版本发布",
+    "summary": "发布 lampOS lampos-lamp-voice-24860",
+    "evidence": [
+      "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-lamp-voice-24860"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "spacemit-robotics/humanoid_linglong",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:06",
+    "kind": "代码更新",
+    "summary": "feat(config): enable live policy switching (#29) · config、tests",
+    "evidence": [
+      "https://github.com/spacemit-robotics/humanoid_linglong/commit/4b408b1703075f0ff231f92adde393837c3d519c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "fiveages-sim/arms_ros2_control",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:05",
+    "kind": "代码更新",
+    "summary": "Pin pinocchio/coal deb Depends, enable BUILD_SHARED_LIBS=ON, and add … · hardwares、libraries",
+    "evidence": [
+      "https://github.com/fiveages-sim/arms_ros2_control/commit/474e40b566057fe3f7f0d2b9698e3918414e7415"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "jmazyar/Robo-Sim",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:01",
+    "kind": "版本发布",
+    "summary": "发布 Robo-Sim v0.0.2 · robo-sim-macos-universal.zip",
+    "evidence": [
+      "https://github.com/jmazyar/Robo-Sim/releases/tag/v0.0.2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "BSR-NIMI/BSR-KINEFORCE",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "16:00",
+    "kind": "代码更新",
+    "summary": "Update SMPL with ground-aligned shoe-sole offset (-27.35mm), 10-gate … · C1_locomotion、RELEASE_MANIFEST.json、assets",
+    "evidence": [
+      "https://github.com/BSR-NIMI/BSR-KINEFORCE/commit/fcbefd9f26ef0668f6eea95c3de1e622e0d5e215"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "santiagogamarra/CapstoneProject",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "15:59",
+    "kind": "代码更新",
+    "summary": "Capstone project: Robotic vision using AI to make a robotic hand have… · 更新 matlab_kinematics",
+    "evidence": [
+      "https://github.com/santiagogamarra/CapstoneProject/commit/1e23400a25fea63d8529ca24281492b77ed90d50"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "humagaisushant408-ship-it/aura",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "15:48",
+    "kind": "新仓库提交",
+    "summary": "Remove the default admin password and the server address · docx、robot、services",
+    "evidence": [
+      "https://github.com/humagaisushant408-ship-it/aura/commit/0554521ab686bff6ebac006494da60fc3736b306"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "theturling/Action-on-CoT",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:47",
+    "kind": "代码更新",
+    "summary": "Support uneven G1 expert placement and per-rank GPU budgets with earl… · scripts、tests",
+    "evidence": [
+      "https://github.com/theturling/Action-on-CoT/commit/6200ac7089a491f21adbe75bd0a59a5fcfbf98a8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Robit-humanoid-final-project/ik_walk",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:40",
+    "kind": "代码更新",
+    "summary": "chore: yaw 자동 보정 기능 off(주석 추가) · src",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/ik_walk/commit/f959f6ad2753c933bb2e885d98e782bbec2e4c91"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "legion1581/unitree_ui",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:40",
+    "kind": "代码更新",
+    "summary": "R1 calibration: wait 5 s after releasing motion, as the app does · src",
+    "evidence": [
+      "https://github.com/legion1581/unitree_ui/commit/fbb9c0c378cfb27a6cf1bcf63cb33f10e2a8bb66"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "embodied-ai-nexus/Eden",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "15:39",
+    "kind": "代码更新",
+    "summary": "PERF Enable CUDA fast-path defaults in eden train, sync-free comman… · eden、tests",
+    "evidence": [
+      "https://github.com/embodied-ai-nexus/Eden/commit/43350f380d714a89f1a557dd8118910b546393d7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "leon-sir/humanoid_isaac_neuroScript_proj",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:33",
+    "kind": "代码更新",
+    "summary": "更新 scripts、source",
+    "evidence": [
+      "https://github.com/leon-sir/humanoid_isaac_neuroScript_proj/commit/66cea5649155be6f158e5e3fb39235d8579c7e74"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NVlabs/DexScale",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "15:31",
+    "kind": "代码更新",
+    "summary": "Release 1.1.0 · NOTICE、docker、experiments",
+    "evidence": [
+      "https://github.com/NVlabs/DexScale/commit/bc8a6354251dc6b0c7f217c08277862394fde756"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NVlabs/Dex",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "15:31",
+    "kind": "代码更新",
+    "summary": "Release 1.1.0 · NOTICE、configs、deps.toml",
+    "evidence": [
+      "https://github.com/NVlabs/Dex/commit/81757a6ecdfc87b33ad6b62504ca34342ac7f71d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Keplercodes01/kstack",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:29",
+    "kind": "版本发布",
+    "summary": "发布 v0.5.21: the central rule is rule 1",
+    "evidence": [
+      "https://github.com/Keplercodes01/kstack/releases/tag/v0.5.21"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Keplercodes01/kstack",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:28",
+    "kind": "代码更新",
+    "summary": "Release 0.5.21 · pyproject.toml",
+    "evidence": [
+      "https://github.com/Keplercodes01/kstack/commit/790b8677961b05196401b522e69b7195e83a9751"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "HenryLiu0405/robo-pi",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "15:26",
+    "kind": "代码更新",
+    "summary": "feat(tui): reuse Pi ChatGPT logins for Robo-Pi and EFE trials · integrations",
+    "evidence": [
+      "https://github.com/HenryLiu0405/robo-pi/commit/2016ff0002f091b9d6501952ddd33e03ed31eddb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "maxconwa/Locomanipulation_game",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:25",
+    "kind": "代码更新",
+    "summary": "Pick only from every candidate's results on the selection cases · evals",
+    "evidence": [
+      "https://github.com/maxconwa/Locomanipulation_game/commit/94714857427633d0672d44323b29cd256e8699c4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "YS-IMTech/EmbodiedStudio",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "15:23",
+    "kind": "代码更新",
+    "summary": "update agent clients · configs、requirements、scripts",
+    "evidence": [
+      "https://github.com/YS-IMTech/EmbodiedStudio/commit/d9dfcc1562767613781fc200735e828cfc8573b3"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Keplercodes01/kstack",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:18",
+    "kind": "版本发布",
+    "summary": "发布 v0.5.20: be extremely fast, never sit idle",
+    "evidence": [
+      "https://github.com/Keplercodes01/kstack/releases/tag/v0.5.20"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "luyorke/robot_arm",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "15:10",
+    "kind": "代码更新",
+    "summary": "feat: train ACT v4 across sim-to-real domains · rua_arm",
+    "evidence": [
+      "https://github.com/luyorke/robot_arm/commit/44f06d217de3c033a76f51d7626fa910f7702c21"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "avulayogesh22-ui/Humanoid-Surveillance-Robot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:07",
+    "kind": "代码更新",
+    "summary": "Document project architecture, add visuals and tested C reference · examples",
+    "evidence": [
+      "https://github.com/avulayogesh22-ui/Humanoid-Surveillance-Robot/commit/24b7c625a4e00b4cefac83e288da239254be4d70"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "nisaral/GazeMate",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "15:04",
+    "kind": "代码更新",
+    "summary": "Ball-speed brain taskbc8wb_beam: 144 (dodge 17/20) after refitting it… · sim、tests、tools",
+    "evidence": [
+      "https://github.com/nisaral/GazeMate/commit/c52669d2e399558902ccd85463e6477a6fe9ca18"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "MichaelArrant/Project-Telos",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:59",
+    "kind": "代码更新",
+    "summary": "Phase 2 review: delay and joint-group sweeps, due-diligence checks, C… · experiments、results、runs",
+    "evidence": [
+      "https://github.com/MichaelArrant/Project-Telos/commit/be5252bc6a9f4486ea736117d94f9d4b9aed39a4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "van2703/Bipedal-Locomotion",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:55",
+    "kind": "Fork 独立更新",
+    "summary": "fix(m1): shim jax.core.get_opaque_trace_state for JAX 0.11+ with Flax… · src",
+    "evidence": [
+      "https://github.com/van2703/Bipedal-Locomotion/commit/855e3b0964a8adaf2018d7917dd9d9eee8a59d2c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "chase6305/WholeBodyX",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:46",
+    "kind": "代码更新",
+    "summary": "Refit multipliers in original jerk units and add a periodic replannin… · python、scripts、tests",
+    "evidence": [
+      "https://github.com/chase6305/WholeBodyX/commit/7a62a9172bb5c4aa534de76a832524d0f36c4928"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "156631890/roboskin.ai",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "14:46",
+    "kind": "代码更新",
+    "summary": "Resolve relative Location before checking the canonical inquiry targe… · scripts、tests",
+    "evidence": [
+      "https://github.com/156631890/roboskin.ai/commit/0d1ae8e164ed883511fc3a30a656ea71b92028b0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "0Smallcat0/comfree-mpc-recheck",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "14:45",
+    "kind": "代码更新",
+    "summary": "Opposite wrong model: a copy that grips better than the hand · results",
+    "evidence": [
+      "https://github.com/0Smallcat0/comfree-mpc-recheck/commit/c5e249b46979a3b68524ab147c33dff0d7d25711"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Vkzapple/eroboAI",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:40",
+    "kind": "代码更新",
+    "summary": "Refresh fallback catalog after the expanded five-source sync · app",
+    "evidence": [
+      "https://github.com/Vkzapple/eroboAI/commit/ad7388982431b58e574b2d0e0c4d80f1c96e66f7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "fireboxvalue001/Robot_agent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "14:39",
+    "kind": "代码更新",
+    "summary": "增加文档分解一致性审查，完善四智能体校验、元操作编排和分层流程展示 · agent-harness.js、agent-planning.js、app.js",
+    "evidence": [
+      "https://github.com/fireboxvalue001/Robot_agent/commit/f21e79787c47fddaf4410fa78e92e21f12de4126"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "autonomous-ai/physical-ai",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "14:38",
+    "kind": "版本发布",
+    "summary": "发布 lampOS lampos-lamp-voice-24735",
+    "evidence": [
+      "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-lamp-voice-24735"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "L2491876629/cquick_mjlab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:34",
+    "kind": "代码更新",
+    "summary": "feat(amp-walk): add impact24 DR level for B22 · configs、src",
+    "evidence": [
+      "https://github.com/L2491876629/cquick_mjlab/commit/a2baf6d9461a74d6a70b2f74017227adafef43db"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "xxtentionTT/robot-use-agents-lab",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "14:31",
+    "kind": "新仓库提交",
+    "summary": "Reproduce four robot-use agents on LIBERO-PRO · results、stages、systems",
+    "evidence": [
+      "https://github.com/xxtentionTT/robot-use-agents-lab/commit/edf6153f2aac946080bc69266133b31637fcfcf7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "dk2472780158-ctrl/RUA-Bridge",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "14:29",
+    "kind": "新仓库提交",
+    "summary": "Update rua_train/vlm_grpo/outputs/qwen3vl_statecot_rurl_v2_test_rows.… · rua_train",
+    "evidence": [
+      "https://github.com/dk2472780158-ctrl/RUA-Bridge/commit/c0e26baf6b06b0ad479329d6a20df2ed93b61ce2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ioai-tech/rosview",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "14:27",
+    "kind": "版本发布",
+    "summary": "发布 v2.8.6",
+    "evidence": [
+      "https://github.com/ioai-tech/rosview/releases/tag/v2.8.6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Keplercodes01/kstack",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:24",
+    "kind": "版本发布",
+    "summary": "发布 v0.5.19: a dark floor",
+    "evidence": [
+      "https://github.com/Keplercodes01/kstack/releases/tag/v0.5.19"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "xyodfish/g1-super-psm",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:23",
+    "kind": "新仓库提交",
+    "summary": "Publish G1 world-model velocity control and a reproducible 50 Hz MuJo… · models、src、tools",
+    "evidence": [
+      "https://github.com/xyodfish/g1-super-psm/commit/f0f9a357d4d9504545a0ae82bc47f78c79809818"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Shimmersss/Robot-Harness",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "14:20",
+    "kind": "代码更新",
+    "summary": "补采前准备：起点检查、连续手指指令、停用空录制开关 (#12) · pipeline",
+    "evidence": [
+      "https://github.com/Shimmersss/Robot-Harness/commit/34f1fd14da490565ac0dd6df5e1de79f522f936e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "6666667oss/group_a1_kuavo_box",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:20",
+    "kind": "代码更新",
+    "summary": "merge(pr-1): integrate factory cell beautification and 2x3 crate with… · configs、control、experiments",
+    "evidence": [
+      "https://github.com/6666667oss/group_a1_kuavo_box/commit/6bf0aac006f2b18cd21c63b62f7d069cad59ced8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "DAGroup-PKU/PyRUA-Lean",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "14:12",
+    "kind": "代码更新",
+    "summary": "Reject tool calls after the first recorded finish in Lean (#25) · src、tests",
+    "evidence": [
+      "https://github.com/DAGroup-PKU/PyRUA-Lean/commit/924b4157f7e78f4c54ef61d6fa8e018e58d0052d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lhj-lhj/WAC",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "14:08",
+    "kind": "代码更新",
+    "summary": "Brand the README as DexWAC and add the project color banner · MANIFEST.in、assets",
+    "evidence": [
+      "https://github.com/lhj-lhj/WAC/commit/2926df0e58dc046bba4b4eaab552833dcd145df1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Snehapandey07/software-and-ai-for-humanoid-robot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:07",
+    "kind": "新仓库提交",
+    "summary": "Step 1: joint control, full robot loads with 21 joints · simulation",
+    "evidence": [
+      "https://github.com/Snehapandey07/software-and-ai-for-humanoid-robot/commit/75aa2aaa497d54dd2c05acded3d46133b635780b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Robit-humanoid-final-project/Localization",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "14:02",
+    "kind": "代码更新",
+    "summary": "fix: MCL 이동 제한 2cm로 변경 · config",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/Localization/commit/39de969ddfab6bb8198531c9c71e18ef5364a25e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "SCHUNK-SE-Co-KG/schunk_svh_ros_driver",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "14:00",
+    "kind": "代码更新",
+    "summary": "security: CVE-Scan Report 2026-12-23 · security",
+    "evidence": [
+      "https://github.com/SCHUNK-SE-Co-KG/schunk_svh_ros_driver/commit/120078e2c9c0e749854a8a8b4f87e1556b547123"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ShengqianChen/Skydive-Humanoid",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "13:58",
+    "kind": "代码更新",
+    "summary": "Add 'dex-skydive/' from commit 'bfb982b3ed28a92eccaefa7f6e2da67ece4c5… · dex-skydive",
+    "evidence": [
+      "https://github.com/ShengqianChen/Skydive-Humanoid/commit/57e67c4a5204cebcad55468b15d4749562cf110c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "monicaffy108-alt/Franka-VLA-Workbench",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "13:58",
+    "kind": "新仓库提交",
+    "summary": "fix: pin dependencies and scope network priority test fake · pyproject.toml、tests",
+    "evidence": [
+      "https://github.com/monicaffy108-alt/Franka-VLA-Workbench/commit/066adc136e908d19a310efa3b45b65ef4dfce08e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "amazon-far/holosoma",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "13:55",
+    "kind": "代码更新",
+    "summary": "Support articulated objects with passive joints (#360) · src",
+    "evidence": [
+      "https://github.com/amazon-far/holosoma/commit/0c0dbdb077943f3b4820afa04ae3d6943a035d70"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Nagato-Yukii/X2Studio",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "13:53",
+    "kind": "代码更新",
+    "summary": "fix(docs,deploy): address blind-test P0/P1 onboarding and launch issues · deploy",
+    "evidence": [
+      "https://github.com/Nagato-Yukii/X2Studio/commit/a1c5620e23b6c05cc5657b1a29e9d825a36289b4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NeoZ-Lab/EasyEmbodied-Lab",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "13:35",
+    "kind": "新仓库提交",
+    "summary": "Publish EasyEmbodied Lab for simulation-based learning and research · ablate.py、audit.py、budget.py",
+    "evidence": [
+      "https://github.com/NeoZ-Lab/EasyEmbodied-Lab/commit/699197b36c528241c0d0b6fb80436034dc3767a6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "correlllab/GOLEM",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "13:35",
+    "kind": "代码更新",
+    "summary": "golem_skills: give the walk test a clock that stamps goals · core_ws",
+    "evidence": [
+      "https://github.com/correlllab/GOLEM/commit/2e3aaa48b4ec0ba76a5f2d4f835c1055ccd50034"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "IrvinSivya/robodojo-planner-study",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "13:32",
+    "kind": "代码更新",
+    "summary": "Add the system map, rebuild the run page and trim the site's text (D78) · scripts、tests",
+    "evidence": [
+      "https://github.com/IrvinSivya/robodojo-planner-study/commit/d9e725dee42ec47ff5f5a31b6082389aebd780a8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "cf2750714093/RoboBridge",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "13:32",
+    "kind": "代码更新",
+    "summary": "fix(drivers): fix SDK2 FingerHeart/closed-loop motion/DDS init, WebRT… · robobridge、start_linux.sh",
+    "evidence": [
+      "https://github.com/cf2750714093/RoboBridge/commit/bdccddd1c2025720ac19aae11ba3a71568954e61"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Rody144/prosthetic-hand-sizing",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "13:31",
+    "kind": "代码更新",
+    "summary": "Demo: say how the card finding was tested on real cards · space",
+    "evidence": [
+      "https://github.com/Rody144/prosthetic-hand-sizing/commit/d6127804755f0f871250011382cce815041b78bf"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "xiayip/zephyr_controllers",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "13:30",
+    "kind": "代码更新",
+    "summary": "fix(mpc): check swept hatch clearance during arm return · mpc_controller",
+    "evidence": [
+      "https://github.com/xiayip/zephyr_controllers/commit/d9bc94d8734c28316412aa51538bef624726efdb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "saumypranatree/Agentic_robotic_platform",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "13:30",
+    "kind": "代码更新",
+    "summary": "added the stable built · dashboard、docker-compose.yml、evals",
+    "evidence": [
+      "https://github.com/saumypranatree/Agentic_robotic_platform/commit/8179befec7c235ceb1b0cc9cdd31af282285bbc1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "google-research/x-as-policies",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "13:30",
+    "kind": "版本发布",
+    "summary": "发布 v0.3.0 — Agent-Native DX, Web Monitor, MCP Server & Multimodal Evolution",
+    "evidence": [
+      "https://github.com/google-research/x-as-policies/releases/tag/v0.3.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "mit-han-lab/pear",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "13:29",
+    "kind": "代码更新",
+    "summary": "sim, envs fix: respawn stateless simulator subprocess on fatal EGL … · pear、tests",
+    "evidence": [
+      "https://github.com/mit-han-lab/pear/commit/341e00df0cdb02331395ec71224241391d4a9fba"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "hengzhiyou666/robodojo_20261214_Fast-RUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "13:18",
+    "kind": "代码更新",
+    "summary": "Separate managed decision guidance from execution and reclaim idle in… · 0_Fast-RUA、scripts、sft_qwen35_4b",
+    "evidence": [
+      "https://github.com/hengzhiyou666/robodojo_20261214_Fast-RUA/commit/fd1e835e1b3f42876c04070931889303b0d1a6d8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Roboparty/Party_OS",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "13:13",
+    "kind": "代码更新",
+    "summary": "chore: update star history · assets",
+    "evidence": [
+      "https://github.com/Roboparty/Party_OS/commit/8f54e1cb773b0063eaf0c4d69f1c048cc69acab4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "google-research/x-as-policies",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "13:13",
+    "kind": "代码更新",
+    "summary": "feat(cli): add python -m x_harness entrypoint and actionable doctor f… · tests、x_harness",
+    "evidence": [
+      "https://github.com/google-research/x-as-policies/commit/66780918e5a89222db6c319882d2b303d4408265"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "isaac-sim/IsaacLab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "13:07",
+    "kind": "代码更新",
+    "summary": "CI Auto Version Bump Compile changelog fragments (schedule) · source",
+    "evidence": [
+      "https://github.com/isaac-sim/IsaacLab/commit/d1ee50a27686bce95ea839a707b01f7ea5e7dbf2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Green-Fr0g/z_lab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "13:07",
+    "kind": "代码更新",
+    "summary": "fix(dreamwaq): 根据回合覆盖率、回报和时长限制 AdaBoot 概率 · src、tests",
+    "evidence": [
+      "https://github.com/Green-Fr0g/z_lab/commit/d9867f290aa2d68641b98a4f25146b2783e9fbab"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "xiaoStarlight/RUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "12:57",
+    "kind": "新仓库提交",
+    "summary": "Organize RUA into a Python package, tests and documentation · rua、start_servo_viewer.sh、tests",
+    "evidence": [
+      "https://github.com/xiaoStarlight/RUA/commit/a880b2e89814b5e26f064bcfee66e9af1b2d699d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "mowei-code/imazycamp",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:56",
+    "kind": "代码更新",
+    "summary": "Sync 2026-12-23 intro TV video smoothness · src",
+    "evidence": [
+      "https://github.com/mowei-code/imazycamp/commit/690be902cd381b18a14388153e4e87a850a72f6c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ygbb-lgl/Hexapod_Sim2Real",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:52",
+    "kind": "代码更新",
+    "summary": "更改base_height · deploy",
+    "evidence": [
+      "https://github.com/ygbb-lgl/Hexapod_Sim2Real/commit/2118f703f36223d1524abf330db9d371ad6c1b76"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "moxin-org/AISLE",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "12:51",
+    "kind": "代码更新",
+    "summary": "fix(harness): the safety report reads token use from a Codex stream t… · src、tests",
+    "evidence": [
+      "https://github.com/moxin-org/AISLE/commit/c0d2b7138928c0a298c8e4e66301cd6bd6fcd986"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "allern1/tgi-tutorial",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:49",
+    "kind": "代码更新",
+    "summary": "Update tutorial with Isaac Sim demo + 40k results; add auto-follow ca… · demo、fpm",
+    "evidence": [
+      "https://github.com/allern1/tgi-tutorial/commit/f5bb5b3d1026ff32491cbb3c9d8e17e330c93cce"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "zhanxch/SimpleRUA",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "12:46",
+    "kind": "代码更新",
+    "summary": "feat(robodojo): add hardware joint subdivision, open-hand transit com… · ari、tests",
+    "evidence": [
+      "https://github.com/zhanxch/SimpleRUA/commit/6cf8d29854d13f56f9d877d91598b95eb9445fcf"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/knossos",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:46",
+    "kind": "代码更新",
+    "summary": "Model from icarus v0.3.0 (Daedalus 571175e: covers, straps, screws) · PROVENANCE.json、inputs.lock.json、training",
+    "evidence": [
+      "https://github.com/rj2910/knossos/commit/77a3404202c0ab8f08c5fe67cca5d9c5cc90918f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/echo",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:43",
+    "kind": "代码更新",
+    "summary": "Pin icarus v0.3.0 (df1237a) instead of v0.1.0 · src、tools",
+    "evidence": [
+      "https://github.com/rj2910/echo/commit/f5af9783f3ee39640bc03d228a8c60842ff0ec28"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "thienduy19/15DHTH07-Team-08",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:42",
+    "kind": "新仓库提交",
+    "summary": "Bo sung ma nguon sach va slide bao cao Giai doan 1 - Nhom 08 · Do_An_GD1",
+    "evidence": [
+      "https://github.com/thienduy19/15DHTH07-Team-08/commit/77fa7b1d9eb975bdf8418e80485d1602907b08b9"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lm203688/roboparts",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "12:42",
+    "kind": "代码更新",
+    "summary": "style(mjcf): prettier 修复 validate_mjcf.mjs 格式，解除部署质量闸门阻断 · scripts",
+    "evidence": [
+      "https://github.com/lm203688/roboparts/commit/0ad86115221f59a4a586b27c8a2f8d3bd236ae06"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "AkbarL090/bfc-motion-studio",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:42",
+    "kind": "版本发布",
+    "summary": "发布 BFC Motion Studio v0.1.0 · Public demo",
+    "evidence": [
+      "https://github.com/AkbarL090/bfc-motion-studio/releases/tag/v0.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "AkbarL090/bfc-motion-studio",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:42",
+    "kind": "新仓库提交",
+    "summary": "Use Ubuntu Qt for reproducible desktop installs and namespace URDF jo… · studio",
+    "evidence": [
+      "https://github.com/AkbarL090/bfc-motion-studio/commit/e0aec27b7cd9d96bc7ced2f73833dcd10e1c94a4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/icarus",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:39",
+    "kind": "版本发布",
+    "summary": "发布 icarus v0.3.0",
+    "evidence": [
+      "https://github.com/rj2910/icarus/releases/tag/v0.3.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "fobaty/xbot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:37",
+    "kind": "代码更新",
+    "summary": "refactor: remove unused charger interlock and hall feedback link · app、firmware",
+    "evidence": [
+      "https://github.com/fobaty/xbot/commit/819264843fa6cd69ac79f67a658189b6b7bfd8a0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kyberlex/ONE",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:36",
+    "kind": "代码更新",
+    "summary": "chore(sim): consensus world snapshot Tick 242052 Hash: 2997799d · sim",
+    "evidence": [
+      "https://github.com/kyberlex/ONE/commit/5e75a139b3853a144f3911245a29af87440445a4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/icarus",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:35",
+    "kind": "代码更新",
+    "summary": "Models from Daedalus 571175e (shin covers, battery straps, board scre… · PROVENANCE.json、icarus_bringup、icarus_description",
+    "evidence": [
+      "https://github.com/rj2910/icarus/commit/b9095944807159be081043726ce50472b1c93d3a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "shockley6668/legged-robot-RL",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:34",
+    "kind": "代码更新",
+    "summary": "Humanoid: archive official SuperMimic v5 & v6 ONNX policies, scripts … · assets、checkpoints、humanoid",
+    "evidence": [
+      "https://github.com/shockley6668/legged-robot-RL/commit/267a29bbde5767d2dad1b959fbb46ab366b677c2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "mao455/bench",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "12:34",
+    "kind": "代码更新",
+    "summary": "Publish the Task 27 controller used in P4 and link both reports · research、tests",
+    "evidence": [
+      "https://github.com/mao455/bench/commit/84f482cab325e67a110177221a5298cfc472f736"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "HoangQuan23112004/G1-Unitrees-robot-move-according-to-a-random-map",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:33",
+    "kind": "新仓库提交",
+    "summary": "Initial commit: G1 vision-language navigation in simulation · g1_office_vln_vla、run_demo.bat",
+    "evidence": [
+      "https://github.com/HoangQuan23112004/G1-Unitrees-robot-move-according-to-a-random-map/commit/e9cf95453f2ee28e451eca75b32056fc7529e0b3"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "linnoff88-dev/arckhe-hg1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:26",
+    "kind": "代码更新",
+    "summary": "fix: arckhe-hg1 — corrige Markdown/imagens e padroniza guia · guia",
+    "evidence": [
+      "https://github.com/linnoff88-dev/arckhe-hg1/commit/059de80ad855679625cc08ab8af49276054878dd"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "correlllab/CL_Assets",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "12:26",
+    "kind": "代码更新",
+    "summary": "h1_2: the wrist yaws' stops are the angles held for 0.1 s · mujoco_assets、robosuite_assets、robots",
+    "evidence": [
+      "https://github.com/correlllab/CL_Assets/commit/2c3802f728ee588bf91f957cc57e56da796ef684"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "zky-oo/Directpolicy",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:25",
+    "kind": "代码更新",
+    "summary": "Sync G1 R6B through R6E-Fix, R5 paired evaluation and deployment audi… · audits、g1_hardware_dp_20261123、g1_head_stairs_20261127",
+    "evidence": [
+      "https://github.com/zky-oo/Directpolicy/commit/843fcad105112461e6c10c82b807e9a51c94837a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "DexRetargetBench/h2r-bench",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "12:24",
+    "kind": "代码更新",
+    "summary": "time-stage --continues: a resumed run counts the interrupted run it c… · src、tests",
+    "evidence": [
+      "https://github.com/DexRetargetBench/h2r-bench/commit/ffbd6b9d0f63fdb2bdc95a2743a5330646bb84e4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "BenediktusFirstian/SocialRobotics",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:24",
+    "kind": "代码更新",
+    "summary": "Restructure into a single package with five demos · pyproject.toml、social_robotics、tests",
+    "evidence": [
+      "https://github.com/BenediktusFirstian/SocialRobotics/commit/13cf280fd13dd645590ff3cbe1f66dc7044b2223"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "YangS03/AgenticBehaviorCloning",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "12:22",
+    "kind": "版本发布",
+    "summary": "发布 Release 0.1.1",
+    "evidence": [
+      "https://github.com/YangS03/AgenticBehaviorCloning/releases/tag/release-0.1.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "YangS03/AgenticBehaviorCloning",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "12:22",
+    "kind": "版本发布",
+    "summary": "发布 Release 0.1",
+    "evidence": [
+      "https://github.com/YangS03/AgenticBehaviorCloning/releases/tag/release-0.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "chenyc0728/Linkerhand_mjlab",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "12:15",
+    "kind": "代码更新",
+    "summary": "Add Round 23 force-closure reward and optional wrist residual action · src",
+    "evidence": [
+      "https://github.com/chenyc0728/Linkerhand_mjlab/commit/9f2e5ea55922b96c2d8408a217fe5a073e7ac478"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/Daedalus-VR",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:12",
+    "kind": "新仓库提交",
+    "summary": "Link back to the Daedalus build guide · src",
+    "evidence": [
+      "https://github.com/rj2910/Daedalus-VR/commit/0e87a2d50ea1829e0544160f902737871231cec5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "joonhyung-lee/mujoco-robotics-usage",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "12:10",
+    "kind": "代码更新",
+    "summary": "Publish 55 interactive MuJoCo replays, controller comparisons and mot… · src、tests、tools",
+    "evidence": [
+      "https://github.com/joonhyung-lee/mujoco-robotics-usage/commit/99ebceca81fad3b30f42c863caab1a20927b8b1e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "openhe-hub/midact",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "12:09",
+    "kind": "代码更新",
+    "summary": "Renew the WeChat group QR code (PyRUA 社区交流群二群, valid until 2026/12/30) · assets",
+    "evidence": [
+      "https://github.com/openhe-hub/midact/commit/e5b83b2c1d096893a8d79ffa39f1c30038a8143e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Flx-C/PalmTurn",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "12:05",
+    "kind": "新仓库提交",
+    "summary": "PalmTurn · assets、configs、evaluation",
+    "evidence": [
+      "https://github.com/Flx-C/PalmTurn/commit/cbdedfa6b87b9af0173d0ae10d983baf6d98250d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "chinmoyy12/microduck-build-tutorial",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "12:04",
+    "kind": "新仓库提交",
+    "summary": "Add assembly guide, exact part counts and simulation test; fix simula… · bno08x_calibrate_ui.py、microduck、mjlab_microduck",
+    "evidence": [
+      "https://github.com/chinmoyy12/microduck-build-tutorial/commit/9a44ad4877508242e83d1fb8459c819154eeaa79"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "WwWv0v/world-model-humanoid-soccer",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:58",
+    "kind": "代码更新",
+    "summary": "Replace README demo with matched author and 20,486-update D rollouts · results",
+    "evidence": [
+      "https://github.com/WwWv0v/world-model-humanoid-soccer/commit/a5230f3a976567f21992597ddad884640cb8402b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "jmazyar/Robo-Sim",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:58",
+    "kind": "版本发布",
+    "summary": "发布 Robo-Sim v0.0.1 · robo-sim-macos-universal.zip",
+    "evidence": [
+      "https://github.com/jmazyar/Robo-Sim/releases/tag/v0.0.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "unitreerobotics/unitree_sim_isaaclab",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "11:55",
+    "kind": "代码更新",
+    "summary": "Fixed known issues. · robots、sim_main.py、tasks",
+    "evidence": [
+      "https://github.com/unitreerobotics/unitree_sim_isaaclab/commit/e805fe11aa07f297d174f12c2ab07bbae9a57cde"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Evan-wyl/Hugging-SuperMimic",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:55",
+    "kind": "代码更新",
+    "summary": "feat: add Viser and MuJoCo playback · supermimic、tests",
+    "evidence": [
+      "https://github.com/Evan-wyl/Hugging-SuperMimic/commit/6149d3424b9b13d8450a98abf67492b172d630ff"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "wxx7777/dex-skydive",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "11:54",
+    "kind": "代码更新",
+    "summary": "fix: align MuJoCo/Isaac Lab grader isolation, undo safety, HTTP error… · examples、scripts、src",
+    "evidence": [
+      "https://github.com/wxx7777/dex-skydive/commit/bfb982b3ed28a92eccaefa7f6e2da67ece4c59bf"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "John-A-Chen/Robo-Arm",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "11:53",
+    "kind": "代码更新",
+    "summary": "Add a ROS 2 model of the hand and move print files together · print、ros2、tools",
+    "evidence": [
+      "https://github.com/John-A-Chen/Robo-Arm/commit/1c20cda8e27273c230b2a7134b82b525e43bc3d5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "konardev/latentsync",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:52",
+    "kind": "代码更新",
+    "summary": "Pivot to LatentSync v5: Sub-3 kbps Uncertainty-Aware Robotics DDIL Co… · artifacts、assets、demo",
+    "evidence": [
+      "https://github.com/konardev/latentsync/commit/28726d4919a7114d50b4e06a63c1d9c07e34ed0c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "WwWv0v/world-model-humanoid-soccer",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:45",
+    "kind": "版本发布",
+    "summary": "发布 v0.2.0 · 触球优化射门策略 20,486 轮 · 79.07%",
+    "evidence": [
+      "https://github.com/WwWv0v/world-model-humanoid-soccer/releases/tag/v0.2.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "VitaDynamics/humanoid-sdk",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:44",
+    "kind": "版本发布",
+    "summary": "发布 Dependency inputs: Aorta 2026.11.23 / humanoid messages 0.1.10 · aorta_sdk-2026.11.23-py3-none-linux_x86_64.whl、aorta_sdk-2026.11.23-py3-none-li…",
+    "evidence": [
+      "https://github.com/VitaDynamics/humanoid-sdk/releases/tag/deps-aorta-2026.11.23-schema-0.1.10"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "whats-lab/Py_AirGlove_SDK",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "11:33",
+    "kind": "代码更新",
+    "summary": "feat: 손가락 자기 충돌 페널티를 리타게팅 목적함수에 추가 (#10) · src、tests、tools",
+    "evidence": [
+      "https://github.com/whats-lab/Py_AirGlove_SDK/commit/0d673821ab39c59b295254f2d14cd02ad6af3d11"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "smith-nathanh/fold-by-code",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "11:27",
+    "kind": "代码更新",
+    "summary": "Document E011–E013 results, matched Test evaluation and the local Cod… · experiments",
+    "evidence": [
+      "https://github.com/smith-nathanh/fold-by-code/commit/fac7c57c282522eb6af519c4c17ad545e0dc7f7a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "mtbui2010/aiworker_robot",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "11:23",
+    "kind": "代码更新",
+    "summary": "configs: aiworker_robot/configs/ is the only config home of the real … · aiworker_robot、sim、tests",
+    "evidence": [
+      "https://github.com/mtbui2010/aiworker_robot/commit/0f2b684f3178222fe4bf8468c0aa517a7a414f7b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "zhangkongji6-blip/embodied-data-workbench",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "11:22",
+    "kind": "新仓库提交",
+    "summary": "feat: G1 MCAP to LeRobot v3 export, subset card, ACT CPU smoke test · pyproject.toml、scripts、src",
+    "evidence": [
+      "https://github.com/zhangkongji6-blip/embodied-data-workbench/commit/2cc714e2b243469bf26cb5a1852d0784e37467b8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "fiveages-sim/robot-descriptions-common",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "11:22",
+    "kind": "代码更新",
+    "summary": "remove v13 · robot_common_launch",
+    "evidence": [
+      "https://github.com/fiveages-sim/robot-descriptions-common/commit/cafa73a749ab2c973b71f5fd66dfc56660e379f4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "squarerootminusone/SuperPlay",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:17",
+    "kind": "代码更新",
+    "summary": "pushcheck: a touched tool, and the draws' rates over 4,096 steps · bptt",
+    "evidence": [
+      "https://github.com/squarerootminusone/SuperPlay/commit/b467798fa67782904f7a146d2aeb409ff4aaf7bd"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "alansrobotlab2/alfiebot_ws",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:17",
+    "kind": "代码更新",
+    "summary": "agent: reasoning the model writes with thinking off is not spoken · src",
+    "evidence": [
+      "https://github.com/alansrobotlab2/alfiebot_ws/commit/582433205e8657d9986a072a87685619aa9a4eea"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ant-research/Touch-AoE",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "11:16",
+    "kind": "代码更新",
+    "summary": "Reproduce both demos with calibrated RGB and the released FeelFormer-… · demo",
+    "evidence": [
+      "https://github.com/ant-research/Touch-AoE/commit/ede3e4902c55d80db0b3fd7916aa72734be760b7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "BIT-Penry/Embodied-AI-Practice",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "11:12",
+    "kind": "代码更新",
+    "summary": "test: add a test file · test.py",
+    "evidence": [
+      "https://github.com/BIT-Penry/Embodied-AI-Practice/commit/cba2bf791f9fc57e7f16b08af64b720651ccac49"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "youngboydontkill/robotics-from-zero",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "10:56",
+    "kind": "新仓库提交",
+    "summary": "fix: use browser UMD build URL for highlight.js syntax highlighting · assets",
+    "evidence": [
+      "https://github.com/youngboydontkill/robotics-from-zero/commit/f1ece473892090871d1e864464b14940400ebe32"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "didgustmd23/ARES",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "10:50",
+    "kind": "代码更新",
+    "summary": "MuJoCo Sim-to-Sim 검증 추가: v52 s43 · scripts、tests",
+    "evidence": [
+      "https://github.com/didgustmd23/ARES/commit/2c3312b2dcc390fe49fc25970819980cf5773814"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "humanoidintelligence/hiRobot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "10:48",
+    "kind": "版本发布",
+    "summary": "发布 hiRobot v0.0.21",
+    "evidence": [
+      "https://github.com/humanoidintelligence/hiRobot/releases/tag/v0.0.21"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bhwxzx/rl_sar",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "10:48",
+    "kind": "Fork 独立更新",
+    "summary": "更新轮转腿 BeyondMimic 策略至 12 月 15 日版并同步回归基准 · policy、src",
+    "evidence": [
+      "https://github.com/bhwxzx/rl_sar/commit/f844dddee30fc3bcdeb0763ea3280f9f99556bd0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "humanoidintelligence/hiRobot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "10:47",
+    "kind": "代码更新",
+    "summary": "Release v0.0.21: mink_ik drives a humanoid's arms under a whole-body … · pyproject.toml、src、tests",
+    "evidence": [
+      "https://github.com/humanoidintelligence/hiRobot/commit/342c68579c58a820a841ff6b56a7649dcdd1b25a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "relliant/ATOM_Teleop",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "10:45",
+    "kind": "代码更新",
+    "summary": "Sync GMR/IK configs, add teleop filter/preview, and commit Walker/Tie… · data_processing、deployment、exported_policy",
+    "evidence": [
+      "https://github.com/relliant/ATOM_Teleop/commit/a347205e428f5a8d31060a1350fb53bd62521dab"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "chiellini/ISACAI",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "10:35",
+    "kind": "代码更新",
+    "summary": "Add domestic model API credit tiers to store page · app",
+    "evidence": [
+      "https://github.com/chiellini/ISACAI/commit/8db2fb4263a3bf9d5dc86b37c23735b0540f740e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "adammong/policydiff",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "10:34",
+    "kind": "代码更新",
+    "summary": "Note that SONIC's licence covers the weights, not the recording · mockup",
+    "evidence": [
+      "https://github.com/adammong/policydiff/commit/03622cc5544683991e2d58629685fd01358be585"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "MaximeCstb/ClawBot-Hackathon-IA-Code4SudxOreus",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "10:28",
+    "kind": "新仓库提交",
+    "summary": "feat(ui): update Maxime's photo in the story · code",
+    "evidence": [
+      "https://github.com/MaximeCstb/ClawBot-Hackathon-IA-Code4SudxOreus/commit/b25e0490cdc66fd957648d5bbef34efc0e67bbfb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kdohun42/humanoid_kinematic_odometry",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "10:16",
+    "kind": "代码更新",
+    "summary": "feat: 이동량 추정 기능 추가 · include、src",
+    "evidence": [
+      "https://github.com/kdohun42/humanoid_kinematic_odometry/commit/3e36942919dda52aa18c2f93e691c4e7f0ba84e7"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "SUNNYsyy2005/bimanual-vla",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "10:10",
+    "kind": "代码更新",
+    "summary": "Report training loss over active Piper action dimensions · server_4090",
+    "evidence": [
+      "https://github.com/SUNNYsyy2005/bimanual-vla/commit/b123637ab5493b9c5aae805f1280a906a29531b6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "scz0729/rua-tensile",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "10:09",
+    "kind": "新仓库提交",
+    "summary": "Initial release: RUA-Tensile MuJoCo 4.0 autonomous dual-UR5 tensile t… · assets、tensile",
+    "evidence": [
+      "https://github.com/scz0729/rua-tensile/commit/16072074ca614bd8a38b0f4e46114e9237d63426"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Luo-Hao-Yu/RoboMimicDeploy_G1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "10:09",
+    "kind": "Fork 独立更新",
+    "summary": "训练新的浅沟策略并验证成功 · config、deploy_mujoco、tests",
+    "evidence": [
+      "https://github.com/Luo-Hao-Yu/RoboMimicDeploy_G1/commit/759a0c6fa1fdaf0310699ab1c586056221a4ed69"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "emboparts/emboparts-specs",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "10:04",
+    "kind": "代码更新",
+    "summary": "Publish parameter tables as of 2026-12-23: 234 tables, 2093 rows, 143… · data",
+    "evidence": [
+      "https://github.com/emboparts/emboparts-specs/commit/34e32defe07295da98ffce1184273bd77542ce67"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "avnet-iotconnect/iotc-arduino-uno-q-xgo-duck",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "10:02",
+    "kind": "代码更新",
+    "summary": "fix: Remove unnecessary text from hint paragraph for clarity · cloud",
+    "evidence": [
+      "https://github.com/avnet-iotconnect/iotc-arduino-uno-q-xgo-duck/commit/6b73d094d4f16ec06d971aee6a81a35ae47cc3fb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Wavy-Hec/VLM",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:56",
+    "kind": "代码更新",
+    "summary": "Drop a stale path from a docstring · vlmrl",
+    "evidence": [
+      "https://github.com/Wavy-Hec/VLM/commit/161447a6a964ed77094e916bf73c6a3053c6ee06"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-robot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:55",
+    "kind": "版本发布",
+    "summary": "发布 v4.1.5 · livingproof_robot-4.1.5-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-robot/releases/tag/v4.1.5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Denys88/rl_games",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "09:53",
+    "kind": "代码更新",
+    "summary": "PBT: the deciding member never counts itself as stale (#470) · rl_games、tests",
+    "evidence": [
+      "https://github.com/Denys88/rl_games/commit/877181b5641d452711ad0d4d215004f0e46172e3"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/ariadne",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:49",
+    "kind": "代码更新",
+    "summary": "Daedalus main ff84247 and knossos PRs #1-#5; old branches archived (#7) · extra、projects",
+    "evidence": [
+      "https://github.com/rj2910/ariadne/commit/52dcba86f7ae606e3d81920960ec22ad13a4828c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Robit-humanoid-final-project/robot_vision",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:48",
+    "kind": "代码更新",
+    "summary": "fix: G landmark 픽셀 사이즈 추가 · robot_vision",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/robot_vision/commit/25cc1f1a15eef839fa592382d55d7d677049e4ac"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kaiwen123-yang/RoboFidelity",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "09:48",
+    "kind": "版本发布",
+    "summary": "发布 RoboFidelity 512-update training, E12 and cooperative Warp diagnostics · pilot.zip、robots.zip",
+    "evidence": [
+      "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-long23-20261223"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kaiwen123-yang/RoboFidelity",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "09:48",
+    "kind": "代码更新",
+    "summary": "Register 512-update V3 and tiled PPO cohorts, cooperative CUDA and cr… · config、data、robofidelity",
+    "evidence": [
+      "https://github.com/kaiwen123-yang/RoboFidelity/commit/231f85d8bc2143fe4484b7d66a3f1e8fefbb5d57"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "42nut/Hexashell_franka_wuji",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "09:44",
+    "kind": "新仓库提交",
+    "summary": "Add FR3 and first-generation Wuji bottle-to-platform skill and offlin… · config、hexashell、prompts",
+    "evidence": [
+      "https://github.com/42nut/Hexashell_franka_wuji/commit/8d55effb501a2fc9d8436a4cfaf6fb7215dceabc"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "jw20020531-cmd/SuperMimic-Continual-Factory",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:40",
+    "kind": "新仓库提交",
+    "summary": "Import SuperMimic Continual Factory project, evaluation data and mode… · analysis、checkpoints、datasets",
+    "evidence": [
+      "https://github.com/jw20020531-cmd/SuperMimic-Continual-Factory/commit/cbbddf7fafe80de44dde3c8f8587d5fa582f3ab3"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rlawlsgus/retarget-lens",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:32",
+    "kind": "版本发布",
+    "summary": "发布 RetLens 0.16.2 · RetLens-0.16.2-win64.zip",
+    "evidence": [
+      "https://github.com/rlawlsgus/retarget-lens/releases/tag/v0.16.2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RealRobotOwners/unitree-unistore-review",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:25",
+    "kind": "版本发布",
+    "summary": "发布 v1.1.0 — Choose Unitree G1 or Go2",
+    "evidence": [
+      "https://github.com/RealRobotOwners/unitree-unistore-review/releases/tag/v1.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RealRobotOwners/unitree-unistore-review",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:25",
+    "kind": "代码更新",
+    "summary": "Let owners choose Unitree G1 or Go2 (v1.1.0) · app、metadata.yaml、package.sh",
+    "evidence": [
+      "https://github.com/RealRobotOwners/unitree-unistore-review/commit/d75e6ac5e549e64dd616d0c856948f7984beb89b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "leeygang/WildRobot2",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:23",
+    "kind": "代码更新",
+    "summary": "Prioritize aging encoder feedback and finish HTD health reads on vali… · tests、wr2",
+    "evidence": [
+      "https://github.com/leeygang/WildRobot2/commit/d977be9b2adc5e453fd927247b0b629a1c3e8009"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-booster-t1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:22",
+    "kind": "版本发布",
+    "summary": "发布 v4.4.0 · livingproof_booster_t1-4.4.0-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.4.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "global-robot-index/robot-models",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:17",
+    "kind": "代码更新",
+    "summary": "Outreach daily record 2026-12-23: 7 sends in total · registry",
+    "evidence": [
+      "https://github.com/global-robot-index/robot-models/commit/e880a25baa7d07a746c50230de0cceed43d6a15b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "nexform-tech/litearm-vr",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "09:09",
+    "kind": "版本发布",
+    "summary": "发布 v0.11.1",
+    "evidence": [
+      "https://github.com/nexform-tech/litearm-vr/releases/tag/v0.11.1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "nexform-tech/litearm-vr",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "09:09",
+    "kind": "代码更新",
+    "summary": "fix(teleop): align upright J5=0 rotation map and isolate side axis re… · litearm-vr-teleop",
+    "evidence": [
+      "https://github.com/nexform-tech/litearm-vr/commit/a7fe2aff1ccd09dfc4d2f8e8305fcaca5f035799"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "bmcox2/booster_mjlab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:09",
+    "kind": "代码更新",
+    "summary": "presentation P4 Q&A; notes: track G gets its own plan, code map one l… · notes、speech、src",
+    "evidence": [
+      "https://github.com/bmcox2/booster_mjlab/commit/6736df40aa6b5ed97d7a6549f42984aed3c3cf77"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "marAI-city/Digital-DNA-On-Device-Robotic-Arm-Simulator",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "09:08",
+    "kind": "代码更新",
+    "summary": "fix: unify 7-model & latency benchmarks on wide DR protocol, fix C99 … · edge_c、presets",
+    "evidence": [
+      "https://github.com/marAI-city/Digital-DNA-On-Device-Robotic-Arm-Simulator/commit/697e98889aa47a2cb620ef8e20b65e62122ab22d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Hongyuan-Liu/robot_ws",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:05",
+    "kind": "代码更新",
+    "summary": "站立环境比例提高到 10%，修正零命令时原地踏步前漂 · projects",
+    "evidence": [
+      "https://github.com/Hongyuan-Liu/robot_ws/commit/df2356be06b62386ace0dcd6203326551da3e716"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "WATonomous/pioneer_humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:02",
+    "kind": "代码更新",
+    "summary": "Leg-only humanoid: real motor inertia, friction and top speed (#670) · src",
+    "evidence": [
+      "https://github.com/WATonomous/pioneer_humanoid/commit/a1c28a1d99dff29afb2e417ccd4158b845456c12"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "physical-superintelligence-lab/SIMPLE",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "09:00",
+    "kind": "代码更新",
+    "summary": "SONIC teleop: download the planner's portable engine when it is missing · scripts、src",
+    "evidence": [
+      "https://github.com/physical-superintelligence-lab/SIMPLE/commit/bc96076e2f39a43deb74f33243dbabbe9b7704d2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-unitree-g1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "08:43",
+    "kind": "版本发布",
+    "summary": "发布 v5.4.0 · livingproof_unitree_g1-5.4.0-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.4.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "tungnguyenlam/Robot",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "08:38",
+    "kind": "代码更新",
+    "summary": "Use the off-centre correction by default for WiLoR · scripts、src",
+    "evidence": [
+      "https://github.com/tungnguyenlam/Robot/commit/a0d818c14bc0ab5502d464c95509f8f67d2b213f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "LejuRobotics/kuavo-ros-opensource",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "08:38",
+    "kind": "代码更新",
+    "summary": "更新 src",
+    "evidence": [
+      "https://github.com/LejuRobotics/kuavo-ros-opensource/commit/8f3f11b6520d8c4b9b37a1e67dc6aaf6a21f558b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "move6729/operational-stack",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "08:34",
+    "kind": "代码更新",
+    "summary": "feat(corpus): lock Operational Stack v2.2 specifications, schemas, an… · OPSTACK.json、proofs、run_all_proofs.sh",
+    "evidence": [
+      "https://github.com/move6729/operational-stack/commit/3cfa29be3fa27265f2fe21ee45abcb2633bfb48a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "mtbui2010/robot_agent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "08:33",
+    "kind": "代码更新",
+    "summary": "example: remote_control.py is now robot_control.py · examples、tests",
+    "evidence": [
+      "https://github.com/mtbui2010/robot_agent/commit/4f1a4aedb97da6b440b696fb07648c4dba274802"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Bharathtammi/Robotic-Agent-",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "08:33",
+    "kind": "新仓库提交",
+    "summary": "Initial commit: LLM robot agent with tool calling and eval harness · config、evals、pyproject.toml",
+    "evidence": [
+      "https://github.com/Bharathtammi/Robotic-Agent-/commit/15e4f3b42170fff18c511a36c5ff8332e1c503e1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "austinchao886/humanoid_social_interaction",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "08:28",
+    "kind": "代码更新",
+    "summary": "Use shared workspace root for ARDY and document its submodule · motion_models",
+    "evidence": [
+      "https://github.com/austinchao886/humanoid_social_interaction/commit/742467e15eebd7033c21870a857ebed318a6571a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "jonathanhawkins/microduck-lab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "08:10",
+    "kind": "代码更新",
+    "summary": "Lab: no suggestion chip for a recipe whose route is local; test the l… · microduck_local",
+    "evidence": [
+      "https://github.com/jonathanhawkins/microduck-lab/commit/bcb0dd66cc90ec00e78d352ff86c1b8b396f7072"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "viam-modules/agibot",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "08:07",
+    "kind": "代码更新",
+    "summary": "d2: models for the D2 Max quadruped (#20) · d2_fragment_example.json、meta.json、run.sh",
+    "evidence": [
+      "https://github.com/viam-modules/agibot/commit/eaa6d423fe77a4f5bdadc078ff872958fe746950"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "PedroM2626/mujoco-walker",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:51",
+    "kind": "代码更新",
+    "summary": "feat(phase1): walk to the target with velocity commands; add chunked … · benchmarks、envs、scripts",
+    "evidence": [
+      "https://github.com/PedroM2626/mujoco-walker/commit/b315ad57f01e1a68b343f67ba74708bf9954c58c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "cadbuildr/open-duck-mini",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:49",
+    "kind": "新仓库提交",
+    "summary": "Open the whole robot first in the CADbuildr workspace · pyproject.toml",
+    "evidence": [
+      "https://github.com/cadbuildr/open-duck-mini/commit/cc980b19334c785de5a56ddda4a7eda74175081f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Statera-Workshop/PLAN_BlocksWorld_LLM_MultiRobot",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "07:47",
+    "kind": "版本发布",
+    "summary": "发布 v1.0 (S-verification)",
+    "evidence": [
+      "https://github.com/Statera-Workshop/PLAN_BlocksWorld_LLM_MultiRobot/releases/tag/v1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Statera-Workshop/PLAN_BlocksWorld_LLM_MultiRobot",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "07:47",
+    "kind": "新仓库提交",
+    "summary": "PAI-SG Phase 2 S-verification v1.0 (RTX 4070 Laptop) · RELEASE_MANIFEST.json、code、results",
+    "evidence": [
+      "https://github.com/Statera-Workshop/PLAN_BlocksWorld_LLM_MultiRobot/commit/2dff770180fc707ccc0a1c63df440af4d84f72da"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "PAI-SG-Workshop/PLAN_BlocksWorld_LLM_MultiRobot",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "07:47",
+    "kind": "代码更新",
+    "summary": "PAI-SG Phase 2 S-verification v1.0 (RTX 4070 Laptop) · RELEASE_MANIFEST.json、code、results",
+    "evidence": [
+      "https://github.com/PAI-SG-Workshop/PLAN_BlocksWorld_LLM_MultiRobot/commit/2dff770180fc707ccc0a1c63df440af4d84f72da"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "LQY-hh/G1-RUA-Bench",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "07:43",
+    "kind": "新仓库提交",
+    "summary": "Initial commit: import G1-RUA-Bench · assets、reports、run",
+    "evidence": [
+      "https://github.com/LQY-hh/G1-RUA-Bench/commit/b1d00a8e373113312b595d3f1fb44ea9a52fddb8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Pool2502/unitree_rl_mjlab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:37",
+    "kind": "代码更新",
+    "summary": "Disable missing mimic policy in g1 config.yaml and bundle iter 4999 p… · deploy",
+    "evidence": [
+      "https://github.com/Pool2502/unitree_rl_mjlab/commit/01a6b5706f3028c3a505ce4cb08ee2e5d3b8016e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "silveremartin-dev/Praxis",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "07:36",
+    "kind": "版本发布",
+    "summary": "发布 Praxis v1.0 — Full 20-Clip YouTube Manipulation Demo Corpus · praxis_studio_bundle.zip",
+    "evidence": [
+      "https://github.com/silveremartin-dev/Praxis/releases/tag/v1.0-demo-corpus"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "silveremartin-dev/Opsis",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:36",
+    "kind": "版本发布",
+    "summary": "发布 Opsis v1.0 — Full 20-Clip Demo Corpus & Canonical 3D Object Library · opsis_studio_bundle.zip",
+    "evidence": [
+      "https://github.com/silveremartin-dev/Opsis/releases/tag/v1.0-demo-corpus"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "silveremartin-dev/Praxis",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "07:32",
+    "kind": "代码更新",
+    "summary": "Bundle 3-clip showcase mini-pack in Git and add GitHub Release demo b… · data、scripts",
+    "evidence": [
+      "https://github.com/silveremartin-dev/Praxis/commit/583dc42afcfd901bd80bd2ae6ffa85cb598cf5b5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "silveremartin-dev/Opsis",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:32",
+    "kind": "代码更新",
+    "summary": "Bundle 3-clip showcase mini-pack in Git and add GitHub Release demo b… · data、scripts",
+    "evidence": [
+      "https://github.com/silveremartin-dev/Opsis/commit/e3d61b7d6d494414745c1244cddaf94b5c008aa6"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "CLMNTGQ/probe-or-step",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:27",
+    "kind": "代码更新",
+    "summary": "Test packet-based switches on separate families and retain the failed… · AIDR、revision、sweep",
+    "evidence": [
+      "https://github.com/CLMNTGQ/probe-or-step/commit/6d146263580f8eb6072ebb22920174b04cd0242d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "160ahmedsaleh-hub/humanoid-ros2-sim",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:23",
+    "kind": "新仓库提交",
+    "summary": "Initial commit: ROS 2 humanoid robot simulation · package.xml、scripts、urdf",
+    "evidence": [
+      "https://github.com/160ahmedsaleh-hub/humanoid-ros2-sim/commit/4d6fd5f3b6294ee8a482ebe73244fa400454ad4f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "xenotaur/logical_robotics_harness",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "07:17",
+    "kind": "代码更新",
+    "summary": "chore(closeout): land PR #1019 records and resolve WI-SKILLS-ARGUMENT… · project",
+    "evidence": [
+      "https://github.com/xenotaur/logical_robotics_harness/commit/ace7550a988307e5ae8b14a5b54d855bc8309211"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "zyeung001/humanoidNavigation",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:15",
+    "kind": "代码更新",
+    "summary": "Merge main into feat/lcp-smoothness: new folder layout, #53 and #54 · config、models、scripts",
+    "evidence": [
+      "https://github.com/zyeung001/humanoidNavigation/commit/39693848807bc51471d4c6b12ee335cff6a25392"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "skv-neteork/hvwe",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "07:13",
+    "kind": "新仓库提交",
+    "summary": "release: HVWE v0.2.0 with scene-cut reset fix (#4) · pyproject.toml、src、tests",
+    "evidence": [
+      "https://github.com/skv-neteork/hvwe/commit/7371c6422a8d4abb400b256eca0746e11392277a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ApurvK032/pi-wbc",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:03",
+    "kind": "代码更新",
+    "summary": "Front page: shorter, led by the stage 5 finding, with new figures and… · results、scripts",
+    "evidence": [
+      "https://github.com/ApurvK032/pi-wbc/commit/aba74451fb1bfe7391053681dcd9595d309c2ac8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "athemeroy/humanoid-motion-gates",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "07:02",
+    "kind": "新仓库提交",
+    "summary": "Initial release: deterministic Tier-0 physical gates, frozen-camera I… · kinegate、pyproject.toml、tests",
+    "evidence": [
+      "https://github.com/athemeroy/humanoid-motion-gates/commit/23476c6d0ed534414c1b3aa5454d2129a8f12628"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "google-deepmind/mujoco_menagerie",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "06:53",
+    "kind": "代码更新",
+    "summary": "sharpa_wave: use 16-vertex single-stage convex hulls for palm000..015… · sharpa_wave",
+    "evidence": [
+      "https://github.com/google-deepmind/mujoco_menagerie/commit/0b8773ab17a2472e819ac366cd9f73d4df352435"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "frenb/rl-robotlab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "06:41",
+    "kind": "代码更新",
+    "summary": "Installer first job counts only on the install that ran it · dashboard、scripts",
+    "evidence": [
+      "https://github.com/frenb/rl-robotlab/commit/5b0a17abd7b9ca386bac89b265c645fb6070a9c4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "SoloBots/solo-ml",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "06:28",
+    "kind": "代码更新",
+    "summary": "feat: delete the models of checkpoints that are clearly not the best · packages、tasks",
+    "evidence": [
+      "https://github.com/SoloBots/solo-ml/commit/e60f18935a231f6223ed29fd3228000aa5f7662b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "haroon-23/EgoAnnotate",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "06:21",
+    "kind": "代码更新",
+    "summary": "fix(v5.0.1): fail-fast QA export guard, persist qa_artifacts to run_r… · src、tests",
+    "evidence": [
+      "https://github.com/haroon-23/EgoAnnotate/commit/93d0d9bbced0d18cbf1efc8331bcc1e24744f56e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "3dlg-hcvc/fulldexart",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "06:21",
+    "kind": "代码更新",
+    "summary": "Remove superquadrics · configs、data、fulldexart",
+    "evidence": [
+      "https://github.com/3dlg-hcvc/fulldexart/commit/431d1fe05534e0f595f2f2a01e5e8f4c6be4a43f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "robot-team00/real_time_agentic_robotics",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "06:16",
+    "kind": "代码更新",
+    "summary": "env fix: camera images stayed frozen at the first frame on Isaac Si… · RoboDojo",
+    "evidence": [
+      "https://github.com/robot-team00/real_time_agentic_robotics/commit/31c74053b565e86b2b8016f49866173f69d61328"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-verifier",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "06:09",
+    "kind": "版本发布",
+    "summary": "发布 v20.19.0 · livingproof_verifier-20.19.0-py3-none-any.whl",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.19.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "gcfy63821/dexfly-code",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "06:04",
+    "kind": "代码更新",
+    "summary": "Update two-stage configuration · checkpoints、src、training",
+    "evidence": [
+      "https://github.com/gcfy63821/dexfly-code/commit/39290e4d8add50d068154521ce1e84b69640b309"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-verifier",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "06:02",
+    "kind": "代码更新",
+    "summary": "feat: record host/runtime vitals to observation/host-health.json (#164) · src、tests",
+    "evidence": [
+      "https://github.com/Living-Proof-Labs/livingproof-verifier/commit/552661aecb61daa6d7918a1a1a3c0b82831bcbaf"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "salamon30/robot-agent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "05:45",
+    "kind": "代码更新",
+    "summary": "Test results: 110 scenes, four methods · results",
+    "evidence": [
+      "https://github.com/salamon30/robot-agent/commit/0655fbb67b1cc7035585b344ccedf3d31ee289ab"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "mohammedabdelsaboor/Atlas-V3-Dynamics",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "05:44",
+    "kind": "代码更新",
+    "summary": "Add Isaac Sim support: USD asset, engine layer, experiment runner and… · isaac、results",
+    "evidence": [
+      "https://github.com/mohammedabdelsaboor/Atlas-V3-Dynamics/commit/f0431cca4353d9c1d9406e5ba554e535629b5dee"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "actumark/skills",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "05:37",
+    "kind": "新仓库提交",
+    "summary": "Sync 36-platform, 5-morphology skills & Fleet Foundry v3.0 / Tier 3C … · skills",
+    "evidence": [
+      "https://github.com/actumark/skills/commit/616b7414179ef988f36d1427591812254410dccb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "sabbour/outbreak-survival",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "05:27",
+    "kind": "新仓库提交",
+    "summary": "Initial import of Outbreak Survival · build.gd、build.gd.uid、export_presets.cfg",
+    "evidence": [
+      "https://github.com/sabbour/outbreak-survival/commit/9b47dbaeeb208f9a10f6388fea90ddf83d3a1b42"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ArmandoCristerna/g1_lab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "05:25",
+    "kind": "代码更新",
+    "summary": "React to a push using the IMU (watch mode, one-shot arm and waist ref… · push_react.py",
+    "evidence": [
+      "https://github.com/ArmandoCristerna/g1_lab/commit/4241000be3832be58152fd3add570bd8cbe6875a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "WHU-EmbodiedAI-Lab/G1TeleopProject",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "05:22",
+    "kind": "版本发布",
+    "summary": "发布 G1ControllerWin 1.10.5 · Windows x64 便携版 · G1ControllerWin-1.10.5-win32-x64.zip",
+    "evidence": [
+      "https://github.com/WHU-EmbodiedAI-Lab/G1TeleopProject/releases/tag/G1ControllerWin-v1.10.5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ysorapalli/microduck-cad",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "05:19",
+    "kind": "新仓库提交",
+    "summary": "Set up Microduck CAD project structure · cad、notes、step",
+    "evidence": [
+      "https://github.com/ysorapalli/microduck-cad/commit/b4b371f7582fe8059957a840a2ef98eaf23e1537"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RA-CAELUM/GNDMF",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "05:05",
+    "kind": "代码更新",
+    "summary": "milestone: soldier_22e_training_match_model · milestones",
+    "evidence": [
+      "https://github.com/RA-CAELUM/GNDMF/commit/fb17ab7f791b19ba282f22384af8231704fe7251"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "WHU-EmbodiedAI-Lab/G1TeleopProject",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "04:50",
+    "kind": "代码更新",
+    "summary": "Add G1ControllerWin with manual and VLA control, calibrated cameras, … · G1ControllerWin",
+    "evidence": [
+      "https://github.com/WHU-EmbodiedAI-Lab/G1TeleopProject/commit/85e9935ae9c798a9e4c385c038618998f35a848f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "iuriifaevskii/robot-agent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "04:47",
+    "kind": "代码更新",
+    "summary": "fix: reuse the Pi guide's Whisper build and exercise the connected mo… · scripts、tests",
+    "evidence": [
+      "https://github.com/iuriifaevskii/robot-agent/commit/201400ace2d8cd34a9797f021541695f44b0c200"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ymuppidi07/onboarding-fall26",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "04:41",
+    "kind": "新仓库提交",
+    "summary": "更新 checkpoints、docker、notebooks、pup",
+    "evidence": [
+      "https://github.com/ymuppidi07/onboarding-fall26/commit/922406c9659dd303db7e394eb0cee0f88499c4d5"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Masterdann/mipt-tactile-manipulation",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "04:39",
+    "kind": "代码更新",
+    "summary": "Describe the runs archive as available on request and drop a local path · results",
+    "evidence": [
+      "https://github.com/Masterdann/mipt-tactile-manipulation/commit/ce6379dbbf7aadd5a50e6490945eae0ae75c72fb"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "JuanenRac/HYDRA-UMC-BRIDGE-DROIDS",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "04:32",
+    "kind": "代码更新",
+    "summary": "Add limit and failure tests for the waypoint walk and the pick and pl… · tests",
+    "evidence": [
+      "https://github.com/JuanenRac/HYDRA-UMC-BRIDGE-DROIDS/commit/4247363920c06494a16adc4ab586c85f12526e93"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ceccode/spingi",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "04:23",
+    "kind": "代码更新",
+    "summary": "feat(runtime): spingi shift --events - listens on standard input and … · runtime",
+    "evidence": [
+      "https://github.com/ceccode/spingi/commit/e76558c235cf6d99872d81e9c23343c194314d9c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "fywu85/renaissance",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "04:06",
+    "kind": "版本发布",
+    "summary": "发布 Renaissance model checkpoints and simulation recording",
+    "evidence": [
+      "https://github.com/fywu85/renaissance/releases/tag/checkpoints-v1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "fywu85/renaissance",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "04:06",
+    "kind": "代码更新",
+    "summary": "Release model checkpoints, training pipelines and reproducible Shadow… · checkpoints、checkpoints.py、imagenet12",
+    "evidence": [
+      "https://github.com/fywu85/renaissance/commit/805252bdf113989158a708fa7a2a042f0c06a8ea"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "ayushmaanmangal630-wq/Camera-Based-Gesture-Controlled-Robotic-Hand",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "03:50",
+    "kind": "新仓库提交",
+    "summary": "An ESP32-based five-servo robotic hand featuring real-time camera-bas… · 更新 Robotic-Hand-Gesture-Control-GitHub (1)",
+    "evidence": [
+      "https://github.com/ayushmaanmangal630-wq/Camera-Based-Gesture-Controlled-Robotic-Hand/commit/5c30d0d47b4760c879abb49cb8f294f510be386e68d973ae85cfbc38cc2e9434"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "WondayAI/RoboSandbox_API",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "03:43",
+    "kind": "代码更新",
+    "summary": "Unify sandbox errors and recover RPC actions while preserving native … · adapters、demos、src",
+    "evidence": [
+      "https://github.com/WondayAI/RoboSandbox_API/commit/79c9a5bea79b35cdff825792fdac40fb7227c460"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kdy0718/robot_hand_studio",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "03:43",
+    "kind": "代码更新",
+    "summary": "test(kinematics): update 3f_human preset count expectation after remo… · tests",
+    "evidence": [
+      "https://github.com/kdy0718/robot_hand_studio/commit/68330328ff385e66ca23aeb9be5752a138deffa2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "iampaulidrobo/nihok",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "03:33",
+    "kind": "代码更新",
+    "summary": "S1E1.3: Nihok's home in a real neighbourhood, from OpenStreetMap · src",
+    "evidence": [
+      "https://github.com/iampaulidrobo/nihok/commit/d4c16350f54d0573f7cd4b5671069129306e779e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "alexis779/slobot-humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "03:31",
+    "kind": "新仓库提交",
+    "summary": "Document the G1 walk policies, dataset, and 20 s results. · pyproject.toml、scripts、src",
+    "evidence": [
+      "https://github.com/alexis779/slobot-humanoid/commit/fa0a61d93fa75b690c0de47bb28520f399751a45"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "AaronLGlaser/dexterous_lento",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "03:25",
+    "kind": "代码更新",
+    "summary": "Add the LoRA adapter weights and a script to merge them into Lento 1.0 · checkpoints、pyproject.toml、scripts",
+    "evidence": [
+      "https://github.com/AaronLGlaser/dexterous_lento/commit/18c27c40948ff8824553a07435368296710a4f10"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "skv-neteork/hvwe",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "03:24",
+    "kind": "版本发布",
+    "summary": "发布 HVWE v0.1.0",
+    "evidence": [
+      "https://github.com/skv-neteork/hvwe/releases/tag/v0.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "fywu85/renaissance",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "03:18",
+    "kind": "版本发布",
+    "summary": "发布 Shadow Hand full solve",
+    "evidence": [
+      "https://github.com/fywu85/renaissance/releases/tag/shadow-solve-v1"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "worldEngineDev/WEDex-Harness",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "02:59",
+    "kind": "版本发布",
+    "summary": "发布 WEDex Harness v0.1.0",
+    "evidence": [
+      "https://github.com/worldEngineDev/WEDex-Harness/releases/tag/v0.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "worldEngineDev/WEDex-Harness",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "02:56",
+    "kind": "代码更新",
+    "summary": "Agent harness that lets frontier models (GPT, Claude, Gemini) control… · 更新 pyproject.toml",
+    "evidence": [
+      "https://github.com/worldEngineDev/WEDex-Harness/commit/25ca3402a74076b24b86c817f667352fa3c9c62d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "NVIDIA/IsaacCapture",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "02:56",
+    "kind": "代码更新",
+    "summary": "build(deps-dev): bump vite from 8.3.4 to 8.3.7 in /examples/egocap/re… · examples",
+    "evidence": [
+      "https://github.com/NVIDIA/IsaacCapture/commit/b9a17ae6bca7788b98ec0e86775e1b6a2992cf85"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Zombie1209/talking_g1",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:55",
+    "kind": "代码更新",
+    "summary": "Return 400 on malformed Content-Length in dashboard POST · g1voice",
+    "evidence": [
+      "https://github.com/Zombie1209/talking_g1/commit/1561ee66d7927e6ce3a2a627a94c4309566102ec"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "sandraschi/speech-mcp",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:54",
+    "kind": "代码更新",
+    "summary": "fix(native): free_port no longer kills the app itself · native",
+    "evidence": [
+      "https://github.com/sandraschi/speech-mcp/commit/5f7043e6f30d4eb3a019e3b31da43c6256187cb2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "mkhoshnam/Sim-to-real-humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:51",
+    "kind": "代码更新",
+    "summary": "Step 40: closing/opening disagreement confirmed; agreement rule incon… · output、scripts",
+    "evidence": [
+      "https://github.com/mkhoshnam/Sim-to-real-humanoid/commit/f7e86f23b1354d7ceb4d66e9ace4f201b2567100"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RishiMadduluri/robot-use-agent",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "02:44",
+    "kind": "代码更新",
+    "summary": "Move videos and results into the README; remove the HTML page · blender、rua",
+    "evidence": [
+      "https://github.com/RishiMadduluri/robot-use-agent/commit/5736b19f56eb494eecae372ac30ae8edf24d9dca7c297a942edcfdc46947e09b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Magicgravel/unitree_sdk_ros2",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:39",
+    "kind": "新仓库提交",
+    "summary": "更新 cyclonedds_ws、unitree_a2、unitree_as2、unitree_g1",
+    "evidence": [
+      "https://github.com/Magicgravel/unitree_sdk_ros2/commit/b21b05d18e8ce262f358f828093e174b554056a4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "apoman123/JAGUAR",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:38",
+    "kind": "代码更新",
+    "summary": "Server torch-verification fixes (first real torch run): stage_a BCE s… · scripts、src、tests",
+    "evidence": [
+      "https://github.com/apoman123/JAGUAR/commit/e665b2e5938a39adfb78322b4051c4f87dfb4d6a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "PraneethNagareddy/johnny",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:35",
+    "kind": "代码更新",
+    "summary": "Studio: fix the Bluetooth import path; move the mock agent to port 8767 · johnny-agent、johnny-studio",
+    "evidence": [
+      "https://github.com/PraneethNagareddy/johnny/commit/800efb66dbcc8ffd503f4031b0dcbc1ce7cbaa9d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Magicgravel/unitree_server",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:34",
+    "kind": "代码更新",
+    "summary": "更新 unitree_mujoco",
+    "evidence": [
+      "https://github.com/Magicgravel/unitree_server/commit/910d1fc8718d3bfae38d1c297c16a6b943c1531c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "gan666xiang/g1-onboard-box-carry",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "02:28",
+    "kind": "新仓库提交",
+    "summary": "Initial commit: Unitree G1 onboard autonomous box-carrying system · 0_generate_aruco.py、1_test_vision.py、2_teach_arm_poses.py",
+    "evidence": [
+      "https://github.com/gan666xiang/g1-onboard-box-carry/commit/0e71ce49b42e5334e48c0ba61b13eb1fab21d70d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "lucidrains/supermimic-pytorch",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:25",
+    "kind": "代码更新",
+    "summary": "adversarial forces to the microduck for more robust policy · microduck_skills、pyproject.toml、train_microduck_skill.py",
+    "evidence": [
+      "https://github.com/lucidrains/supermimic-pytorch/commit/f3698d91c72b4faea17fb996f7538ef519715d26"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "chauca-ee/Robotic-hand-PCB-V2",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "02:24",
+    "kind": "新仓库提交",
+    "summary": "Custom ESP32 PCB for a humanoid robotic hand, KiCad schematic and ser… · 更新 better PCB design.kicad_pcb、better PCB design.kicad_prl、better PCB design.kicad_pro、better …",
+    "evidence": [
+      "https://github.com/chauca-ee/Robotic-hand-PCB-V2/commit/0068a6d82473dfd5e56c57a3b33cbce4ac583143"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "hhhhzl/mimic2real",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:06",
+    "kind": "代码更新",
+    "summary": "Simulation check before the robot: disturbances and the motion-captur… · tools",
+    "evidence": [
+      "https://github.com/hhhhzl/mimic2real/commit/bee54a30bf47fe9268027b905feab2f2bc38a9de"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/icarus",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "02:01",
+    "kind": "版本发布",
+    "summary": "发布 icarus v0.2.0",
+    "evidence": [
+      "https://github.com/rj2910/icarus/releases/tag/v0.2.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "faroukshoucair/robotic-hand",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "01:59",
+    "kind": "代码更新",
+    "summary": "calibrate servos closed dergee values · arduino",
+    "evidence": [
+      "https://github.com/faroukshoucair/robotic-hand/commit/0a22bf9e731b8159f921dc60b9eeaeb9ca89e25b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Roboparty/RoboRAS",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "01:58",
+    "kind": "代码更新",
+    "summary": "Wire intrinsic_delta calibration end-to-end, defer optional SDK impor… · core、daily_check、optional",
+    "evidence": [
+      "https://github.com/Roboparty/RoboRAS/commit/e5a51c8e72a0383ee62a28a18066a26bfcd2ee75"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Matt1365/humanoid-footstep-miqp",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "01:55",
+    "kind": "代码更新",
+    "summary": "Stage 3: heights, stairs, obstacles and turns · report、results、scripts",
+    "evidence": [
+      "https://github.com/Matt1365/humanoid-footstep-miqp/commit/76fff9bd93254cd4b4a001be28940771bf30f75d"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/perdix",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "01:54",
+    "kind": "代码更新",
+    "summary": "Baseline for Daedalus 6bc34b4: 240 parts, hip pitch bracket 3.3x · tests",
+    "evidence": [
+      "https://github.com/rj2910/perdix/commit/598317fe97cdc29864f7c34bcbcaf352ca715798"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Aditya100907/rua-harness",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "time": "01:54",
+    "kind": "代码更新",
+    "summary": "eval_pointer: write the CSV header when the output file is empty too … · policy",
+    "evidence": [
+      "https://github.com/Aditya100907/rua-harness/commit/70d9ba173a983ec12d15f3ec96bc55399ce85fca"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Abanesjo/humanoid_tracking_project",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "01:52",
+    "kind": "新仓库提交",
+    "summary": "更新 assets、environment.yml、src",
+    "evidence": [
+      "https://github.com/Abanesjo/humanoid_tracking_project/commit/4b5c87df9c23f7be05dc94732aa4d123fd58373e"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/kokalos",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "01:49",
+    "kind": "代码更新",
+    "summary": "Stop lease: a torn read keeps the last good record; only its age can … · include、src、test",
+    "evidence": [
+      "https://github.com/rj2910/kokalos/commit/8ed6bdd4955476a480edae2e6722be2212860266"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Frank-ZY-Dou/ndm-gym",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "01:48",
+    "kind": "代码更新",
+    "summary": "README and docs: a new main figure and home figure with policies trai… · NOTICE、benchmarks、tools",
+    "evidence": [
+      "https://github.com/Frank-ZY-Dou/ndm-gym/commit/d601780019850152d63576388c534d269b4995b9"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kyriegg/instinctlab-reproduction",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "01:39",
+    "kind": "新仓库提交",
+    "summary": "InstinctLab (Hiking in the Wild) G1 parkour reproduction: checkpoint,… · checkpoints、eval、patches",
+    "evidence": [
+      "https://github.com/kyriegg/instinctlab-reproduction/commit/101c1fb79478be4af0c5c6bf1b04ff26400fd6ea"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "BrainCoTech/Revo3-Demos",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "01:37",
+    "kind": "代码更新",
+    "summary": "Remove the older RevoBench simulation scenes demo and its media · app.js、assets、catalog.js",
+    "evidence": [
+      "https://github.com/BrainCoTech/Revo3-Demos/commit/e8016142bc4cdbcaf18f2a0ecc775df483390e0c"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Abhijith-A-2005/MyoGrip-CAVIA",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "01:26",
+    "kind": "代码更新",
+    "summary": "feat(firmware): integrate servo bench test and session guarded grip t… · src",
+    "evidence": [
+      "https://github.com/Abhijith-A-2005/MyoGrip-CAVIA/commit/d52ee3b3554e98b96d45b16ff96baf92c71c4d6b"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "shashankdurgad/botminton",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "01:18",
+    "kind": "代码更新",
+    "summary": "Add the MIT license and the final policy · checkpoints、pyproject.toml",
+    "evidence": [
+      "https://github.com/shashankdurgad/botminton/commit/6f2b9882d98ad14055422eaceae5760f7a07e991"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "binaryninja/g1-dance-policies",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "01:15",
+    "kind": "版本发布",
+    "summary": "发布 v1.0: eight dances · g1-dance-policies-v1.0.zip",
+    "evidence": [
+      "https://github.com/binaryninja/g1-dance-policies/releases/tag/v1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "binaryninja/g1-dance-policies",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "01:15",
+    "kind": "新仓库提交",
+    "summary": "Eight simulated Unitree G1 dance policies with a MuJoCo runner · get_robot.sh、play.py、policies",
+    "evidence": [
+      "https://github.com/binaryninja/g1-dance-policies/commit/c2e8cf0e5ec9f83298b037d7fb64c375758424b4"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rj2910/icarus",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:57",
+    "kind": "版本发布",
+    "summary": "发布 icarus v0.1.0",
+    "evidence": [
+      "https://github.com/rj2910/icarus/releases/tag/v0.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rwagholikar/OTTO_BIPED_ROBOT",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:49",
+    "kind": "新仓库提交",
+    "summary": "Add Otto biped robot functionality · otto_biped_robot.ino",
+    "evidence": [
+      "https://github.com/rwagholikar/OTTO_BIPED_ROBOT/commit/13303a2d453d79b758a82d10acbd1c397de272c8"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "electricshadok/wiskers",
+    "topic": "Dex Hand",
+    "date": "2026-12-23",
+    "time": "00:45",
+    "kind": "代码更新",
+    "summary": "update observation · configs、tests、webui",
+    "evidence": [
+      "https://github.com/electricshadok/wiskers/commit/6f1c7f03cdd158ccab928cb35d9cfa082898e467"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "21nemus/asimov-workshop",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:44",
+    "kind": "代码更新",
+    "summary": "BUILD for a new owner, new guided tour, Christmas song · package.json、references、src",
+    "evidence": [
+      "https://github.com/21nemus/asimov-workshop/commit/b707b4b3fbba7dce91f77be2864d044e7bf31bd2"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "Motphys/MotrixLab",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:37",
+    "kind": "代码更新",
+    "summary": "feat(supermimic): support context-aware probes, dynamic goals and pol… · motrix_rl_supermimic",
+    "evidence": [
+      "https://github.com/Motphys/MotrixLab/commit/edcfc1d5b35fc97ae7b16890808e03ed8d5b6b0f"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "cadbuildr/open-duck-mini",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:36",
+    "kind": "版本发布",
+    "summary": "发布 Open Duck Mini, CADbuildr edition v0.1.0 · open-duck-mini-stl.zip、open-duck-mini-print-and-buy.zip、open-duck-mini-plates-3…",
+    "evidence": [
+      "https://github.com/cadbuildr/open-duck-mini/releases/tag/v0.1.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "a8901147/neuroEdge",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:21",
+    "kind": "代码更新",
+    "summary": "Give the board the same arm calibration as the --mearm preview · tools",
+    "evidence": [
+      "https://github.com/a8901147/neuroEdge/commit/08110dfbf00f747e5126a710e352543d1b132c75"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "yb7278/IGRIS-Simulator",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:08",
+    "kind": "代码更新",
+    "summary": "Add four playable hurdles with dedicated jump control and contact sco… · app.js、arena.mjb、config.json",
+    "evidence": [
+      "https://github.com/yb7278/IGRIS-Simulator/commit/23f0928baa58453cd72e607ac712d004dd525551"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "williamLyh/InteractionGym",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:07",
+    "kind": "代码更新",
+    "summary": "Make the demos reproducible with YAML recipes, reusable plugins and M… · examples、src、tests",
+    "evidence": [
+      "https://github.com/williamLyh/InteractionGym/commit/cc872dbeede00dc71fb06e33fb85adaa37300463"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "rayhaant-mech27/Self-Balancing-Wheeled-Biped",
+    "topic": "Humanoid",
+    "date": "2026-12-23",
+    "time": "00:05",
+    "kind": "代码更新",
+    "summary": "更新 START_LINKAGE_APP.m、START_SIMULATION.m、cad、matlab",
+    "evidence": [
+      "https://github.com/rayhaant-mech27/Self-Balancing-Wheeled-Biped/commit/9566037ec6d100a12cd767bc76e0a70c1a57be55"
+    ],
+    "resources": [],
+    "scan": true
+  }
+]

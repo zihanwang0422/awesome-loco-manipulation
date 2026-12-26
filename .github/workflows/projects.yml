@@ -1,0 +1,43 @@
+name: Scan public robotics projects
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: scan-robotics-projects
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check project filters and date boundaries
+        run: python3 scripts/test_project_scan.py
+      - name: Verify public commits and releases for the previous Beijing day
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u scripts/project_scan.py
+      - name: Validate and publish the scan without overwriting report edits
+        run: |
+          python3 scripts/library.py
+          git add -- projects/scan/
+          git diff --cached --check
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh verified public robotics repository events'
+          git restore -- PROJECTS.md WEEKLY.md DECEMBER-2026.md
+          for attempt in 1 2 3 4; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          exit 1

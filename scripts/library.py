@@ -188,7 +188,8 @@ def recent(day, end):
 
 def read_feed(folder, end):
     for f in sorted(Path(folder).glob('**/*.json')):
-        if not recent(f.stem,end):
+        # The 09:00 reports store yesterday's events under the run date.
+        if not recent(f.stem,end) and not (folder=='projects' and f.stem==str(end+timedelta(days=1))):
             continue
         for item in json.loads(f.read_text()):
             if recent(item['date'],end):
@@ -249,11 +250,18 @@ def december(end,tables):
     return paper_index(rows,tables)
 
 
+def project_end(end):
+    # Include today's live updates if present, otherwise show seven complete days.
+    if any(r['date']==str(end) for r in read_feed('projects',end)):
+        return end
+    return end-timedelta(days=1)
+
+
 def weekly(end,tables):
     rows=[row for row in backfill() if recent(row['date'],end)]
     papers=paper_index(rows+list(read_feed('daily',end)),tables)
     projects={}
-    for row in read_feed("projects",end):
+    for row in read_feed("projects",project_end(end)):
         repo=row["repo"]
         name = re.sub(r'[-_]+', ' ', repo.split('/')[-1])
         if outside_scope(name):
@@ -264,18 +272,26 @@ def weekly(end,tables):
             if not re.fullmatch(r'https://[^\s<>|]+',url):
                 raise ValueError("Invalid project link")
         events=projects.setdefault(repo.casefold(),dict(repo=repo,events=[]))['events']
-        prior=next((p for p in events if p['date']==row['date'] and set(p['evidence']).intersection(row['evidence'])),None)
+        prior=next((p for p in events if p['date']==row['date'] and
+                    set(p['evidence']).intersection(row['evidence'])),None)
         if prior:
             for field in ('evidence','resources'):
                 prior[field]=list(dict.fromkeys(prior.get(field,[])+row.get(field,[])))
-            if len(row['summary'])>len(prior['summary']):
-                prior['summary']=row['summary']
+            if row.get('time') and not prior.get('time'):
+                prior['time']=row['time']
+            # Prefer the curated report when its evidence overlaps the scan.
+            if (prior.get('scan') and not row.get('scan')) or (
+                    bool(prior.get('scan'))==bool(row.get('scan')) and len(row['summary'])>len(prior['summary'])):
+                for field in ('kind','summary','topic'):
+                    prior[field]=row[field]
+                if not row.get('scan'):
+                    prior.pop('scan',None)
         else:
             events.append(row)
     for group in projects.values():
-        group['events'].sort(key=lambda x:x["date"],reverse=True)
+        group['events'].sort(key=lambda x:(x['date'],x.get('time','')),reverse=True)
     return (papers,
-            sorted(projects.values(),key=lambda p:p['events'][0]['date'],reverse=True))
+            sorted(projects.values(),key=lambda p:(p['events'][0]['date'],p['events'][0].get('time','')),reverse=True))
 
 
 def selected(files, key, end):
@@ -312,7 +328,7 @@ def weekly_markdown(papers,projects,start,end,month):
         return s.replace('|','｜').replace('\n',' ').replace('<','&lt;').replace('>','&gt;')
     def links(label,urls):
         return ' · '.join(f'[{label}{i+1 if len(urls)>1 else ""}]({u})' for i,u in enumerate(urls)) or '—'
-    def heading(name,count,view):
+    def heading(name,count,view,start=start,end=end):
         return [f'# {name}', '', f'{start} 至 {end} · 北京时间 · {count} 条', '',
                 f'[网页浏览](https://zihanwang0422.github.io/awesome-loco-manipulation/?view={view}) · [正式清单](README.md)', '']
     for name,entries,header in [
@@ -335,11 +351,14 @@ def weekly_markdown(papers,projects,start,end,month):
             stamp=(p['date']+' '+p['basis']).strip()
             rows.append(f"| {stamp} | {cell(p['topic'])} | [{cell(p['title'])}]({p['paper']}) | {links('Project',p['projects'])} | {links('GitHub',p['github'])} |")
         Path(name).write_text('\n'.join(rows)+'\n')
-    rows=heading('每周开源项目',len(projects),'projects')+['| 日期 | 方向 | 仓库 | 事件 | 变化 | 证据 |','|---|---|---|---|---|---|']
+    last=project_end(end)
+    rows=heading('每周开源项目',len(projects),'projects',last-timedelta(days=6),last)+[
+        '每个仓库列出最近一次更新。点击网页浏览可按日期筛选并查看本周其余更新。','',
+        '| 日期 | 方向 | 仓库 | 事件 | 变化 | 证据 |','|---|---|---|---|---|---|']
     for project in projects:
         repo=project['repo']
-        for p in project['events']:
-            rows.append(f"| {p['date']} | {cell(p['topic'])} | [{repo}](https://github.com/{repo}) | {cell(p['kind'])} | {cell(p['summary'])} | {links('来源',p['evidence'])} |")
+        for p in project['events'][:1]:
+            rows.append(f"| {p['date']} | {cell(p['topic'])} | [{repo}](https://github.com/{repo}) | {cell(p['kind'])} | {cell(p['summary'])} | {links('来源',p['evidence'][:1])} |")
     Path('PROJECTS.md').write_text('\n'.join(rows)+'\n')
 
 
@@ -369,7 +388,7 @@ def build():
         html=html.replace(f'"{asset}"', f'"{asset}?v={version}"')
     page.write_text(html)
     dataset=dict(groups=GROUPS,topics={k:v[-2:] for k,v in tables.items()},items=list(library.values()),
-                 papers=papers,december=month,projects=projects,start=str(start),end=str(end))
+                 papers=papers,december=month,projects=projects,projectEnd=str(project_end(end)),start=str(start),end=str(end))
     (out/'index.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')))
     print(len(library),"curated entries,",len(tables),"tables,",len(papers),"weekly papers,",
           len(month),"December candidates,",len(projects),"weekly repositories")
