@@ -8,11 +8,11 @@
 
 [全部仓库](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects) · [RUA](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=RUA) · [Dex Hand](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=Dex%20Hand) · [Humanoid](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=Humanoid)
 
-每天北京时间 09:00，两份日报和 GitHub Actions 的 Scan public robotics projects 独立查找公开仓库。GitHub 主窗口是昨天 00:00 到今天 00:00 之前，补漏按事件实际日期记录。论文原有时间范围不变。
+每天北京时间 09:00，机器人日报和 GitHub Actions 的 Scan public robotics projects 查询前一日 00:00 至当日 00:00 之前首次创建的公开仓库，补查前六日新建的仓库。仅使用 GitHub 的 created 查询和 createdAt 字段，按北京时间归日。论文检索范围不变。
 
-- 网页和 PROJECTS.md 保留最近七个自然日。通常截止昨天，手动补扫有今天的更新时截止今天。历史数据按日归档，过期退出展示。网页可按方向和日期筛选，每页 50 个仓库。
-- 扫描器对创建和推送时间分组分页查询，包含当天继续推送的仓库。追踪正式清单和日报已知仓库，复查近七天提交和发布。按提交者时间及 Release 的公开时间归日，跳过纯文档、自动维护和无独立改动的 Fork。GitHub 搜索索引、分支可见性与 API 配额会影响覆盖范围。
-- `projects/scan/` 按事件日期保存自动扫描结果。每个仓库每天保留有代码变动的代表提交和版本发布，展示提交原文摘要与涉及的目录或文件。两份日报继续独立核实其他分支、权重、数据集和延迟开源。相同事件合并证据，优先展示日报说明。公开可访问不代表授予开源许可，使用前请核对各仓库的许可证。
+- 旧仓库的推送、提交、版本、权重、改名和转公开均不收录。排除 Fork、镜像、占位仓库、论文索引、纯文档和纯展示主页。项目需有实际代码、模型、数据或硬件设计。
+- 每个项目只显示一次，按 Star 数降序，同星按创建时间倒序，保留零星项目。通常展示截至昨天的七天，手动补录今天新建的仓库时展示截至今天的七天。
+- 每个项目用一到两句简体中文说明用途、适用平台和任务。依据仓库简介、README 和源码核实，不引用提交日志。日报的项目介绍优先于自动扫描结果。用途不明的留待核实。
 
 ## 项目主页和代码
 
@@ -37,8 +37,8 @@
 每次运行分别更新下列两个文件，YYYY-MM-DD 为北京时间运行日，feed 为 dex 或 humanoid。重跑合并已有记录。各文件均为 JSON 数组，无已核实条目用空数组。只提交公开元数据，不得加入私人笔记、访问密钥或聊天内容。
 
 - `daily/<feed>/YYYY-MM-DD.json` 保存已核实论文，每条含 title、paper、github 和 projects 两个 HTTPS 链接数组、section 字符串、month 原始年月 YYYY-MM、date 事件日期 YYYY-MM-DD、topic 方向、kind 类型。kind 使用 New、Cross、Replacement、Publication 之一。arXiv 链接优先使用 https://www.alphaxiv.org/abs/ 加无版本 ID。缺失链接保留空数组。只在原文核实后收录。参考 [论文数据](daily/humanoid/2026-12-26.json)。
-- `projects/<feed>/YYYY-MM-DD.json` 逐条对应日报 GitHub 部分，包括没有论文的独立项目。每条含 repo（owner/repo）、date（YYYY-MM-DD）、topic、kind（中文事件类型）、summary（简短的实际变更）、evidence（非空的提交、发布、权重或数据证据 HTTPS 直链数组）、resources（可选的其他 HTTPS 资源数组）。同一仓库多次更新在网页中合并展示。参考 [项目数据](projects/humanoid/2026-12-26.json)。
-- topic 可用 RUA、Manipulation、Dex Hand、Humanoid。人形机器人含全身控制、双足运动、导航、感知、硬件、仿真等所有原日报范围。仅收录新开源、实质更新、权重或数据集发布。例行文档、空仓库、仅有推送时间的项目不收录。
+- `projects/<feed>/YYYY-MM-DD.json` 只写已核实的新仓库，文件名为运行日。每条包含 repo（owner/repo）、createdAt（GitHub 返回的 UTC 时间，格式 YYYY-MM-DDTHH:MM:SSZ）、date（北京时间创建日）、stars（非负整数）、topic（方向）、summary（中文用途介绍）。`projects/scan/` 由扫描器按创建日归档，另含 node（GitHub 仓库 ID）。
+- topic 可用 RUA、Manipulation、Dex Hand、Humanoid。人形范围包括全身控制、双足运动、导航、感知、硬件和仿真等原日报方向。
 
 北京时间 08:17 和 12:17 计划核对 arXiv cs.RO 公告。batches 是检索用的候选清单，不能代替原始日报的独立检索。00:03 刷新滚动七天的边界。GitHub Actions 可能延迟。云端 MCP 读取仓库 Secret ALPHAXIV_API_KEY。Check cloud connections 可独立验证连接。
 

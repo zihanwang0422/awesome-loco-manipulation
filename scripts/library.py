@@ -250,9 +250,22 @@ def december(end,tables):
     return paper_index(rows,tables)
 
 
+def new_project(row):
+    """Legacy activity records and misdated imports can never renew a repository."""
+    stamp=row.get('createdAt','')
+    if (not isinstance(stamp,str) or not re.fullmatch(r'20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ',stamp)
+            or row.get('isFork') or row.get('fork') or row.get('isPrivate') or row.get('private')
+            or row.get('kind') or type(row.get('stars')) is not int or row['stars']<0
+            or not re.fullmatch(r'[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+',row.get('repo',''))
+            or row.get('topic') not in ('Humanoid','RUA','Dex Hand','Manipulation')
+            or not re.search('[一-鿿]',row.get('summary',''))):
+        return False
+    created=datetime.fromisoformat(stamp[:-1]+'+00:00').astimezone(ZoneInfo('Asia/Shanghai'))
+    return str(created.date())==row.get('date') and not outside_scope(re.sub('[-_]+',' ',row['repo'].split('/')[1]))
+
+
 def project_end(end):
-    # Include today's live updates if present, otherwise show seven complete days.
-    if any(r['date']==str(end) for r in read_feed('projects',end)):
+    if any(r['date']==str(end) and new_project(r) for r in read_feed('projects',end)):
         return end
     return end-timedelta(days=1)
 
@@ -261,37 +274,20 @@ def weekly(end,tables):
     rows=[row for row in backfill() if recent(row['date'],end)]
     papers=paper_index(rows+list(read_feed('daily',end)),tables)
     projects={}
-    for row in read_feed("projects",project_end(end)):
-        repo=row["repo"]
-        name = re.sub(r'[-_]+', ' ', repo.split('/')[-1])
-        if outside_scope(name):
+    for row in read_feed('projects',project_end(end)):
+        if not new_project(row):
             continue
-        if not re.fullmatch(r'[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+',repo) or not row["evidence"]:
-            raise ValueError("Invalid repository or missing evidence")
-        for url in row['evidence']+row.get('resources',[]):
-            if not re.fullmatch(r'https://[^\s<>|]+',url):
-                raise ValueError("Invalid project link")
-        events=projects.setdefault(repo.casefold(),dict(repo=repo,events=[]))['events']
-        prior=next((p for p in events if p['date']==row['date'] and
-                    set(p['evidence']).intersection(row['evidence'])),None)
-        if prior:
-            for field in ('evidence','resources'):
-                prior[field]=list(dict.fromkeys(prior.get(field,[])+row.get(field,[])))
-            if row.get('time') and not prior.get('time'):
-                prior['time']=row['time']
-            # Prefer the curated report when its evidence overlaps the scan.
-            if (prior.get('scan') and not row.get('scan')) or (
-                    bool(prior.get('scan'))==bool(row.get('scan')) and len(row['summary'])>len(prior['summary'])):
-                for field in ('kind','summary','topic'):
-                    prior[field]=row[field]
-                if not row.get('scan'):
-                    prior.pop('scan',None)
+        key=row['repo'].casefold()
+        # The two reports supply individual Chinese descriptions. The scan
+        # supplies the latest public metadata even when a report already exists.
+        if key not in projects:
+            projects[key]=row.copy()
+        elif row.get('node'):
+            projects[key].update(stars=row['stars'],createdAt=row['createdAt'],date=row['date'])
         else:
-            events.append(row)
-    for group in projects.values():
-        group['events'].sort(key=lambda x:(x['date'],x.get('time','')),reverse=True)
-    return (papers,
-            sorted(projects.values(),key=lambda p:(p['events'][0]['date'],p['events'][0].get('time','')),reverse=True))
+            projects[key].update(summary=row['summary'],topic=row['topic'])
+    ordered=sorted(projects.values(),key=lambda p:(p['stars'],p['createdAt']),reverse=True)
+    return papers,ordered
 
 
 def selected(files, key, end):
@@ -353,12 +349,11 @@ def weekly_markdown(papers,projects,start,end,month):
         Path(name).write_text('\n'.join(rows)+'\n')
     last=project_end(end)
     rows=heading('每周开源项目',len(projects),'projects',last-timedelta(days=6),last)+[
-        '每个仓库列出最近一次更新。点击网页浏览可按日期筛选并查看本周其余更新。','',
-        '| 日期 | 方向 | 仓库 | 事件 | 变化 | 证据 |','|---|---|---|---|---|---|']
+        '仅列出七天内新建的公开非 Fork 仓库，按 Star 数和创建时间降序排列。','',
+        '| 创建日期 | 方向 | 仓库 | Stars | 项目介绍 |','|---|---|---|---:|---|']
     for project in projects:
         repo=project['repo']
-        for p in project['events'][:1]:
-            rows.append(f"| {p['date']} | {cell(p['topic'])} | [{repo}](https://github.com/{repo}) | {cell(p['kind'])} | {cell(p['summary'])} | {links('来源',p['evidence'][:1])} |")
+        rows.append(f"| {project['date']} | {cell(project['topic'])} | [{repo}](https://github.com/{repo}) | {project['stars']} | {cell(project['summary'])} |")
     Path('PROJECTS.md').write_text('\n'.join(rows)+'\n')
 
 

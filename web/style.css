@@ -35,8 +35,7 @@ header,button,select,.repo,.search,article{background:var(--surface)}
 #filters button{height:34px;padding:0 11px;font-size:.86rem}
 .save{width:auto;height:34px;font-size:.87rem;border:1px solid var(--line);color:var(--green);background:var(--chip);padding:0 11px;position:static}
 .save:disabled{cursor:default;color:var(--muted);background:none;border-color:transparent}
-.project h3{font-size:1.2rem;margin-top:0}.project p{margin:10px 0 14px;overflow-wrap:anywhere}
-.event+.event{margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}
+.project h3{font-size:1.2rem;margin-top:8px;overflow-wrap:anywhere}.project p{margin:10px 0 14px;overflow-wrap:anywhere}
 #notice{padding:12px 14px;border-radius:9px;background:var(--chip);margin-bottom:14px;font-size:.92rem}#notice a{text-decoration:underline}
 @media(max-width:1000px){aside{width:240px}.nest{margin-left:10px;padding-left:4px}.tree{padding:7px 5px}.tools .search{min-width:0}}
 @media(max-width:820px){aside{width:100%;max-height:none;overflow:visible;padding:0}aside h2{display:block;flex-basis:100%;margin:8px 0 5px;padding-top:10px}nav{display:block;max-height:32vh;overflow:auto}.tree{width:100%;white-space:normal;margin:0;min-height:35px}nav .tree{background:none}.tools .search{flex-basis:auto}.nest{margin-left:16px;padding-left:8px}.heading{flex-wrap:wrap}.heading h2{font-size:1.18rem}aside>.nav{flex:1}.tools{flex-wrap:nowrap}.search{padding:0 10px}.search input{font-size:.93rem}#stats span:last-child{display:inline}}
@@ -67,7 +66,7 @@ header,button,select,.repo,.search,article{background:var(--surface)}
   #pagination>span{width:18px}
 }
 
-.project details{margin-top:12px}
-.project summary{cursor:pointer;color:var(--green);font-size:.87rem;font-weight:600;min-height:26px}
-.project details[open] summary{margin-bottom:12px}
 #projectDate{height:40px;border:1px solid var(--line);color:var(--ink);background:var(--surface);border-radius:10px;padding:0 8px;font:inherit;font-size:.88rem;max-width:42%}
+.project .meta{padding-right:0}
+.project .meta .stars{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+.project p{line-height:1.7}
