@@ -18,8 +18,35 @@ EXCLUDED_IDS = {'2102.02915','2406.01152','2501.02116','2607.00836','2607.11689'
                 '2610.19366','2609.36012','2611.39809','2612.13773','2612.37938'}
 
 
+# Previously removed papers with titles that do not identify their application.
+EXCLUDED_IDS.update({
+    '1611.03631','1807.00412','1908.08031','1912.12294','2001.04420',
+    '2005.04755','2103.04909','2105.00636','2109.12674','2203.11934',
+    '2204.05575','2208.01582','2210.14222','2211.10581','2305.14018',
+    '2306.07962','2308.12570','2310.02601','2311.11722','2311.13081',
+    '2311.14100','2403.09900','2403.17933','2408.01841','2408.02061',
+    '2409.15634','2409.15783','2504.17838','2505.06923','2506.06664',
+    '2506.09042','2508.21065','2511.07292','2511.16372','2511.23369',
+    '2601.06474','2604.15308',
+})
+
+# Match research subjects, not ordinary words such as "drive" or "in flight".
+OUT_OF_SCOPE = re.compile(
+    r'\b(?:autonomous (?:driving|vehicles?|cars?|parking)|self[- ]driving(?! networks?\b)|'
+    r'(?:end[- ]to[- ]end|high[- ]speed|urban) driving|driving (?:polic(?:y|ies)|world models?|simulators?)|'
+    r'aerial (?:robot\w*|manipulat\w*|grasp\w*|navigation|vehicles?|drones?)|'
+    r'drones?|uavs?|quadrotors?|quadcopters?|multirotors?|(?:agile|autonomous|high[- ]speed) flight|mavrl|flight control)\b'
+    r'|自动驾驶|无人驾驶|无人机|空中(?:机器人|机械臂|操作)', re.I)
+GROUND_PLATFORM = re.compile(
+    r'\b(?:humanoids?|legged robots?|bipeds?|quadrupeds?|dexterous hands?)\b|人形机器人|足式机器人|灵巧手', re.I)
+
+
+def outside_scope(title):
+    return bool(OUT_OF_SCOPE.search(title) and not GROUND_PLATFORM.search(title))
+
+
 def excluded(title, aid, section=''):
-    return (aid in EXCLUDED_IDS or bool(SECONDARY.search(title))
+    return (aid in EXCLUDED_IDS or bool(SECONDARY.search(title)) or outside_scope(title)
             or section=='surveys' or section.endswith('.survey'))
 
 
@@ -228,6 +255,9 @@ def weekly(end,tables):
     projects={}
     for row in read_feed("projects",end):
         repo=row["repo"]
+        name = re.sub(r'[-_]+', ' ', repo.split('/')[-1])
+        if outside_scope(name):
+            continue
         if not re.fullmatch(r'[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+',repo) or not row["evidence"]:
             raise ValueError("Invalid repository or missing evidence")
         for url in row['evidence']+row.get('resources',[]):

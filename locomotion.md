@@ -204,7 +204,6 @@
 | 2024 | **Hierarchical Open-Vocabulary 3D Scene Graphs for Language-Grounded Robot Navigation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.17846) | [Project](https://hovsg.github.io/)<br>[GitHub](https://github.com/hovsg/HOV-SG) |
 | 2024 | **GaussNav: Gaussian Splatting for Visual Navigation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.11625) | [Project](https://xiaohanlei.github.io/projects/GaussNav/)<br>[GitHub](https://github.com/XiaohanLei/GaussNav) |
 | 2024 | **Efficient Global Navigational Planning in 3-D Structures Based on Point Cloud Tomography** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.07631) | [Project](https://byangw.github.io/projects/tmech2024/)<br>[GitHub](https://github.com/byangw/PCT_planner) |
-| 2024 | **Bootstrapping Reinforcement Learning with Imitation for Vision-Based Agile Flight** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.12203) | — |
 | 2024 | **Splat-Nav: Safe Real-Time Robot Navigation in Gaussian Splatting Maps** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.02751) | [Project](https://chengine.github.io/splatnav/)<br>[GitHub](https://github.com/chengine/splatnav) |
 | 2024 | **WayFASTER: a Self-Supervised Traversability Prediction for Increased Navigation Awareness** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.00683) | [GitHub](https://github.com/matval/wayfaster) |
 | 2024 | **FM-Fusion: Instance-aware Semantic Mapping Boosted by Vision-Language Foundation Models** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.04555) | [GitHub](https://github.com/HKUST-Aerial-Robotics/FM-Fusion) |
@@ -225,7 +224,6 @@
 | 2023 | **Learning to See Physical Properties with Active Sensing Motor Policies** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.01405) | [Project](https://gmargo11.github.io/active-sensing-loco/) |
 | 2023 | **ViNT: A Foundation Model for Visual Navigation** | [arXiv 2023.06](https://www.alphaxiv.org/abs/2306.14846) | [Project](https://general-navigation-models.github.io/vint/index.html)<br>[GitHub](https://github.com/robodhruv/visualnav-transformer) |
 | 2023 | **SMUG Planner: A Safe Multi-Goal Planner for Mobile Robots in Challenging Environments** | [arXiv 2023.06](https://www.alphaxiv.org/abs/2306.05309) | [GitHub](https://github.com/leggedrobotics/smug_planner) |
-| 2023 | **FastRLAP: A System for Learning High-Speed Driving via Deep RL and Autonomous Practicing** | [arXiv 2023.04](https://www.alphaxiv.org/abs/2304.09831) | [GitHub](https://github.com/kylestach/fastrlap-release) |
 | 2023 | **Dynablox: Real-time Detection of Diverse Dynamic Objects in Complex Environments** | [arXiv 2023.04](https://www.alphaxiv.org/abs/2304.10049) | [GitHub](https://github.com/ethz-asl/dynablox) |
 | 2023 | **Onboard dynamic-object detection and tracking for autonomous robot navigation with RGB-D camera** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.00132) | [GitHub](https://github.com/Zhefan-Xu/onboard_detector) |
 | 2023 | **Continuous Implicit SDF Based Any-shape Robot Trajectory Optimization** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.01330) | [GitHub](https://github.com/ZJU-FAST-Lab/Implicit-SDF-Planner) |
@@ -271,7 +269,6 @@
 | 2019 | **Autonomous Navigation via Deep Reinforcement Learning for Resource Constraint Edge Nodes using Transfer Learning** | [arXiv 2019.10](https://www.alphaxiv.org/abs/1910.05547) | [GitHub](https://github.com/aqeelanwar/DRLwithTL_real) |
 | 2019 | **Visual Odometry Revisited: What Should Be Learnt?** | [arXiv 2019.09](https://www.alphaxiv.org/abs/1909.09803) | [GitHub](https://github.com/best-of-acrv/toposlam) |
 | 2019 | **Contact-Aided Invariant Extended Kalman Filtering for Robot State Estimation** | [arXiv 2019.04](https://www.alphaxiv.org/abs/1904.09251) | — |
-| 2019 | **Generalization through Simulation: Integrating Simulated and Real Data into Deep Reinforcement Learning for Vision-Based Autonomous Flight** | [arXiv 2019.02](https://www.alphaxiv.org/abs/1902.03701) | [GitHub](https://github.com/gkahn13/GtS) |
 | 2019 | **A General Optimization-based Framework for Local Odometry Estimation with Multiple Sensors** | [arXiv 2019.01](https://www.alphaxiv.org/abs/1901.03638) | [GitHub](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) |
 | 2018 | **Composable Action-Conditioned Predictors: Flexible Off-Policy Learning for Robot Navigation** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.07167) | [GitHub](https://github.com/gkahn13/CAPs) |
 | 2018 | **Motion Planning Among Dynamic, Decision-Making Agents with Deep Reinforcement Learning** | [arXiv 2018.05](https://www.alphaxiv.org/abs/1805.01956) | [GitHub](https://github.com/mit-acl/cadrl_ros) |

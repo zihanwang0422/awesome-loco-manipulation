@@ -20,6 +20,8 @@
 
 ## 日报数据
 
+论文和开源项目均排除以汽车自动驾驶或空中机器人为主的工作，包括无人机、飞行控制和空中操作。跨平台工作若对地面机器人、机械臂、灵巧手或人形机器人有独立贡献，可保留并归入对应方向。日报、历史补录与收藏同步使用同一范围。
+
 仅收录原创研究、数据集、基准和实际开源项目。核对摘要，排除文献回顾、调研问卷、教程和资源汇编，即使题名未标明类型也应跳过。
 
 每次运行分别更新下列两个文件，YYYY-MM-DD 为北京时间运行日，feed 为 dex 或 humanoid。重跑合并已有记录。各文件均为 JSON 数组，无已核实条目用空数组。只提交公开元数据，不得加入私人笔记、访问密钥或聊天内容。
@@ -45,7 +47,7 @@
 - 1.7 Real2Sim 收录从真实场景到仿真的工作。人形机器人 Real2Sim 沿用 6.3.4。
 - 1.8 RUA 收录 Robot-Use Agents、智能体操作与 Code as Policy。
 
-[Supporting Methods](README.md#8-supporting-methods) 下的 8.7 收录 Sim2Real 与域随机化，8.8 收录模拟器与机器人动力学。
+[Supporting Methods](README.md#8-supporting-methods) 下的 8.5 收录 Sim2Real 与域随机化，8.6 收录模拟器与机器人动力学。
 
 3.2 视觉运动按原目录归入 6.3，6.2.3 为接触丰富的全身操作。
 
@@ -117,11 +119,9 @@
 | `8.1` | Supporting Methods | Visual Perception & 3D Reconstruction |
 | `8.2` | Supporting Methods | Vision-Language & Language Models |
 | `8.3` | Supporting Methods | Generative Models |
-| `8.4` | Supporting Methods | Autonomous Driving |
-| `8.5` | Supporting Methods | Aerial Robotics |
-| `8.6` | Supporting Methods | Dynamics, Planning & Control |
-| `8.7` | Supporting Methods | Sim2Real & Domain Randomization |
-| `8.8` | Supporting Methods | Simulators & Robot Dynamics |
+| `8.4` | Supporting Methods | Dynamics, Planning & Control |
+| `8.5` | Supporting Methods | Sim2Real & Domain Randomization |
+| `8.6` | Supporting Methods | Simulators & Robot Dynamics |
 
 ## 12 月回溯
 

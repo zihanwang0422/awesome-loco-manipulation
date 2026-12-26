@@ -14,7 +14,9 @@ class TestLibrary(unittest.TestCase):
         headings=[line for line in self.files['manipulation.md'] if line.startswith('## 1.')]
         labels=['Model','Dataset','Learning-Based','Policy-Based','VLA','WAM','Real2Sim','RUA']
         self.assertEqual(headings,[f'## 1.{i} {name}' for i,name in enumerate(labels,1)])
-        for key,name in [('8.7','Sim2Real & Domain Randomization'),('8.8','Simulators & Robot Dynamics')]:
+        self.assertEqual([key for key in tables if key.startswith('8.')],[f'8.{i}' for i in range(1,7)])
+        for key,name in [('8.4','Dynamics, Planning & Control'),
+                         ('8.5','Sim2Real & Domain Randomization'),('8.6','Simulators & Robot Dynamics')]:
             self.assertEqual(tables[key][0],'README.md')
             self.assertEqual(tables[key][-2:],(name,8))
         topics=Path('TOPICS.md').read_text().splitlines()
@@ -118,6 +120,16 @@ class TestLibrary(unittest.TestCase):
         self.assertEqual(requested_key('', '[Loco Papers] '+key),key)
         with self.assertRaises(ValueError):
             requested_key('', '[Loco Papers] '+key+' extra')
+
+    def test_research_scope(self):
+        for title in ['World Models for Autonomous Driving','Planning for Self-Driving Cars',
+                      'Control of Aerial Manipulators','Flight Control of Quadrotors',
+                      'UAV Navigation','无人机抓取','自动驾驶的世界模型']:
+            self.assertTrue(library.excluded(title,''),title)
+        for title in ['Catching in Flight with Mobile Dexterous Hands',
+                      'Differential Drive Dynamics','Aerial and Legged Robots for Exploration',
+                      'A Humanoid Learning from Drone Video','Fruit Fly Locomotion']:
+            self.assertFalse(library.excluded(title,''),title)
 
     def test_primary_research_only(self):
         from unittest.mock import patch

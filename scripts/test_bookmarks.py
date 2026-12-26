@@ -58,8 +58,8 @@ class Bookmarks(unittest.TestCase):
                             ('Diffusion Policy for Assembly','1.4'),('VLA with an Action Expert','1.5.1'),
                             ('A Vision-Language-Action Model','1.5.2'),('VLM for Manipulation','1.5.3'),
                             ('World Action Models for Assembly','1.6'),('Real2Sim for Grasping','1.7'),
-                            ('Humanoid Real2Sim','6.3.4'),('Physics Simulator for Robots','8.8'),
-                            ('Sim2Real with Domain Randomization','8.7'),('Perceptive Locomotion','6.3.2')]:
+                            ('Humanoid Real2Sim','6.3.4'),('Physics Simulator for Robots','8.6'),
+                            ('Sim2Real with Domain Randomization','8.5'),('Perceptive Locomotion','6.3.2')]:
             self.assertEqual(b.classify(title,'',[]),topic)
 
     def test_dexterous_hand_topics(self):

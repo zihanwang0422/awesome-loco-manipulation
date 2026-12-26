@@ -1,6 +1,6 @@
 # 每周 Paper
 
-2026-12-20 至 2026-12-26 · 北京时间 · 433 条
+2026-12-20 至 2026-12-26 · 北京时间 · 430 条
 
 [网页浏览](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers) · [正式清单](README.md)
 
@@ -204,7 +204,6 @@
 | 2026-12-23 公开 | Manipulation | [Cooperative Path Planning for Gantry-Mounted Dual-Arm Robots in Radioactive Environments Based on RRT*-RL](https://doi.org/10.1080/00295450.2026.2778195) | — | — |
 | 2026-12-23 公开 | Manipulation | [Design and Finite Element Evaluation of a Hybrid Soft Robotic Gripper with Bidirectional Bending](https://doi.org/10.54536/ari.v4i3.9179) | — | — |
 | 2026-12-23 公开 | Humanoid | [Autonomous track running in humanoid robots via hierarchical reinforcement learning](https://doi.org/10.3389/fnbot.2026.2043228) | — | — |
-| 2026-12-23 DOI 登记 | Manipulation | [Real-Time Whole-Body Motion Planning for Aerial Manipulators With Certified Workspace Feasibility](https://doi.org/10.1109/lra.2026.3767250) | — | — |
 | 2026-12-23 DOI 登记 | Manipulation | [Physics-Guided Simultaneous Estimation of Tool-Tissue and Tool-Trocar Contact Forces Using Vision and Tactile Sensing](https://doi.org/10.1109/lra.2026.3767252) | — | — |
 | 2026-12-23 DOI 登记 | Humanoid | [Humanoid Loco-Manipulation Mimicry Via Attention-Based Causality-Heuristic Intrinsic Reward](https://doi.org/10.1109/lra.2026.3767424) | — | — |
 | 2026-12-23 | RUA | [RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](https://www.alphaxiv.org/abs/2612.37516) | [Project](https://xwzhang221.github.io/RUA-Arena/) | [GitHub](https://github.com/xwzhang221/RUA-Arena) |
@@ -329,7 +328,6 @@
 | 2026-12-22 更新 | Manipulation | [Prompting Depth Anything for 4K Resolution Accurate Metric Depth Estimation](https://www.alphaxiv.org/abs/2412.14015) | [Project](https://PromptDA.github.io/) | [GitHub](https://github.com/DepthAnything/PromptDA) |
 | 2026-12-22 DOI 登记 | Manipulation | [Material-handling control system for a mobile robot equipped with a SCARA manipulator](https://doi.org/10.1088/1742-6596/3357/1/012038) | — | — |
 | 2026-12-22 DOI 登记 | Manipulation | [Stochastic combinatorial search for inverse kinematics of discretely actuated hyper-redundant manipulators](https://doi.org/10.1016/j.jer.2026.12.044) | — | — |
-| 2026-12-22 DOI 登记 | Manipulation | [Adaptive-sLPV Flight Control of Quadrotor Equipped with Delayed-measuring Manipulator for Near-ground Tasks](https://doi.org/10.1016/j.jfranklin.2026.109394) | — | — |
 | 2026-12-22 公开 | Manipulation | [Trajectory tracking control for manipulators with uncertainties via neural HJB approximation and disturbance observation](https://doi.org/10.1177/09544062261514148) | — | — |
 | 2026-12-22 公开 | Manipulation | [Vacuum Manipulation of Green Refractory Shapes: An Experimental Comparison of Suction Cup Designs for Robotic Handling of Geopolymer and Silica Refractory Bricks](https://doi.org/10.21062/mft.2026.069) | — | — |
 | 2026-12-22 公开 | Manipulation | [Single-FPGA Deterministic Acceleration of the Follower-Side Compliant-Control Chain for Teleoperated 6-DOF Manipulators](https://doi.org/10.3390/machines0004669750) | — | — |
@@ -430,7 +428,6 @@
 | 2026-12-20 更新 | Manipulation | [MARTS: A Modular Agricultural Robot for Targeted Spraying of Diseased Tomato Plants in Greenhouses](https://www.alphaxiv.org/abs/2610.18123) | — | — |
 | 2026-12-20 更新 | Dex Hand | [EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors](https://www.alphaxiv.org/abs/2610.07681) | [Project](https://eigendexplore.github.io) | [GitHub](https://github.com/hgupt3/eigendexplore) |
 | 2026-12-20 更新 | Manipulation | [NEEDLEWORK: Offline Rewriting of Robot Data with Verified Local Stitches](https://www.alphaxiv.org/abs/2610.02339) | [Project](https://needle-work.github.io) | [GitHub](https://github.com/jren03/needlework) |
-| 2026-12-20 更新 | Manipulation | [Passive Cartesian Stiffness in Cable-Suspended Aerial Manipulation via Movable Compliant Anchors](https://www.alphaxiv.org/abs/2609.40102) | — | — |
 | 2026-12-20 更新 | Manipulation | [Calibrated Probabilistic Obstruction Reasoning with Vision-Language Models for Grasping in Clutter](https://www.alphaxiv.org/abs/2609.18718) | — | — |
 | 2026-12-20 更新 | Humanoid | [MIND: Multi-Scale Intent Diffusion for Text-Driven Physics-Based Humanoid Control](https://www.alphaxiv.org/abs/2605.26006) | [Project](https://binlee26.github.io/MIND_page/) | [GitHub](https://github.com/BinLee26/MIND) |
 | 2026-12-20 公开 | Humanoid | [SARA‐WL: State‐Aware Representation Learning for Adaptive Locomotion of Wheel‐Legged Biped Robots](https://doi.org/10.1002/rob.70406) | — | — |

@@ -45,18 +45,15 @@
    - [8.1 Visual Perception & 3D Reconstruction](#81-visual-perception--3d-reconstruction)
    - [8.2 Vision-Language & Language Models](#82-vision-language--language-models)
    - [8.3 Generative Models](#83-generative-models)
-   - [8.4 Autonomous Driving](#84-autonomous-driving)
-   - [8.5 Aerial Robotics](#85-aerial-robotics)
-   - [8.6 Dynamics, Planning & Control](#86-dynamics-planning--control)
-   - [8.7 Sim2Real & Domain Randomization](#87-sim2real--domain-randomization)
-   - [8.8 Simulators & Robot Dynamics](#88-simulators--robot-dynamics)
+   - [8.4 Dynamics, Planning & Control](#84-dynamics-planning--control)
+   - [8.5 Sim2Real & Domain Randomization](#85-sim2real--domain-randomization)
+   - [8.6 Simulators & Robot Dynamics](#86-simulators--robot-dynamics)
 
 ## 4. Mobile Manipulation
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
 | 2026 | **GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.36051) | — |
-| 2026 | **AM-Bench: A Modular Simulation Suite and Benchmark for Aerial Manipulation Policy Learning** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.00641) | [GitHub](https://github.com/ambench/ambench) |
 | 2026 | **DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.35761) | [Project](https://dexroam.github.io)<br>[GitHub](https://github.com/zhourui9813/DexRoam) |
 | 2026 | **EBench: Elemental Diagnosis of Generalist Mobile Manipulation Policies** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.18239) | [GitHub](https://github.com/Sage-PhysicalAI/EBench) |
 | 2026 | **WHOLE-MoMa** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.12509) | — |
@@ -1163,134 +1160,7 @@
 | 2017 | **Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks** | [arXiv 2017.03](https://www.alphaxiv.org/abs/1703.10593) | [Project](https://junyanz.github.io/CycleGAN/)<br>[GitHub](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
-### 8.4 Autonomous Driving
-
-| Year | Title | Paper | Code |
-|:----:|-------|-------|------|
-| 2026 | **RAD-2: Scaling Reinforcement Learning in a Generator-Discriminator Framework** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.15308) | [Project](https://hgao-cv.github.io/RAD-2/)<br>[GitHub](https://github.com/hustvl/RAD) |
-| 2026 | **SparseDriveV2: Scoring is All You Need for End-to-End Autonomous Driving** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.29163) | [GitHub](https://github.com/swc-17/SparseDrive) |
-| 2026 | **SparseOccVLA: Bridging Occupancy and Vision-Language Models via Sparse Queries for Unified 4D Scene Understanding and Planning** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.06474) | [Project](https://msundyy.github.io/SparseOccVLA/)<br>[GitHub](https://github.com/MSunDYY/SparseOccVLA) |
-| 2025 | **WAM-Diff: A Masked Diffusion VLA Framework with MoE and Online Reinforcement Learning for Autonomous Driving** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.11872) | [GitHub](https://github.com/fudan-generative-vision/WAM-Diff) |
-| 2025 | **LEAD: Minimizing Learner-Expert Asymmetry in End-to-End Driving** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.20563) | [Project](https://ln2697.github.io/lead/)<br>[GitHub](https://github.com/kesai-labs/lead) |
-| 2025 | **SimScale: Learning to Drive via Real-World Simulation at Scale** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.23369) | [Project](https://opendrivelab.com/SimScale/)<br>[GitHub](https://github.com/OpenDriveLab/SimScale) |
-| 2025 | **PlanT 2.0: Exposing Biases and Structural Flaws in Closed-Loop Driving** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.07292) | [GitHub](https://github.com/autonomousvision/plant) |
-| 2025 | **Flow Matching-Based Autonomous Driving Planning with Advanced Interactive Behavior Modeling** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.11083) | [GitHub](https://github.com/DiffusionAD/Flow-Planner) |
-| 2025 | **DriveVLA-W0: World Models Amplify Data Scaling Law in Autonomous Driving** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.12796) | [GitHub](https://github.com/BraveGroup/DriveVLA-W0) |
-| 2025 | **DIVER: Reinforced Diffusion Breaks Imitation Bottlenecks in End-to-End Autonomous Driving** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.04049) | [GitHub](https://github.com/adept-thu/DIVER) |
-| 2025 | **ReSim: Reliable World Simulation for Autonomous Driving** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.09981) | [Project](https://opendrivelab.com/ReSim)<br>[GitHub](https://github.com/OpenDriveLab/ReSim) |
-| 2025 | **ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.08052) | [GitHub](https://github.com/xiaomi-research/recogdrive) |
-| 2025 | **Generalized Trajectory Scoring for End-to-end Multimodal Planning** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.06664) | [GitHub](https://github.com/NVlabs/GTRS) |
-| 2025 | **Epona: Autoregressive Diffusion World Model for Autonomous Driving** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.24113) | [Project](https://kevin-thu.github.io/Epona/)<br>[GitHub](https://github.com/Kevin-thu/Epona) |
-| 2025 | **Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.09042) | [Project](https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/)<br>[GitHub](https://github.com/nv-tlabs/Cosmos-Drive-Dreams) |
-| 2025 | **FutureSightDrive: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.17685) | [Project](https://miv-xjtu.github.io/FSDrive.github.io/)<br>[GitHub](https://github.com/MIV-XJTU/FSDrive) |
-| 2025 | **DriveMoE: Mixture-of-Experts for Vision-Language-Action Model in End-to-End Autonomous Driving** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.16278) | [Project](https://thinklab-sjtu.github.io/DriveMoE/)<br>[GitHub](https://github.com/Thinklab-SJTU/DriveMoE) |
-| 2025 | **Enhancing Autonomous Driving Systems with On-Board Deployed Large Language Models** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.11514) | [GitHub](https://github.com/ForzaETH/LLMxRobot) |
-| 2025 | **CaRL: Learning Scalable Planning Policies with Simple Rewards** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.17838) | [GitHub](https://github.com/autonomousvision/CaRL) |
-| 2025 | **ORION: A Holistic End-to-End Autonomous Driving Framework by Vision-Language Instructed Action Generation** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.19755) | [Project](https://xiaomi-mlab.github.io/Orion/)<br>[GitHub](https://github.com/xiaomi-mlab/Orion) |
-| 2025 | **DriveTransformer: Unified Transformer for Scalable End-to-End Autonomous Driving** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.07656) | [GitHub](https://github.com/Thinklab-SJTU/DriveTransformer) |
-| 2025 | **RAD: Training an End-to-End Driving Policy via Large-Scale 3DGS-based Reinforcement Learning** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.13144) | [GitHub](https://github.com/hustvl/RAD) |
-| 2025 | **Diffusion-Based Planning for Autonomous Driving with Flexible Guidance** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.15564) | [Project](https://zhengyinan-air.github.io/Diffusion-Planner/)<br>[GitHub](https://github.com/ZhengYinan-AIR/Diffusion-Planner) |
-| 2024 | **OpenEMMA: Open-Source Multimodal Model for End-to-End Autonomous Driving** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.15208) | [GitHub](https://github.com/taco-group/OpenEMMA) |
-| 2024 | **DrivingWorld: Constructing World Model for Autonomous Driving via Video GPT** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.19505) | [Project](https://huxiaotaostasy.github.io/DrivingWorld/index.html)<br>[GitHub](https://github.com/YvanYin/DrivingWorld) |
-| 2024 | **Doe-1: Closed-Loop Autonomous Driving with Large World Model** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.09627) | [Project](https://wzzheng.net/Doe/)<br>[GitHub](https://github.com/wzzheng/Doe) |
-| 2024 | **DiffusionDrive: Truncated Diffusion Model for End-to-End Autonomous Driving** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.15139) | [GitHub](https://github.com/hustvl/DiffusionDrive) |
-| 2024 | **Senna: Bridging Large Vision-Language Models and End-to-End Autonomous Driving** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.22313) | [GitHub](https://github.com/hustvl/Senna) |
-| 2024 | **Generalizing Motion Planners with Mixture of Experts for Autonomous Driving** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.15774) | [GitHub](https://github.com/Tsinghua-MARS-Lab/StateTransformer) |
-| 2024 | **AnyCar to Anywhere: Learning Universal Dynamics Model for Agile and Adaptive Mobility** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.15783) | [Project](https://lecar-lab.github.io/anycar/)<br>[GitHub](https://github.com/LeCAR-Lab/anycar) |
-| 2024 | **ParkingE2E: Camera-based End-to-end Parking Network, from Images to Planning** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.02061) | [GitHub](https://github.com/qintonguav/ParkingE2E) |
-| 2024 | **BEVPlace++: Fast, Robust, and Lightweight LiDAR Global Localization for Unmanned Ground Vehicles** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.01841) | [GitHub](https://github.com/zjuluolun/BEVPlace2) |
-| 2024 | **NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.15349) | [GitHub](https://github.com/autonomousvision/navsim) |
-| 2024 | **Enhancing End-to-End Autonomous Driving with Latent World Model** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.08481) | [GitHub](https://github.com/BraveGroup/LAW) |
-| 2024 | **E2E Parking: Autonomous Parking by the End-to-end Neural Network on the CARLA Simulator** | [Paper 2024.06](https://doi.org/10.1109/iv55156.2024.10588551) | [GitHub](https://github.com/qintonguav/e2e-parking-carla) |
-| 2024 | **Vista: A Generalizable Driving World Model with High Fidelity and Versatile Controllability** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.17398) | [Project](https://opendrivelab.com/Vista/)<br>[GitHub](https://github.com/OpenDriveLab/Vista) |
-| 2024 | **SparseDrive: End-to-End Autonomous Driving via Sparse Scene Representation** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.19620) | [GitHub](https://github.com/swc-17/SparseDrive) |
-| 2024 | **OmniDrive: A Holistic Vision-Language Dataset for Autonomous Driving with Counterfactual Reasoning** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.01533) | [GitHub](https://github.com/NVlabs/OmniDrive) |
-| 2024 | **OccSora: 4D Occupancy Generation Models as World Simulators for Autonomous Driving** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.20337) | [Project](https://wzzheng.net/OccSora/)<br>[GitHub](https://github.com/wzzheng/OccSora) |
-| 2024 | **CarDreamer: Open-Source Learning Platform for World Model based Autonomous Driving** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.09111) | [Project](https://ucd-dare.github.io/cardreamer.github.io/)<br>[GitHub](https://github.com/ucd-dare/CarDreamer) |
-| 2024 | **SLEDGE: Synthesizing Driving Environments with Generative Models and Rule-Based Traffic** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.17933) | [GitHub](https://github.com/autonomousvision/sledge) |
-| 2024 | **DTG : Diffusion-based Trajectory Generation for Mapless Global Navigation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.09900) | [GitHub](https://github.com/jingGM/DTG) |
-| 2024 | **VADv2: End-to-End Vectorized Autonomous Driving via Probabilistic Planning** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.13243) | [Project](https://hgao-cv.github.io/VADv2/)<br>[GitHub](https://github.com/priest-yang/VADv2)<br>[GitHub](https://github.com/hustvl/VAD) |
-| 2023 | **Sparse4D v3: Advancing End-to-End 3D Detection and Tracking** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.11722) | [GitHub](https://github.com/HorizonRobotics/Sparse4D) |
-| 2023 | **OccWorld: Learning a 3D Occupancy World Model for Autonomous Driving** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.16038) | [Project](https://wzzheng.net/OccWorld/)<br>[GitHub](https://github.com/wzzheng/OccWorld) |
-| 2023 | **Driving into the Future: Multiview Visual Forecasting and Planning with World Model for Autonomous Driving** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.17918) | [GitHub](https://github.com/BraveGroup/Drive-WM) |
-| 2023 | **A Language Agent for Autonomous Driving** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.10813) | [Project](https://psi-lab.ai/Agent-Driver/)<br>[GitHub](https://github.com/physical-superintelligence-lab/Agent-Driver) |
-| 2023 | **Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.08710) | [GitHub](https://github.com/waymo-research/waymax) |
-| 2023 | **MagicDrive: Street View Generation with Diverse 3D Geometry Control** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.02601) | [Project](https://gaoruiyuan.com/magicdrive/)<br>[GitHub](https://github.com/cure-lab/MagicDrive) |
-| 2023 | **Rethinking Imitation-based Planner for Autonomous Driving** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.10443) | [Project](https://jchengai.github.io/planTF/)<br>[GitHub](https://github.com/jchengai/planTF) |
-| 2023 | **StreamMapNet: Streaming Mapping Network for Vectorized Online HD Map Construction** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.12570) | [GitHub](https://github.com/yuantianyuan01/StreamMapNet) |
-| 2023 | **Parting with Misconceptions about Learning-based Vehicle Motion Planning** | [arXiv 2023.06](https://www.alphaxiv.org/abs/2306.07962) | [GitHub](https://github.com/autonomousvision/tuplan_garage) |
-| 2023 | **Sparse4D v2: Recurrent Temporal Fusion with Sparse Model** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.14018) | [GitHub](https://github.com/HorizonRobotics/Sparse4D) |
-| 2023 | **VAD: Vectorized Scene Representation for Efficient Autonomous Driving** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.12077) | [GitHub](https://github.com/hustvl/VAD) |
-| 2023 | **GameFormer: Game-theoretic Modeling and Learning of Transformer-based Interactive Prediction and Planning for Autonomous Driving** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.05760) | [GitHub](https://github.com/MCZhi/GameFormer-Planner) |
-| 2022 | **Sparse4D: Multi-view 3D Object Detection with Sparse Spatial-Temporal Fusion** | [arXiv 2022.11](https://www.alphaxiv.org/abs/2211.10581) | [GitHub](https://github.com/HorizonRobotics/Sparse4D) |
-| 2022 | **PlanT: Explainable Planning Transformers via Object-Level Representations** | [arXiv 2022.10](https://www.alphaxiv.org/abs/2210.14222) | [Project](https://www.katrinrenz.de/plant/)<br>[GitHub](https://github.com/autonomousvision/plant) |
-| 2022 | **Accelerating Reinforcement Learning for Autonomous Driving using Task-Agnostic and Ego-Centric Motion Skills** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.12072) | [GitHub](https://github.com/Letian-Wang/asaprl) |
-| 2022 | **ViP3D: End-to-end Visual Trajectory Prediction via 3D Agent Queries** | [arXiv 2022.08](https://www.alphaxiv.org/abs/2208.01582) | [Project](https://tsinghua-mars-lab.github.io/ViP3D/)<br>[GitHub](https://github.com/Tsinghua-MARS-Lab/ViP3D) |
-| 2022 | **An Efficient Spatial-Temporal Trajectory Planner for Autonomous Vehicles in Unstructured Environments** | [arXiv 2022.08](https://www.alphaxiv.org/abs/2208.13160) | [GitHub](https://github.com/ZJU-FAST-Lab/Dftpav) |
-| 2022 | **ST-P3: End-to-end Vision-based Autonomous Driving via Spatial-Temporal Feature Learning** | [arXiv 2022.07](https://www.alphaxiv.org/abs/2207.07601) | [GitHub](https://github.com/OpenDriveLab/ST-P3) |
-| 2022 | **MMFN: Multi-Modal-Fusion-Net for End-to-End Driving** | [arXiv 2022.07](https://www.alphaxiv.org/abs/2207.00186) | [GitHub](https://github.com/Kin-Zhang/mmfn) |
-| 2022 | **Trajectory-guided Control Prediction for End-to-end Autonomous Driving: A Simple yet Strong Baseline** | [arXiv 2022.06](https://www.alphaxiv.org/abs/2206.08129) | [GitHub](https://github.com/OpenDriveLab/TCP) |
-| 2022 | **TransFuser: Imitation with Transformer-Based Sensor Fusion for Autonomous Driving** | [arXiv 2022.05](https://www.alphaxiv.org/abs/2205.15997) | [GitHub](https://github.com/autonomousvision/transfuser) |
-| 2022 | **DAIR-V2X: A Large-Scale Dataset for Vehicle-Infrastructure Cooperative 3D Object Detection** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.05575) | [GitHub](https://github.com/AIR-THU/DAIR-V2X) |
-| 2022 | **Learning from All Vehicles** | [arXiv 2022.03](https://www.alphaxiv.org/abs/2203.11934) | [Project](https://dotchen.github.io/LAV/)<br>[GitHub](https://github.com/dotchen/LAV) |
-| 2021 | **MetaDrive: Composing Diverse Driving Scenarios for Generalizable Reinforcement Learning** | [arXiv 2021.09](https://www.alphaxiv.org/abs/2109.12674) | [Project](https://metadriverse.github.io/metadrive/)<br>[GitHub](https://github.com/metadriverse/metadrive) |
-| 2021 | **End-to-End Urban Driving by Imitating a Reinforcement Learning Coach** | [arXiv 2021.08](https://www.alphaxiv.org/abs/2108.08265) | [GitHub](https://github.com/zhejz/carla-roach) |
-| 2021 | **Learning to drive from a world on rails** | [arXiv 2021.05](https://www.alphaxiv.org/abs/2105.00636) | [Project](https://dotchen.github.io/world_on_rails/)<br>[GitHub](https://github.com/dotchen/WorldOnRails) |
-| 2021 | **Latent Imagination Facilitates Zero-Shot Transfer in Autonomous Racing** | [arXiv 2021.03](https://www.alphaxiv.org/abs/2103.04909) | [GitHub](https://github.com/CPS-TUWien/racing_dreamer) |
-| 2020 | **BayesRace: Learning to race autonomously using prior experience** | [arXiv 2020.05](https://www.alphaxiv.org/abs/2005.04755) | [GitHub](https://github.com/jainachin/bayesrace) |
-| 2019 | **Learning by Cheating** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.12294) | [GitHub](https://github.com/dotchen/LearningByCheating) |
-| 2019 | **SUMMIT: A Simulator for Urban Driving in Massive Mixed Traffic** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1911.04074) | [Project](https://adacompnus.github.io/summit-docs/getting_started/setting_up/)<br>[GitHub](https://github.com/AdaCompNUS/summit) |
-| 2019 | **MuSHR: A Low-Cost, Open-Source Robotic Racecar for Education and Research** | [arXiv 2019.08](https://www.alphaxiv.org/abs/1908.08031) | [Project](https://mushr.io)<br>[GitHub](https://github.com/prl-mushr/mushr) |
-| 2018 | **Learning to Drive in a Day** | [arXiv 2018.07](https://www.alphaxiv.org/abs/1807.00412) | [GitHub](https://github.com/r7vme/learning-to-drive-in-a-day) |
-| 2017 | **CARLA: An Open Urban Driving Simulator** | [arXiv 2017.11](https://www.alphaxiv.org/abs/1711.03938) | [GitHub](https://github.com/carla-simulator/carla) |
-| 2017 | **End-to-end Driving via Conditional Imitation Learning** | [arXiv 2017.10](https://www.alphaxiv.org/abs/1710.02410) | [GitHub](https://github.com/carla-simulator/imitation-learning) |
-|   |   |   | [Back to top ↑](#table-of-contents) |
-
-### 8.5 Aerial Robotics
-
-| Year | Title | Paper | Code |
-|:----:|-------|-------|------|
-| 2026 | **aerial-autonomy-stack -- a Faster-than-real-time, Autopilot-agnostic, ROS2 Framework to Simulate and Deploy Perception-based Drones** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.07264) | [GitHub](https://github.com/JacopoPan/aerial-autonomy-stack) |
-| 2025 | **Flow-Aided Flight Through Dynamic Clutters From Point To Motion** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.16372) | [GitHub](https://github.com/arclab-hku/P2M) |
-| 2025 | **RAPTOR: A foundation policy for quadrotor control** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.11481) | [Project](https://raptor.rl.tools)<br>[GitHub](https://github.com/rl-tools/raptor) |
-| 2025 | **DiffAero: A GPU-Accelerated Differentiable Simulation Framework for Efficient Quadrotor Policy Learning** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.10247) | [GitHub](https://github.com/flyingbitac/diffaero) |
-| 2025 | **Learning on the Fly: Rapid Policy Adaptation via Differentiable Simulation** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.21065) | [GitHub](https://github.com/uzh-rpg/learning_on_the_fly) |
-| 2025 | **GRaD-Nav++: Vision-Language Model Enabled Visual Drone Navigation with Gaussian Radiance Fields and Differentiable Dynamics** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.14009) | [Project](https://qianzhong-chen.github.io/gradnavpp.github.io/)<br>[GitHub](https://github.com/Qianzhong-Chen/grad_nav) |
-| 2025 | **YOPOv2-Tracker: An End-to-End Agile Tracking and Navigation Framework from Perception to Action** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.06923) | [GitHub](https://github.com/TJU-Aerial-Robotics/YOPO) |
-| 2025 | **GRaD-Nav: Efficiently Learning Visual Drone Navigation with Gaussian Radiance Fields and Differentiable Dynamics** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.03984) | [Project](https://qianzhong-chen.github.io/gradnav.github.io/)<br>[GitHub](https://github.com/Qianzhong-Chen/grad_nav) |
-| 2025 | **VolleyBots: A Testbed for Multi-Drone Volleyball Game Combining Motion Control and Strategic Play** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.01932) | [Project](https://volleybots.github.io)<br>[GitHub](https://github.com/thu-uav/VolleyBots) |
-| 2025 | **MAVRL: Learn to Fly in Cluttered Environments With Varying Speed** | [Paper 2025](https://ieeexplore.ieee.org/document/10816139) | [GitHub](https://github.com/tudelft/mavrl) |
-| 2024 | **What Matters in Learning A Zero-Shot Sim-to-Real RL Policy for Quadrotor Control? A Comprehensive Study** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.11764) | [GitHub](https://github.com/thu-uav/SimpleFlight) |
-| 2024 | **Learning Quadrotor Control From Visual Features Using Differentiable Simulation** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.15979) | [GitHub](https://github.com/uzh-rpg/rpg_flightning) |
-| 2024 | **Online Planning for Multi-UAV Pursuit-Evasion in Unknown Environments Using Deep Reinforcement Learning** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.15866) | [GitHub](https://github.com/thu-uav/Multi-UAV-pursuit-evasion) |
-| 2024 | **NavRL: Learning Safe Flight in Dynamic Environments** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.15634) | [GitHub](https://github.com/Zhefan-Xu/NavRL) |
-| 2024 | **Intent Prediction-Driven Model Predictive Control for UAV Planning and Navigation in Dynamic Environments** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.15633) | [GitHub](https://github.com/Zhefan-Xu/Intent-MPC) |
-| 2024 | **A Learning-based Quadcopter Controller with Extreme Adaptation** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.12949) | [GitHub](https://github.com/muellerlab/xadapt_ctrl) |
-| 2024 | **Back to Newton's Laws: Learning Vision-based Agile Flight via Differentiable Physics** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.10648) | [GitHub](https://github.com/HenryHuYu/DiffPhysDrone) |
-| 2024 | **Safe Low-Altitude Navigation in Steep Terrain With Fixed-Wing Aerial Vehicles** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.04831) | [GitHub](https://github.com/ethz-asl/terrain-navigation2) |
-| 2024 | **Pegasus Simulator: An Isaac Sim Framework for Multiple Aerial Vehicles Simulation** | [Paper 2024](https://doi.org/10.1109/ICUAS60882.2024.10556959) | [GitHub](https://github.com/PegasusSimulator/PegasusSimulator) |
-| 2023 | **FAPP: Fast and Adaptive Perception and Planning for UAVs in Dynamic Cluttered Environments** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.08743) | [GitHub](https://github.com/arclab-hku/FAPP) |
-| 2023 | **MonoNav: MAV Navigation via Monocular Depth Estimation and Reconstruction** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.14100) | [Project](https://natesimon.github.io/mononav/)<br>[GitHub](https://github.com/natesimon/MonoNav) |
-| 2023 | **Learning to Fly in Seconds** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.13081) | [GitHub](https://github.com/arplaboratory/learning-to-fly) |
-| 2023 | **OmniDrones: An Efficient and Flexible Platform for Reinforcement Learning in Drone Control** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.12825) | [GitHub](https://github.com/btx0424/OmniDrones) |
-| 2023 | **QuadSwarm: A Modular Multi-Quadrotor Simulator for Deep Reinforcement Learning with Direct Thrust Control** | [arXiv 2023.06](https://www.alphaxiv.org/abs/2306.09537) | [GitHub](https://github.com/Zhehui-Huang/quad-swarm-rl) |
-| 2023 | **Aerial Gym -- Isaac Gym Simulator for Aerial Robots** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.16510) | [GitHub](https://github.com/ntnu-arl/aerial_gym_simulator) |
-| 2022 | **Vision-aided UAV navigation and dynamic obstacle avoidance using gradient-based B-spline trajectory optimization** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.07003) | [GitHub](https://github.com/Zhefan-Xu/trajectory_planner) |
-| 2022 | **RACER: Rapid Collaborative Exploration with a Decentralized Multi-UAV System** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.08533) | [GitHub](https://github.com/Robotics-STAR-Lab/RACER) |
-| 2021 | **Explainable Deep Reinforcement Learning for UAV autonomous path planning** | [Paper 2021.11](https://doi.org/10.1016/j.ast.2021.107052) | [GitHub](https://github.com/heleidsn/UAV_Navigation_DRL_AirSim) |
-| 2021 | **Learning to Fly -- a Gym Environment with PyBullet Physics for Reinforcement Learning of Multi-agent Quadcopter Control** | [arXiv 2021.03](https://www.alphaxiv.org/abs/2103.02142) | [GitHub](https://github.com/learnsyslab/gym-pybullet-drones) |
-| 2021 | **Learning High-Speed Flight in the Wild** | [Paper 2021](https://rpg.ifi.uzh.ch/docs/Loquercio21_Science.pdf) | [GitHub](https://github.com/uzh-rpg/agile_autonomy) |
-| 2020 | **EGO-Planner: An ESDF-free Gradient-based Local Planner for Quadrotors** | [arXiv 2020.08](https://www.alphaxiv.org/abs/2008.08835) | [GitHub](https://github.com/ZJU-FAST-Lab/ego-planner) |
-| 2020 | **RAPTOR: Robust and Perception-aware Trajectory Replanning for Quadrotor Fast Flight** | [arXiv 2020.07](https://www.alphaxiv.org/abs/2007.03465) | [GitHub](https://github.com/HKUST-Aerial-Robotics/Fast-Planner) |
-| 2020 | **Deep Drone Acrobatics** | [arXiv 2020.06](https://www.alphaxiv.org/abs/2006.05768) | [GitHub](https://github.com/uzh-rpg/deep_drone_acrobatics) |
-| 2020 | **FASTER: Fast and Safe Trajectory Planner for Navigation in Unknown Environments** | [arXiv 2020.01](https://www.alphaxiv.org/abs/2001.04420) | [GitHub](https://github.com/mit-acl/faster) |
-| 2019 | **Robust Real-time UAV Replanning Using Guided Gradient-based Optimization and Topological Paths** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.12644) | [GitHub](https://github.com/HKUST-Aerial-Robotics/Fast-Planner) |
-| 2019 | **Learning Visuomotor Policies for Aerial Navigation Using Cross-Modal Representations** | [arXiv 2019.09](https://www.alphaxiv.org/abs/1909.06993) | [GitHub](https://github.com/microsoft/AirSim-Drone-Racing-VAE-Imitation) |
-| 2019 | **FIESTA: Fast Incremental Euclidean Distance Fields for Online Motion Planning of Aerial Robots** | [arXiv 2019.03](https://www.alphaxiv.org/abs/1903.02144) | [GitHub](https://github.com/HKUST-Aerial-Robotics/FIESTA) |
-| 2016 | **Voxblox: Incremental 3D Euclidean Signed Distance Fields for On-Board MAV Planning** | [arXiv 2016.11](https://www.alphaxiv.org/abs/1611.03631) | [GitHub](https://github.com/ethz-asl/voxblox) |
-|   |   |   | [Back to top ↑](#table-of-contents) |
-
-### 8.6 Dynamics, Planning & Control
+### 8.4 Dynamics, Planning & Control
 
 | Year | Title | Paper | Code |
 |:----:|-------|-------|------|
@@ -1320,7 +1190,7 @@
 | 2017 | **Robotics Library: An Object-Oriented Approach to Robot Applications** | [Paper 2017.09](https://doi.org/10.1109/iros.2017.8202232) | [GitHub](https://github.com/roboticslibrary/rl) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
-### 8.7 Sim2Real & Domain Randomization
+### 8.5 Sim2Real & Domain Randomization
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
@@ -1359,7 +1229,7 @@
 | 2015 | **Adapting Deep Visuomotor Representations with Weak Pairwise Constraints** | [arXiv 2015.11](https://www.alphaxiv.org/abs/1511.07111) | — |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
-### 8.8 Simulators & Robot Dynamics
+### 8.6 Simulators & Robot Dynamics
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
@@ -1390,9 +1260,7 @@
 | 2021 | **Brax -- A Differentiable Physics Engine for Large Scale Rigid Body Simulation** | [arXiv 2021.06](https://www.alphaxiv.org/abs/2106.13281) | [GitHub](https://github.com/google/brax) |
 | 2021 | **Fast and Feature-Complete Differentiable Physics for Articulated Rigid Bodies with Contact** | [arXiv 2021.03](https://www.alphaxiv.org/abs/2103.16021) | [GitHub](https://github.com/keenon/nimblephysics) |
 | 2020 | **NeuralSim: Augmenting Differentiable Simulators with Neural Networks** | [arXiv 2020.11](https://www.alphaxiv.org/abs/2011.04217) | [GitHub](https://github.com/bulletphysics/tiny-differentiable-simulator) |
-| 2020 | **Flightmare: A Flexible Quadrotor Simulator** | [arXiv 2020.09](https://www.alphaxiv.org/abs/2009.00563) | [GitHub](https://github.com/uzh-rpg/flightmare) |
 | 2018 | **Gibson Env: Real-World Perception for Embodied Agents** | [arXiv 2018.08](https://www.alphaxiv.org/abs/1808.10654) | [GitHub](https://github.com/StanfordVL/GibsonEnv) |
 | 2017 | **AI2-THOR: An Interactive 3D Environment for Visual AI** | [arXiv 2017.12](https://www.alphaxiv.org/abs/1712.05474) | [GitHub](https://github.com/allenai/ai2thor) |
-| 2017 | **AirSim: High-Fidelity Visual and Physical Simulation for Autonomous Vehicles** | [arXiv 2017.05](https://www.alphaxiv.org/abs/1705.05065) | [Project](https://microsoft.github.io/AirSim/build_windows/)<br>[GitHub](https://github.com/microsoft/AirSim) |
 | 2012 | **MuJoCo: A physics engine for model-based control** | [Paper 2012.10](https://doi.org/10.1109/iros.2012.6386109) | [GitHub](https://github.com/google-deepmind/mujoco) |
 |   |   |   | [Back to top ↑](#table-of-contents) |

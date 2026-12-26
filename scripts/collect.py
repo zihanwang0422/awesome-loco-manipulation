@@ -76,7 +76,7 @@ def filter_batch(batch):
     rows=batch["records"]
     removed={aid for aid,r in rows.items() if excluded(r["title"],aid)}
     if removed:
-        batch["source_counts"]=batch["counts"].copy()
+        batch.setdefault("source_counts",batch["counts"].copy())
         for aid in removed:
             batch["counts"][rows.pop(aid)["kind"]]-=1
         for field in ("missing_version","missing_alpha"):

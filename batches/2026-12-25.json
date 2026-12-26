@@ -1,9 +1,9 @@
 {
   "date": "2026-12-25",
   "counts": {
-    "New": 71,
+    "New": 66,
     "Cross": 17,
-    "Replacement": 45
+    "Replacement": 44
   },
   "records": {
     "2612.39819": {
@@ -15,16 +15,6 @@
       "version": "2612.39819v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "alpha": [],
-      "verified_repos": []
-    },
-    "2612.39849": {
-      "kind": "New",
-      "title": "Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training",
-      "links": [],
-      "version": "2612.39849v1",
-      "first": "2026-11-13",
-      "updated": "2026-11-13",
       "alpha": [],
       "verified_repos": []
     },
@@ -185,26 +175,6 @@
       "title": "Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding",
       "links": [],
       "version": "2612.40245v1",
-      "first": "2026-12-24",
-      "updated": "2026-12-24",
-      "alpha": [],
-      "verified_repos": []
-    },
-    "2612.40282": {
-      "kind": "New",
-      "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
-      "links": [],
-      "version": "2612.40282v1",
-      "first": "2026-12-24",
-      "updated": "2026-12-24",
-      "alpha": [],
-      "verified_repos": []
-    },
-    "2612.40285": {
-      "kind": "New",
-      "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
-      "links": [],
-      "version": "2612.40285v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
       "alpha": [],
@@ -410,16 +380,6 @@
       "alpha": [],
       "verified_repos": []
     },
-    "2612.40599": {
-      "kind": "New",
-      "title": "Distributed Guidance for the Coordination of Fixed-Wing Drones on Elliptic Paths",
-      "links": [],
-      "version": "2612.40599v1",
-      "first": "2026-12-24",
-      "updated": "2026-12-24",
-      "alpha": [],
-      "verified_repos": []
-    },
     "2612.40603": {
       "kind": "New",
       "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
@@ -549,16 +509,6 @@
       "verified_repos": [
         "https://github.com/Wenzhuo-Liu/AMPF-Net"
       ]
-    },
-    "2612.40879": {
-      "kind": "New",
-      "title": "Applications of world models in autonomous driving",
-      "links": [],
-      "version": "2612.40879v1",
-      "first": "2026-12-24",
-      "updated": "2026-12-24",
-      "alpha": [],
-      "verified_repos": []
     },
     "2612.40948": {
       "kind": "New",
@@ -1411,16 +1361,6 @@
       "verified_repos": [
         "https://github.com/robbyant-research/DreamTamer"
       ]
-    },
-    "2504.11506": {
-      "kind": "Replacement",
-      "title": "Human-inspired Data-light Cultural Alignment for Cross-regional Deployment of Autonomous Vehicles",
-      "links": [],
-      "version": "2504.11506v3",
-      "first": "2025-04-15",
-      "updated": "2026-12-24",
-      "alpha": [],
-      "verified_repos": []
     },
     "2603.03848": {
       "kind": "Replacement",
