@@ -75,7 +75,9 @@
     "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.40603",
     "github": [],
-    "projects": []
+    "projects": [
+      "https://xpeng-robotics.github.io/gram/"
+    ]
   },
   {
     "date": "2026-12-24",
@@ -85,7 +87,9 @@
     "kind": "New",
     "title": "What Makes a Good Harness for Robot-Use Agents?",
     "paper": "https://www.alphaxiv.org/abs/2612.38661",
-    "github": [],
+    "github": [
+      "https://github.com/HenryLiu0405/robo-pi"
+    ],
     "projects": [
       "https://henryliu0405.github.io/robo-pi/"
     ]
@@ -98,8 +102,12 @@
     "kind": "New",
     "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
     "paper": "https://www.alphaxiv.org/abs/2612.38446",
-    "github": [],
-    "projects": []
+    "github": [
+      "https://github.com/AIGeeksGroup/JevBot"
+    ],
+    "projects": [
+      "https://aigeeksgroup.github.io/JevBot/"
+    ]
   },
   {
     "date": "2026-12-24",
@@ -109,7 +117,9 @@
     "kind": "New",
     "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
     "paper": "https://www.alphaxiv.org/abs/2612.38306",
-    "github": [],
+    "github": [
+      "https://github.com/WURO-AI/WorldRUA"
+    ],
     "projects": [
       "https://wuro-ai.github.io/WorldRUA/"
     ]
@@ -122,7 +132,9 @@
     "kind": "New",
     "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
     "paper": "https://www.alphaxiv.org/abs/2612.37516",
-    "github": [],
+    "github": [
+      "https://github.com/xwzhang221/RUA-Arena"
+    ],
     "projects": [
       "https://xwzhang221.github.io/RUA-Arena/"
     ]

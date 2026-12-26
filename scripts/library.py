@@ -1,4 +1,4 @@
-"""Build independent curated and weekly views. Only explicit owner selections may update tables."""
+"""Build independent curated and weekly views. Only owner selections may add papers to tables."""
 import json, re, shutil, unicodedata
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -108,14 +108,18 @@ def merge(files, events):
                 if 'line' in r:
                     lines = files[r['file']]
                     cells = lines[r['line']].rsplit('|',2)
-                    cells[1] = ' '+'<br>'.join(f'[GitHub]({x})' for x in r["github"])+' '
+                    current=cells[1].strip()
+                    label='' if current in ('','—','-') else current+'<br>'
+                    cells[1] = f' {label}[GitHub]({link}) '
                     lines[r['line']] = '|'.join(cells)
         p['target'] = identity(r)
     for section, records in sorted(additions.items(), key=lambda item: tables[item[0]][1], reverse=True):
         name, pos, year, _, _ = tables[section]
         new = []
         for p in sorted(records,key=lambda p:p['date'],reverse=True):
-            links = '<br>'.join(f'[GitHub]({u})' for u in p['github']) or '—'
+            refs = [f'[Project]({u})' for u in p.get('projects',[])]
+            refs.extend(f'[GitHub]({u})' for u in p['github'])
+            links = '<br>'.join(refs) or '—'
             label = 'arXiv' if AID.search(p['paper']) else 'Paper'
             prefix = p['month'][:4]+' | ' if year else ''
             new.append(f"| {prefix}**{p['title']}** | [{label} {p['month'].replace('-','.')}]({p['paper']}) | {links} |")
@@ -318,7 +322,8 @@ def build():
     for f in Path('selected').glob('*.json'):
         p=json.loads(f.read_text())
         if p['id'] in library:
-            library[p['id']]['projects']=p['projects']
+            item=library[p['id']]
+            item['projects']=list(dict.fromkeys(item['projects']+p['projects']))
     titles={normalized(r['title']) for r in library.values()}
     month=december(end,tables)
     for p in papers+month:

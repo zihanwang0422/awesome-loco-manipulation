@@ -50,23 +50,23 @@
 | 2026 | **DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.35761) | [Project](https://dexroam.github.io)<br>[GitHub](https://github.com/zhourui9813/DexRoam) |
 | 2026 | **WHOLE-MoMa** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.12509) | — |
 | 2025 | **SAGA: Open-World Mobile Manipulation via Structured Affordance Grounding** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.12842) | — |
-| 2025 | **CuriousBot: Interactive Mobile Exploration via Actionable 3D Relational Object Graph** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.13338) | — |
+| 2025 | **CuriousBot: Interactive Mobile Exploration via Actionable 3D Relational Object Graph** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.13338) | [Project](https://curiousbot.rai-inst.com) |
 | 2025 | **Dynamic Object Goal Pushing with Mobile Manipulators through Model-Free Constrained Reinforcement Learning** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.01546) | — |
-| 2025 | **VidBot: Learning Generalizable 3D Actions from In-the-Wild 2D Human Videos for Zero-Shot Robotic Manipulation** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.07135) | [GitHub](https://github.com/ethz-mrl/VidBot) |
-| 2025– | **BEHAVIOR Robot Suite** | [arXiv 2025](https://www.alphaxiv.org/search?q=BEHAVIOR+Robot+Suite) | [GitHub](https://github.com/behavior-robot-suite/brs-algo) |
-| 2025 | **BiGym** | [arXiv 2025](https://www.alphaxiv.org/search?q=BiGym) | [GitHub](https://github.com/chernyadev/bigym) |
+| 2025 | **VidBot: Learning Generalizable 3D Actions from In-the-Wild 2D Human Videos for Zero-Shot Robotic Manipulation** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.07135) | [Project](https://hanzhic.github.io/vidbot-project/)<br>[GitHub](https://github.com/ethz-mrl/VidBot) |
+| 2025– | **BEHAVIOR Robot Suite** | [arXiv 2025](https://www.alphaxiv.org/search?q=BEHAVIOR+Robot+Suite) | [Project](https://behavior-robot-suite.github.io/)<br>[GitHub](https://github.com/behavior-robot-suite/brs-algo) |
+| 2025 | **BiGym** | [arXiv 2025](https://www.alphaxiv.org/search?q=BiGym) | [Project](https://chernyadev.github.io/bigym/)<br>[GitHub](https://github.com/chernyadev/bigym) |
 | 2025 | **Open-World Mobile Manipulation** | [arXiv 2025](https://www.alphaxiv.org/search?q=Open-World+Mobile+Manipulation) | — |
 | 2025 | **EMMA** | [arXiv 2025](https://www.alphaxiv.org/search?q=EMMA) | — |
-| 2024 | **Mobile ALOHA** | [arXiv 2024](https://www.alphaxiv.org/search?q=Mobile+ALOHA) | [GitHub](https://github.com/MarkFzp/mobile-aloha) |
-| 2024 | **OK-Robot: What Really Matters in Integrating Open-Knowledge Models for Robotics** | [arXiv 2024](https://www.alphaxiv.org/search?q=OK-Robot%3A+What+Really+Matters+in+Integrating+Open-Knowledge+Models+for+Robotics) | [GitHub](https://github.com/ok-robot/ok-robot) |
-| 2024 | **MoMa-LLM: Language-Grounded Dynamic Scene Graphs for Interactive Object Search** | [arXiv 2024](https://www.alphaxiv.org/search?q=MoMa-LLM%3A+Language-Grounded+Dynamic+Scene+Graphs+for+Interactive+Object+Search) | [GitHub](https://github.com/robot-learning-freiburg/MoMa-LLM) |
-| 2024 | **TidyBot++** | [arXiv 2024](https://www.alphaxiv.org/search?q=TidyBot%2B%2B) | [GitHub](https://github.com/jimmyyhwu/tidybot2) |
+| 2024 | **Mobile ALOHA** | [arXiv 2024](https://www.alphaxiv.org/search?q=Mobile+ALOHA) | [Project](https://mobile-aloha.github.io/)<br>[GitHub](https://github.com/MarkFzp/mobile-aloha) |
+| 2024 | **OK-Robot: What Really Matters in Integrating Open-Knowledge Models for Robotics** | [arXiv 2024](https://www.alphaxiv.org/search?q=OK-Robot%3A+What+Really+Matters+in+Integrating+Open-Knowledge+Models+for+Robotics) | [Project](https://ok-robot.github.io)<br>[GitHub](https://github.com/ok-robot/ok-robot) |
+| 2024 | **MoMa-LLM: Language-Grounded Dynamic Scene Graphs for Interactive Object Search** | [arXiv 2024](https://www.alphaxiv.org/search?q=MoMa-LLM%3A+Language-Grounded+Dynamic+Scene+Graphs+for+Interactive+Object+Search) | [Project](https://moma-llm.cs.uni-freiburg.de)<br>[GitHub](https://github.com/robot-learning-freiburg/MoMa-LLM) |
+| 2024 | **TidyBot++** | [arXiv 2024](https://www.alphaxiv.org/search?q=TidyBot%2B%2B) | [Project](https://tidybot2.github.io)<br>[GitHub](https://github.com/jimmyyhwu/tidybot2) |
 | 2024 | **SPIN: Simultaneous Perception, Interaction and Navigation** | [arXiv 2024](https://www.alphaxiv.org/search?q=SPIN%3A+Simultaneous+Perception%2C+Interaction+and+Navigation) | — |
-| 2024 | **Learning Generalizable Feature Fields for Mobile Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.07563) | — |
-| 2024 | **Catch It! Learning to Catch in Flight with Mobile Dexterous Hands** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.10319) | [GitHub](https://github.com/hang0610/Catch_It) |
-| 2024 | **Continuously Improving Mobile Manipulation with Autonomous Real-World RL** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.20568) | — |
+| 2024 | **Learning Generalizable Feature Fields for Mobile Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.07563) | [Project](https://geff-b1.github.io/) |
+| 2024 | **Catch It! Learning to Catch in Flight with Mobile Dexterous Hands** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.10319) | [Project](https://mobile-dex-catch.github.io/)<br>[GitHub](https://github.com/hang0610/Catch_It) |
+| 2024 | **Continuously Improving Mobile Manipulation with Autonomous Real-World RL** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.20568) | [Project](https://continual-mobile-manip.github.io/) |
 | 2024 | **Adaptive Language-Guided Abstraction from Contrastive Explanations** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.08212) | [GitHub](https://github.com/rai-opensource/predicators) |
-| 2023 | **HomeRobot: Open-Vocabulary Mobile Manipulation** | [arXiv 2023](https://www.alphaxiv.org/search?q=HomeRobot%3A+Open-Vocabulary+Mobile+Manipulation) | [GitHub](https://github.com/facebookresearch/home-robot) |
+| 2023 | **HomeRobot: Open-Vocabulary Mobile Manipulation** | [arXiv 2023](https://www.alphaxiv.org/search?q=HomeRobot%3A+Open-Vocabulary+Mobile+Manipulation) | [Project](https://ovmm.github.io/)<br>[GitHub](https://github.com/facebookresearch/home-robot) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ## 5. Legged Loco-Manipulation
@@ -74,7 +74,7 @@
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
 | 2026 | **Perceptive whole-body loco-manipulation in the wild** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.00607) | — |
-| 2026 | **QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.04860) | — |
+| 2026 | **QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.04860) | [Project](https://qlimb-loco.github.io/Qlimb/) |
 | 2026 | **A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.39775) | [Project](https://reach-to-push.github.io) |
 | 2026 | **LocoPilot: Single-Operator Bilateral Teleoperation for Loco-Manipulation Policy Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.27998) | [GitHub](https://github.com/iit-DLSLab/LocoPilot) |
 | 2026 | **Solving a Giant Rubik's Cube with a Quadruped Robot** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.24610) | [Project](https://leggedrobotics.github.io/rubik-skills/) |
@@ -84,52 +84,52 @@
 | 2026 | **FT-WBC: Learning Fault-Tolerant Whole-Body Control for Legged Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.24466) | — |
 | 2026 | **Learning Terrain-Aware Whole-Body Control for Perceptive Legged Loco-Manipulation** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.31343) | — |
 | 2026 | **Learning Tactile-Aware Quadrupedal Loco-Manipulation Policies** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.27224) | — |
-| 2026 | 🌟️ **Sumo: Dynamic and Generalizable Whole-Body Loco-Manipulation** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.08508) | [GitHub](https://github.com/rai-opensource/sumo) |
+| 2026 | 🌟️ **Sumo: Dynamic and Generalizable Whole-Body Loco-Manipulation** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.08508) | [Project](https://sumo.rai-inst.com)<br>[GitHub](https://github.com/rai-opensource/sumo) |
 | 2026 | 🌟️ **BinWalker: Development and Field Evaluation of a Quadruped Manipulator Platform for Sustainable Litter Collection** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.10529) | [GitHub](https://github.com/iit-DLSLab/trash-collection-isaaclab) |
 | 2026 | **ODYSSEY: Open-World Quadruped Loco-Manipulation** | [arXiv 2026](https://www.alphaxiv.org/search?q=ODYSSEY%3A+Open-World+Quadruped+Loco-Manipulation) | — |
 | 2026 | **Learning Dynamic Pick-and-Place for Legged Manipulators** | [arXiv 2026](https://www.alphaxiv.org/search?q=Learning+Dynamic+Pick-and-Place+for+Legged+Manipulators) | — |
 | 2026 | **Calf-Integrated Arms for Whole-Body Loco-Manipulation** | [arXiv 2026](https://www.alphaxiv.org/search?q=Calf-Integrated+Arms+for+Whole-Body+Loco-Manipulation) | — |
-| 2025 | **Multi-Quadruped Cooperative Object Transport: Learning Decentralized Pinch-Lift-Move** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.14342) | [GitHub](https://github.com/osudrl/Decentralized-Pinch-Lift-Move) |
-| 2025 | **Learning Multi-Stage Pick-and-Place with a Legged Mobile Manipulator** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.03859) | — |
+| 2025 | **Multi-Quadruped Cooperative Object Transport: Learning Decentralized Pinch-Lift-Move** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.14342) | [Project](https://decplm.github.io)<br>[GitHub](https://github.com/osudrl/Decentralized-Pinch-Lift-Move) |
+| 2025 | **Learning Multi-Stage Pick-and-Place with a Legged Mobile Manipulator** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.03859) | [Project](https://horizonrobotics.github.io/gail/SLIM/) |
 | 2025 | **MLM: Learning Multi-task Loco-Manipulation Whole-Body Control for Quadruped Robot with Arm** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.10538) | — |
-| 2025 | **Multi-critic Learning for Whole-body End-effector Twist Tracking** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.08656) | — |
+| 2025 | **Multi-critic Learning for Whole-body End-effector Twist Tracking** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.08656) | [Project](https://multi-critic-locomanipulation.github.io/) |
 | 2025 | **Efficient Learning of a Unified Policy for Whole-body Manipulation and Locomotion Skills** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.04229) | [GitHub](https://github.com/11chens/SigLoMa-Code) |
 | 2025 | 🌟️ **Versatile Loco-Manipulation through Flexible Interlimb Coordination** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.07876) | [GitHub](https://github.com/rai-opensource/relic) |
-| 2025 | 🌟️ **Human2LocoMan: Learning Versatile Quadrupedal Manipulation with Human Pretraining** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.16475) | [GitHub](https://github.com/chrisyrniu/Human2LocoMan) |
-| 2025 | **LocoTouch: Learning Dynamic Quadrupedal Transport with Tactile Sensing** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.23175) | [GitHub](https://github.com/linchangyi1/LocoTouch) |
+| 2025 | 🌟️ **Human2LocoMan: Learning Versatile Quadrupedal Manipulation with Human Pretraining** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.16475) | [Project](https://human2bots.github.io)<br>[GitHub](https://github.com/chrisyrniu/Human2LocoMan) |
+| 2025 | **LocoTouch: Learning Dynamic Quadrupedal Transport with Tactile Sensing** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.23175) | [Project](https://linchangyi1.github.io/LocoTouch/)<br>[GitHub](https://github.com/linchangyi1/LocoTouch) |
 | 2025 | 🌟️ **Learning a Unified Policy for Position and Force Control in Legged Loco-Manipulation** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.20829) | [GitHub](https://github.com/unified-force/UniFP) |
-| 2025 | **RAMBO: RL-Augmented Model-Based Whole-Body Control for Loco-Manipulation** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.06662) | [GitHub](https://github.com/catachiii/rambo) |
+| 2025 | **RAMBO: RL-Augmented Model-Based Whole-Body Control for Loco-Manipulation** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.06662) | [Project](https://jin-cheng.me/rambo.github.io/)<br>[GitHub](https://github.com/catachiii/rambo) |
 | 2025 | **Interactive Navigation for Legged Manipulators with Learned Arm-Pushing Controller** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.01474) | — |
-| 2025 | **Bridging the Sim-to-Real Gap for Athletic Loco-Manipulation** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.10894) | [GitHub](https://github.com/nolie-rolie/athletic-loco-manipulation) |
+| 2025 | **Bridging the Sim-to-Real Gap for Athletic Loco-Manipulation** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.10894) | [Project](https://uan.csail.mit.edu)<br>[GitHub](https://github.com/nolie-rolie/athletic-loco-manipulation) |
 | 2025 | **An Open Framework for Quadrupedal Loco-Manipulation with Unitree B1 + Z1** | [arXiv 2025](https://www.alphaxiv.org/search?q=An+Open+Framework+for+Quadrupedal+Loco-Manipulation+with+Unitree+B1+%2B+Z1) | — |
 | 2025 | **SLIM: Sim-to-Real Legged Instructive Manipulation via Long-Horizon Visuomotor Learning** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.09905) | — |
-| 2024 | **Learning Whole-Body Loco-Manipulation for Omni-Directional Task Space Pose Tracking with a Wheeled-Quadrupedal-Manipulator** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.03012) | — |
-| 2024 | **WildLMa: Long Horizon Loco-Manipulation in the Wild** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.15131) | — |
+| 2024 | **Learning Whole-Body Loco-Manipulation for Omni-Directional Task Space Pose Tracking with a Wheeled-Quadrupedal-Manipulator** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.03012) | [Project](https://clearlab-sustech.github.io/RFM_loco_mani/) |
+| 2024 | **WildLMa: Long Horizon Loco-Manipulation in the Wild** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.15131) | [Project](https://wildlma.github.io/) |
 | 2024 | **Learning Multi-Agent Loco-Manipulation for Long-Horizon Quadrupedal Pushing** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.07104) | — |
-| 2024 | **QuadWBG: Generalizable Quadrupedal Whole-Body Grasping** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.06782) | — |
-| 2024 | **Helpful DoggyBot: Open-World Object Fetching using Legged Robots and Vision-Language Models** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.00231) | [GitHub](https://github.com/WooQi57/Helpful-Doggybot) |
+| 2024 | **QuadWBG: Generalizable Quadrupedal Whole-Body Grasping** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.06782) | [GitHub](https://github.com/javokhirajabov/quadwbg) |
+| 2024 | **Helpful DoggyBot: Open-World Object Fetching using Legged Robots and Vision-Language Models** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.00231) | [Project](https://helpful-doggybot.github.io/)<br>[GitHub](https://github.com/WooQi57/Helpful-Doggybot) |
 | 2024 | 🌟️ **Whole-body End-Effector Pose Tracking** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.16048) | - |
 | 2024 | **Perceptive Pedipulation with Local Obstacle Avoidance** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.07195) | — |
 | 2024 | **Learning to Open and Traverse Doors with a Legged Manipulator** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.04882) | [GitHub](https://github.com/danisotelo/qm_door) |
-| 2024 | 🌟️ **Jacta: A Versatile Planner for Learning Dexterous and Whole-body Manipulation** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.01258) | [GitHub](https://github.com/rai-opensource/jacta-manipulation) |
-| 2024 | 🌟️ **UMI on Legs: Making Manipulation Policies Mobile with Manipulation-Centric Whole-body Controllers** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.10353) | [GitHub](https://github.com/real-stanford/umi-on-legs) |
+| 2024 | 🌟️ **Jacta: A Versatile Planner for Learning Dexterous and Whole-body Manipulation** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.01258) | [Project](https://jacta-manipulation.github.io/)<br>[GitHub](https://github.com/rai-opensource/jacta-manipulation) |
+| 2024 | 🌟️ **UMI on Legs: Making Manipulation Policies Mobile with Manipulation-Centric Whole-body Controllers** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.10353) | [Project](https://umi-on-legs.github.io/)<br>[GitHub](https://github.com/real-stanford/umi-on-legs) |
 | 2024 | 🌟️ **Learning Force Control for Legged Manipulation** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.01402) | [GitHub](https://github.com/Improbable-AI/learning-compliance) |
-| 2024 | **Learning Visual Quadrupedal Loco-Manipulation from Demonstrations** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.20328) | — |
-| 2024 | **LocoMan: Advancing Versatile Quadrupedal Dexterity with Lightweight Loco-Manipulators** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.18197) | [GitHub](https://github.com/linchangyi1/LocoMan) |
-| 2024 | 🌟️ **RoboDuet: Learning a Cooperative Policy for Whole-body Legged Loco-Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.17367) | [GitHub](https://github.com/locomanip-duet/RoboDuet) |
-| 2024 | 🌟️ **Visual Whole-Body Control for Legged Loco-Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.16967) | [GitHub](https://github.com/Ericonaldo/visual_wholebody) |
-| 2024 | 🌟️ **Arm-Constrained Curriculum Learning for Loco-Manipulation of the Wheel-Legged Robot** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.16535) | [GitHub](https://github.com/aCodeDog/legged-robots-manipulation) |
-| 2024 | **Arm-Constrained Curriculum Learning for Loco-Manipulation of the Wheel-Legged Robot** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.16535) | — |
-| 2024 | 🌟️ **Practice Makes Perfect: Planning to Learn Skill Parameter Policies** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.15025) | [GitHub](https://github.com/rai-opensource/predicators) |
+| 2024 | **Learning Visual Quadrupedal Loco-Manipulation from Demonstrations** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.20328) | [Project](https://zhengmaohe.github.io/leg-manip/) |
+| 2024 | **LocoMan: Advancing Versatile Quadrupedal Dexterity with Lightweight Loco-Manipulators** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.18197) | [Project](https://linchangyi1.github.io/LocoMan/)<br>[GitHub](https://github.com/linchangyi1/LocoMan) |
+| 2024 | 🌟️ **RoboDuet: Learning a Cooperative Policy for Whole-body Legged Loco-Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.17367) | [Project](https://locomanip-duet.github.io/)<br>[GitHub](https://github.com/locomanip-duet/RoboDuet) |
+| 2024 | 🌟️ **Visual Whole-Body Control for Legged Loco-Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.16967) | [Project](https://wholebody-b1.github.io)<br>[GitHub](https://github.com/Ericonaldo/visual_wholebody) |
+| 2024 | 🌟️ **Arm-Constrained Curriculum Learning for Loco-Manipulation of the Wheel-Legged Robot** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.16535) | [Project](https://acodedog.github.io/wheel-legged-loco-manipulation/)<br>[GitHub](https://github.com/aCodeDog/legged-robots-manipulation) |
+| 2024 | **Arm-Constrained Curriculum Learning for Loco-Manipulation of the Wheel-Legged Robot** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.16535) | [Project](https://acodedog.github.io/wheel-legged-loco-manipulation/)<br>[GitHub](https://github.com/aCodeDog/legged-robots-manipulation) |
+| 2024 | 🌟️ **Practice Makes Perfect: Planning to Learn Skill Parameter Policies** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.15025) | [Project](https://ees.csail.mit.edu)<br>[GitHub](https://github.com/rai-opensource/predicators) |
 | 2024 | **Whole-Body Dynamic Throwing with Legged Manipulators** | [arXiv 2024](https://www.alphaxiv.org/search?q=Whole-Body+Dynamic+Throwing+with+Legged+Manipulators) | — |
 | 2023 | **Curiosity-Driven Learning of Joint Locomotion and Manipulation Tasks** | [Paper 2023.11](https://proceedings.mlr.press/v229/schwarke23a.html) | — |
-| 2023 | **GAMMA: Graspability-Aware Mobile MAnipulation Policy Learning based on Online Grasping Pose Fusion** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.15459) | [GitHub](https://github.com/user432/gamma) |
+| 2023 | **GAMMA: Graspability-Aware Mobile MAnipulation Policy Learning based on Online Grasping Pose Fusion** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.15459) | [Project](https://pku-epic.github.io/GAMMA/)<br>[GitHub](https://github.com/user432/gamma) |
 | 2023 | **Versatile Multi-Contact Planning and Control for Legged Loco-Manipulation** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.09179) | — |
 | 2023 | **Manipulator as a Tail: Promoting Dynamic Stability for Legged Locomotion** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.01648) | — |
 | 2023 | **Event-based Agile Object Catching with a Quadrupedal Robot** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.17479) | — |
-| 2023 | **Legs as Manipulator: Pushing Quadrupedal Agility Beyond Locomotion** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.11330) | — |
+| 2023 | **Legs as Manipulator: Pushing Quadrupedal Agility Beyond Locomotion** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.11330) | [Project](https://robot-skills.github.io) |
 | 2023 | **Pedipulate: Enabling Manipulation Skills using a Quadruped Robot's Leg** | [arXiv 2023](https://www.alphaxiv.org/search?q=Pedipulate%3A+Enabling+Manipulation+Skills+using+a+Quadruped+Robot's+Leg) | — |
-| 2022 | 🌟️ **Deep Whole-Body Control: Learning a Unified Policy for Manipulation and Locomotion** | [arXiv 2022.10](https://www.alphaxiv.org/abs/2210.10044) | [GitHub](https://github.com/MarkFzp/Deep-Whole-Body-Control) |
+| 2022 | 🌟️ **Deep Whole-Body Control: Learning a Unified Policy for Manipulation and Locomotion** | [arXiv 2022.10](https://www.alphaxiv.org/abs/2210.10044) | [Project](https://manipulation-locomotion.github.io/)<br>[GitHub](https://github.com/MarkFzp/Deep-Whole-Body-Control) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ## 6. Whole-Body Control & Loco-Manipulation
@@ -142,23 +142,23 @@
 | 2026 | **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.17239) | [Project](https://yuxuan-xue.com/upmimic/) |
 | 2026 | **Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.12774) | — |
 | 2026 | **Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.40248) | [GitHub](https://github.com/amazon-far/holosoma) |
-| 2026 | **FMP: Flow-Matching Motion Prior for Humanoid Control** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.38630) | — |
-| 2026 | **A Unified Inertial Encoder for Human and Humanoid Motion** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.10137) | — |
-| 2026 | **Perceptive Humanoid Motion from Simulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.06908) | [Project](https://apple-aiml-research.github.io/ml-halo/) |
+| 2026 | **FMP: Flow-Matching Motion Prior for Humanoid Control** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.38630) | [Project](https://fmp-humanoid.github.io/) |
+| 2026 | **A Unified Inertial Encoder for Human and Humanoid Motion** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.10137) | [Project](https://unified-inertial-encoder.github.io/)<br>[GitHub](https://github.com/amazon-far/Unified-Inertial-Encoder) |
+| 2026 | **Perceptive Humanoid Motion from Simulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.06908) | [Project](https://apple-aiml-research.github.io/ml-halo/)<br>[GitHub](https://github.com/apple-aiml-research/ml-halo) |
 | 2026 | **GRAFT: Geometry-Aware Residual Adaptation for Foundation Trackers** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.36507) | [Project](https://graft-humanoid.github.io) |
 | 2026 | **Whole-Body Humanoid Control via Stochastic Motion Tokenization** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.36452) | — |
-| 2026 | **HumanoidNDM: Closing the Training-Deployment Gap of Motion Tracking via Humanoid Neural Dynamics Model** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.34126) | — |
+| 2026 | **HumanoidNDM: Closing the Training-Deployment Gap of Motion Tracking via Humanoid Neural Dynamics Model** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.34126) | [Project](https://pku-epic.github.io/HumanoidNDM/)<br>[GitHub](https://github.com/shenbiachao/HumanoidNDM) |
 | 2026 | **ViT-H: Generative Video-To-Humanoid Control with Motion Tracking Feedback** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.32966) | [Project](https://awfuact.github.io/vit-h/)<br>[GitHub](https://github.com/mileret/ViT-H-release) |
 | 2026 | **Test-Time Motion Steering for Perceptive Humanoid Fall Recovery** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.30061) | [Project](https://osheraz.github.io/RISE/) |
-| 2026 | **SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.28480) | [Project](https://supermimic.github.io) |
+| 2026 | **SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.28480) | [Project](https://supermimic.github.io)<br>[GitHub](https://github.com/emoPointer/supermimic_manipulation) |
 | 2026 | **SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.25711) | [Project](https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/) |
-| 2026 | **Vision as Proprioception: Estimating Humanoid Robot Pose from Video** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.25288) | [GitHub](https://github.com/eth-siplab/HumanoidPose) |
+| 2026 | **Vision as Proprioception: Estimating Humanoid Robot Pose from Video** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.25288) | [Project](https://siplab.org/projects/HumanoidPose)<br>[GitHub](https://github.com/eth-siplab/HumanoidPose) |
 | 2026 | **FAITH: Feasibility-Aware Safety-Filtered RL for High-Dimensional Systems** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12432) | — |
 | 2026 | **HuMBLE: Human Motion-Driven Behavior Learning for Embodied Locomotion** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.10489) | — |
 | 2026 | **Humanoid Safe Stop via Learned Stoppability Value** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.02358) | — |
 | 2026 | **Contact-Constrained Lower-Limb Joint-Offset Calibration for Humanoid Robots** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.02306) | — |
 | 2026 | **FOCUS: Foot Observation Confidence for Robust Humanoid Proprioceptive Odometry** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.02222) | — |
-| 2026 | **HumanTracker: Towards Comprehensive and Human-Aligned Motion Tracking Benchmark** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.13555) | — |
+| 2026 | **HumanTracker: Towards Comprehensive and Human-Aligned Motion Tracking Benchmark** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.13555) | [Project](https://dairuliu.github.io/humantracker/)<br>[GitHub](https://github.com/GalaxyGeneralRobotics/HumanTracker) |
 | 2026 | **StableMimic: Smooth Human-Like Recovery for Humanoid Motion Tracking - Learning Beyond the Tracking Distribution for Structured Post-Fall Behavior** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.02385) | — |
 | 2026 | **Extreme-RGMT: Continual Learning of Highly Dynamic Skills for Robust Generalist Humanoid Control** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.20110) | — |
 | 2026 | **PressMimic: Pressure-Guided Motion Capture and Control for Humanoid Robot Imitation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.26741) | — |
@@ -169,47 +169,47 @@
 | 2026 | **Chasing Autonomy: Dynamic Retargeting and Control Guided RL for Performant and Controllable Humanoid Running** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.25902) | [GitHub](https://github.com/Zolkin1/robot_rl) |
 | 2026 | **PCHC: Enabling Preference Conditioned Humanoid Control via Multi-Objective Reinforcement Learning** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.24047) | — |
 | 2026 | **SPARK: Skeleton-Parameter Aligned Retargeting on Humanoid Robots with Kinodynamic Trajectory Optimization** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.11480) | — |
-| 2026 | 🌟️ **HUSKY: Humanoid Skateboarding System via Physics-Aware Whole-Body Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.03205) | [GitHub](https://github.com/TeleHuman/humanoid_skateboarding) |
-| 2026 | **VIGOR: Visual Goal-In-Context Inference for Unified Humanoid Fall Safety** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.16511) | [GitHub](https://github.com/osheraz/vigor) |
-| 2026 | 🌟️ **OmniXtreme: Breaking the Generality Barrier in High-Dynamic Humanoid Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.23843) | [GitHub](https://github.com/Perkins729/OmniXtreme) |
-| 2026 | **OmniTrack: General Motion Tracking via Physics-Consistent Reference** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.23832) | [GitHub](https://github.com/OmniTrack-Humanoid/OmniTrack) |
-| 2026 | **A Kung Fu Athlete Bot That Can Do It All Day: Highly Dynamic, Balance-Challenging Motion Dataset and Autonomous Fall-Resilient Tracking** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.13656) | [GitHub](https://github.com/NPCLEI/KungFuAthleteBot) |
-| 2026 | **General Humanoid Whole-Body Control via Pretraining and Fast Adaptation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11929) | [GitHub](https://github.com/BeingBeyond/FAST) |
+| 2026 | 🌟️ **HUSKY: Humanoid Skateboarding System via Physics-Aware Whole-Body Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.03205) | [Project](https://husky-humanoid.github.io/)<br>[GitHub](https://github.com/TeleHuman/humanoid_skateboarding) |
+| 2026 | **VIGOR: Visual Goal-In-Context Inference for Unified Humanoid Fall Safety** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.16511) | [Project](https://vigor2026.github.io/)<br>[GitHub](https://github.com/osheraz/vigor) |
+| 2026 | 🌟️ **OmniXtreme: Breaking the Generality Barrier in High-Dynamic Humanoid Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.23843) | [Project](https://extreme-humanoid.github.io/)<br>[GitHub](https://github.com/Perkins729/OmniXtreme) |
+| 2026 | **OmniTrack: General Motion Tracking via Physics-Consistent Reference** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.23832) | [Project](https://omnitrack-humanoid.github.io/)<br>[GitHub](https://github.com/OmniTrack-Humanoid/OmniTrack) |
+| 2026 | **A Kung Fu Athlete Bot That Can Do It All Day: Highly Dynamic, Balance-Challenging Motion Dataset and Autonomous Fall-Resilient Tracking** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.13656) | [Project](https://kungfuathletebot.github.io/)<br>[GitHub](https://github.com/NPCLEI/KungFuAthleteBot) |
+| 2026 | **General Humanoid Whole-Body Control via Pretraining and Fast Adaptation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11929) | [Project](https://beingbeyond.github.io/FAST/)<br>[GitHub](https://github.com/BeingBeyond/FAST) |
 | 2026 | 🌟️ **ZEST: Zero-shot Embodied Skill Transfer for Athletic Robot Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.00401) | — |
 | 2026 | **Robust and Generalized Humanoid Motion Tracking** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.23080) | — |
 | 2025 | **PvP: Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.13093) | — |
 | 2025 | **Discovering Self-Protective Falling Policy for Humanoid Robot via Deep Reinforcement Learning** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.01336) | — |
 | 2025 | **SafeFall: Learning Protective Control for Humanoid Robots** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.18509) | — |
 | 2025 | **Robot Crash Course: Learning Soft and Stylized Falling** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.10635) | — |
-| 2025 | **Unified Humanoid Fall-Safety Policy from a Few Demonstrations** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.07407) | — |
-| 2025 | **Agility Meets Stability: Versatile Humanoid Control with Heterogeneous Data** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.17373) | [GitHub](https://github.com/OpenDriveLab/AMS) |
+| 2025 | **Unified Humanoid Fall-Safety Policy from a Few Demonstrations** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.07407) | [Project](https://firm2025.github.io/) |
+| 2025 | **Agility Meets Stability: Versatile Humanoid Control with Heterogeneous Data** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.17373) | [Project](https://opendrivelab.com/AMS/)<br>[GitHub](https://github.com/OpenDriveLab/AMS) |
 | 2025 | **Switch-JustDance: Benchmarking Whole Body Motion Tracking Controllers Using a Commercial Console Game** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.17925) | — |
-| 2025 | **Towards Adaptable Humanoid Control via Adaptive Motion Tracking** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.14454) | [GitHub](https://github.com/InternRobotics/AdaMimic) |
-| 2025 | 🌟️ **Track Any Motions under Any Disturbances** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.13833) | [GitHub](https://github.com/GalaxyGeneralRobotics/OpenTrack) |
-| 2025 | **A Scalable Whole-body Motion Transfer via Implicit Kinodynamic Motion Retargeting** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.15443) | [GitHub](https://github.com/Cybercal/IKMR) |
-| 2025 | **KungfuBot2: Learning Versatile Motion Skills for Humanoid Whole-Body Control** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.16638) | [GitHub](https://github.com/TeleHuman/PBHC) |
-| 2025 | 🌟️ **BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.08241) | [GitHub](https://github.com/HybridRobotics/whole_body_tracking) |
+| 2025 | **Towards Adaptable Humanoid Control via Adaptive Motion Tracking** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.14454) | [Project](https://taohuang13.github.io/adamimic.github.io/)<br>[GitHub](https://github.com/InternRobotics/AdaMimic) |
+| 2025 | 🌟️ **Track Any Motions under Any Disturbances** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.13833) | [Project](https://zzk273.github.io/Any2Track/)<br>[GitHub](https://github.com/GalaxyGeneralRobotics/OpenTrack) |
+| 2025 | **A Scalable Whole-body Motion Transfer via Implicit Kinodynamic Motion Retargeting** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.15443) | [Project](https://cybercal.github.io/webpage.ikmr/)<br>[GitHub](https://github.com/Cybercal/IKMR) |
+| 2025 | **KungfuBot2: Learning Versatile Motion Skills for Humanoid Whole-Body Control** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.16638) | [Project](https://kungfubot2-humanoid.github.io)<br>[GitHub](https://github.com/TeleHuman/PBHC) |
+| 2025 | 🌟️ **BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.08241) | [Project](https://beyondmimic.github.io/)<br>[GitHub](https://github.com/HybridRobotics/whole_body_tracking) |
 | 2025 | **Keep on Going: Learning Robust Humanoid Motion Skills via Selective Adversarial Training** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.08303) | — |
 | 2025 | **UniTracker: Learning Universal Whole-Body Motion Tracker for Humanoid Robots** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.07356) | — |
-| 2025 | 🌟️ **KungfuBot: Physics-Based Humanoid Whole-Body Control for Learning Highly-Dynamic Skills** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.12851) | [GitHub](https://github.com/TeleHuman/PBHC) |
-| 2025 | **GMT: General Motion Tracking for Humanoid Whole-Body Control** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.14770) | [GitHub](https://github.com/zixuan417/humanoid-general-motion-tracking) |
-| 2025 | **From Experts to a Generalist: Toward General Whole-Body Control for Humanoid Robots** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.12779) | [GitHub](https://github.com/BeingBeyond/BumbleBee) |
+| 2025 | 🌟️ **KungfuBot: Physics-Based Humanoid Whole-Body Control for Learning Highly-Dynamic Skills** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.12851) | [Project](https://kungfubot.github.io/)<br>[GitHub](https://github.com/TeleHuman/PBHC) |
+| 2025 | **GMT: General Motion Tracking for Humanoid Whole-Body Control** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.14770) | [Project](https://gmt-humanoid.github.io)<br>[GitHub](https://github.com/zixuan417/humanoid-general-motion-tracking) |
+| 2025 | **From Experts to a Generalist: Toward General Whole-Body Control for Humanoid Robots** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.12779) | [Project](https://beingbeyond.github.io/BumbleBee/)<br>[GitHub](https://github.com/BeingBeyond/BumbleBee) |
 | 2025 | **Learning Motion Skills with Adaptive Assistive Curriculum Force in Humanoid Robots** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.23125) | — |
-| 2025 | **HuB: Learning Extreme Humanoid Balance** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.07294) | — |
+| 2025 | **HuB: Learning Extreme Humanoid Balance** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.07294) | [Project](https://hub-robot.github.io) |
 | 2025 | **SMAP: Self-supervised Motion Adaptation for Physically Plausible Humanoid Whole-body Control** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.19463) | [GitHub](https://github.com/Maxwell-Zhao/SMAP) |
-| 2025 | **Adversarial Locomotion and Motion Imitation for Humanoid Policy Learning** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.14305) | [GitHub](https://github.com/TeleHuman/ALMI-Open) |
-| 2025 | **HWC-Loco: A Hierarchical Whole-Body Control Approach to Robust Humanoid Locomotion** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.00923) | [GitHub](https://github.com/EDEM-AI/HWC_Loco) |
-| 2025 | **Learning Getting-Up Policies for Real-World Humanoid Robots** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.12152) | [GitHub](https://github.com/RunpeiDong/humanup) |
-| 2025 |  🌟️ **ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.01143) | [GitHub](https://github.com/LeCAR-Lab/ASAP) |
-| 2025 |  🌟️ **Learning Humanoid Standing-up Control across Diverse Postures** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.08378) | [GitHub](https://github.com/OpenRobotLab/HoST) |
-| 2025 | **A Unified and General Humanoid Whole-Body Controller for Versatile Locomotion** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.03206) | [GitHub](https://github.com/apexrl/HugWBC) |
+| 2025 | **Adversarial Locomotion and Motion Imitation for Humanoid Policy Learning** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.14305) | [Project](https://almi-humanoid.github.io)<br>[GitHub](https://github.com/TeleHuman/ALMI-Open) |
+| 2025 | **HWC-Loco: A Hierarchical Whole-Body Control Approach to Robust Humanoid Locomotion** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.00923) | [Project](https://simonlinsx.github.io/HWC_Loco/)<br>[GitHub](https://github.com/EDEM-AI/HWC_Loco) |
+| 2025 | **Learning Getting-Up Policies for Real-World Humanoid Robots** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.12152) | [Project](https://humanoid-getup.github.io/)<br>[GitHub](https://github.com/RunpeiDong/humanup) |
+| 2025 |  🌟️ **ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.01143) | [Project](https://agile.human2humanoid.com/)<br>[GitHub](https://github.com/LeCAR-Lab/ASAP) |
+| 2025 |  🌟️ **Learning Humanoid Standing-up Control across Diverse Postures** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.08378) | [Project](https://taohuang13.github.io/humanoid-standingup.github.io/)<br>[GitHub](https://github.com/OpenRobotLab/HoST) |
+| 2025 | **A Unified and General Humanoid Whole-Body Controller for Versatile Locomotion** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.03206) | [Project](https://hugwbc.github.io/)<br>[GitHub](https://github.com/apexrl/HugWBC) |
 | 2025 | **HiFAR: Multi-Stage Curriculum Learning for High-Dynamics Humanoid Fall Recovery** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.20061) | [GitHub](https://github.com/Hi-FAR/HiFAR) |
 | 2025 | **Embrace Collisions: Humanoid Shadowing for Deployable Contact-Agnostics Motions** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.01465) | — |
-| 2024 |  🌟️ **ExBody2: Advanced Expressive Humanoid Whole-Body Control** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.13196) | [GitHub](https://github.com/edpsw/exbody2) |
-| 2024 | **Learning from Massive Human Videos for Universal Humanoid Pose Control** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.14172) | [GitHub](https://github.com/sihengz02/UH-1) |
-| 2024 |  🌟️ **HOVER: Versatile Neural Whole-Body Controller for Humanoid Robots** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.21229) | [GitHub](https://github.com/NVlabs/HOVER) |
-| 2024 | **OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.11792) | [GitHub](https://github.com/UT-Austin-RPL/OKAMI) |
-| 2024 |  🌟️ **Expressive Whole-Body Control for Humanoid Robots** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.16796) | [GitHub](https://github.com/chengxuxin/expressive-humanoid) |
+| 2024 |  🌟️ **ExBody2: Advanced Expressive Humanoid Whole-Body Control** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.13196) | [Project](https://exbody2.github.io)<br>[GitHub](https://github.com/edpsw/exbody2) |
+| 2024 | **Learning from Massive Human Videos for Universal Humanoid Pose Control** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.14172) | [Project](https://usc-gvl.github.io/UH-1/)<br>[GitHub](https://github.com/sihengz02/UH-1) |
+| 2024 |  🌟️ **HOVER: Versatile Neural Whole-Body Controller for Humanoid Robots** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.21229) | [Project](https://hover-versatile-humanoid.github.io/)<br>[GitHub](https://github.com/NVlabs/HOVER) |
+| 2024 | **OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.11792) | [Project](https://ut-austin-rpl.github.io/OKAMI/)<br>[GitHub](https://github.com/UT-Austin-RPL/OKAMI) |
+| 2024 |  🌟️ **Expressive Whole-Body Control for Humanoid Robots** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.16796) | [Project](https://expressive-humanoid.github.io)<br>[GitHub](https://github.com/chengxuxin/expressive-humanoid) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### [6.2 Loco-Manipulation](#72-intermimic)
@@ -220,54 +220,54 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.25410) | — |
-| 2026 | **I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.17748) | — |
-| 2026 | 🌟️ **NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.39000) | — |
-| 2026 | **EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38046) | — |
+| 2026 | **EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.25410) | [GitHub](https://github.com/blinleaf/EgoTrack) |
+| 2026 | **I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.17748) | [Project](https://i-3l.github.io/)<br>[GitHub](https://github.com/i-3l/I3L) |
+| 2026 | 🌟️ **NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.39000) | [Project](https://nexus-humanoid.github.io/) |
+| 2026 | **EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38046) | [Project](https://lambdahumanoid.github.io/EgoAlign/)<br>[GitHub](https://github.com/LambdaHumanoid/EgoAlign) |
 | 2026 | 🌟️ **EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.37181) | — |
-| 2026 | **GAE: General Action Expert for Real-Time Humanoid Teleoperation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34233) | — |
+| 2026 | **GAE: General Action Expert for Real-Time Humanoid Teleoperation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34233) | [Project](https://wangyf0928.github.io/gae-wlrobotics/) |
 | 2026 | **SPOT: Spatial Perception-Oriented Long-Horizon Humanoid Teleoperation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.07933) | — |
-| 2026 | 🌟️ **HEFT: Heavy-Payload Full-size Humanoid Teleoperation with Privileged Motion Guidance and Windowed Payload Curriculum** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.02332) | — |
+| 2026 | 🌟️ **HEFT: Heavy-Payload Full-size Humanoid Teleoperation with Privileged Motion Guidance and Windowed Payload Curriculum** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.02332) | [Project](https://heft.axell.top/) |
 | 2026 | **AnyBody: Free-Form Whole-Body Humanoid Control from Arbitrary Keypoint Guidance** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.29209) | — |
-| 2026 | **CWI: Composite Humanoid Whole-Body Imitation System for Loco-manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.27676) | — |
+| 2026 | **CWI: Composite Humanoid Whole-Body Imitation System for Loco-manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.27676) | [Project](https://cwi-ral.github.io/CWI-RAL-Webpage/) |
 | 2026 | **HumanoidUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.27239) | — |
 | 2026 | **HALOMI: Learning Humanoid Loco-Manipulation with Active Perception from Human Demonstrations** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.18772) | — |
-| 2026 | 🌟️ **OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08548) | [GitHub](https://github.com/TeleHuman/OASIS) |
-| 2026 | 🌟️ **SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08278) | [GitHub](https://github.com/physical-superintelligence-lab/SIMPLE) |
+| 2026 | 🌟️ **OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08548) | [Project](https://oasis-humanoid.github.io/)<br>[GitHub](https://github.com/TeleHuman/OASIS) |
+| 2026 | 🌟️ **SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08278) | [Project](https://psi-lab.ai/SIMPLE/)<br>[GitHub](https://github.com/physical-superintelligence-lab/SIMPLE) |
 | 2026 | **Active Stereo-Camera Outperforms Multi-Sensor Setup in ACT Imitation Learning for Humanoid Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.28422) | [GitHub](https://github.com/kuehnrobin/UAF_unitree_g1) |
-| 2026 | 🌟️ **OmniClone: Engineering a Robust, All-Rounder Whole-Body Humanoid Teleoperation System** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.14327) | [GitHub](https://github.com/yixxuan-li/OmniClone) |
-| 2026 | 🌟️ **HumDex: Humanoid Dexterous Manipulation Made Easy** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.12260) | [GitHub](https://github.com/physical-superintelligence-lab/humdex) |
+| 2026 | 🌟️ **OmniClone: Engineering a Robust, All-Rounder Whole-Body Humanoid Teleoperation System** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.14327) | [Project](https://omniclone.github.io/)<br>[GitHub](https://github.com/yixxuan-li/OmniClone) |
+| 2026 | 🌟️ **HumDex: Humanoid Dexterous Manipulation Made Easy** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.12260) | [Project](https://psi-lab.ai/humdex/)<br>[GitHub](https://github.com/physical-superintelligence-lab/humdex) |
 | 2026 | **CLOT: Closed-Loop Global Motion Tracking for Whole-Body Humanoid Teleoperation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.15060) | — |
-| 2026 | **ExtremControl: Low-Latency Humanoid Teleoperation with Direct Extremity Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11321) | [GitHub](https://github.com/UMass-Embodied-AGI/Genesis-Humanoid/tree/extremcontrol) |
-| 2026 | 🌟️ **EgoHumanoid: Unlocking In-the-Wild Loco-Manipulation with Robot-Free Egocentric Demonstration** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.10106) | [GitHub](https://github.com/OpenDriveLab/EgoHumanoid) |
-| 2026 | **TeleGate: Whole-Body Humanoid Teleoperation via Gated Expert Selection with Motion Prior** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.09628) | — |
-| 2026 | 🌟️ **MOSAIC: Bridging the Sim-to-Real Gap in Generalist Humanoid Motion Tracking and Teleoperation with Rapid Residual Adaptation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.08594) | [GitHub](https://github.com/BAAI-Humanoid/MOSAIC) |
-| 2026 | 🌟️ **Humanoid Manipulation Interface: Humanoid Whole-Body Manipulation from Robot-Free Demonstrations** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06643) | [GitHub](https://github.com/Richard-coder-Nai/HuMI) |
-| 2025 | 🌟️🌟️ **SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.07820) | [GitHub](https://github.com/NVlabs/GR00T-WholeBodyControl) |
-| 2025 | 🌟️ **TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.02832) | [GitHub](https://github.com/amazon-far/TWIST2) |
+| 2026 | **ExtremControl: Low-Latency Humanoid Teleoperation with Direct Extremity Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11321) | [Project](https://extremcontrol.github.io/)<br>[GitHub](https://github.com/UMass-Embodied-AGI/Genesis-Humanoid/tree/extremcontrol) |
+| 2026 | 🌟️ **EgoHumanoid: Unlocking In-the-Wild Loco-Manipulation with Robot-Free Egocentric Demonstration** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.10106) | [Project](https://opendrivelab.com/EgoHumanoid/)<br>[GitHub](https://github.com/OpenDriveLab/EgoHumanoid) |
+| 2026 | **TeleGate: Whole-Body Humanoid Teleoperation via Gated Expert Selection with Motion Prior** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.09628) | [Project](https://anywitresearch.github.io/TeleGate/) |
+| 2026 | 🌟️ **MOSAIC: Bridging the Sim-to-Real Gap in Generalist Humanoid Motion Tracking and Teleoperation with Rapid Residual Adaptation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.08594) | [Project](https://baai-humanoid.github.io/MOSAIC/)<br>[GitHub](https://github.com/BAAI-Humanoid/MOSAIC) |
+| 2026 | 🌟️ **Humanoid Manipulation Interface: Humanoid Whole-Body Manipulation from Robot-Free Demonstrations** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06643) | [Project](https://humanoid-manipulation-interface.github.io)<br>[GitHub](https://github.com/Richard-coder-Nai/HuMI) |
+| 2025 | 🌟️🌟️ **SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.07820) | [Project](https://nvlabs.github.io/GEAR-SONIC/)<br>[GitHub](https://github.com/NVlabs/GR00T-WholeBodyControl) |
+| 2025 | 🌟️ **TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.02832) | [Project](https://twist-data.github.io)<br>[GitHub](https://github.com/amazon-far/TWIST2) |
 | 2025 | **Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.08807) | [GitHub](https://github.com/physical-superintelligence-lab/Humanoid-Everyday) |
 | 2025 | **LapSurgie: Humanoid Robots Performing Surgery via Teleoperated Handheld Laparoscopy** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.03529) | — |
 | 2025 | **HumanoidExo: Scalable Whole-Body Humanoid Manipulation via Wearable Exoskeleton** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.03022) | — |
-| 2025 | **TrajBooster: Boosting Humanoid Whole-Body Manipulation via Trajectory-Centric Learning** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.11839) | [GitHub](https://github.com/jiachengliu3/OpenTrajBooster)<br>[GitHub](https://github.com/jiachengliu3/OpenWBC) |
-| 2025 | **CHILD (Controller for Humanoid Imitation and Live Demonstration): a Whole-Body Humanoid Teleoperation System** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.00162) | [GitHub](https://github.com/uiuckimlab/CHILD) |
-| 2025 | **CLONE: Closed-Loop Whole-Body Humanoid Teleoperation for Long-Horizon Tasks** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.08931) | [GitHub](https://github.com/humanoid-clone/CLONE/) |
-| 2025 | **TeleOpBench: A Simulator-Centric Benchmark for Dual-Arm Dexterous Teleoperation** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.12748) | [GitHub](https://github.com/cyjdlhy/TeleOpBench) |
-| 2025 | **JAEGER: Dual-Level Humanoid Whole-Body Controller** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.06584) | — |
-| 2025 | 🌟️ **AMO: Adaptive Motion Optimization for Hyper-Dexterous Humanoid Whole-Body Control** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.03738) | [GitHub](https://github.com/OpenTeleVision/AMO) |
-| 2025 | **TWIST: Teleoperated Whole-Body Imitation System** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.02833) | [GitHub](https://github.com/YanjieZe/TWIST) |
+| 2025 | **TrajBooster: Boosting Humanoid Whole-Body Manipulation via Trajectory-Centric Learning** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.11839) | [Project](https://jiachengliu3.github.io/TrajBooster/)<br>[GitHub](https://github.com/jiachengliu3/OpenTrajBooster)<br>[GitHub](https://github.com/jiachengliu3/OpenWBC) |
+| 2025 | **CHILD (Controller for Humanoid Imitation and Live Demonstration): a Whole-Body Humanoid Teleoperation System** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.00162) | [Project](https://uiuckimlab.github.io/CHILD-pages/)<br>[GitHub](https://github.com/uiuckimlab/CHILD) |
+| 2025 | **CLONE: Closed-Loop Whole-Body Humanoid Teleoperation for Long-Horizon Tasks** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.08931) | [Project](https://humanoid-clone.github.io/)<br>[GitHub](https://github.com/humanoid-clone/CLONE/) |
+| 2025 | **TeleOpBench: A Simulator-Centric Benchmark for Dual-Arm Dexterous Teleoperation** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.12748) | [Project](https://gorgeous2002.github.io/TeleOpBench/)<br>[GitHub](https://github.com/cyjdlhy/TeleOpBench) |
+| 2025 | **JAEGER: Dual-Level Humanoid Whole-Body Controller** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.06584) | [Project](https://beingbeyond.github.io/Jaeger/)<br>[GitHub](https://github.com/BeingBeyond/Jaeger) |
+| 2025 | 🌟️ **AMO: Adaptive Motion Optimization for Hyper-Dexterous Humanoid Whole-Body Control** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.03738) | [Project](https://amo-humanoid.github.io)<br>[GitHub](https://github.com/OpenTeleVision/AMO) |
+| 2025 | **TWIST: Teleoperated Whole-Body Imitation System** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.02833) | [Project](https://humanoid-teleop.github.io)<br>[GitHub](https://github.com/YanjieZe/TWIST) |
 | 2025 | **NuExo: A Wearable Exoskeleton Covering all Upper Limb ROM for Outdoor Data Collection and Teleoperation of Humanoid Robots** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.10554) | — |
-| 2025 | 🌟️ **HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.13013) | [GitHub](https://github.com/OpenRobotLab/OpenHomie) |
-| 2024 | 🌟️ **Mobile-TeleVision: Predictive Motion Priors for Humanoid Whole-Body Control** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.07773) | [GitHub](https://github.com/OpenTeleVision/TeleVision) |
+| 2025 | 🌟️ **HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.13013) | [Project](https://homietele.github.io/)<br>[GitHub](https://github.com/OpenRobotLab/OpenHomie) |
+| 2024 | 🌟️ **Mobile-TeleVision: Predictive Motion Priors for Humanoid Whole-Body Control** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.07773) | [Project](https://mobile-tv.github.io/)<br>[GitHub](https://github.com/OpenTeleVision/TeleVision) |
 | 2024 | **ALOHA Unleashed: A Simple Recipe for Robot Dexterity** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.13126) | — |
-| 2024 | 🌟️ **Generalizable Humanoid Manipulation with 3D Diffusion Policies** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.10803) | [GitHub](https://github.com/YanjieZe/Improved-3D-Diffusion-Policy)<br>[GitHub](https://github.com/YanjieZe/Humanoid-Teleoperation) |
+| 2024 | 🌟️ **Generalizable Humanoid Manipulation with 3D Diffusion Policies** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.10803) | [Project](https://humanoid-manipulation.github.io)<br>[GitHub](https://github.com/YanjieZe/Improved-3D-Diffusion-Policy)<br>[GitHub](https://github.com/YanjieZe/Humanoid-Teleoperation) |
 | 2024 | **High-Speed and Impact Resilient Teleoperation of Humanoid Robots** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.04639) | — |
-| 2024 | 🌟️ **BiGym: A Demo-Driven Mobile Bi-Manual Manipulation Benchmark** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.07788) | [GitHub](https://github.com/chernyadev/bigym) |
-| 2024 | 🌟️ **HumanPlus: Humanoid Shadowing and Imitation from Humans** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.10454) | [GitHub](https://github.com/MarkFzp/humanplus) |
-| 2024 | 🌟️ **OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.08858) | [GitHub](https://github.com/LeCAR-Lab/human2humanoid) |
-| 2024 | 🌟️ **Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.04436) | [GitHub](https://github.com/LeCAR-Lab/human2humanoid) |
-| 2023 | **Deep Imitation Learning for Humanoid Loco-manipulation through Human Teleoperation** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.01952) | [GitHub](https://github.com/UT-Austin-RPL/TRILL) |
-| 2023 | **EgoPoser: Robust Real-Time Egocentric Pose Estimation from Sparse and Intermittent Observations Everywhere** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.06493) | [GitHub](https://github.com/eth-siplab/EgoPoser) |
-| 2022 | **AvatarPoser: Articulated Full-Body Pose Tracking from Sparse Motion Sensing** | [arXiv 2022.07](https://www.alphaxiv.org/abs/2207.13784) | [GitHub](https://github.com/eth-siplab/AvatarPoser) |
+| 2024 | 🌟️ **BiGym: A Demo-Driven Mobile Bi-Manual Manipulation Benchmark** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.07788) | [Project](https://chernyadev.github.io/bigym/)<br>[GitHub](https://github.com/chernyadev/bigym) |
+| 2024 | 🌟️ **HumanPlus: Humanoid Shadowing and Imitation from Humans** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.10454) | [Project](https://humanoid-ai.github.io/)<br>[GitHub](https://github.com/MarkFzp/humanplus) |
+| 2024 | 🌟️ **OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.08858) | [Project](https://omni.human2humanoid.com/)<br>[GitHub](https://github.com/LeCAR-Lab/human2humanoid) |
+| 2024 | 🌟️ **Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.04436) | [Project](https://human2humanoid.com/)<br>[GitHub](https://github.com/LeCAR-Lab/human2humanoid) |
+| 2023 | **Deep Imitation Learning for Humanoid Loco-manipulation through Human Teleoperation** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.01952) | [Project](https://ut-austin-rpl.github.io/TRILL/)<br>[GitHub](https://github.com/UT-Austin-RPL/TRILL) |
+| 2023 | **EgoPoser: Robust Real-Time Egocentric Pose Estimation from Sparse and Intermittent Observations Everywhere** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.06493) | [Project](https://siplab.org/projects/EgoPoser)<br>[GitHub](https://github.com/eth-siplab/EgoPoser) |
+| 2022 | **AvatarPoser: Articulated Full-Body Pose Tracking from Sparse Motion Sensing** | [arXiv 2022.07](https://www.alphaxiv.org/abs/2207.13784) | [Project](https://siplab.org/projects/AvatarPoser)<br>[GitHub](https://github.com/eth-siplab/AvatarPoser) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### 6.2.2 Retargeting
@@ -279,28 +279,28 @@
 | 2026 | **EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.03948) | [Project](https://rcl-robotics.github.io/emr-project/)<br>[GitHub](https://github.com/Beat-in-our-hearts/EMR) |
 | 2026 | **EmbodyHOI: Embodiment-Aware Generation of Hand-Object Interactions for Humanoid Dexterous Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.27242) | [Project](https://embodyhoi.github.io) |
 | 2026 | **ExMR: Extremity Motion Refinement for Monocular Human Motion Capture** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.26213) | [Project](https://twehrbein.github.io/exmr-website/)<br>[GitHub](https://github.com/twehrbein/ExMR) |
-| 2026 | **PriMoRetarget: Humanoid Motion Transfer Through Prioritized Motion Retargeting** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12642) | — |
-| 2026 | **Dense Temporal Motion Retargeting for Legged Robots** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38617) | — |
+| 2026 | **PriMoRetarget: Humanoid Motion Transfer Through Prioritized Motion Retargeting** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12642) | [Project](https://nickioan.github.io/primoretarget-page/) |
+| 2026 | **Dense Temporal Motion Retargeting for Legged Robots** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38617) | [Project](https://jaeryeongnicolekim.com/Dense-Temporal-Motion-Retargeting-For-Legged-Robots/)<br>[GitHub](https://github.com/nicolejrkim/DTMR) |
 | 2026 | **OTRetarget: Joint Robot and Object Motion Retargeting via Optimal Transport** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.36602) | — |
-| 2026 | 🌟️ **HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction**                                               | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34674) | [GitHub](https://github.com/leggedrobotics/hoi-retarget)           |
+| 2026 | 🌟️ **HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction**                                               | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34674) | [Project](https://shinben0327.github.io/hoi-retarget/)<br>[GitHub](https://github.com/leggedrobotics/hoi-retarget) |
 | 2026 | 🌟️ **UMR: Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence**                                | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.02134) | [GitHub](https://github.com/hanyang9/UMR)                          |
 | 2026 | **WARP: Whole-Body Retargeting for Learning from Offline Human Demonstrations** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.29940) | [Project](https://warp-retargeting.github.io)<br>[GitHub](https://github.com/Euler-Rodrigues-Lab/WARP_retargeting) |
-| 2026 | **Human2Humanoid: Physics-Aware Cross-Morphology Motion Retargeting for Humanoid Robots**                                    | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.03476) | —                                                                  |
-| 2026 | 🌟️ **Direct Dynamic Retargeting for Humanoid Imitation Learning from Videos**                                               | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.23762) | —                                                                  |
+| 2026 | **Human2Humanoid: Physics-Aware Cross-Morphology Motion Retargeting for Humanoid Robots**                                    | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.03476) | [Project](https://huangtc233.github.io/human2humanoid_website/) |
+| 2026 | 🌟️ **Direct Dynamic Retargeting for Humanoid Imitation Learning from Videos**                                               | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.23762) | [Project](https://gepetto.github.io/robot-motion/ddr/) |
 | 2026 | 🌟️ **ReActor: Reinforcement Learning for Physics-Aware Motion Retargeting**                                                 | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.06593) | —                                                                  |
-| 2026 | 🌟️ **Make Tracking Easy: Neural Motion Retargeting for Humanoid Whole-body Control**                                        | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.22201) | [GitHub](https://github.com/NJU3DV-HumanoidGroup/MakeTrackingEasy) |
+| 2026 | 🌟️ **Make Tracking Easy: Neural Motion Retargeting for Humanoid Whole-body Control**                                        | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.22201) | [Project](https://nju3dv-humanoidgroup.github.io/nmr.github.io/)<br>[GitHub](https://github.com/NJU3DV-HumanoidGroup/MakeTrackingEasy) |
 | 2026 | **SPARK: Skeleton-Parameter Aligned Retargeting on Humanoid Robots with Kinodynamic Trajectory Optimization**                | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.11480) | —                                                                  |
 | 2026 | 🌟️ **Kinodynamic Motion Retargeting for Humanoid Locomotion via Multi-Contact Whole-Body Trajectory Optimization (KDMR)**   | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.09956) | —                                                                  |
-| 2026 | 🌟️ **DynaRetarget: Dynamically-Feasible Retargeting using Sampling-Based Trajectory Optimization**                          | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06827) | [GitHub](https://github.com/Atarilab/sbto)                         |
-| 2026 | **PDF-HR: Pose Distance Fields for Humanoid Robots** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.04851) | [GitHub](https://github.com/gaoyukang33/PDF_HR) |
-| 2026 | **A Closed-Form Geometric Retargeting Solver for Upper Body Humanoid Robot Teleoperation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.01632) | — |
+| 2026 | 🌟️ **DynaRetarget: Dynamically-Feasible Retargeting using Sampling-Based Trajectory Optimization**                          | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06827) | [Project](https://atarilab.github.io/dynaretarget.io/)<br>[GitHub](https://github.com/Atarilab/sbto) |
+| 2026 | **PDF-HR: Pose Distance Fields for Humanoid Robots** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.04851) | [Project](https://gaoyukang33.github.io/PDF-HR/)<br>[GitHub](https://github.com/gaoyukang33/PDF_HR) |
+| 2026 | **A Closed-Form Geometric Retargeting Solver for Upper Body Humanoid Robot Teleoperation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.01632) | [Project](https://sew-mimic.com/) |
 | 2026 | **AdaMorph: Unified Motion Retargeting via Embodiment-Aware Adaptive Transformers**                                          | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.07284) | —                                                                  |
 | 2025 | **World-Coordinate Human Motion Retargeting via SAM 3D Body**                                                                | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.21573) | —                                                                  |
-| 2025 | 🌟️ **SPIDER: Scalable Physics-Informed Dexterous Retargeting**                                                              | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.09484) | [GitHub](https://github.com/facebookresearch/spider)               |
-| 2025 | **PHUMA: Physically Reliable Humanoid Locomotion Dataset**                                                                   | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.26236) | [GitHub](https://github.com/DAVIAN-Robotics/PHUMA)                 |
-| 2025 | 🌟️ **Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking (GMR)**                                   | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.02252) | [GitHub](https://github.com/YanjieZe/GMR)                          |
-| 2025 | **Implicit Kinodynamic Motion Retargeting for Human-to-humanoid Imitation Learning (IKMR)**                                  | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.15443) | [GitHub](https://github.com/Cybercal/IKMR)                         |
-| 2025 | **PyRoki: A Modular Toolkit for Robot Kinematic Optimization** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.03728) | [GitHub](https://github.com/chungmin99/pyroki) |
+| 2025 | 🌟️ **SPIDER: Scalable Physics-Informed Dexterous Retargeting**                                                              | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.09484) | [Project](https://jc-bao.github.io/spider-project/)<br>[GitHub](https://github.com/facebookresearch/spider) |
+| 2025 | **PHUMA: Physically Reliable Humanoid Locomotion Dataset**                                                                   | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.26236) | [Project](https://davian-robotics.github.io/PHUMA/)<br>[GitHub](https://github.com/DAVIAN-Robotics/PHUMA) |
+| 2025 | 🌟️ **Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking (GMR)**                                   | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.02252) | [Project](https://jaraujo98.github.io/retargeting_matters/)<br>[GitHub](https://github.com/YanjieZe/GMR) |
+| 2025 | **Implicit Kinodynamic Motion Retargeting for Human-to-humanoid Imitation Learning (IKMR)**                                  | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.15443) | [Project](https://cybercal.github.io/webpage.ikmr/)<br>[GitHub](https://github.com/Cybercal/IKMR) |
+| 2025 | **PyRoki: A Modular Toolkit for Robot Kinematic Optimization** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.03728) | [Project](https://pyroki-toolkit.github.io)<br>[GitHub](https://github.com/chungmin99/pyroki) |
 
 
 
@@ -311,90 +311,90 @@
 |:----:|-------|-------|--------|
 | 2026 | **PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.41247) | — |
 | 2026 | **Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.16207) | [Project](https://nangongyeee.github.io/Emelia/)<br>[GitHub](https://github.com/Nangongyeee/Emelia) |
-| 2026 | **OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.10940) | — |
+| 2026 | **OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.10940) | [Project](https://zhuikicn.github.io/OneExo-project-page/) |
 | 2026 | **AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.07435) | [Project](https://agenthoi.github.io) |
 | 2026 | **CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06923) | — |
 | 2026 | **PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.26596) | [Project](https://kl-research.github.io/pgx/) |
-| 2026 | **CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.30449) | — |
+| 2026 | **CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.30449) | [Project](https://han-li-jun.github.io/CHAMP/index.html)<br>[GitHub](https://github.com/han-li-jun/CHAMP-official) |
 | 2026 | **Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.22275) | [Project](https://heaveho-humanoid.github.io)<br>[GitHub](https://github.com/heaveho-humanoid/Heave-Ho) |
 | 2026 | **SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.09266) | [Project](https://tianshuwu.github.io/sugarv2-humanoid/) |
 | 2026 | **ReGATE: Recurrent Gated Visual Fusion for Reactive Humanoid-Object Interaction** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.02871) | — |
-| 2026 | **HuG: Learning Humanoid Whole-Body Affordance-Aware Grasping with Active Perception** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.01659) | [Project](https://xuanbinpeng.com/hug/) |
-| 2026 | **Anchor 1: Precise and Stable Humanoid Control for Whole-Body Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.00193) | — |
+| 2026 | **HuG: Learning Humanoid Whole-Body Affordance-Aware Grasping with Active Perception** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.01659) | [Project](https://xuanbinpeng.com/hug/)<br>[GitHub](https://github.com/openrobokit/graspkit) |
+| 2026 | **Anchor 1: Precise and Stable Humanoid Control for Whole-Body Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.00193) | [Project](https://archonrobotics.github.io/anchor/)<br>[GitHub](https://github.com/ArchonRobotics/anchor) |
 | 2026 | **Learning Multi-Phase Robot Loco-Manipulation via Phase-Conditioned Policy Optimization** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.36270) | — |
 | 2026 | **Zero-HLM: Generalizable Humanoid Loco-Manipulation without Real Robot Data** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.35075) | [Project](https://young-bit.github.io/zero-hlm/)<br>[GitHub](https://github.com/BIGAI-General-Vision-Lab/Zero-HLM) |
-| 2026 | **Humanoid Mobility via Attention-based Contacts** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.31608) | — |
+| 2026 | **Humanoid Mobility via Attention-based Contacts** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.31608) | [Project](https://leggedrobotics.github.io/ACP/) |
 | 2026 | **SP-HLM: Sparse-Pose-Driven Motion Generation and Whole-Body Control for Humanoid Loco-Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.30044) | [Project](https://sp-hlm.github.io) |
 | 2026 | **OmniInteract: Towards Unified Whole-Body Interaction Control for Dual Humanoids** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.26043) | [Project](https://calvinyhli.github.io/omniinteract.github.io/) |
 | 2026 | **Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.25628) | — |
-| 2026 | **DiPLO: Self-distilled Diffusion Planning for Loco-manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.24847) | — |
+| 2026 | **DiPLO: Self-distilled Diffusion Planning for Loco-manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.24847) | [Project](https://atarilab.github.io/diplo-website/) |
 | 2026 | **Action-Aligned Latent Planning for Versatile Humanoid Loco-Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.24675) | [Project](https://fiberaa.github.io)<br>[GitHub](https://github.com/Yutang-Lin/FIBER) |
 | 2026 | 🌟️ **Whole-Body Dexterity** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22184) | — |
-| 2026 | **KinoGen: Customizable Humanoid Loco-Manipulation References via Kinematically Grounded Video Generation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.20552) | — |
-| 2026 | **PanTact: Teaching Whole-Body Dexterity with a Wearable Contact Interface** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12558) | — |
-| 2026 | **Precise SE(3) End-Effector Tracking in Whole-Body Humanoid Control** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.09479) | — |
-| 2026 | 🌟️ **Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.09117) | — |
-| 2026 | 🌟️ **InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06850) | — |
-| 2026 | 🌟️ **Counterfactual Video Generation Enables Scalable Humanoid Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38172) | — |
-| 2026 | 🌟️ **DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34724) | — |
-| 2026 | **HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.25363) | — |
+| 2026 | **KinoGen: Customizable Humanoid Loco-Manipulation References via Kinematically Grounded Video Generation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.20552) | [Project](https://kinogen-humanoid.github.io/) |
+| 2026 | **PanTact: Teaching Whole-Body Dexterity with a Wearable Contact Interface** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12558) | [Project](https://pantact.github.io) |
+| 2026 | **Precise SE(3) End-Effector Tracking in Whole-Body Humanoid Control** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.09479) | [Project](https://resgac.github.io/ResGAC-website/) |
+| 2026 | 🌟️ **Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.09117) | [Project](https://hybridrobotics.github.io/workhorse/) |
+| 2026 | 🌟️ **InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06850) | [Project](https://sirui-xu.github.io/InterMimicGen/) |
+| 2026 | 🌟️ **Counterfactual Video Generation Enables Scalable Humanoid Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38172) | [Project](https://prism-real2sim2real.github.io/)<br>[GitHub](https://github.com/amazon-far/PRISM) |
+| 2026 | 🌟️ **DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34724) | [Project](https://dexweave.github.io)<br>[GitHub](https://github.com/WU-CVGL/DexWeave) |
+| 2026 | **HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.25363) | [Project](https://toannguyen1904.github.io/HOTICE/index.html) |
 | 2026 | **STRIDER: Stepping-Enabled Multi-Gait Hierarchical 3D Loco-Manipulation Framework for Humanoid Robots** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.23483) | — |
 | 2026 | **Learning Multi-Humanoid Pickup and Transport via Decentralized Object-Centric Control** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.17824) | — |
-| 2026 | 🌟️ **Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.16683) | [GitHub](https://github.com/xiaohu-art/Weave) |
+| 2026 | 🌟️ **Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.16683) | [Project](https://xiaohu-art.github.io/Weave/)<br>[GitHub](https://github.com/xiaohu-art/Weave) |
 | 2026 | **Video2DoorTraversal: Push Door Traversal via Simulated Door Twins** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.20251) | [Project](https://video2doortraversal.github.io)<br>[GitHub](https://github.com/Sivan666666/Video2DoorTraversal) |
-| 2026 | 🌟️ **Blind Dexterity: Whole-Body Humanoid Manipulation via Pure Proprioception** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.29487) | — |
-| 2026 | 🌟️ **FetchMan: Learning Visual Humanoid Loco-Manipulation Policies from Simulated Experiences** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.17027) | — |
-| 2026 | 🌟️ **ContactMimic: Humanoid Object Interaction via Contact Control** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.08742) | [GitHub](https://github.com/lixinyao11/ContactMimic) |
-| 2026 | **Current as Touch: Proprioceptive Contact Feedback for Compliant Dexterous Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.03529) | [GitHub](https://github.com/cublicma/current-as-touch) |
-| 2026 | 🌟️ **SceneBot: Contact-Prompted General Humanoid Whole Body Tracking with Scene-Interaction** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.27581) | — |
-| 2026 | **Humanoid-DART: Humanoid Loco-Manipulation using Diffusion-guided Augmentation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.26855) | — |
-| 2026 | **OmniContact: Chaining Meta-Skills via Contact Flow for Generalizable Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.26201) | [GitHub](https://github.com/Ingrid789/OmniContact_sim2sim) |
-| 2026 | 🌟️ **CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.23680) | [GitHub](https://github.com/Skevinci/CoorDex) |
+| 2026 | 🌟️ **Blind Dexterity: Whole-Body Humanoid Manipulation via Pure Proprioception** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.29487) | [Project](https://aditya.bhatts.org/BlindDexterity/) |
+| 2026 | 🌟️ **FetchMan: Learning Visual Humanoid Loco-Manipulation Policies from Simulated Experiences** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.17027) | [Project](https://orayyan.com/fetchman)<br>[GitHub](https://github.com/omarrayyann/FetchMan) |
+| 2026 | 🌟️ **ContactMimic: Humanoid Object Interaction via Contact Control** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.08742) | [Project](https://lixinyao11.github.io/contactmimic-page/)<br>[GitHub](https://github.com/lixinyao11/ContactMimic) |
+| 2026 | **Current as Touch: Proprioceptive Contact Feedback for Compliant Dexterous Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.03529) | [Project](https://cat.chenyangma.com)<br>[GitHub](https://github.com/cublicma/current-as-touch) |
+| 2026 | 🌟️ **SceneBot: Contact-Prompted General Humanoid Whole Body Tracking with Scene-Interaction** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.27581) | [Project](https://ericcsr.github.io/scenebot/) |
+| 2026 | **Humanoid-DART: Humanoid Loco-Manipulation using Diffusion-guided Augmentation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.26855) | [Project](https://pran-d.github.io/Humanoid-DART/)<br>[GitHub](https://github.com/Atarilab/humanoid-dart) |
+| 2026 | **OmniContact: Chaining Meta-Skills via Contact Flow for Generalizable Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.26201) | [Project](https://omnicontact.github.io/)<br>[GitHub](https://github.com/Ingrid789/OmniContact_sim2sim) |
+| 2026 | 🌟️ **CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.23680) | [Project](https://skevinci.github.io/coordex/)<br>[GitHub](https://github.com/Skevinci/CoorDex) |
 | 2026 | **GenHOI: Contact-Aware Humanoid-Object Interaction by Imitating Generated Videos** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.12995) | — |
 | 2026 | **MotionDisco: Motion Discovery for Extreme Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.06139) | — |
-| 2026 | 🌟️ **GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.05160) | [GitHub](https://github.com/NVlabs/GRAIL) |
+| 2026 | 🌟️ **GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.05160) | [Project](https://research.nvidia.com/labs/dair/grail/)<br>[GitHub](https://github.com/NVlabs/GRAIL) |
 | 2026 | **SplitAdapter: Load-Aware Humanoid Loco-Manipulation via Factorized Adaptation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.03297) | — |
-| 2026 | **SUGAR: A Scalable Human-Video-Driven Generalizable Humanoid Loco-Manipulation Learning Framework** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.20373) | [GitHub](https://github.com/tianshuwu/SUGAR) |
-| 2026 | **VOFA: Visual Object Goal Pushing with Force-Adaptive Control for Humanoids** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.01518) | [GitHub](https://github.com/ut-amrl/VOFA) |
-| 2026 | 🌟️ **Learning Versatile Humanoid Manipulation with Touch Dreaming** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.13015) | [GitHub](https://github.com/chrisyrniu/humanoid-touch-dream) |
-| 2026 | **DreamControl-v2: Simpler and Scalable Autonomous Humanoid Skills via Trainable Guided Diffusion Priors** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.00202) | — |
-| 2026 | **REFINE-DP: Diffusion Policy Fine-tuning for Humanoid Loco-manipulation via Reinforcement Learning** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.13707) | — |
-| 2026 | **SteadyTray: Learning Object Balancing Tasks in Humanoid Tray Transport** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.10306) | [GitHub](https://github.com/AllenHuangGit/steadytray) |
+| 2026 | **SUGAR: A Scalable Human-Video-Driven Generalizable Humanoid Loco-Manipulation Learning Framework** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.20373) | [Project](https://tianshuwu.github.io/sugar-humanoid/)<br>[GitHub](https://github.com/tianshuwu/SUGAR) |
+| 2026 | **VOFA: Visual Object Goal Pushing with Force-Adaptive Control for Humanoids** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.01518) | [Project](https://amrl.cs.utexas.edu/VOFA/)<br>[GitHub](https://github.com/ut-amrl/VOFA) |
+| 2026 | 🌟️ **Learning Versatile Humanoid Manipulation with Touch Dreaming** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.13015) | [Project](https://humanoid-touch-dream.github.io/)<br>[GitHub](https://github.com/chrisyrniu/humanoid-touch-dream) |
+| 2026 | **DreamControl-v2: Simpler and Scalable Autonomous Humanoid Skills via Trainable Guided Diffusion Priors** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.00202) | [GitHub](https://github.com/GenRobo/DreamControl-v2) |
+| 2026 | **REFINE-DP: Diffusion Policy Fine-tuning for Humanoid Loco-manipulation via Reinforcement Learning** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.13707) | [Project](https://refine-dp.github.io/REFINE-DP/) |
+| 2026 | **SteadyTray: Learning Object Balancing Tasks in Humanoid Tray Transport** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.10306) | [Project](https://steadytray.github.io/)<br>[GitHub](https://github.com/AllenHuangGit/steadytray) |
 | 2026 | **InterReal: A Unified Physics-Based Imitation Framework for Learning Human-Object Interaction Skills** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.07516) | — |
-| 2026 | 🌟️ **ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03279) | — |
+| 2026 | 🌟️ **ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03279) | [Project](https://ultrahumanoid.github.io/)<br>[GitHub](https://github.com/Sirui-Xu/ULTRA) |
 | 2026 | **Pro-HOI: Perceptive Root-guided Humanoid-Object Interaction** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.01126) | — |
-| 2026 | **LessMimic: Long-Horizon Humanoid Interaction with Unified Distance Field Representations** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.21723) | [GitHub](https://github.com/Yutang-Lin/LessMimic) |
-| 2026 | **HERO: Learning Humanoid End-Effector Control for Visual Whole-Body Open-Vocabulary Object Grasping** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.16705) | — |
-| 2026 | **Humanoid Hanoi: Investigating Shared Whole-Body Control for Skill-Based Box Rearrangement** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.13850) | [GitHub](https://github.com/osudrl/Humanoid_Hanoi) |
-| 2026 | 🌟️ **HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11758) | [GitHub](https://github.com/ldt29/HAIC)<br>[GitHub](https://github.com/Cybercal/HOIC-baseline) |
+| 2026 | **LessMimic: Long-Horizon Humanoid Interaction with Unified Distance Field Representations** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.21723) | [Project](https://lessmimic.github.io)<br>[GitHub](https://github.com/Yutang-Lin/LessMimic) |
+| 2026 | **HERO: Learning Humanoid End-Effector Control for Visual Whole-Body Open-Vocabulary Object Grasping** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.16705) | [Project](https://hero-humanoid.github.io/)<br>[GitHub](https://github.com/RunpeiDong/HERO) |
+| 2026 | **Humanoid Hanoi: Investigating Shared Whole-Body Control for Skill-Based Box Rearrangement** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.13850) | [Project](https://osudrl.github.io/Humanoid_Hanoi/)<br>[GitHub](https://github.com/osudrl/Humanoid_Hanoi) |
+| 2026 | 🌟️ **HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11758) | [Project](https://haic-humanoid.github.io)<br>[GitHub](https://github.com/ldt29/HAIC)<br>[GitHub](https://github.com/Cybercal/HOIC-baseline) |
 | 2026 | **HiWET: Hierarchical World-Frame End-Effector Tracking for Long-Horizon Humanoid Loco-Manipulation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06341) | — |
 | 2026 | **Learning Whole-Body Human-Humanoid Interaction from Human-Human Demonstrations** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.09518) | — |
-| 2025 | **Coordinated Humanoid Manipulation with Choice Policies** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.25072) | [GitHub](https://github.com/x-robotics-lab/minbc) |
-| 2025 | **Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.01061) | [GitHub](https://github.com/NVlabs/GR00T-VisualSim2Real) |
-| 2025 | **VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.15200) | [GitHub](https://github.com/NVlabs/GR00T-VisualSim2Real) |
-| 2025 | **Learning Human-Humanoid Coordination for Collaborative Object Carrying** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.14293) | [GitHub](https://github.com/Yushi-Du/COLA_Code) |
-| 2025 | **Ego-Vision World Model for Humanoid Contact Planning** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.11682) | [GitHub](https://github.com/HybridRobotics/Ego-VCP) |
-| 2025 | **DemoHLM: From One Demonstration to Generalizable Humanoid Loco-Manipulation** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.11258) | [GitHub](https://github.com/BeingBeyond/DemoHLM) |
-| 2025 | 🌟️ **PhysHSI: Towards a Real-World Generalizable and Natural Humanoid-Scene Interaction System** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.11072) | [GitHub](https://github.com/InternRobotics/PhysHSI) |
-| 2025 | **DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.08475) | [GitHub](https://github.com/EmbodiedAI-NTU/DexMan) |
-| 2025 | 🌟️ **ResMimic: From General Motion Tracking to Humanoid Whole-body Loco-Manipulation via Residual Learning** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.05070) | [GitHub](https://github.com/amazon-far/ResMimic) |
+| 2025 | **Coordinated Humanoid Manipulation with Choice Policies** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.25072) | [Project](https://choice-policy.github.io/)<br>[GitHub](https://github.com/x-robotics-lab/minbc) |
+| 2025 | **Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.01061) | [Project](https://doorman-humanoid.github.io/)<br>[GitHub](https://github.com/NVlabs/GR00T-VisualSim2Real) |
+| 2025 | **VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.15200) | [Project](https://viral-humanoid.github.io/)<br>[GitHub](https://github.com/NVlabs/GR00T-VisualSim2Real) |
+| 2025 | **Learning Human-Humanoid Coordination for Collaborative Object Carrying** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.14293) | [Project](https://yushi-du.github.io/COLA/)<br>[GitHub](https://github.com/Yushi-Du/COLA_Code) |
+| 2025 | **Ego-Vision World Model for Humanoid Contact Planning** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.11682) | [Project](https://ego-vcp.github.io/)<br>[GitHub](https://github.com/HybridRobotics/Ego-VCP) |
+| 2025 | **DemoHLM: From One Demonstration to Generalizable Humanoid Loco-Manipulation** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.11258) | [Project](https://beingbeyond.github.io/DemoHLM/)<br>[GitHub](https://github.com/BeingBeyond/DemoHLM) |
+| 2025 | 🌟️ **PhysHSI: Towards a Real-World Generalizable and Natural Humanoid-Scene Interaction System** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.11072) | [Project](https://why618188.github.io/physhsi/)<br>[GitHub](https://github.com/InternRobotics/PhysHSI) |
+| 2025 | **DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.08475) | [Project](https://embodiedai-ntu.github.io/dexman/index.html)<br>[GitHub](https://github.com/EmbodiedAI-NTU/DexMan) |
+| 2025 | 🌟️ **ResMimic: From General Motion Tracking to Humanoid Whole-body Loco-Manipulation via Residual Learning** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.05070) | [Project](https://resmimic.github.io/)<br>[GitHub](https://github.com/amazon-far/ResMimic) |
 | 2025 | **SEEC: Stable End-Effector Control with Model-Enhanced Residual Learning for Humanoid Loco-Manipulation** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.21231) | — |
 | 2025 | 🌟️ **HDMI: Learning Interactive Humanoid Whole-Body Control from Human Videos** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.16757) | [GitHub](https://github.com/LeCAR-Lab/HDMI) |
-| 2025 | 🌟️ **DreamControl: Human-Inspired Whole-Body Humanoid Control for Scene Interaction via Guided Diffusion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.14353) | [GitHub](https://github.com/GenRobo/DreamControl) |
+| 2025 | 🌟️ **DreamControl: Human-Inspired Whole-Body Humanoid Control for Scene Interaction via Guided Diffusion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.14353) | [Project](https://genrobo.github.io/DreamControl/)<br>[GitHub](https://github.com/GenRobo/DreamControl) |
 | 2025 | **Embracing Bulky Objects with Humanoid Robots: Whole-Body Manipulation with Reinforcement Learning** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.13534) | [GitHub](https://github.com/Chunx1nZHENG/Embracing-Bulky-Objects-with-Humanoid-Robots) |
 | 2025 | **StageACT: Stage-Conditioned Imitation for Robust Humanoid Door Opening** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.13200) | — |
 | 2025 | **Task and Motion Planning for Humanoid Loco-manipulation** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.14099) | — |
-| 2025 | **ULC: A Unified and Fine-Grained Controller for Humanoid Loco-Manipulation** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.06905) | [GitHub](https://github.com/Hellod035/ULC) |
-| 2025 | **HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.00833) | [GitHub](https://github.com/TeleHuman/HumanoidGen) |
-| 2025 | **SkillBlender: Towards Versatile Humanoid Whole-Body Loco-Manipulation via Skill Blending** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.09366) | [GitHub](https://github.com/Humanoid-SkillBlender/SkillBlender) |
-| 2025 | **Hold My Beer: Learning Gentle Humanoid Locomotion and End-Effector Stabilization Control** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.24198) | [GitHub](https://github.com/LeCAR-Lab/SoFTA) |
-| 2025 | **H2-COMPACT: Human-Humanoid Co-Manipulation via Adaptive Contact Trajectory Policies** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.17627) | [GitHub](https://github.com/bethalageetachandraraju/h2_compact) |
-| 2025 | 🌟️ **Unleashing Humanoid Reaching Potential via Real-world-Ready Skill Space** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.10918) | [GitHub](https://github.com/GalaxyGeneralRobotics/OpenWBT) |
+| 2025 | **ULC: A Unified and Fine-Grained Controller for Humanoid Loco-Manipulation** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.06905) | [Project](https://hellod035.github.io/ULC/)<br>[GitHub](https://github.com/Hellod035/ULC) |
+| 2025 | **HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.00833) | [Project](https://openhumanoidgen.github.io)<br>[GitHub](https://github.com/TeleHuman/HumanoidGen) |
+| 2025 | **SkillBlender: Towards Versatile Humanoid Whole-Body Loco-Manipulation via Skill Blending** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.09366) | [Project](https://usc-gvl.github.io/SkillBlender-web/)<br>[GitHub](https://github.com/Humanoid-SkillBlender/SkillBlender) |
+| 2025 | **Hold My Beer: Learning Gentle Humanoid Locomotion and End-Effector Stabilization Control** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.24198) | [Project](https://lecar-lab.github.io/SoFTA/)<br>[GitHub](https://github.com/LeCAR-Lab/SoFTA) |
+| 2025 | **H2-COMPACT: Human-Humanoid Co-Manipulation via Adaptive Contact Trajectory Policies** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.17627) | [Project](https://h2compact.github.io/h2compact/)<br>[GitHub](https://github.com/bethalageetachandraraju/h2_compact) |
+| 2025 | 🌟️ **Unleashing Humanoid Reaching Potential via Real-world-Ready Skill Space** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.10918) | [Project](https://zzk273.github.io/R2S2/)<br>[GitHub](https://github.com/GalaxyGeneralRobotics/OpenWBT) |
 | 2025 | **Physically Consistent Humanoid Loco-Manipulation using Latent Diffusion Models** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.16843) | — |
 | 2024 | **Human-Humanoid Robots Cross-Embodiment Behavior-Skill Transfer Using Decomposed Adversarial Learning** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.15166) | — |
 | 2024 | **Opt2Skill: Imitating Dynamically-feasible Whole-Body Trajectories for Versatile Humanoid Loco-Manipulation** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.20514) | — |
-| 2024 | **WoCoCo: Learning Whole-Body Humanoid Control with Sequential Contacts** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.06005) | [GitHub](https://github.com/LeCAR-Lab/wococo) |
-| 2024 | 🌟️ **HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.10506) | [GitHub](https://github.com/carlosferrazza/humanoidbench) |
+| 2024 | **WoCoCo: Learning Whole-Body Humanoid Control with Sequential Contacts** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.06005) | [Project](https://lecar-lab.github.io/wococo/)<br>[GitHub](https://github.com/LeCAR-Lab/wococo) |
+| 2024 | 🌟️ **HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.10506) | [Project](https://humanoid-bench.github.io)<br>[GitHub](https://github.com/carlosferrazza/humanoidbench) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### 6.2.4 Force-WBC
@@ -405,64 +405,64 @@
 | 2026 | **MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.10181) | [Project](https://muscleman-robot.github.io) |
 | 2026 | **Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.07133) | — |
 | 2026 | **Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.05666) | [GitHub](https://github.com/BAAI-AETHER/Thor2) |
-| 2026 | **TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.18976) | — |
+| 2026 | **TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.18976) | [Project](https://humanoid-tma.github.io/) |
 | 2026 | **FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.17142) | [Project](https://bb0928.github.io/forge/)<br>[GitHub](https://github.com/bb0928/FORGE) |
 | 2026 | **Ctrl-F: Force as an Interface for Humanoid Loco-Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.05507) | [Project](https://forcectrl.github.io) |
 | 2026 | **ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.04424) | [Project](https://minusmodulo.github.io/reflexarc-website/) |
 | 2026 | **Learning Force-Reactive Humanoid Loco-Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.35862) | [Project](https://louis-leee.github.io/FLoRe/)<br>[GitHub](https://github.com/amazon-far/FLoRe) |
-| 2026 | **Contact-UAN: Unsupervised Actuator Networks as a Residual World Model for Humanoid Control** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.18991) | [GitHub](https://github.com/nolie-rolie/contact-uan) |
-| 2026 | **Compliant GMT: Making General Motion Tracking Compliant via Residual Reference Adaptation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22119) | — |
+| 2026 | **Contact-UAN: Unsupervised Actuator Networks as a Residual World Model for Humanoid Control** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.18991) | [Project](https://contact-uan.csail.mit.edu/)<br>[GitHub](https://github.com/nolie-rolie/contact-uan) |
+| 2026 | **Compliant GMT: Making General Motion Tracking Compliant via Residual Reference Adaptation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22119) | [Project](https://venki1899.github.io/c-gmt/) |
 | 2026 | **HULK: Learning Whole-Body Forceful Loco-Manipulation for Humanoids** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.08970) | — |
-| 2026 | 🌟️ **BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.07052) | — |
-| 2026 | **Dataset-Free Compliant Humanoid Loco-Manipulation with Dynamic Online Posture** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.05678) | — |
+| 2026 | 🌟️ **BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.07052) | [Project](https://multiplylabs.github.io/brace/)<br>[GitHub](https://github.com/multiplylabs/brace) |
+| 2026 | **Dataset-Free Compliant Humanoid Loco-Manipulation with Dynamic Online Posture** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.05678) | [Project](https://oclo-humanoid.github.io/) |
 | 2026 | **FWBC-VLA: Force-Aware Whole-Body Compensation for Contact-Rich Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.03889) | — |
 | 2026 | **CEER2: Directional and Tunable End-Effector and Root Compliance for Humanoid Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38709) | — |
-| 2026 | **KPI: A Promptable Kernel for Physical Interaction on Humanoids** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.36151) | — |
-| 2026 | **FAME: Force-Adaptive RL for Expanding the Manipulation Envelope of a Full-Scale Humanoid** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.08961) | [GitHub](https://github.com/correlllab/h12_adaptive_policy) |
-| 2025 | **CHIP: Adaptive Compliance for Humanoid Control through Hindsight Perturbation** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.14689) | — |
+| 2026 | **KPI: A Promptable Kernel for Physical Interaction on Humanoids** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.36151) | [Project](https://kpi-robot.github.io/) |
+| 2026 | **FAME: Force-Adaptive RL for Expanding the Manipulation Envelope of a Full-Scale Humanoid** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.08961) | [Project](https://correlllab.github.io/fame_website/)<br>[GitHub](https://github.com/correlllab/h12_adaptive_policy) |
+| 2025 | **CHIP: Adaptive Compliance for Humanoid Control through Hindsight Perturbation** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.14689) | [Project](https://nvlabs.github.io/CHIP/) |
 | 2025 | **Kinematics-Aware Multi-Policy Reinforcement Learning for Force-Capable Humanoid Loco-Manipulation** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.21169) | — |
 | 2025 | **HAFO: A Force-Adaptive Control Framework for Humanoid Robots in Intense Interaction Environments** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.20275) | — |
 | 2025 | **HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.14756) | — |
-| 2025 | 🌟️ **GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.04679) | [GitHub](https://github.com/Axellwppr/gentle-humanoid-training)<br>[GitHub](https://github.com/Axellwppr/gentle-humanoid) |
-| 2025 | **Thor: Towards Human-Level Whole-Body Reactions for Intense Contact-Rich Environments** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.26280) | — |
-| 2025 | 🌟️ **SoftMimic: Learning Compliant Whole-body Control from Examples** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.17792) | [GitHub](https://github.com/Improbable-AI/softmimic) |
+| 2025 | 🌟️ **GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.04679) | [Project](https://gentle-humanoid.axell.top)<br>[GitHub](https://github.com/Axellwppr/gentle-humanoid-training)<br>[GitHub](https://github.com/Axellwppr/gentle-humanoid) |
+| 2025 | **Thor: Towards Human-Level Whole-Body Reactions for Intense Contact-Rich Environments** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.26280) | [Project](https://baai-aether.github.io/baai-thor/) |
+| 2025 | 🌟️ **SoftMimic: Learning Compliant Whole-body Control from Examples** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.17792) | [Project](https://gmargo11.github.io/softmimic/)<br>[GitHub](https://github.com/Improbable-AI/softmimic) |
 | 2025 | **Whole-body Multi-contact Motion Control for Humanoid Robots Based on Distributed Tactile Sensors** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.19580) | — |
-| 2025 | 🌟️ **FALCON: Learning Force-Adaptive Humanoid Loco-Manipulation** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.06776) | [GitHub](https://github.com/LeCAR-Lab/FALCON) |
-| 2023 | **Multi-Contact Whole-Body Force Control for Position-Controlled Robots** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.16465) | [GitHub](https://github.com/hucebot/seiko_controller_code) |
+| 2025 | 🌟️ **FALCON: Learning Force-Adaptive Humanoid Loco-Manipulation** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.06776) | [Project](https://lecar-lab.github.io/falcon-humanoid/)<br>[GitHub](https://github.com/LeCAR-Lab/FALCON) |
+| 2023 | **Multi-Contact Whole-Body Force Control for Position-Controlled Robots** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.16465) | [Project](https://hucebot.github.io/seiko_controller_website/)<br>[GitHub](https://github.com/hucebot/seiko_controller_code) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### 6.2.5 VLA（Vision-Language-Action）
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06431) | — |
-| 2026 | **ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.37854) | — |
+| 2026 | **$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06431) | [Project](https://psi-lab.ai/Psi01/) |
+| 2026 | **ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.37854) | [Project](https://galaxygeneralrobotics.github.io/alv/)<br>[GitHub](https://github.com/GalaxyGeneralRobotics/ALV) |
 | 2026 | **VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.35328) | [Project](https://virgo-humanoid.github.io)<br>[GitHub](https://github.com/isabella4444x/OHM) |
 | 2026 | **DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.32665) | — |
-| 2026 | **HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.08039) | [Project](https://hitch.axell.top) |
-| 2026 | **RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12424) | [GitHub](https://github.com/nssmd/RoboRSI) |
-| 2026 | **HumanoidToolBench: Benchmarking Humanoid Tool Use from Selection to Mobile Execution** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.02089) | [GitHub](https://github.com/SNU-PI/HumanoidToolBench) |
+| 2026 | **HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.08039) | [Project](https://hitch.axell.top)<br>[GitHub](https://github.com/Axellwppr/HITCH) |
+| 2026 | **RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12424) | [Project](https://lab.noematrix.ai/blog/2-roborsi/)<br>[GitHub](https://github.com/nssmd/RoboRSI) |
+| 2026 | **HumanoidToolBench: Benchmarking Humanoid Tool Use from Selection to Mobile Execution** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.02089) | [Project](https://snu-pi.github.io/HumanoidToolBench/)<br>[GitHub](https://github.com/SNU-PI/HumanoidToolBench) |
 | 2026 | **Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.00438) | — |
-| 2026 | **Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.35450) | — |
-| 2026 | **TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.09158) | — |
+| 2026 | **Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.35450) | [Project](https://ggkiller-air.github.io/Uni-VLaT/) |
+| 2026 | **TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.09158) | [Project](https://tango-vla.github.io/) |
 | 2026 | **TemporalFlow-VLA: Learning Physically Grounded Execution History for Long-Horizon Robot Manipulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.26821) | — |
 | 2026 | 🌟️ **V-Link: Recovering Lost Visual Representations in Action DiT for Vision-Language-Action Models** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.25308) | — |
-| 2026 | **HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.16837) | — |
+| 2026 | **HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.16837) | [Project](https://grange007.github.io/HAF/) |
 | 2026 | **Multi-View Unified Camera Fields: Geometry-Shaped Action-Facing Representations for RGB-Only Multi-Camera VLA Policies** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.01826) | — |
 | 2026 | **CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invasive Closed-Loop Iterative Fine-Tuning** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.29172) | — |
 | 2026 | **Closing the Loop in Humanoid VLA: Persistent 3D Object Tokens for Verifiable Loco-Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.18016) | — |
-| 2026 | 🌟️ **VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.30645) | — |
+| 2026 | 🌟️ **VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.30645) | [Project](https://vision-language-kinematics.github.io/) |
 | 2026 | **WOLF-VLA: Whole-Body Humanoid Optimal Locomotion Framework for Vision-Language-Action Learning** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.25591) | — |
-| 2026 | 🌟️ **OpenHLM: An Empirical Recipe for Whole-Body Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.22174) | [GitHub](https://github.com/OpenHLM-project/OpenHLM) |
-| 2026 | **HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.17833) | [GitHub](https://github.com/William-wAng618/HumanoidArena) |
-| 2026 | **HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.06493) | [GitHub](https://github.com/lzyang2000/HANDOFF) |
-| 2026 | **HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.27724) | — |
-| 2026 | **HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.07993) | [GitHub](https://github.com/Open-X-Humanoid/HEX) |
-| 2026 | 🌟️ **Ψ₀: An Open Foundation Model Towards Universal Humanoid Loco-Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.12263) | [GitHub](https://github.com/physical-superintelligence-lab/Psi0) |
+| 2026 | 🌟️ **OpenHLM: An Empirical Recipe for Whole-Body Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.22174) | [Project](https://openhlm-project.github.io/)<br>[GitHub](https://github.com/OpenHLM-project/OpenHLM) |
+| 2026 | **HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.17833) | [Project](https://humanoidarena.github.io/)<br>[GitHub](https://github.com/William-wAng618/HumanoidArena) |
+| 2026 | **HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.06493) | [Project](https://lzyang2000.github.io/HANDOFF/)<br>[GitHub](https://github.com/lzyang2000/HANDOFF) |
+| 2026 | **HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.27724) | [Project](https://humanoidmimicgen.github.io/)<br>[GitHub](https://github.com/NVlabs/humanoidmimicgen) |
+| 2026 | **HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.07993) | [Project](https://hex-humanoid.github.io/)<br>[GitHub](https://github.com/Open-X-Humanoid/HEX) |
+| 2026 | 🌟️ **Ψ₀: An Open Foundation Model Towards Universal Humanoid Loco-Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.12263) | [Project](https://psi-lab.ai/Psi0/)<br>[GitHub](https://github.com/physical-superintelligence-lab/Psi0) |
 | 2026 | **PhysiFlow: Physics-Aware Humanoid Whole-Body VLA via Multi-Brain Latent Flow Matching and Robust Tracking** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.05410) | — |
 | 2025 | **WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.11047) | [GitHub](https://github.com/OpenDriveLab/WholebodyVLA) |
-| 2025 | **Humanoid Agent via Embodied Chain-of-Action Reasoning with Multimodal Foundation Models for Zero-Shot Loco-Manipulation** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.09532) | — |
-| 2025 | **Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.12533) | [GitHub](https://github.com/BeingBeyond/Being-0) |
+| 2025 | **Humanoid Agent via Embodied Chain-of-Action Reasoning with Multimodal Foundation Models for Zero-Shot Loco-Manipulation** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.09532) | [Project](https://humanoid-coa.github.io/) |
+| 2025 | **Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.12533) | [Project](https://beingbeyond.github.io/Being-0/)<br>[GitHub](https://github.com/BeingBeyond/Being-0) |
 | 2025 | **Trinity: A Modular Humanoid Robot AI System** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.08338) | — |
 | 2024 | **HumanVLA: Towards Vision-Language Directed Object Rearrangement by Physical Humanoid** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.19972) | [GitHub](https://github.com/AllenXuuu/HumanVLA) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
@@ -473,12 +473,12 @@
 |:----:|-------|-------|--------|
 | 2026 | **SomaWAM: Learning How the Body Meets the World** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.04358) | [Project](https://wang-yinxi.github.io/SomaWAM/) |
 | 2026 | **Being-M0.7: A Latent World-Action Model for Humanoid Robots** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.11283) | — |
-| 2026 | **Long-WAM: Scaling the Context of World-Action Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.10528) | [GitHub](https://github.com/NVlabs/LongLive/tree/main/Long-WAM) |
-| 2026 | **WB-WAM: Heterogeneous Body-Hand Pre-training for Humanoid Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34199) | — |
+| 2026 | **Long-WAM: Scaling the Context of World-Action Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.10528) | [Project](https://nvlabs.github.io/LongLive/Long-WAM/)<br>[GitHub](https://github.com/NVlabs/LongLive/tree/main/Long-WAM) |
+| 2026 | **WB-WAM: Heterogeneous Body-Hand Pre-training for Humanoid Loco-Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34199) | [Project](https://wb-wam.github.io)<br>[GitHub](https://github.com/WB-WaM/WB-WAM-Official) |
 | 2026 | **ω-0: A Latent Predictive World Action Model for Concurrent Humanoid Loco-Manipulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.06375) | — |
 | 2026 | 🌟️ **MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.09215) | — |
-| 2026 | 🌟️ **DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.10448) | [GitHub](https://github.com/Mondo-Robotics/DiT4DiT) |
-| 2026 | **Coupled Local and Global World Models for Efficient First Order RL** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06219) | — |
+| 2026 | 🌟️ **DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.10448) | [Project](https://dit4dit.github.io/)<br>[GitHub](https://github.com/Mondo-Robotics/DiT4DiT) |
+| 2026 | **Coupled Local and Global World Models for Efficient First Order RL** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06219) | [Project](https://coupled-global-local-wm-rl.pages.dev/)<br>[GitHub](https://github.com/Jogima-cyber/coupled-wm) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### [6.3 Real2Sim & Parkour](#73-meshmimic)
@@ -495,7 +495,7 @@
 | 2026 | **TAGA: Terrain-aware Active Gaze Learning for Generalizable Agile Humanoid Locomotion** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.05880) | — |
 | 2026 | **Global-Local Attention Decomposition for Terrain Encoding in Humanoid Perceptive Locomotion** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.00637) | — |
 | 2026 | **Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.09944) | — |
-| 2026 | **Learning Locomotion on Complex Terrain for Quadrupedal Robots with Foot Position Maps and Stability Rewards** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.02744) | — |
+| 2026 | **Learning Locomotion on Complex Terrain for Quadrupedal Robots with Foot Position Maps and Stability Rewards** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.02744) | [Project](https://mhwang003.github.io/footmaplocomotion/) |
 | 2026 | **Omnidirectional Humanoid Locomotion on Stairs via Unsafe Stepping Penalty and Sparse LiDAR Elevation Mapping** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.07928) | — |
 | 2026 | **CMoE: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03067) | [GitHub](https://github.com/Anonymous-ICRA2026/Anonymous-ICRA2026.github.io) |
 | 2026 | **Watch Your Step: Learning Semantically-Guided Locomotion in Cluttered Environment** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.02657) | — |
@@ -503,16 +503,16 @@
 | 2026 | **FastStair: Learning to Run Up Stairs with Humanoid Robots** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.10365) | — |
 | 2026 | **AME-2: Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.08485) | [GitHub](https://github.com/Kitjesen/ame2) |
 | 2026 | **Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.06286) | — |
-| 2025 | **Gait-Adaptive Perceptive Humanoid Locomotion with Real-Time Under-Base Terrain Reconstruction** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.07464) | — |
+| 2025 | **Gait-Adaptive Perceptive Humanoid Locomotion with Real-Time Under-Base Terrain Reconstruction** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.07464) | [Project](https://ga-phl.github.io/) |
 | 2025 | **MARG: MAstering Risky Gap Terrains for Legged Robots with Elevation Mapping** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.20036) | — |
 | 2025 | **Attention-Based Map Encoding for Learning Generalized Legged Locomotion** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.09588) | — |
 | 2025 | **DreamPolicy: A Unified World-model Policy for Scalable Humanoid Locomotion** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.18780) | — |
 | 2025 | **Robust Reinforcement Learning-Based Locomotion for Resource-Constrained Quadrupeds with Exteroceptive Sensing** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.12537) | [GitHub](https://github.com/ETH-PBL/elmap-rl-controller) |
 | 2025 | **Learning Perceptive Humanoid Locomotion over Challenging Terrain** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.00692) | — |
 | 2025 | **VB-Com: Learning Vision-Blind Composite Humanoid Locomotion Against Deficient Perception** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.14814) | — |
-| 2025 | **BeamDojo: Learning Agile Humanoid Locomotion on Sparse Footholds** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.10363) | — |
+| 2025 | **BeamDojo: Learning Agile Humanoid Locomotion on Sparse Footholds** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.10363) | [Project](https://why618188.github.io/beamdojo/) |
 | 2024 | **Learning Humanoid Locomotion with Perceptive Internal Model** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.14386) | — |
-| 2024 | **CaT: Constraints as Terminations for Legged Locomotion Reinforcement Learning** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.18765) | — |
+| 2024 | **CaT: Constraints as Terminations for Legged Locomotion Reinforcement Learning** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.18765) | [Project](https://constraints-as-terminations.github.io)<br>[GitHub](https://github.com/Gepetto/constraints-as-terminations) |
 | 2023 | **Learning Agile Locomotion on Risky Terrains** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.10484) | — |
 | 2023 | 🌟️ **MEM: Multi-Modal Elevation Mapping for Robotics and Learning** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.16818) | — |
 | 2023 | **DTC: Deep Tracking Control** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.15462) | [GitHub](https://github.com/priest-yang/Deep-Tracking-Control) |
@@ -535,47 +535,47 @@
 | 2026 | **STEP: Spatiotemporal Training with Explicit Prediction for Perceptive Humanoid Locomotion** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.08097) | — |
 | 2026 | **Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.35752) | [Project](https://perceptive-sonic.github.io)<br>[GitHub](https://github.com/perceptive-sonic/Perceptive-SONIC) |
 | 2026 | **Watch Your Step: Anticipated Perception for Humanoid Locomotion** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.29612) | [Project](https://leggedrobotics.github.io/watch-your-step/)<br>[GitHub](https://github.com/leggedrobotics/foothold-prediction-model) |
-| 2026 | **CAP: Continuously Adaptive Perception-Blind Humanoid Locomotion via Learned Denoising** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.11553) | — |
+| 2026 | **CAP: Continuously Adaptive Perception-Blind Humanoid Locomotion via Learned Denoising** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.11553) | [Project](https://hoshi-no-ai.github.io/CAP/) |
 | 2026 | **World-Model-Augmented Visual Locomotion for Humanoids on Foothold-Constrained Terrain** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.02542) | — |
 | 2026 | **SOLO: Stable Omni-terrain Long-Horizon Perceptive Humanoid Locomotion** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.26583) | [Project](https://sunpihai-up.github.io/solo/) |
-| 2026 | **Agile perceptive multi-skill locomotion for quadrupedal robots in the wild** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13579) | — |
+| 2026 | **Agile perceptive multi-skill locomotion for quadrupedal robots in the wild** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13579) | [Project](https://skillquadsr.github.io/) |
 | 2026 | **Learning Locomotion on Discrete Terrain via Minimal Proximity Sensing** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.31912) | — |
-| 2026 | **StairMaster: Learning to Conquer Risky Hollow Stairs for Agile Quadrupedal Robots** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.25765) | — |
-| 2026 | **CTS-MoE: Implicit Terrain Adaptation via Mixture-of-Experts for Perceptive Locomotion** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.19633) | — |
+| 2026 | **StairMaster: Learning to Conquer Risky Hollow Stairs for Agile Quadrupedal Robots** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.25765) | [Project](https://sivan666666.github.io/StairMaster/) |
+| 2026 | **CTS-MoE: Implicit Terrain Adaptation via Mixture-of-Experts for Perceptive Locomotion** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.19633) | [Project](https://cts-moe.github.io/) |
 | 2026 | **MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.10288) | — |
 | 2026 | **CoRe-MoE: Contrastive Reweighted Mixture of Experts for Multi-Terrain Humanoid Locomotion with Gait Adaptation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.04718) | — |
-| 2026 | **SSR: Scaling Surefooted and Symmetric Humanoid Traversal to the Open World** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.30770) | — |
-| 2026 | **ParkourFormer: Integrating Predictive Supervision and Sequence Modeling into Parkour Locomotion** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.25782) | — |
+| 2026 | **SSR: Scaling Surefooted and Symmetric Humanoid Traversal to the Open World** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.30770) | [Project](https://ssr-humanoid.github.io/) |
+| 2026 | **ParkourFormer: Integrating Predictive Supervision and Sequence Modeling into Parkour Locomotion** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.25782) | [Project](https://mronaldo-gif.github.io/parkourformer.github.io/) |
 | 2026 | **CReF: Cross-modal and Recurrent Fusion for Depth-conditioned Humanoid Locomotion** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.29452) | [GitHub](https://github.com/cometlogic/cref.github.io) |
 | 2026 | **PRIOR: Perceptive Learning for Humanoid Locomotion with Reference Gait Priors** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.18979) | — |
-| 2026 | **GeoLoco: Leveraging 3D Geometric Priors from Visual Foundation Model for Robust RGB-Only Humanoid Locomotion** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.07624) | [GitHub](https://github.com/liuyufei-nubot/GeoLoco) |
-| 2026 | **Now You See That: Learning End-to-End Humanoid Locomotion from Raw Pixels** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06382) | [GitHub](https://github.com/Hellod035/Now_You_See_That) |
+| 2026 | **GeoLoco: Leveraging 3D Geometric Priors from Visual Foundation Model for Robust RGB-Only Humanoid Locomotion** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.07624) | [Project](https://geoloco-rgb.github.io/)<br>[GitHub](https://github.com/liuyufei-nubot/GeoLoco) |
+| 2026 | **Now You See That: Learning End-to-End Humanoid Locomotion from Raw Pixels** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06382) | [Project](https://hellod035.github.io/Now_You_See_That/)<br>[GitHub](https://github.com/Hellod035/Now_You_See_That) |
 | 2026 | **RPL: Learning Robust Humanoid Perceptive Locomotion on Challenging Terrains** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.03002) | — |
 | 2026 | **PUMA: Perception-driven Unified Foothold Prior for Mobility Augmented Quadruped Parkour** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.15995) | — |
-| 2026 | 🌟️ **Hiking in the Wild: A Scalable Perceptive Parkour Framework for Humanoids** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.07718) | — |
+| 2026 | 🌟️ **Hiking in the Wild: A Scalable Perceptive Parkour Framework for Humanoids** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.07718) | [Project](https://project-instinct.github.io/hiking-in-the-wild/)<br>[GitHub](https://github.com/project-instinct/InstinctLab) |
 | 2025 | **START: Traversing Sparse Footholds with Terrain Reconstruction** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.13153) | — |
-| 2025 | **Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.14625) | [GitHub](https://github.com/InternRobotics/Gallant) |
+| 2025 | **Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.14625) | [Project](https://gallantloco.github.io/)<br>[GitHub](https://github.com/InternRobotics/Gallant) |
 | 2025 | **DPL: Depth-only Perceptive Humanoid Locomotion via Realistic Depth Synthesis and Cross-Attention Terrain Reconstruction** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.07152) | — |
-| 2025 | **KiVi: Kinesthetic-Visuospatial Integration for Dynamic and Safe Egocentric Legged Locomotion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.23650) | — |
-| 2025 | **RENet: Fault-Tolerant Motion Control for Quadruped Robots via Redundant Estimator Networks under Visual Collapse** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.09283) | — |
-| 2025 | **MoRE: Mixture of Residual Experts for Humanoid Lifelike Gaits Learning on Complex Terrains** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.08840) | [GitHub](https://github.com/TeleHuman/MoRE) |
+| 2025 | **KiVi: Kinesthetic-Visuospatial Integration for Dynamic and Safe Egocentric Legged Locomotion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.23650) | [Project](https://marmotlab.github.io/kivi-quadruped/) |
+| 2025 | **RENet: Fault-Tolerant Motion Control for Quadruped Robots via Redundant Estimator Networks under Visual Collapse** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.09283) | [Project](https://RENet-Loco.github.io/) |
+| 2025 | **MoRE: Mixture of Residual Experts for Humanoid Lifelike Gaits Learning on Complex Terrains** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.08840) | [Project](https://more-humanoid.github.io/)<br>[GitHub](https://github.com/TeleHuman/MoRE) |
 | 2025 | **Omni-Perception: Omnidirectional Collision Avoidance for Legged Locomotion in Dynamic Environments** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.19214) | [GitHub](https://github.com/aCodeDog/OmniPerception) |
 | 2025 | **Parkour in the Wild: Learning a General and Extensible Agile Locomotion Policy Using Multi-expert Distillation and RL Fine-tuning** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.11164) | — |
-| 2024 | **Real-Time Polygonal Semantic Mapping for Humanoid Robot Stair Climbing** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.01919) | — |
-| 2024 | **Eurekaverse: Environment Curriculum Generation via Large Language Models** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.01775) | [GitHub](https://github.com/eureka-research/eurekaverse) |
-| 2024 | **DreamWaQ++: Obstacle-Aware Quadrupedal Locomotion With Resilient Multi-Modal Reinforcement Learning** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.19709) | — |
+| 2024 | **Real-Time Polygonal Semantic Mapping for Humanoid Robot Stair Climbing** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.01919) | [GitHub](https://github.com/BTFrontier/polygon_mapping) |
+| 2024 | **Eurekaverse: Environment Curriculum Generation via Large Language Models** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.01775) | [Project](https://eureka-research.github.io/eurekaverse/)<br>[GitHub](https://github.com/eureka-research/eurekaverse) |
+| 2024 | **DreamWaQ++: Obstacle-Aware Quadrupedal Locomotion With Resilient Multi-Modal Reinforcement Learning** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.19709) | [Project](https://dreamwaqpp.github.io) |
 | 2024 | **Walking with Terrain Reconstruction: Learning to Traverse Risky Sparse Footholds** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.15692) | — |
-| 2024 | **Agile Continuous Jumping in Discontinuous Terrains** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.10923) | — |
+| 2024 | **Agile Continuous Jumping in Discontinuous Terrains** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.10923) | [Project](https://yxyang.github.io/jumping_cod/)<br>[GitHub](https://github.com/yxyang/jumping_cod) |
 | 2024 | **PIE: Parkour with Implicit-Explicit Learning Framework for Legged Robots** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.13740) | — |
-| 2024 | **Agile But Safe: Learning Collision-Free High-Speed Legged Locomotion** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.17583) | [GitHub](https://github.com/LeCAR-Lab/ABS) |
+| 2024 | **Agile But Safe: Learning Collision-Free High-Speed Legged Locomotion** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.17583) | [Project](https://agile-but-safe.github.io/)<br>[GitHub](https://github.com/LeCAR-Lab/ABS) |
 | 2023 | **Learning Vision-Based Bipedal Locomotion for Challenging Terrain** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.14594) | — |
-| 2022 | 🌟️ **Legged Locomotion in Challenging Terrains using Egocentric Vision** | [arXiv 2022.11](https://www.alphaxiv.org/abs/2211.07638) | — |
-| 2022 | 🌟️ **Learning Visual Locomotion with Cross-Modal Supervision** | [arXiv 2022.11](https://www.alphaxiv.org/abs/2211.03785) | [GitHub](https://github.com/antonilo/vision_locomotion) |
+| 2022 | 🌟️ **Legged Locomotion in Challenging Terrains using Egocentric Vision** | [arXiv 2022.11](https://www.alphaxiv.org/abs/2211.07638) | [Project](https://vision-locomotion.github.io) |
+| 2022 | 🌟️ **Learning Visual Locomotion with Cross-Modal Supervision** | [arXiv 2022.11](https://www.alphaxiv.org/abs/2211.03785) | [Project](https://antonilo.github.io/vision_locomotion/)<br>[GitHub](https://github.com/antonilo/vision_locomotion) |
 | 2022 | **Neural Scene Representation for Locomotion on Structured Terrain** | [arXiv 2022.06](https://www.alphaxiv.org/abs/2206.08077) | — |
 | 2022 | **Visual-Locomotion: Learning to Walk on Complex Terrains with Vision** | [Paper 2022.11](https://proceedings.mlr.press/v164/yu22a.html) | — |
-| 2021 | **Vision-Guided Quadrupedal Locomotion in the Wild with Multi-Modal Delay Randomization** | [arXiv 2021.09](https://www.alphaxiv.org/abs/2109.14549) | — |
+| 2021 | **Vision-Guided Quadrupedal Locomotion in the Wild with Multi-Modal Delay Randomization** | [arXiv 2021.09](https://www.alphaxiv.org/abs/2109.14549) | [Project](https://mehooz.github.io/mmdr-wild/)<br>[GitHub](https://github.com/Mehooz/vision4leg) |
 | 2021 | **Learning Perceptual Locomotion on Uneven Terrains using Sparse Visual Observations** | [arXiv 2021.09](https://www.alphaxiv.org/abs/2109.14026) | — |
-| 2021 | 🌟️ **Learning Vision-Guided Quadrupedal Locomotion End-to-End with Cross-Modal Transformers** | [arXiv 2021.07](https://www.alphaxiv.org/abs/2107.03996) | [GitHub](https://github.com/Mehooz/vision4leg) |
+| 2021 | 🌟️ **Learning Vision-Guided Quadrupedal Locomotion End-to-End with Cross-Modal Transformers** | [arXiv 2021.07](https://www.alphaxiv.org/abs/2107.03996) | [Project](https://rchalyang.github.io/LocoTransformer/)<br>[GitHub](https://github.com/Mehooz/vision4leg) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 #### 6.3.3 Parkour
@@ -586,27 +586,27 @@
 |:----:|-------|-------|--------|
 | 2026 | **Terrain-Indexed Motion Priors and Geometric Support for Extreme Humanoid Parkour** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.08056) | — |
 | 2026 | **MulDP: Multimodal Diffusion Policy for Autonomous Quadruped Parkour Navigation across Complex Terrains** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.03984) | — |
-| 2026 | **Echo in the Steps: Learning Perceptive Humanoid Parkour with Gated Memory** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.28960) | — |
+| 2026 | **Echo in the Steps: Learning Perceptive Humanoid Parkour with Gated Memory** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.28960) | [Project](https://echo-in-the-steps.github.io/) |
 | 2026 | 🌟️ **PASSAGE: Scaling Scene-Aligned Motion Learning for Perceptive Humanoid Traversal in Cluttered Environments** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.18732) | — |
 | 2026 | **Learning Agile Perceptive Traversal of Sparse 3D Structures for Humanoids** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.29769) | — |
 | 2026 | **Whole-Body Planning for Humanoids Navigating Confined Spaces via Self-Collision Avoidance References** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.10220) | — |
-| 2026 | 🌟️ **Light-Loco-Parkour: Versatile Perceptive Whole-Body Locomotion via Multi-Skill Distillation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.02653) | — |
-| 2026 |  🌟️ **LadderMan: Learning Humanoid Perceptive Ladder Climbing** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.05873) | [GitHub](https://github.com/amazon-far/LadderMan) |
+| 2026 | 🌟️ **Light-Loco-Parkour: Versatile Perceptive Whole-Body Locomotion via Multi-Skill Distillation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.02653) | [Project](https://light-loco-parkour.github.io/) |
+| 2026 |  🌟️ **LadderMan: Learning Humanoid Perceptive Ladder Climbing** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.05873) | [Project](https://ladderman-robot.github.io)<br>[GitHub](https://github.com/amazon-far/LadderMan) |
 | 2026 | **Learning Whole-Body Humanoid Locomotion via Motion Generation and Motion Tracking** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.17335) | — |
-| 2026 | **X-Loco: Towards Generalist Humanoid Locomotion Control via Synergetic Policy Distillation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03733) | — |
-| 2026 | 🌟️ **Generalizing from References using a Multi-Task Reference and Goal-Driven RL Framework** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.20375) | [GitHub](https://github.com/jiashunwang/Hybrid-Motion-Imitation) |
-| 2026 | 🌟️ **Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.15827) | — |
-| 2026 | **APEX: Learning Adaptive High-Platform Traversal for Humanoid Robots** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11143) | — |
+| 2026 | **X-Loco: Towards Generalist Humanoid Locomotion Control via Synergetic Policy Distillation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03733) | [Project](https://x-loco-humanoid.github.io/) |
+| 2026 | 🌟️ **Generalizing from References using a Multi-Task Reference and Goal-Driven RL Framework** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.20375) | [Project](https://jiashunwang.github.io/GfR/)<br>[GitHub](https://github.com/jiashunwang/Hybrid-Motion-Imitation) |
+| 2026 | 🌟️ **Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.15827) | [Project](https://php-parkour.github.io/)<br>[GitHub](https://github.com/amazon-far/php_parkour) |
+| 2026 | **APEX: Learning Adaptive High-Platform Traversal for Humanoid Robots** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11143) | [Project](https://apex-humanoid.github.io/)<br>[GitHub](https://github.com/apex-humanoid/APEX-humanoid) |
 | 2026 | **PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.17440) | — |
-| 2026 |  🌟️ **Deep Whole-body Parkour** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.07701) | [GitHub](https://github.com/project-instinct/InstinctLab) |
-| 2026 | **Locomotion Beyond Feet** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.03607) | [GitHub](https://github.com/locomotion-beyond-feet/locomotion-beyond-feet.github.io) |
-| 2025 | 🌟️ **OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.26633) | [GitHub](https://github.com/amazon-far/holosoma) |
-| 2025 | **Learning Diverse Natural Behaviors for Enhancing the Agility of Quadrupedal Robots** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.09979) | [GitHub](https://github.com/NJU-RLC/quadrupedal-agility) |
+| 2026 |  🌟️ **Deep Whole-body Parkour** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.07701) | [Project](https://project-instinct.github.io/deep-whole-body-parkour/)<br>[GitHub](https://github.com/project-instinct/InstinctLab) |
+| 2026 | **Locomotion Beyond Feet** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.03607) | [Project](https://locomotion-beyond-feet.github.io/)<br>[GitHub](https://github.com/locomotion-beyond-feet/locomotion-beyond-feet.github.io) |
+| 2025 | 🌟️ **OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.26633) | [Project](https://omniretarget.github.io)<br>[GitHub](https://github.com/amazon-far/holosoma) |
+| 2025 | **Learning Diverse Natural Behaviors for Enhancing the Agility of Quadrupedal Robots** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.09979) | [Project](https://nju-rlc.github.io/quadrupedal_agility/)<br>[GitHub](https://github.com/NJU-RLC/quadrupedal-agility) |
 | 2024 | **MOVE: Multi-skill Omnidirectional Legged Locomotion with Limited View in 3D Environments** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.03353) | — |
-| 2024 | **Humanoid Parkour Learning** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.10759) | — |
+| 2024 | **Humanoid Parkour Learning** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.10759) | [Project](https://humanoid4parkour.github.io) |
 | 2024 | **Learning to walk in confined spaces using 3D representation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.00187) | — |
-| 2023 | 🌟️ **Extreme Parkour with Legged Robots** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.14341) | [GitHub](https://github.com/chengxuxin/extreme-parkour) |
-| 2023 | 🌟️ **Robot Parkour Learning** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.05665) | [GitHub](https://github.com/ZiwenZhuang/parkour) |
+| 2023 | 🌟️ **Extreme Parkour with Legged Robots** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.14341) | [Project](https://extreme-parkour.github.io/)<br>[GitHub](https://github.com/chengxuxin/extreme-parkour) |
+| 2023 | 🌟️ **Robot Parkour Learning** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.05665) | [Project](https://robot-parkour.github.io)<br>[GitHub](https://github.com/ZiwenZhuang/parkour) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 #### 6.3.4 Real2Sim
@@ -617,15 +617,15 @@
 |:----:|-------|-------|--------|
 | 2026 | **Scalable Simulation of Humanoid Walking on Sand with Learned Contact** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.12146) | — |
 | 2026 | **R2S-EGO: Dual-Proxy Refinement for Sparse-Capture Real-to-Sim** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.06827) | — |
-| 2026 | 🌟️ **EgoHTR: Egocentric 4D Demonstrations of Human Terrain Traversal** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13472) | — |
-| 2026 | 🌟️ **LEGS: Fine-Tuning Teleop-Free VLAs for Humanoid Loco-manipulation in an Embodied Gaussian Splatting World** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.01458) | — |
+| 2026 | 🌟️ **EgoHTR: Egocentric 4D Demonstrations of Human Terrain Traversal** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13472) | [Project](https://egohtr.github.io)<br>[GitHub](https://github.com/leggedrobotics/egohtr) |
+| 2026 | 🌟️ **LEGS: Fine-Tuning Teleop-Free VLAs for Humanoid Loco-manipulation in an Embodied Gaussian Splatting World** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.01458) | [Project](https://hojjunekim.github.io/legs/)<br>[GitHub](https://github.com/hojjunekim/LEGS) |
 | 2026 | 🌟️ **MeshMimic: Geometry-Aware Humanoid Motion Learning through 3D Scene Reconstruction** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.15733) | — |
-| 2026 | 🌟️ **TTT-Parkour: Rapid Test-Time Training for Perceptive Robot Parkour** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.02331) | — |
-| 2025 |  🌟️ **CRISP: Contact-Guided Real2Sim from Monocular Video with Planar Scene Primitives** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.14696) | [GitHub](https://github.com/Z1hanW/CRISP-Real2Sim) |
-| 2025 | **GaussGym: An open-source real-to-sim framework for learning locomotion from pixels** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.15352) | [GitHub](https://github.com/escontra/gauss_gym) |
-| 2025 | 🌟️ **VideoMimic: Visual Imitation Enables Contextual Humanoid Control** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.03729) | [GitHub](https://github.com/hongsukchoi/VideoMimic) |
-| 2025 | **VR-Robo: A Real-to-Sim-to-Real Framework for Visual Robot Navigation and Locomotion** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.01536) | [GitHub](https://github.com/zst1406217/VR-Robo) |
-| 2024 | **Learning Visual Parkour from Generated Images** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.00083) | [GitHub](https://github.com/lucidsim/lucidsim) |
+| 2026 | 🌟️ **TTT-Parkour: Rapid Test-Time Training for Perceptive Robot Parkour** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.02331) | [Project](https://ttt-parkour.github.io/) |
+| 2025 |  🌟️ **CRISP: Contact-Guided Real2Sim from Monocular Video with Planar Scene Primitives** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.14696) | [Project](https://crisp-real2sim.github.io/CRISP-Real2Sim/)<br>[GitHub](https://github.com/Z1hanW/CRISP-Real2Sim) |
+| 2025 | **GaussGym: An open-source real-to-sim framework for learning locomotion from pixels** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.15352) | [Project](https://escontrela.me/gauss_gym/)<br>[GitHub](https://github.com/escontra/gauss_gym) |
+| 2025 | 🌟️ **VideoMimic: Visual Imitation Enables Contextual Humanoid Control** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.03729) | [Project](https://www.videomimic.net/)<br>[GitHub](https://github.com/hongsukchoi/VideoMimic) |
+| 2025 | **VR-Robo: A Real-to-Sim-to-Real Framework for Visual Robot Navigation and Locomotion** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.01536) | [Project](https://vr-robo.github.io/)<br>[GitHub](https://github.com/zst1406217/VR-Robo) |
+| 2024 | **Learning Visual Parkour from Generated Images** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.00083) | [Project](https://lucidsim.github.io)<br>[GitHub](https://github.com/lucidsim/lucidsim) |
 | 2022 | **NeRF2Real: Sim2real Transfer of Vision-guided Bipedal Motion Skills using Neural Radiance Fields** | [arXiv 2022.10](https://www.alphaxiv.org/abs/2210.04932) | — |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
@@ -633,54 +633,54 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.31863) | — |
+| 2026 | **Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.31863) | [Project](https://ada-bfm.github.io/)<br>[GitHub](https://github.com/freejager/Ada-BFM) |
 | 2026 | **Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.26420) | [Project](https://engineai-robotics.github.io/Awaken-HI/)<br>[GitHub](https://github.com/engineai-robotics/Awaken-HI) |
 | 2026 | **ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.25778) | [Project](https://mwondering.github.io/echo-bfm/)<br>[GitHub](https://github.com/Gamma-Robot/ECHO) |
 | 2026 | **TRACE: Efficient Transfer Learning for Neural Whole-Body Control Across Humanoid Embodiments** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.17999) | — |
-| 2026 | 🌟️ **P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.15833) | [GitHub](https://github.com/Roboparty/P-BFM) |
-| 2026 | 🌟️ **I-BFM: Reward-Conditioned Robust Humanoid Interaction via Unsupervised Reinforcement Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06129) | — |
-| 2026 | **ECHO-G: Embodied Co-speech Humanoid mOtion Generation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.39575) | — |
-| 2026 | **CrossBFM: Distilling a Shared Latent Behavior Space Across Humanoid Embodiments** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38087) | — |
-| 2026 | **X-WBC: A Cross-Embodiment Foundation Model for Humanoid Whole-Body Control** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.15213) | — |
-| 2026 | 🌟️ **ViBe: Visual Behavior Adaptation for Perceptive Humanoid Whole-Body Control** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.09918) | — |
-| 2026 | 🌟️ **PGMT: Perceptive General Motion Tracking for Humanoid Robots** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.08511) | — |
-| 2026 | **ADAPT: Agile Diffusion Action Priors for Robust and Steerable Online Text-Driven Humanoid Control** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.00677) | — |
-| 2026 | **GigaBrain-WBC-0.5: A Behavior World Model for Robust Humanoid Whole-Body Tracking with Environment Interaction** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.18234) | [GitHub](https://github.com/open-gigaai/giga-brain-wbc) |
-| 2026 | 🌟️ **Scaling Behavior Foundation Model for Humanoid Robots** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.15163) | [GitHub](https://github.com/zengweishuai/ScaleBFM) |
-| 2026 | **ReactiveBFM: Reactive Closed-Loop Motion Planning Towards Universal Humanoid Whole-Body Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.30362) | [GitHub](https://github.com/zjwzcx/ReactiveBFM) |
-| 2026 | **FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.28476) | [GitHub](https://github.com/lecar-lab/FADA-humanoid) |
+| 2026 | 🌟️ **P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.15833) | [Project](https://roboparty.github.io/P-BFM/)<br>[GitHub](https://github.com/Roboparty/P-BFM) |
+| 2026 | 🌟️ **I-BFM: Reward-Conditioned Robust Humanoid Interaction via Unsupervised Reinforcement Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06129) | [Project](https://iamhardworking.github.io/I-BFM/)<br>[GitHub](https://github.com/Roboparty/I-BFM-Code) |
+| 2026 | **ECHO-G: Embodied Co-speech Humanoid mOtion Generation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.39575) | [Project](https://echo-g-project.github.io/) |
+| 2026 | **CrossBFM: Distilling a Shared Latent Behavior Space Across Humanoid Embodiments** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38087) | [Project](https://dotandung.github.io/crossbfm/) |
+| 2026 | **X-WBC: A Cross-Embodiment Foundation Model for Humanoid Whole-Body Control** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.15213) | [Project](https://logosintelligencelab.github.io/x-wbc/) |
+| 2026 | 🌟️ **ViBe: Visual Behavior Adaptation for Perceptive Humanoid Whole-Body Control** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.09918) | [Project](https://lok-i.github.io/vibe-control/)<br>[GitHub](https://github.com/lok-i/vibe) |
+| 2026 | 🌟️ **PGMT: Perceptive General Motion Tracking for Humanoid Robots** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.08511) | [Project](https://luyili.github.io/pgmt/) |
+| 2026 | **ADAPT: Agile Diffusion Action Priors for Robust and Steerable Online Text-Driven Humanoid Control** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.00677) | [Project](https://wuyan01.github.io/ADAPT-project/) |
+| 2026 | **GigaBrain-WBC-0.5: A Behavior World Model for Robust Humanoid Whole-Body Tracking with Environment Interaction** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.18234) | [Project](https://shepherd1226.github.io/gigabrain-wbc-0.5/)<br>[GitHub](https://github.com/open-gigaai/giga-brain-wbc) |
+| 2026 | 🌟️ **Scaling Behavior Foundation Model for Humanoid Robots** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.15163) | [Project](https://scalebfm.github.io/)<br>[GitHub](https://github.com/zengweishuai/ScaleBFM) |
+| 2026 | **ReactiveBFM: Reactive Closed-Loop Motion Planning Towards Universal Humanoid Whole-Body Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.30362) | [Project](https://xiao-chen.tech/reactivebfm/)<br>[GitHub](https://github.com/zjwzcx/ReactiveBFM) |
+| 2026 | **FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.28476) | [Project](https://lecar-lab.github.io/FADA-humanoid/)<br>[GitHub](https://github.com/lecar-lab/FADA-humanoid) |
 | 2026 | **BFMTrack: Latent Sequence Optimization for Physics-Based Motion Tracking with Behavioral Foundation Models** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.25056) | — |
-| 2026 | **TEXEDO: Test Time Scaling for Controller-aware Language-conditioned Humanoid Motion Generation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.22998) | [GitHub](https://github.com/JianuoCao/TEXEDO) |
-| 2026 | 🌟️ **OMG: Omni-Modal Motion Generation for Generalist Humanoid Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.10340) | [GitHub](https://github.com/Tsinghua-MARS-Lab/OMG) |
+| 2026 | **TEXEDO: Test Time Scaling for Controller-aware Language-conditioned Humanoid Motion Generation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.22998) | [Project](https://jianuocao.github.io/TEXEDO/)<br>[GitHub](https://github.com/JianuoCao/TEXEDO) |
+| 2026 | 🌟️ **OMG: Omni-Modal Motion Generation for Generalist Humanoid Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.10340) | [Project](https://tsinghua-mars-lab.github.io/OMG/)<br>[GitHub](https://github.com/Tsinghua-MARS-Lab/OMG) |
 | 2026 | 🌟️ **Perceptive Behavior Foundation Model: Adapting Human Motion Priors to Robot-Centric Terrain** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08059) | — |
-| 2026 | 🌟️ **Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.03985) | [GitHub](https://github.com/GalaxyGeneralRobotics/Humanoid-GPT) |
+| 2026 | 🌟️ **Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.03985) | [Project](https://qizekun.github.io/Humanoid-GPT/)<br>[GitHub](https://github.com/GalaxyGeneralRobotics/Humanoid-GPT) |
 | 2026 | **CLAW: Composable Language-Annotated Whole-body Motion Generation** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.11251) | [GitHub](https://github.com/JianuoCao/CLAW) |
-| 2026 | **SafeFlow: Real-Time Text-Driven Humanoid Whole-Body Control via Physics-Guided Rectified Flow and Selective Safety Gating** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.23983) | — |
+| 2026 | **SafeFlow: Real-Time Text-Driven Humanoid Whole-Body Control via Physics-Guided Rectified Flow and Selective Safety Gating** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.23983) | [Project](https://hanbyelcho.info/safeflow/) |
 | 2026 | **ZeroWBC: Learning Natural Whole-Body Humanoid Interaction from Human Egocentric Data** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.09170) | — |
 | 2026 | **Iterative Closed-Loop Motion Synthesis for Scaling the Capabilities of Humanoid Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.21599) | — |
-| 2026 | 🌟️ **TextOp: Real-time Interactive Text-Driven Humanoid Robot Motion Generation and Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.07439) | [GitHub](https://github.com/TeleHuman/TextOp) |
-| 2026 | **FRoM-W1: Towards General Humanoid Whole-Body Control with Language Instructions** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.12799) | [GitHub](https://github.com/OpenMOSS/FRoM-W1) |
+| 2026 | 🌟️ **TextOp: Real-time Interactive Text-Driven Humanoid Robot Motion Generation and Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.07439) | [Project](https://text-op.github.io/)<br>[GitHub](https://github.com/TeleHuman/TextOp) |
+| 2026 | **FRoM-W1: Towards General Humanoid Whole-Body Control with Language Instructions** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.12799) | [Project](https://openmoss.ai/FRoM-W1/)<br>[GitHub](https://github.com/OpenMOSS/FRoM-W1) |
 | 2025– | **HumanoidVerse** | [arXiv 2025](https://www.alphaxiv.org/search?q=HumanoidVerse) | [GitHub](https://github.com/LeCAR-Lab/HumanoidVerse) |
-| 2025 | **UniAct: Unified Motion Generation and Action Streaming for Humanoid Robots** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.24321) | [GitHub](https://github.com/jnnan/uniact-code) |
+| 2025 | **UniAct: Unified Motion Generation and Action Streaming for Humanoid Robots** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.24321) | [Project](https://jnnan.github.io/uniact/)<br>[GitHub](https://github.com/jnnan/uniact-code) |
 | 2025 | **RoboMirror: Understand Before You Imitate for Video to Humanoid Locomotion** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.23649) | — |
-| 2025 | **Commanding Humanoid by Free-form Language: A Large Language Action Model with Unified Motion Vocabulary** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.22963) | — |
+| 2025 | **Commanding Humanoid by Free-form Language: A Large Language Action Model with Unified Motion Vocabulary** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.22963) | [Project](https://humanoidlla.github.io/) |
 | 2025 | **SENTINEL: A Fully End-to-End Language-Action Model for Humanoid Whole Body Control** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.19236) | — |
 | 2025 | **Unveiling the Impact of Data and Model Scaling on High-Level Control for Humanoid Robots** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.09241) | — |
-| 2025 | **Towards Adaptive Humanoid Control via Multi-Behavior Distillation and Reinforced Fine-Tuning** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.06371) | — |
-| 2025 | 🌟️ **BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.04131) | [GitHub](https://github.com/LeCAR-Lab/BFM-Zero) |
-| 2025 | **From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.14952) | [GitHub](https://github.com/gentlefress/RoboGhost) |
+| 2025 | **Towards Adaptive Humanoid Control via Multi-Behavior Distillation and Reinforced Fine-Tuning** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.06371) | [Project](https://ahc-humanoid.github.io) |
+| 2025 | 🌟️ **BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.04131) | [Project](https://lecar-lab.github.io/BFM-Zero/)<br>[GitHub](https://github.com/LeCAR-Lab/BFM-Zero) |
+| 2025 | **From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.14952) | [Project](https://gentlefress.github.io/roboghost-proj/)<br>[GitHub](https://github.com/gentlefress/RoboGhost) |
 | 2025 | 🌟️ **Behavior Foundation Model for Humanoid Robots** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.13780) | — |
-| 2025 |  🌟️ **BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.08241) | [GitHub](https://github.com/HybridRobotics/whole_body_tracking) |
+| 2025 |  🌟️ **BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.08241) | [Project](https://beyondmimic.github.io/)<br>[GitHub](https://github.com/HybridRobotics/whole_body_tracking) |
 | 2025 | **LeVERB: Humanoid Whole-Body Control with Latent Vision-Language Instruction** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.13751) | — |
-| 2025 | **RL from Physical Feedback: Aligning Large Motion Models with Humanoid Control** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.12769) | [GitHub](https://github.com/BeingBeyond/RLPF) |
+| 2025 | **RL from Physical Feedback: Aligning Large Motion Models with Humanoid Control** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.12769) | [Project](https://beingbeyond.github.io/RLPF/)<br>[GitHub](https://github.com/BeingBeyond/RLPF) |
 | 2025 | **From Motion to Behavior: Hierarchical Modeling of Humanoid Generative Behavior Control** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.00043) | [GitHub](https://github.com/jushengzhang/PHYLOMAN) |
 | 2025 | **Zero-Shot Adaptation of Behavioral Foundation Models to Unseen Dynamics** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.13150) | [GitHub](https://github.com/skylooop/BeliefConditionedFB) |
-| 2025 | **LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.21738) | [GitHub](https://github.com/YiyangShao2003/LangWBC) |
+| 2025 | **LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.21738) | [Project](https://langwbc.github.io)<br>[GitHub](https://github.com/YiyangShao2003/LangWBC) |
 | 2025 | 🌟️🌟️ **Zero-Shot Whole-Body Humanoid Control via Behavioral Foundation Models** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.11054) | [GitHub](https://github.com/facebookresearch/metamotivo) |
 | 2025 | **Fast Adaptation with Behavioral Foundation Models** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.07896) | — |
 | 2025 | **Task Tokens: A Flexible Approach to Adapting Behavior Foundation Models** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.22886) | [GitHub](https://github.com/rvainshtein/task-tokens) |
 | 2024 | **Finer Behavioral Foundation Models via Auto-Regressive Features and Advantage Weighting** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.04368) | — |
-| 2024 | **Harmon: Whole-Body Motion Generation of Humanoid Robots from Language Descriptions** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.12773) | — |
+| 2024 | **Harmon: Whole-Body Motion Generation of Humanoid Robots from Language Descriptions** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.12773) | [Project](https://ut-austin-rpl.github.io/Harmon/) |
 | 2022 | **Does Zero-Shot Reinforcement Learning Exist?** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.14935) | [GitHub](https://github.com/facebookresearch/controllable_agent) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
@@ -690,13 +690,13 @@
 |:----:|-------|-------|--------|
 | 2026 | **The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.11084) | [Project](https://aditya.bhatts.org/TheBlindSkateboarder/) |
 | 2026 | **Learning Agile Humanoid Dodgeball with Onboard Monocular Vision** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.01197) | — |
-| 2026 | **Reflex: Visually Grounded Reactive Humanoid Control** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12772) | — |
+| 2026 | **Reflex: Visually Grounded Reactive Humanoid Control** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12772) | [Project](https://toberj.github.io/reflex/)<br>[GitHub](https://github.com/ToberJ/reflex) |
 | 2026 | **RoboStriker: Latent-Space Strategic Games for Autonomous Humanoid Boxing** | [alphaXiv 2026.08](https://www.alphaxiv.org/abs/2608.16195) | — |
 | 2026 | **PAC-MAN: Perception-Aware CBF-RL for Whole-Body Safety in Humanoid Dodgeball** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.28623) | [Project](https://lzyang2000.github.io/perceptive_cbf_rl/)<br>[GitHub](https://github.com/lzyang2000/perceptive_cbf_rl) |
 | 2026 | **Cooperative Long Rope Skipping via Multi-Agent Reinforcement Learning** | [alphaXiv 2026.06](https://www.alphaxiv.org/abs/2606.08064) | — |
 | 2026 | 🌟️ **HumanX: Toward Agile and Generalizable Humanoid Interaction Skills from Human Videos** | [alphaXiv 2026.02](https://www.alphaxiv.org/abs/2602.02473) | [GitHub](https://github.com/wyhuai/human-x) |
-| 2025 | 🌟️ **VisualMimic: Visual Humanoid Loco-Manipulation via Motion Tracking and Generation** | [alphaXiv 2025.09](https://www.alphaxiv.org/abs/2509.20322) | [GitHub](https://github.com/visualmimic/VisualMimic) |
-| 2025 | **MotionLab: Unified Human Motion Generation and Editing via the Motion-Condition-Motion Paradigm** | [alphaXiv 2025.02](https://www.alphaxiv.org/abs/2502.02358) | [GitHub](https://github.com/Diouo/MotionLab) |
+| 2025 | 🌟️ **VisualMimic: Visual Humanoid Loco-Manipulation via Motion Tracking and Generation** | [alphaXiv 2025.09](https://www.alphaxiv.org/abs/2509.20322) | [Project](https://visualmimic.github.io)<br>[GitHub](https://github.com/visualmimic/VisualMimic) |
+| 2025 | **MotionLab: Unified Human Motion Generation and Editing via the Motion-Condition-Motion Paradigm** | [alphaXiv 2025.02](https://www.alphaxiv.org/abs/2502.02358) | [Project](https://diouo.github.io/motionlab.github.io/)<br>[GitHub](https://github.com/Diouo/MotionLab) |
 | 2024 | 🌟️ **SMPLOlympics: Sports Environments for Physically Simulated Humanoids** | [alphaXiv 2024.07](https://www.alphaxiv.org/abs/2407.00187) | [GitHub](https://github.com/SMPLOlympics/SMPLOlympics) |
 | 2022 | **VaRSM: Versatile Autonomous Racquet Sports Machine** | [alphaXiv 检索](https://www.alphaxiv.org/search?q=VaRSM%3A+Versatile+Autonomous+Racquet+Sports+Machine) · [DOI](https://doi.org/10.1109/iccps54341.2022.00025) | — |
 |   |   |   | [Back to top ↑](#table-of-contents) |
@@ -705,19 +705,19 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | 🌟️ **PingpongDuo: Agile Humanoid Table Tennis Doubles with Safe Team Coordination** | [alphaXiv 2026.10](https://www.alphaxiv.org/abs/2610.20579) | — |
-| 2026 | **From Hitter to Player: Separating Motor Execution and Strategy in Competitive Humanoid Table Tennis** | [alphaXiv 2026.10](https://www.alphaxiv.org/abs/2610.14067) | [GitHub（项目页）](https://github.com/mufanmufan/hitter-to-player) |
+| 2026 | 🌟️ **PingpongDuo: Agile Humanoid Table Tennis Doubles with Safe Team Coordination** | [alphaXiv 2026.10](https://www.alphaxiv.org/abs/2610.20579) | [Project](https://www.archon.tech/research/pingpongduo) |
+| 2026 | **From Hitter to Player: Separating Motor Execution and Strategy in Competitive Humanoid Table Tennis** | [alphaXiv 2026.10](https://www.alphaxiv.org/abs/2610.14067) | [Project](https://mufanmufan.github.io/hitter-to-player/)<br>[GitHub（项目页）](https://github.com/mufanmufan/hitter-to-player) |
 | 2026 | **Hardware Design for Table Tennis Robot Capable of Beating Professional Players** | [alphaXiv 2026.06](https://www.alphaxiv.org/abs/2606.26643) | — |
 | 2026 | **1000 Rallies: An Event-Camera Dataset and Real-Time Learned Ball-State Estimation for Robotic Table Tennis** | [alphaXiv 2026.06](https://www.alphaxiv.org/abs/2606.25620) | — |
-| 2026 | 🌟️ **SMASH: Mastering Scalable Whole-Body Skills for Humanoid Ping-Pong with Egocentric Vision** | [alphaXiv 2026.04](https://www.alphaxiv.org/abs/2604.01158) | — |
+| 2026 | 🌟️ **SMASH: Mastering Scalable Whole-Body Skills for Humanoid Ping-Pong with Egocentric Vision** | [alphaXiv 2026.04](https://www.alphaxiv.org/abs/2604.01158) | [Project](https://mmlab.hk/Smash/) |
 | 2026 | **Diff-Muscle: Efficient Learning for Musculoskeletal Robotic Table Tennis** | [alphaXiv 2026.03](https://www.alphaxiv.org/abs/2603.08617) | [GitHub](https://github.com/TaoshuaiZ/Diff-Muscle) |
 | 2026 | 🌟️ **Ace: Outplaying Elite Table Tennis Players with an Autonomous Robot** | [alphaXiv 检索](https://www.alphaxiv.org/search?q=Outplaying+Elite+Table+Tennis+Players+with+an+Autonomous+Robot) · [DOI](https://doi.org/10.1038/s41586-026-10338-5) | [GitHub（数据 / 伪代码）](https://github.com/SonyResearch/ace_public) |
 | 2025 | **Whole Body Model Predictive Control for Spin-Aware Quadrupedal Table Tennis** | [alphaXiv 2025.10](https://www.alphaxiv.org/abs/2510.08754) | — |
-| 2025 | 🌟️ **PACE: Physics Augmentation for Coordinated End-to-end Reinforcement Learning toward Versatile Humanoid Table Tennis** | [alphaXiv 2025.09](https://www.alphaxiv.org/abs/2509.21690) | [GitHub](https://github.com/purdue-tracelab/TTRL-ICRA2026) |
+| 2025 | 🌟️ **PACE: Physics Augmentation for Coordinated End-to-end Reinforcement Learning toward Versatile Humanoid Table Tennis** | [alphaXiv 2025.09](https://www.alphaxiv.org/abs/2509.21690) | [Project](https://purdue-tracelab.github.io/ttrobot.github.io/)<br>[GitHub](https://github.com/purdue-tracelab/TTRL-ICRA2026) |
 | 2025 | 🌟️ **HITTER: A HumanoId Table TEnnis Robot via Hierarchical Planning and Learning** | [alphaXiv 2025.08](https://www.alphaxiv.org/abs/2508.21043) | — |
-| 2025 | **SpikePingpong: High-Frequency Spike Vision-based Robot Learning for Precise Striking in Table Tennis Game** | [alphaXiv 2025.06](https://www.alphaxiv.org/abs/2506.06690) | [GitHub](https://github.com/PKUHaoWang/SpikePingpong) |
-| 2025 | **Towards Ball Spin and Trajectory Analysis in Table Tennis Broadcast Videos via Physically Grounded Synthetic-to-Real Transfer** | [alphaXiv 2025.04](https://www.alphaxiv.org/abs/2504.19863) | [GitHub](https://github.com/KieDani/SpinAndTrajectoryTableTennis) |
-| 2025 | **LATTE-MV: Learning to Anticipate Table Tennis Hits from Monocular Videos** | [alphaXiv 2025.03](https://www.alphaxiv.org/abs/2503.20936) | [GitHub](https://github.com/sastry-group/LATTE-MV) |
+| 2025 | **SpikePingpong: High-Frequency Spike Vision-based Robot Learning for Precise Striking in Table Tennis Game** | [alphaXiv 2025.06](https://www.alphaxiv.org/abs/2506.06690) | [Project](https://pkuhaowang.github.io/SpikePingpong/)<br>[GitHub](https://github.com/PKUHaoWang/SpikePingpong) |
+| 2025 | **Towards Ball Spin and Trajectory Analysis in Table Tennis Broadcast Videos via Physically Grounded Synthetic-to-Real Transfer** | [alphaXiv 2025.04](https://www.alphaxiv.org/abs/2504.19863) | [Project](https://kiedani.github.io/CVPRW2025/)<br>[GitHub](https://github.com/KieDani/SpinAndTrajectoryTableTennis) |
+| 2025 | **LATTE-MV: Learning to Anticipate Table Tennis Hits from Monocular Videos** | [alphaXiv 2025.03](https://www.alphaxiv.org/abs/2503.20936) | [Project](https://sastry-group.github.io/LATTE-MV/)<br>[GitHub](https://github.com/sastry-group/LATTE-MV) |
 | 2025 | **Catching Spinning Table Tennis Balls in Simulation with End-to-End Curriculum Reinforcement Learning** | [alphaXiv 检索](https://www.alphaxiv.org/search?q=Catching+Spinning+Table+Tennis+Balls+in+Simulation+with+End-to-End+Curriculum+Reinforcement+Learning) · [DOI](https://doi.org/10.1016/j.engappai.2025.111285) | — |
 | 2024 | 🌟️ **Achieving Human Level Competitive Robot Table Tennis** | [alphaXiv 2024.08](https://www.alphaxiv.org/abs/2408.03906) | [GitHub](https://github.com/google-deepmind/competitive_robot_table_tennis) |
 | 2024 | **Strategy and Skill Learning for Physics-based Table Tennis Animation** | [alphaXiv 2024.07](https://www.alphaxiv.org/abs/2407.16210) | [GitHub](https://github.com/jiashunwang/PhysicsPingPong) |
@@ -729,7 +729,7 @@
 | 2022 | **GoalsEye: Learning High Speed Precision Table Tennis on a Physical Robot** | [alphaXiv 2022.10](https://www.alphaxiv.org/abs/2210.03662) | — |
 | 2022 | **i-Sim2Real: Reinforcement Learning of Robotic Policies in Tight Human-Robot Interaction Loops** | [alphaXiv 2022.07](https://www.alphaxiv.org/abs/2207.06572) | — |
 | 2020 | **Sample-efficient Reinforcement Learning in Robotic Table Tennis** | [alphaXiv 2020.11](https://www.alphaxiv.org/abs/2011.03275) | — |
-| 2020 | **Learning to Play Table Tennis From Scratch using Muscular Robots** | [alphaXiv 2020.06](https://www.alphaxiv.org/abs/2006.05935) | [GitHub](https://github.com/intelligent-soft-robots/learning_table_tennis_from_scratch) |
+| 2020 | **Learning to Play Table Tennis From Scratch using Muscular Robots** | [alphaXiv 2020.06](https://www.alphaxiv.org/abs/2006.05935) | [Project](https://muscularTT.embodied.ml)<br>[GitHub](https://github.com/intelligent-soft-robots/learning_table_tennis_from_scratch) |
 | 2020 | **Robotic Table Tennis with Model-Free Reinforcement Learning** | [alphaXiv 2020.03](https://www.alphaxiv.org/abs/2003.14398) | — |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
@@ -737,12 +737,12 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **ATHLETE: Learning Reactive Humanoid Tennis via Trajectory-Guided Motion Matching** | [alphaXiv 2026.10](https://www.alphaxiv.org/abs/2610.13572) | [GitHub](https://github.com/HazinTihoa/athlete-humanoid-tennis) |
-| 2026 | 🌟️ **AdaPT: Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking** | [alphaXiv 2026.08](https://www.alphaxiv.org/abs/2608.20087) | [GitHub](https://github.com/noitom-robotics/AdaPT) |
-| 2026 | 🌟️ **TaskNPoint: How to Teach Your Humanoid to Hit a Backhand in Minutes** | [alphaXiv 2026.06](https://www.alphaxiv.org/abs/2606.26215) | [GitHub](https://github.com/wernerb43/tasknpoint) |
+| 2026 | **ATHLETE: Learning Reactive Humanoid Tennis via Trajectory-Guided Motion Matching** | [alphaXiv 2026.10](https://www.alphaxiv.org/abs/2610.13572) | [Project](https://hazintihoa.github.io/ATHLETE/)<br>[GitHub](https://github.com/HazinTihoa/athlete-humanoid-tennis) |
+| 2026 | 🌟️ **AdaPT: Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking** | [alphaXiv 2026.08](https://www.alphaxiv.org/abs/2608.20087) | [Project](https://humanoidtennis.github.io/AdaPT/)<br>[GitHub](https://github.com/noitom-robotics/AdaPT) |
+| 2026 | 🌟️ **TaskNPoint: How to Teach Your Humanoid to Hit a Backhand in Minutes** | [alphaXiv 2026.06](https://www.alphaxiv.org/abs/2606.26215) | [Project](https://ilonadem.github.io/tasknpoint_website/)<br>[GitHub](https://github.com/wernerb43/tasknpoint) |
 | 2026 | **CyboRacket: A Perception-to-Action Framework for Humanoid Racket Sports** | [alphaXiv 2026.03](https://www.alphaxiv.org/abs/2603.14605) | — |
-| 2026 | 🌟️ **Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data** | [alphaXiv 2026.03](https://www.alphaxiv.org/abs/2603.12686) | [GitHub](https://github.com/GalaxyGeneralRobotics/LATENT) |
-| 2023 | **Vid2Player3D: Learning Physically Simulated Tennis Skills from Broadcast Videos** | [alphaXiv 检索](https://www.alphaxiv.org/search?q=Learning+Physically+Simulated+Tennis+Skills+from+Broadcast+Videos) · [DOI](https://doi.org/10.1145/3592408) | [GitHub](https://github.com/nv-tlabs/vid2player3d) |
+| 2026 | 🌟️ **Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data** | [alphaXiv 2026.03](https://www.alphaxiv.org/abs/2603.12686) | [Project](https://zzk273.github.io/LATENT/)<br>[GitHub](https://github.com/GalaxyGeneralRobotics/LATENT) |
+| 2023 | **Vid2Player3D: Learning Physically Simulated Tennis Skills from Broadcast Videos** | [alphaXiv 检索](https://www.alphaxiv.org/search?q=Learning+Physically+Simulated+Tennis+Skills+from+Broadcast+Videos) · [DOI](https://doi.org/10.1145/3592408) | [Project](https://research.nvidia.com/labs/toronto-ai/vid2player3d/)<br>[GitHub](https://github.com/nv-tlabs/vid2player3d) |
 | 2023 | **Ball Tracking and Trajectory Prediction System for Tennis Robots** | [alphaXiv 检索](https://www.alphaxiv.org/search?q=Ball+Tracking+and+Trajectory+Prediction+System+for+Tennis+Robots) · [DOI](https://doi.org/10.1093/jcde/qwad054) | — |
 | 2022 | **ESTHER: Athletic Mobile Manipulator System for Robotic Wheelchair Tennis** | [alphaXiv 2022.10](https://www.alphaxiv.org/abs/2210.02517) | — |
 |   |   |   | [Back to top ↑](#table-of-contents) |
@@ -752,11 +752,11 @@
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
 | 2026 | **Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.03794) | — |
-| 2026 | **Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data** | [alphaXiv 2026.09](https://www.alphaxiv.org/abs/2609.31840) | — |
+| 2026 | **Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data** | [alphaXiv 2026.09](https://www.alphaxiv.org/abs/2609.31840) | [Project](https://sunlight02.github.io/humanoid-badminton/) |
 | 2026 | **Learning Human-Like Badminton Skills for Humanoid Robots** | [alphaXiv 2026.02](https://www.alphaxiv.org/abs/2602.08370) | — |
-| 2025 | **Humanoid Whole-Body Badminton via an Annealed Reinforcement Learning Curriculum** | [alphaXiv 2025.11](https://www.alphaxiv.org/abs/2511.11218) | [GitHub（项目页）](https://github.com/Humanoid-Badminton/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning) |
+| 2025 | **Humanoid Whole-Body Badminton via an Annealed Reinforcement Learning Curriculum** | [alphaXiv 2025.11](https://www.alphaxiv.org/abs/2511.11218) | [Project](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning/)<br>[GitHub（项目页）](https://github.com/Humanoid-Badminton/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning) |
 | 2025 | 🌟️ **Learning Coordinated Badminton Skills for Legged Manipulators** | [alphaXiv 2025.05](https://www.alphaxiv.org/abs/2505.22974) | [GitHub](https://github.com/nolie-rolie/athletic-loco-manipulation) |
-| 2025 | **Integrating Learning-Based Manipulation and Physics-Based Locomotion for Whole-Body Badminton Robot Control** | [alphaXiv 2025.04](https://www.alphaxiv.org/abs/2504.17771) | — |
+| 2025 | **Integrating Learning-Based Manipulation and Physics-Based Locomotion for Whole-Body Badminton Robot Control** | [alphaXiv 2025.04](https://www.alphaxiv.org/abs/2504.17771) | [Project](https://dreamstarring.github.io/HAMLET/) |
 | 2025 | **Imitation-relaxation Reinforcement Learning for Sparse Badminton Strikes via Dynamic Trajectory Generation** | [alphaXiv 检索](https://www.alphaxiv.org/search?q=Imitation-relaxation+Reinforcement+Learning+for+Sparse+Badminton+Strikes+via+Dynamic+Trajectory+Generation) · [DOI](https://doi.org/10.3389/fnbot.2025.1649870) | — |
 | 2022 | **A Novel Method of Shuttlecock Trajectory Tracking and Prediction for a Badminton Robot** | [alphaXiv 检索](https://www.alphaxiv.org/search?q=A+Novel+Method+of+Shuttlecock+Trajectory+Tracking+and+Prediction+for+a+Badminton+Robot) · [DOI](https://doi.org/10.1017/s0263574721001053) | — |
 |   |   |   | [Back to top ↑](#table-of-contents) |
@@ -767,18 +767,18 @@
 |:----:|-------|-------|--------|
 | 2026 | **Joga: Learning Agile Humanoid Soccer Skills with Active Vision** | [Paper 2026.11](https://www.alphaxiv.org/abs/2611.joga-humanoid-soccer) | [Project](https://joga.csail.mit.edu/) |
 | 2026 | **Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.06564) | — |
-| 2026 | **DAVIS: A Depth-Only End-to-End Active-Vision Framework for Humanoid Soccer Skills** | [alphaXiv 2026.09](https://www.alphaxiv.org/abs/2609.28175) | — |
-| 2026 | 🌟️ **SkillX: Unified Multi-Skill Policy Learning for Humanoid Soccer** | [alphaXiv 2026.09](https://www.alphaxiv.org/abs/2609.06718) | — |
-| 2026 | **RoboNaldo: Accurate, Stable and Powerful Humanoid Soccer Shooting via Motion-Guided Curriculum Reinforcement Learning** | [alphaXiv 2026.06](https://www.alphaxiv.org/abs/2606.11092) | [GitHub](https://github.com/OpenDriveLab/RoboNaldo) |
-| 2026 | **Learning Soccer Skills for Humanoid Robots: A Progressive Perception-Action Framework** | [alphaXiv 2026.02](https://www.alphaxiv.org/abs/2602.05310) | [GitHub](https://github.com/TeleHuman/HumanoidSoccer) |
-| 2025 | **Learning Agile Striker Skills for Humanoid Soccer Robots from Noisy Sensory Input** | [alphaXiv 2025.12](https://www.alphaxiv.org/abs/2512.06571) | [GitHub](https://github.com/Daffan/humanoid-soccer) |
-| 2025 | **Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots** | [alphaXiv 2025.11](https://www.alphaxiv.org/abs/2511.03996) | — |
-| 2025 | 🌟️ **Humanoid Goalkeeper: Learning from Position Conditioned Task-Motion Constraints** | [alphaXiv 2025.10](https://www.alphaxiv.org/abs/2510.18002) | [GitHub](https://github.com/InternRobotics/Humanoid-Goalkeeper) |
+| 2026 | **DAVIS: A Depth-Only End-to-End Active-Vision Framework for Humanoid Soccer Skills** | [alphaXiv 2026.09](https://www.alphaxiv.org/abs/2609.28175) | [Project](https://thusi-lab.github.io/DAVIS/) |
+| 2026 | 🌟️ **SkillX: Unified Multi-Skill Policy Learning for Humanoid Soccer** | [alphaXiv 2026.09](https://www.alphaxiv.org/abs/2609.06718) | [Project](https://yzc0731.github.io/SkillX/) |
+| 2026 | **RoboNaldo: Accurate, Stable and Powerful Humanoid Soccer Shooting via Motion-Guided Curriculum Reinforcement Learning** | [alphaXiv 2026.06](https://www.alphaxiv.org/abs/2606.11092) | [Project](https://opendrivelab.com/RoboNaldo/)<br>[GitHub](https://github.com/OpenDriveLab/RoboNaldo) |
+| 2026 | **Learning Soccer Skills for Humanoid Robots: A Progressive Perception-Action Framework** | [alphaXiv 2026.02](https://www.alphaxiv.org/abs/2602.05310) | [Project](https://kongjipeng.github.io/projects/paid/)<br>[GitHub](https://github.com/TeleHuman/HumanoidSoccer) |
+| 2025 | **Learning Agile Striker Skills for Humanoid Soccer Robots from Noisy Sensory Input** | [alphaXiv 2025.12](https://www.alphaxiv.org/abs/2512.06571) | [Project](https://humanoidsoccer.github.io)<br>[GitHub](https://github.com/Daffan/humanoid-soccer) |
+| 2025 | **Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots** | [alphaXiv 2025.11](https://www.alphaxiv.org/abs/2511.03996) | [Project](https://humanoid-kick.github.io) |
+| 2025 | 🌟️ **Humanoid Goalkeeper: Learning from Position Conditioned Task-Motion Constraints** | [alphaXiv 2025.10](https://www.alphaxiv.org/abs/2510.18002) | [Project](https://humanoid-goalkeeper.github.io/Goalkeeper/)<br>[GitHub](https://github.com/InternRobotics/Humanoid-Goalkeeper) |
 | 2025 | **Toward Real-World Cooperative and Competitive Soccer with Quadrupedal Robot Teams** | [alphaXiv 2025.05](https://www.alphaxiv.org/abs/2505.13834) | — |
-| 2025 | **Dribble Master: Learning Agile Humanoid Dribbling through Legged Locomotion** | [alphaXiv 2025.05](https://www.alphaxiv.org/abs/2505.12679) | [GitHub](https://github.com/Zhuoheng0910/DribbleMaster) |
-| 2024 | **Preferenced Oracle Guided Multi-mode Policies for Dynamic Bipedal Loco-Manipulation** | [alphaXiv 2024.10](https://www.alphaxiv.org/abs/2410.01030) | [GitHub](https://github.com/DRCL-USC/ogmp_isaac) |
+| 2025 | **Dribble Master: Learning Agile Humanoid Dribbling through Legged Locomotion** | [alphaXiv 2025.05](https://www.alphaxiv.org/abs/2505.12679) | [Project](https://zhuoheng0910.github.io/dribble-master/)<br>[GitHub](https://github.com/Zhuoheng0910/DribbleMaster) |
+| 2024 | **Preferenced Oracle Guided Multi-mode Policies for Dynamic Bipedal Loco-Manipulation** | [alphaXiv 2024.10](https://www.alphaxiv.org/abs/2410.01030) | [Project](https://indweller.github.io/ogmplm/)<br>[GitHub](https://github.com/DRCL-USC/ogmp_isaac) |
 | 2023 | **Learning Agile Soccer Skills for a Bipedal Robot with Deep Reinforcement Learning** | [alphaXiv 2023.04](https://www.alphaxiv.org/abs/2304.13653) | — |
-| 2023 | 🌟️ **DribbleBot: Dynamic Legged Manipulation in the Wild** | [alphaXiv 2023.04](https://www.alphaxiv.org/abs/2304.01159) | [GitHub](https://github.com/Improbable-AI/dribblebot) |
+| 2023 | 🌟️ **DribbleBot: Dynamic Legged Manipulation in the Wild** | [alphaXiv 2023.04](https://www.alphaxiv.org/abs/2304.01159) | [Project](https://gmargo11.github.io/dribblebot/)<br>[GitHub](https://github.com/Improbable-AI/dribblebot) |
 | 2022 | **Creating a Dynamic Quadrupedal Robotic Goalkeeper with Reinforcement Learning** | [alphaXiv 2022.10](https://www.alphaxiv.org/abs/2210.04435) | — |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
@@ -786,20 +786,20 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2025 | **Learning to Ball: Composing Policies for Long-Horizon Basketball Moves** | [alphaXiv 2025.09](https://www.alphaxiv.org/abs/2509.22442) | [GitHub](https://github.com/xupei0610/basketball) |
-| 2025 | 🌟️ **SkillMimic-V2: Learning Robust and Generalizable Interaction Skills from Sparse and Noisy Demonstrations** | [alphaXiv 2025.05](https://www.alphaxiv.org/abs/2505.02094) | [GitHub](https://github.com/Ingrid789/SkillMimic-V2) |
-| 2024 | 🌟️ **SkillMimic: Learning Basketball Interaction Skills from Demonstrations** | [alphaXiv 2024.08](https://www.alphaxiv.org/abs/2408.15270) | [GitHub](https://github.com/wyhuai/SkillMimic) |
-| 2023 | **PhysHOI: Physics-Based Imitation of Dynamic Human-Object Interaction** | [alphaXiv 2023.12](https://www.alphaxiv.org/abs/2312.04393) | [GitHub](https://github.com/wyhuai/PhysHOI) |
+| 2025 | **Learning to Ball: Composing Policies for Long-Horizon Basketball Moves** | [alphaXiv 2025.09](https://www.alphaxiv.org/abs/2509.22442) | [Project](https://pei-xu.github.io/basketball)<br>[GitHub](https://github.com/xupei0610/basketball) |
+| 2025 | 🌟️ **SkillMimic-V2: Learning Robust and Generalizable Interaction Skills from Sparse and Noisy Demonstrations** | [alphaXiv 2025.05](https://www.alphaxiv.org/abs/2505.02094) | [Project](https://ingrid789.github.io/SkillMimicV2/)<br>[GitHub](https://github.com/Ingrid789/SkillMimic-V2) |
+| 2024 | 🌟️ **SkillMimic: Learning Basketball Interaction Skills from Demonstrations** | [alphaXiv 2024.08](https://www.alphaxiv.org/abs/2408.15270) | [Project](https://ingrid789.github.io/SkillMimic/)<br>[GitHub](https://github.com/wyhuai/SkillMimic) |
+| 2023 | **PhysHOI: Physics-Based Imitation of Dynamic Human-Object Interaction** | [alphaXiv 2023.12](https://www.alphaxiv.org/abs/2312.04393) | [Project](https://wyhuai.github.io/physhoi-page/)<br>[GitHub](https://github.com/wyhuai/PhysHOI) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### 6.6 Humanoid Datasets & Benchmarks
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.11989) | — |
-| 2026 | **LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.01678) | — |
-| 2026 | **HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.36260) | — |
-| 2026 | **LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.30876) | — |
+| 2026 | **HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.11989) | [Project](https://humanoiddojo.github.io/)<br>[GitHub](https://github.com/HumanoidDojo/HumanoidDojo-Benchmark) |
+| 2026 | **LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.01678) | [Project](https://zhutengjie.github.io/LocoMan_page/)<br>[GitHub](https://github.com/LocoManBench/LocoMan) |
+| 2026 | **HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.36260) | [Project](https://guanyucai-sjtu.github.io/huscale-project-page/)<br>[GitHub](https://github.com/GuanyuCai-SJTU/Huscale) |
+| 2026 | **LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.30876) | [Project](https://locomanilab.github.io/)<br>[GitHub](https://github.com/Gamma-Robot/LocoManiLab) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ## 7. Animation / Motion Synthesis
@@ -813,11 +813,11 @@
 | 2025 | **Feature-Based vs. GAN-Based Learning from Demonstrations: When and Why** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.05906) | — |
 | 2025 | **AMOR: Adaptive Character Control through Multi-Objective Reinforcement Learning** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.23708) | — |
 | 2023 | 🌟️🌟️ **PHC: Perpetual Humanoid Control for Real-time Simulated Avatars** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.06456) | [GitHub](https://github.com/ZhengyiLuo/PHC) |
-| 2023 | **DiffMimic: Efficient Motion Mimicking with Differentiable Physics** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2304.03274) | [GitHub](https://github.com/jiawei-ren/diffmimic) |
+| 2023 | **DiffMimic: Efficient Motion Mimicking with Differentiable Physics** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2304.03274) | [Project](https://diffmimic.github.io/)<br>[GitHub](https://github.com/jiawei-ren/diffmimic) |
 | 2021 | 🌟️ **AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control** | [arXiv 2021.04](https://www.alphaxiv.org/abs/2104.02180) | [GitHub](https://github.com/isaac-sim/IsaacGymEnvs) |
-| 2019 | **Advantage-Weighted Regression: Simple and Scalable Off-Policy Reinforcement Learning** | [arXiv 2019.10](https://www.alphaxiv.org/abs/1910.00177) | [GitHub](https://github.com/xbpeng/awr) |
+| 2019 | **Advantage-Weighted Regression: Simple and Scalable Off-Policy Reinforcement Learning** | [arXiv 2019.10](https://www.alphaxiv.org/abs/1910.00177) | [Project](https://xbpeng.github.io/projects/AWR/index.html)<br>[GitHub](https://github.com/xbpeng/awr) |
 | 2018 | **SFV: Reinforcement Learning of Physical Skills from Videos** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.03599) | — |
-| 2018 |  🌟️ **DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills** | [arXiv 2018.04](https://www.alphaxiv.org/abs/1804.02717) | [GitHub](https://github.com/xbpeng/DeepMimic) |
+| 2018 |  🌟️ **DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills** | [arXiv 2018.04](https://www.alphaxiv.org/abs/1804.02717) | [Project](https://xbpeng.github.io/projects/DeepMimic/index.html)<br>[GitHub](https://github.com/xbpeng/DeepMimic) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### [7.2 InterMimic](#62-loco-manipulation)
@@ -828,26 +828,26 @@
 |:----:|-------|-------|--------|
 | 2026 | **One Policy, Many Bodies: Cooperative Human-Object Interaction with Heterogeneous Teams** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.30312) | — |
 | 2026 | **Unifying Physics-Based Humanoid Interaction with a Context-Conditioned Interaction Prior** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.06591) | [Project](https://jiann-li.github.io/chip-project/)<br>[GitHub](https://github.com/jiann-li/chip_release) |
-| 2026 | **HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object-Interaction** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.16222) | [GitHub](https://github.com/noitom-robotics/hiphi) |
+| 2026 | **HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object-Interaction** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.16222) | [Project](https://noitom-robotics.github.io/hiphi/)<br>[GitHub](https://github.com/noitom-robotics/hiphi) |
 | 2026 | **WristMimic: Full-Body Humanoid Control with Wrist-Guided Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.06438) | — |
-| 2026 | **InterPrior: Scaling Generative Control for Physics-Based Human-Object Interactions** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06035) | — |
+| 2026 | **InterPrior: Scaling Generative Control for Physics-Based Human-Object Interactions** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06035) | [Project](https://sirui-xu.github.io/InterPrior/)<br>[GitHub](https://github.com/Sirui-Xu/InterPrior) |
 | 2025 | **Efficient and Scalable Monocular Human-Object Interaction Motion Reconstruction** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.00960) | [GitHub](https://github.com/wenboran2002/open4dhoi_code) |
-| 2025 | **InterAct: Advancing Large-Scale Versatile 3D Human-Object Interaction Generation** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.09555) | [GitHub](https://github.com/wzyabcas/InterAct) |
+| 2025 | **InterAct: Advancing Large-Scale Versatile 3D Human-Object Interaction Generation** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.09555) | [Project](https://sirui-xu.github.io/InterAct/)<br>[GitHub](https://github.com/wzyabcas/InterAct) |
 | 2025 | **LHM-Humanoid: Long-Horizon Human Motion Control for Continuous Object Transport** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.16943) | — |
-| 2025 | **SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.14120) | — |
-| 2025 | **MAMMA: Markerless & Automatic Multi-Person Motion Action Capture** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.13040) | [GitHub](https://github.com/cuevhv/mamma) |
-| 2025 | **MaskedManipulator: Versatile Whole-Body Manipulation** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.19086) | [GitHub](https://github.com/NVlabs/ProtoMotions) |
+| 2025 | **SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.14120) | [Project](https://xingxingzuo.github.io/simgen_hoi/) |
+| 2025 | **MAMMA: Markerless & Automatic Multi-Person Motion Action Capture** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.13040) | [Project](https://mamma.is.tue.mpg.de)<br>[GitHub](https://github.com/cuevhv/mamma) |
+| 2025 | **MaskedManipulator: Versatile Whole-Body Manipulation** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.19086) | [Project](https://research.nvidia.com/labs/par/maskedmanipulator/)<br>[GitHub](https://github.com/NVlabs/ProtoMotions) |
 | 2025 | **Emergent Active Perception and Dexterity of Simulated Humanoids from Visual Reinforcement Learning** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.12278) | — |
-| 2025 | **PICO: Reconstructing 3D People In Contact with Objects** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.17695) | [GitHub](https://github.com/alparius/pico) |
-| 2025 | **HUMOTO: A 4D Dataset of Mocap Human Object Interactions** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.10414) | [GitHub](https://github.com/Jiaxin-Lu/humoto) |
-| 2025 | 🌟️ **TokenHSI: Unified Synthesis of Physical Human-Scene Interactions through Task Tokenization** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.19901) | [GitHub](https://github.com/liangpan99/TokenHSI) |
-| 2025 | 🌟️ **InterMimic: Towards Universal Whole-Body Control for Physics-Based Human-Object Interactions** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.20390) | [GitHub](https://github.com/Sirui-Xu/InterMimic) |
+| 2025 | **PICO: Reconstructing 3D People In Contact with Objects** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.17695) | [Project](https://pico.is.tue.mpg.de)<br>[GitHub](https://github.com/alparius/pico) |
+| 2025 | **HUMOTO: A 4D Dataset of Mocap Human Object Interactions** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.10414) | [Project](https://jiaxin-lu.github.io/humoto/)<br>[GitHub](https://github.com/Jiaxin-Lu/humoto) |
+| 2025 | 🌟️ **TokenHSI: Unified Synthesis of Physical Human-Scene Interactions through Task Tokenization** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.19901) | [Project](https://liangpan99.github.io/TokenHSI/)<br>[GitHub](https://github.com/liangpan99/TokenHSI) |
+| 2025 | 🌟️ **InterMimic: Towards Universal Whole-Body Control for Physics-Based Human-Object Interactions** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.20390) | [Project](https://sirui-xu.github.io/InterMimic/)<br>[GitHub](https://github.com/Sirui-Xu/InterMimic) |
 | 2024 | **Omnigrasp: Grasping Diverse Objects with Simulated Humanoids** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.11385) | [GitHub](https://github.com/ZhengyiLuo/Omnigrasp) |
-| 2024 | **CORE4D: A 4D Human-Object-Human Interaction Dataset for Collaborative Object REarrangement** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.19353) | [GitHub](https://github.com/leolyliu/CORE4D-Instructions) |
-| 2024 | 🌟️ **Human-Object Interaction from Human-Level Instructions** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2406.17840) | [GitHub](https://github.com/zhenkirito123/hoifhli_release)<br>[GitHub](https://github.com/lijiaman/omomo_release) |
-| 2024 | 🌟️ **CooHOI: Learning Cooperative Human-Object Interaction with Manipulated Object Dynamics** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2406.14558) | [GitHub](https://github.com/Winston-Gu/CooHOI) |
-| 2024 | **AnySkill: Learning Open-Vocabulary Physical Skill for Interactive Agents** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.12835) | [GitHub](https://github.com/jiemingcui/anyskill) |
-| 2024 | **Inter-X: Towards Versatile Human-Human Interaction Analysis** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.16051) | [GitHub](https://github.com/liangxuy/Inter-X) |
+| 2024 | **CORE4D: A 4D Human-Object-Human Interaction Dataset for Collaborative Object REarrangement** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.19353) | [Project](https://core4d.github.io/)<br>[GitHub](https://github.com/leolyliu/CORE4D-Instructions) |
+| 2024 | 🌟️ **Human-Object Interaction from Human-Level Instructions** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2406.17840) | [Project](https://hoifhli.github.io/)<br>[GitHub](https://github.com/zhenkirito123/hoifhli_release)<br>[GitHub](https://github.com/lijiaman/omomo_release) |
+| 2024 | 🌟️ **CooHOI: Learning Cooperative Human-Object Interaction with Manipulated Object Dynamics** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2406.14558) | [Project](https://gao-jiawei.com/CooHOI/)<br>[GitHub](https://github.com/Winston-Gu/CooHOI) |
+| 2024 | **AnySkill: Learning Open-Vocabulary Physical Skill for Interactive Agents** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.12835) | [Project](https://anyskill.github.io/)<br>[GitHub](https://github.com/jiemingcui/anyskill) |
+| 2024 | **Inter-X: Towards Versatile Human-Human Interaction Analysis** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.16051) | [Project](https://liangxuy.github.io/inter-x/)<br>[GitHub](https://github.com/liangxuy/Inter-X) |
 | 2023 | **Hierarchical Planning and Control for Box Loco-Manipulation** | [arXiv 2023.06](https://www.alphaxiv.org/abs/2306.09532) | [GitHub](https://github.com/ZhaomingXie/box_manipulation_release) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
@@ -855,11 +855,11 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **TERRA: Terrain-Aware Reconstruction, Retargeting and Control for Musculoskeletal Locomotion** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38653) | — |
+| 2026 | **TERRA: Terrain-Aware Reconstruction, Retargeting and Control for Musculoskeletal Locomotion** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38653) | [Project](https://cnai.epfl.ch/terra/)<br>[GitHub](https://github.com/amathislab/terra) |
 | 2025 | 🌟️ **PARC: Physics-based Augmentation with Reinforcement Learning for Character Controllers** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.04002) | [GitHub](https://github.com/mshoe/PARC) |
-| 2025 | **Physics-Based Motion Imitation with Adversarial Differential Discriminators** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.04961) | [GitHub](https://github.com/xbpeng/MimicKit) |
-| 2025 | 🌟️ **HIL: Hybrid Imitation Learning of Diverse Parkour Skills from Videos** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.12619) | [GitHub](https://github.com/jiashunwang/Hybrid-Motion-Imitation) |
-| 2024 | 🌟️ **Hierarchical World Models as Visual Whole-Body Humanoid Controllers** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.18418) | [GitHub](https://github.com/nicklashansen/puppeteer) |
+| 2025 | **Physics-Based Motion Imitation with Adversarial Differential Discriminators** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.04961) | [Project](https://add-moo.github.io/)<br>[GitHub](https://github.com/xbpeng/MimicKit) |
+| 2025 | 🌟️ **HIL: Hybrid Imitation Learning of Diverse Parkour Skills from Videos** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.12619) | [Project](https://jiashunwang.github.io/HIL/)<br>[GitHub](https://github.com/jiashunwang/Hybrid-Motion-Imitation) |
+| 2024 | 🌟️ **Hierarchical World Models as Visual Whole-Body Humanoid Controllers** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.18418) | [Project](https://www.nicklashansen.com/rlpuppeteer/)<br>[GitHub](https://github.com/nicklashansen/puppeteer) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### [7.4 MimicGen](#64-behavior-foundation-models-bfm)
@@ -870,23 +870,23 @@
 |:----:|-------|-------|--------|
 | 2026 | **Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.35514) | [Project](https://simon-agentic-humanoid.github.io) |
 | 2026 | **Comet: Growing Full-Body Motion from Egocentric Observations** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.25656) | [Project](https://research.nvidia.com/labs/dair/comet/) |
-| 2026 | **Video Models are Excellent Motion Models** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.32432) | — |
-| 2026 | **Kimodo: Scaling Controllable Human Motion Generation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.15546) | [GitHub](https://github.com/nv-tlabs/kimodo) |
-| 2025 | **Go to Zero: Towards Zero-shot Motion Generation with Million-scale Data** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.07095) | [GitHub](https://github.com/VankouF/MotionMillion-Codes) |
-| 2025 | 🌟️ **GENMO: A GENeralist Model for Human MOtion** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.01425) | [GitHub](https://github.com/NVlabs/GENMO) |
+| 2026 | **Video Models are Excellent Motion Models** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.32432) | [Project](https://video-beats-motion.github.io/) |
+| 2026 | **Kimodo: Scaling Controllable Human Motion Generation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.15546) | [Project](https://research.nvidia.com/labs/sil/projects/kimodo/)<br>[GitHub](https://github.com/nv-tlabs/kimodo) |
+| 2025 | **Go to Zero: Towards Zero-shot Motion Generation with Million-scale Data** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.07095) | [Project](https://vankouf.github.io/MotionMillion/)<br>[GitHub](https://github.com/VankouF/MotionMillion-Codes) |
+| 2025 | 🌟️ **GENMO: A GENeralist Model for Human MOtion** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.01425) | [Project](https://research.nvidia.com/labs/dair/gem/)<br>[GitHub](https://github.com/NVlabs/GENMO) |
 | 2024 | **Robot Motion Diffusion Model: Motion Generation for Robotic Characters** | [Paper 2024.12](https://doi.org/10.1145/3680528.3687626) | [Project](https://cgl.ethz.ch/publications/papers/paperSer24c.php) |
-| 2024 | **LaMP: Language-Motion Pretraining for Motion Generation, Retrieval, and Captioning** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.07093) | [GitHub](https://github.com/gentlefress/LaMP) |
-| 2024 | **Flexible Motion In-betweening with Diffusion Models** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.11126) | [GitHub](https://github.com/setarehc/diffusion-motion-inbetweening) |
-| 2024 | 🌟️ **Multi-Track Timeline Control for Text-Driven 3D Human Motion Generation** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.08559) | [GitHub](https://github.com/nv-tlabs/stmc) |
+| 2024 | **LaMP: Language-Motion Pretraining for Motion Generation, Retrieval, and Captioning** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.07093) | [Project](https://aigc3d.github.io/LaMP/)<br>[GitHub](https://github.com/gentlefress/LaMP) |
+| 2024 | **Flexible Motion In-betweening with Diffusion Models** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.11126) | [Project](https://setarehc.github.io/CondMDI/)<br>[GitHub](https://github.com/setarehc/diffusion-motion-inbetweening) |
+| 2024 | 🌟️ **Multi-Track Timeline Control for Text-Driven 3D Human Motion Generation** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.08559) | [Project](https://mathis.petrovich.fr/stmc/)<br>[GitHub](https://github.com/nv-tlabs/stmc) |
 | 2023 | 🌟️ **OmniControl: Control Any Joint at Any Time for Human Motion Generation** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.08580) | [GitHub](https://github.com/neu-vi/omnicontrol) |
-| 2023 | **TEDi: Temporally-Entangled Diffusion for Long-Term Motion Synthesis** | [arXiv 2023.07](https://www.alphaxiv.org/abs/2307.15042) | [GitHub](https://github.com/threedle/TEDi) |
-| 2023 | **Interactive Character Control with Auto-Regressive Motion Diffusion Models** | [arXiv 2023.06](https://www.alphaxiv.org/abs/2306.00416) | [GitHub](https://github.com/Yi-Shi94/AMDM) |
+| 2023 | **TEDi: Temporally-Entangled Diffusion for Long-Term Motion Synthesis** | [arXiv 2023.07](https://www.alphaxiv.org/abs/2307.15042) | [Project](https://threedle.github.io/TEDi/)<br>[GitHub](https://github.com/threedle/TEDi) |
+| 2023 | **Interactive Character Control with Auto-Regressive Motion Diffusion Models** | [arXiv 2023.06](https://www.alphaxiv.org/abs/2306.00416) | [Project](https://yi-shi94.github.io/amdm_page/)<br>[GitHub](https://github.com/Yi-Shi94/AMDM) |
 | 2023 | **Example-based Motion Synthesis via Generative Motion Matching** | [arXiv 2023.06](https://www.alphaxiv.org/abs/2306.00378) | [GitHub](https://github.com/wyysf-98/GenMM) |
-| 2023 | 🌟️ **Guided Motion Diffusion for Controllable Human Motion Synthesis** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.12577) | [GitHub](https://github.com/korrawe/guided-motion-diffusion) |
-| 2023 | **InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions** | [arXiv 2023.04](https://www.alphaxiv.org/abs/2304.05684) | [GitHub](https://github.com/tr3e/InterGen) |
-| 2023 | **Trace and Pace: Controllable Pedestrian Animation via Guided Trajectory Diffusion** | [arXiv 2023.04](https://www.alphaxiv.org/abs/2304.01893) | [GitHub](https://github.com/nv-tlabs/trace) |
-| 2023 | **Human Motion Diffusion as a Generative Prior** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.01418) | [GitHub](https://github.com/priorMDM/priorMDM) |
-| 2022 | 🌟️ **Human Motion Diffusion Model** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.14916) | [GitHub](https://github.com/GuyTevet/motion-diffusion-model)<br>[GitHub](https://github.com/priorMDM/priorMDM) |
+| 2023 | 🌟️ **Guided Motion Diffusion for Controllable Human Motion Synthesis** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.12577) | [Project](https://korrawe.github.io/gmd-project/)<br>[GitHub](https://github.com/korrawe/guided-motion-diffusion) |
+| 2023 | **InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions** | [arXiv 2023.04](https://www.alphaxiv.org/abs/2304.05684) | [Project](https://tr3e.github.io/intergen-page/)<br>[GitHub](https://github.com/tr3e/InterGen) |
+| 2023 | **Trace and Pace: Controllable Pedestrian Animation via Guided Trajectory Diffusion** | [arXiv 2023.04](https://www.alphaxiv.org/abs/2304.01893) | [Project](https://research.nvidia.com/labs/toronto-ai/trace-pace/)<br>[GitHub](https://github.com/nv-tlabs/trace) |
+| 2023 | **Human Motion Diffusion as a Generative Prior** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.01418) | [Project](https://priormdm.github.io/priorMDM-page/)<br>[GitHub](https://github.com/priorMDM/priorMDM) |
+| 2022 | 🌟️ **Human Motion Diffusion Model** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.14916) | [Project](https://guytevet.github.io/mdm-page/)<br>[GitHub](https://github.com/GuyTevet/motion-diffusion-model)<br>[GitHub](https://github.com/priorMDM/priorMDM) |
 | 2021 | **Robust Motion In-betweening** | [arXiv 2021.02](https://www.alphaxiv.org/abs/2102.04942) | [GitHub](https://github.com/ubisoft/ubisoft-laforge-animation-dataset) |
 | 2020 | **Learning to Generate Diverse Dance Motions with Transformer** | [arXiv 2020.08](https://www.alphaxiv.org/abs/2008.08171) | [GitHub](https://github.com/lijiaman/motion_transformer) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
@@ -896,17 +896,17 @@
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
 | 2026 | **A Generative Motion Rig for Artist-Driven Motion Authoring** | [Paper 2026.07](https://doi.org/10.1145/3799818.3812088) | [Project](https://studios.disneyresearch.com/2026/07/16/a-generative-motion-rig-for-artist-driven-motion-authoring/) |
-| 2026 | 🌟️ **ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.08741) | [GitHub](https://github.com/nv-tlabs/ardy) |
-| 2026 | 🌟️ **MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.24833) | [GitHub](https://github.com/NVlabs/GR00T-WholeBodyControl) |
-| 2025 | **Being-M0.5: A Real-Time Controllable Vision-Language-Motion Model** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.07863) | [GitHub](https://github.com/BeingBeyond/Being-M0.5) |
+| 2026 | 🌟️ **ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.08741) | [Project](https://research.nvidia.com/labs/sil/projects/ardy/)<br>[GitHub](https://github.com/nv-tlabs/ardy) |
+| 2026 | 🌟️ **MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.24833) | [Project](https://nvlabs.github.io/motionbricks/)<br>[GitHub](https://github.com/NVlabs/GR00T-WholeBodyControl) |
+| 2025 | **Being-M0.5: A Real-Time Controllable Vision-Language-Motion Model** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.07863) | [Project](https://beingbeyond.github.io/Being-M0.5/)<br>[GitHub](https://github.com/BeingBeyond/Being-M0.5) |
 | 2024 | **MotionGPT-2: A General-Purpose Motion-Language Model for Motion Generation and Understanding** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.21747) | [GitHub](https://github.com/OpenMotionLab/MotionGPT) |
-| 2024 | 🌟️ **MotionLCM: Real-time Controllable Motion Generation via Latent Consistency Model** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.19759) | [GitHub](https://github.com/Dai-Wenxun/MotionLCM) |
-| 2023 | 🌟️ **HumanTOMATO: Text-aligned Whole-body Motion Generation** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.12978) | [GitHub](https://github.com/IDEA-Research/HumanTOMATO) |
-| 2023 | **T2M-GPT: Generating Human Motion from Textual Descriptions with Discrete Representations** | [arXiv 2023.01](https://www.alphaxiv.org/abs/2301.06052) | [GitHub](https://github.com/Mael-zys/T2M-GPT) |
-| 2022 | 🌟️ **Executing your Commands via Motion Diffusion in Latent Space** | [arXiv 2022.12](https://www.alphaxiv.org/abs/2212.04048) | [GitHub](https://github.com/ChenFengYe/motion-latent-diffusion) |
-| 2022 | 🌟️ **TM2T: Stochastic and Tokenized Modeling for the Reciprocal Generation of 3D Human Motions and Texts** | [arXiv 2022.07](https://www.alphaxiv.org/abs/2207.01696) | [GitHub](https://github.com/EricGuo5513/HumanML3D) |
-| 2022 | 🌟️ **TEMOS: Generating diverse human motions from textual descriptions** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.14109) | [GitHub](https://github.com/Mathux/TEMOS) |
-| 2022 | 🌟️ **MotionCLIP: Exposing Human Motion Generation to CLIP Space** | [arXiv 2022.03](https://www.alphaxiv.org/abs/2203.08063) | [GitHub](https://github.com/GuyTevet/MotionCLIP) |
+| 2024 | 🌟️ **MotionLCM: Real-time Controllable Motion Generation via Latent Consistency Model** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.19759) | [Project](https://dai-wenxun.github.io/MotionLCM-page/)<br>[GitHub](https://github.com/Dai-Wenxun/MotionLCM) |
+| 2023 | 🌟️ **HumanTOMATO: Text-aligned Whole-body Motion Generation** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.12978) | [Project](https://lhchen.top/HumanTOMATO/)<br>[GitHub](https://github.com/IDEA-Research/HumanTOMATO) |
+| 2023 | **T2M-GPT: Generating Human Motion from Textual Descriptions with Discrete Representations** | [arXiv 2023.01](https://www.alphaxiv.org/abs/2301.06052) | [Project](https://mael-zys.github.io/T2M-GPT/)<br>[GitHub](https://github.com/Mael-zys/T2M-GPT) |
+| 2022 | 🌟️ **Executing your Commands via Motion Diffusion in Latent Space** | [arXiv 2022.12](https://www.alphaxiv.org/abs/2212.04048) | [Project](https://chenxin.tech/mld/)<br>[GitHub](https://github.com/ChenFengYe/motion-latent-diffusion) |
+| 2022 | 🌟️ **TM2T: Stochastic and Tokenized Modeling for the Reciprocal Generation of 3D Human Motions and Texts** | [arXiv 2022.07](https://www.alphaxiv.org/abs/2207.01696) | [Project](https://ericguo5513.github.io/TM2T/)<br>[GitHub](https://github.com/EricGuo5513/HumanML3D) |
+| 2022 | 🌟️ **TEMOS: Generating diverse human motions from textual descriptions** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.14109) | [Project](https://mathis.petrovich.fr/temos/)<br>[GitHub](https://github.com/Mathux/TEMOS) |
+| 2022 | 🌟️ **MotionCLIP: Exposing Human Motion Generation to CLIP Space** | [arXiv 2022.03](https://www.alphaxiv.org/abs/2203.08063) | [Project](https://guytevet.github.io/motionclip-page/)<br>[GitHub](https://github.com/GuyTevet/MotionCLIP) |
 | 2021 | 🌟️ **Action-Conditioned 3D Human Motion Synthesis with Transformer VAE** | [arXiv 2021.04](https://www.alphaxiv.org/abs/2104.05670) | [GitHub](https://github.com/Mathux/ACTOR) |
 | 2021 | 🌟️ **Character Controllers Using Motion VAEs** | [arXiv 2021.03](https://www.alphaxiv.org/abs/2103.14274) | [GitHub](https://github.com/electronicarts/character-motion-vaes) |
 | 2020 | **Action2Motion: Conditioned Generation of 3D Human Motions** | [arXiv 2020.07](https://www.alphaxiv.org/abs/2007.15240) | [GitHub](https://github.com/EricGuo5513/action2motion) |
@@ -918,14 +918,14 @@
 |:----:|-------|-------|--------|
 | 2026 | 🌟️ **GPC: Large-Scale Generative Pretraining for Transferable Motor Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.29148) | — |
 | 2026 | **Spherical Latent Motion Prior for Physics-Based Simulated Humanoid Control** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.01294) | [GitHub](https://github.com/Colin-Jing/SLMP_Combat) |
-| 2025 | **ModSkill: Physical Character Skill Modularization** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.14140) | [GitHub](https://github.com/yh2371/ModSkill) |
-| 2023 | **MoConVQ: Unified Physics-Based Motion Control via Scalable Discrete Representations** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.10198) | [GitHub](https://github.com/MoConVQ/MoConVQ) |
+| 2025 | **ModSkill: Physical Character Skill Modularization** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.14140) | [Project](https://yh2371.github.io/modskill/)<br>[GitHub](https://github.com/yh2371/ModSkill) |
+| 2023 | **MoConVQ: Unified Physics-Based Motion Control via Scalable Discrete Representations** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.10198) | [Project](https://moconvq.github.io/)<br>[GitHub](https://github.com/MoConVQ/MoConVQ) |
 | 2023 | 🌟️ **PULSE: Universal Humanoid Motion Representations for Physics-Based Control** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.04582) | [GitHub](https://github.com/ZhengyiLuo/PULSE) |
 | 2023 | **C·ASE: Learning Conditional Adversarial Skill Embeddings for Physics-based Characters** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.11351) | [GitHub](https://github.com/frank-zy-dou/CASE) |
 | 2023 | 🌟️ **CALM: Conditional Adversarial Latent Models for Directable Virtual Characters** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.02195) | [GitHub](https://github.com/NVlabs/CALM) |
-| 2022 | **ControlVAE: Model-Based Learning of Generative Controllers for Physics-Based Characters** | [arXiv 2022.10](https://www.alphaxiv.org/abs/2210.06063) | [GitHub](https://github.com/heyuanYao-pku/Control-VAE) |
+| 2022 | **ControlVAE: Model-Based Learning of Generative Controllers for Physics-Based Characters** | [arXiv 2022.10](https://www.alphaxiv.org/abs/2210.06063) | [Project](https://heyuanyao-pku.github.io/Control-VAE/)<br>[GitHub](https://github.com/heyuanYao-pku/Control-VAE) |
 | 2022 | 🌟️ **Physics-based character controllers using conditional VAEs** | [ACM Transactions on Graphics 2022.07](https://dl.acm.org/doi/10.1145/3528223.3530067) | [GitHub](https://github.com/facebookresearch/PhysicsVAE) |
-| 2022 | 🌟️ **ASE: Large-Scale Reusable Adversarial Skill Embeddings for Physically Simulated Characters** | [arXiv 2022.05](https://www.alphaxiv.org/abs/2205.01906) | [GitHub](https://github.com/nv-tlabs/ASE) |
+| 2022 | 🌟️ **ASE: Large-Scale Reusable Adversarial Skill Embeddings for Physically Simulated Characters** | [arXiv 2022.05](https://www.alphaxiv.org/abs/2205.01906) | [Project](https://research.nvidia.com/labs/toronto-ai/ASE/)<br>[GitHub](https://github.com/nv-tlabs/ASE) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### 7.4.4 Physics-Based Tracking / Planning / Control
@@ -933,15 +933,15 @@
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
 | 2025 | 🌟️ **SMP: Reusable Score-Matching Motion Priors for Physics-Based Character Control** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.03028) | [GitHub](https://github.com/xbpeng/MimicKit) |
-| 2025 | **UniPhys: Unified Planner and Controller with Diffusion for Flexible Physics-Based Character Control** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.12540) | [GitHub](https://github.com/wuyan01/UniPhys) |
+| 2025 | **UniPhys: Unified Planner and Controller with Diffusion for Flexible Physics-Based Character Control** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.12540) | [Project](https://wuyan01.github.io/uniphys-project/)<br>[GitHub](https://github.com/wuyan01/UniPhys) |
 | 2025 | **Diffuse-CLoC: Guided Diffusion for Physics-based Character Look-ahead Control** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.11801) | — |
-| 2024 | 🌟️ **CLoSD: Closing the Loop between Simulation and Diffusion for multi-task character control** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.03441) | [GitHub](https://github.com/GuyTevet/CLoSD) |
-| 2024 | 🌟️ **MaskedMimic: Unified Physics-Based Character Control Through Masked Motion Inpainting** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.14393) | [GitHub](https://github.com/NVlabs/ProtoMotions) |
+| 2024 | 🌟️ **CLoSD: Closing the Loop between Simulation and Diffusion for multi-task character control** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.03441) | [Project](https://guytevet.github.io/CLoSD-page/)<br>[GitHub](https://github.com/GuyTevet/CLoSD) |
+| 2024 | 🌟️ **MaskedMimic: Unified Physics-Based Character Control Through Masked Motion Inpainting** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.14393) | [Project](https://research.nvidia.com/labs/par/maskedmimic/)<br>[GitHub](https://github.com/NVlabs/ProtoMotions) |
 | 2024 | **SuperPADL: Scaling Language-Directed Physics-Based Control with Progressive Supervised Distillation** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.10481) | — |
-| 2024 | **PDP: Physics-Based Character Animation via Diffusion Policy** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.00960) | [GitHub](https://github.com/Stanford-TML/PDP) |
-| 2024 | **Taming Diffusion Probabilistic Models for Character Control** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.15121) | [GitHub](https://github.com/AIGAnimation/CAMDM) |
-| 2023 | **H-GAP: Humanoid Control with a Generalist Planner** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.02682) | [GitHub](https://github.com/facebookresearch/hgap) |
-| 2023 | 🌟️ **Unified Human-Scene Interaction via Prompted Chain-of-Contacts** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.07918) | [GitHub](https://github.com/OpenRobotLab/UniHSI) |
+| 2024 | **PDP: Physics-Based Character Animation via Diffusion Policy** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.00960) | [Project](https://tml.stanford.edu/PDP.github.io/)<br>[GitHub](https://github.com/Stanford-TML/PDP) |
+| 2024 | **Taming Diffusion Probabilistic Models for Character Control** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.15121) | [Project](https://aiganimation.github.io/CAMDM/)<br>[GitHub](https://github.com/AIGAnimation/CAMDM) |
+| 2023 | **H-GAP: Humanoid Control with a Generalist Planner** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.02682) | [Project](https://ycxuyingchen.github.io/hgap/)<br>[GitHub](https://github.com/facebookresearch/hgap) |
+| 2023 | 🌟️ **Unified Human-Scene Interaction via Prompted Chain-of-Contacts** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.07918) | [Project](https://xizaoqu.github.io/unihsi/)<br>[GitHub](https://github.com/OpenRobotLab/UniHSI) |
 | 2023 | **PADL: Language-Directed Physics-Based Character Control** | [arXiv 2023.01](https://www.alphaxiv.org/abs/2301.13868) | [GitHub](https://github.com/nv-tlabs/PADL) |
 | 2021 | **SuperTrack: Motion Tracking for Physically Simulated Characters Using Supervised Learning** | [Paper 2021.12](https://doi.org/10.1145/3478513.3480527) | — |
 | 2020 | **UniCon: Universal Neural Controller For Physics-based Character Motion** | [arXiv 2020.11](https://www.alphaxiv.org/abs/2011.15119) | — |
@@ -951,9 +951,9 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2025 | 🌟️ **ProtoMotions** | [arXiv 2025](https://www.alphaxiv.org/search?q=ProtoMotions) | [GitHub](https://github.com/NVlabs/ProtoMotions) |
-| 2025 | **StableMotion: Training Motion Cleanup Models with Unpaired Corrupted Data** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.03154) | [GitHub](https://github.com/Murrol/StableMotion) |
-| 2023 | 🌟️ **Motion-X: A Large-scale 3D Expressive Whole-body Human Motion Dataset** | [arXiv 2023.07](https://www.alphaxiv.org/abs/2307.00818) | [GitHub](https://github.com/IDEA-Research/Motion-X) |
-| 2023 | 🌟️ **TMR: Text-to-Motion Retrieval Using Contrastive 3D Human Motion Synthesis** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.00976) | [GitHub](https://github.com/Mathux/TMR) |
+| 2025 | 🌟️ **ProtoMotions** | [arXiv 2025](https://www.alphaxiv.org/search?q=ProtoMotions) | [Project](https://nvlabs.github.io/ProtoMotions/)<br>[GitHub](https://github.com/NVlabs/ProtoMotions) |
+| 2025 | **StableMotion: Training Motion Cleanup Models with Unpaired Corrupted Data** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.03154) | [Project](https://yxmu.foo/stablemotion-page/)<br>[GitHub](https://github.com/Murrol/StableMotion) |
+| 2023 | 🌟️ **Motion-X: A Large-scale 3D Expressive Whole-body Human Motion Dataset** | [arXiv 2023.07](https://www.alphaxiv.org/abs/2307.00818) | [Project](https://motion-x-dataset.github.io)<br>[GitHub](https://github.com/IDEA-Research/Motion-X) |
+| 2023 | 🌟️ **TMR: Text-to-Motion Retrieval Using Contrastive 3D Human Motion Synthesis** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.00976) | [Project](https://mathis.petrovich.fr/tmr/)<br>[GitHub](https://github.com/Mathux/TMR) |
 | 2018 | **Exploration by Random Network Distillation** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.12894) | [GitHub](https://github.com/openai/random-network-distillation) |
 |   |   |   | [Back to top ↑](#table-of-contents) |

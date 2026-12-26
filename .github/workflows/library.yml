@@ -9,7 +9,8 @@ on:
     types: [completed]
     branches: [main]
   schedule:
-    - cron: '17 0,4 * * *'
+    - cron: '17 0 * * *'
+    - cron: '17 4 * * *'
     - cron: '3 16 * * *'
 permissions:
   contents: read
@@ -37,19 +38,30 @@ jobs:
         run: |
           python3 -m pip install beautifulsoup4==4.13.5
           python3 -u scripts/collect.py
-      - name: Rebuild weekly reports without editing curated tables
+      - name: Check for newly published project pages and code
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 4 * * *'
+        env:
+          ALPHAXIV_API_KEY: ${{ secrets.ALPHAXIV_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u scripts/resources.py "$RUNNER_TEMP/verified-links.json"
+      - name: Fill empty link cells and rebuild weekly reports
         run: |
           python3 scripts/test_library.py
+          python3 scripts/test_resources.py
           for try in 1 2 3 4; do
             git pull --ff-only origin main
+            if [ -s "$RUNNER_TEMP/verified-links.json" ]; then
+              python3 scripts/resources.py --apply "$RUNNER_TEMP/verified-links.json"
+              git add -u -- README.md manipulation.md dexterous_manipulation.md locomotion.md daily/ archive/
+            fi
             python3 scripts/library.py
-            git diff --exit-code -- README.md manipulation.md dexterous_manipulation.md locomotion.md
+            git diff --exit-code -- README.md manipulation.md dexterous_manipulation.md locomotion.md daily/ archive/
             git add WEEKLY.md DECEMBER-2026.md PROJECTS.md batches/
             git diff --cached --check
             if git diff --cached --quiet; then exit 0; fi
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Refresh weekly feeds and announcement records'
+            git commit -m 'Refresh weekly feeds, verified links and announcements'
             if git push origin HEAD:main; then exit 0; fi
             git reset --hard HEAD~1
             sleep 4

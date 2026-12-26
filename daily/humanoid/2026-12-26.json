@@ -10,7 +10,9 @@
     "github": [
       "https://github.com/zujianzhao4-coder/MujoLab"
     ],
-    "projects": []
+    "projects": [
+      "https://zujian-portfolio.vercel.app/projects/mujolab"
+    ]
   },
   {
     "title": "AGI FLAVOR: A Hybrid Cognitive Architecture for General-Purpose Domestic Humanoid Robotics",

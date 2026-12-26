@@ -152,7 +152,9 @@
     "section": "2.2",
     "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
     "paper": "https://www.alphaxiv.org/abs/2612.40583",
-    "github": [],
+    "github": [
+      "https://github.com/lean-retarget/lean-retarget"
+    ],
     "projects": [
       "https://lean-retarget.github.io/"
     ]
@@ -463,7 +465,9 @@
     "github": [
       "https://github.com/idra-lab/PAC-DP"
     ],
-    "projects": []
+    "projects": [
+      "https://idra.unitn.it/PAC-DP/"
+    ]
   },
   {
     "date": "2026-12-25",
@@ -601,6 +605,8 @@
     "github": [
       "https://github.com/ant-research/Touch-AoE"
     ],
-    "projects": []
+    "projects": [
+      "https://ant-research.github.io/Touch-AoE/"
+    ]
   }
 ]

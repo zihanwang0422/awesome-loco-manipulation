@@ -1143,7 +1143,9 @@
     "topic": "Manipulation",
     "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
     "paper": "https://www.alphaxiv.org/abs/2612.36361",
-    "github": [],
+    "github": [
+      "https://github.com/TRI-ML/raiden"
+    ],
     "projects": [
       "https://raiden.tri.global"
     ],
@@ -1423,8 +1425,12 @@
     "topic": "Humanoid",
     "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.01678",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/LocoManBench/LocoMan"
+    ],
+    "projects": [
+      "https://zhutengjie.github.io/LocoMan_page/"
+    ],
     "basis": "更新"
   },
   {
@@ -1592,7 +1598,9 @@
     "title": "CoMPAS3D: A Dataset and Benchmark for Interactive Dance",
     "paper": "https://www.alphaxiv.org/abs/2507.19684",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://rosielab.github.io/compas3d/"
+    ],
     "basis": "更新"
   },
   {
@@ -1619,8 +1627,12 @@
     "topic": "Manipulation",
     "title": "AhaRobot: A Low-Cost Open-Source Bimanual Mobile Manipulator for Embodied AI",
     "paper": "https://doi.org/10.1109/tase.2026.3754468",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/hilookas/astra_ws"
+    ],
+    "projects": [
+      "https://aha-robot.github.io"
+    ],
     "basis": "DOI 登记",
     "venue": "IEEE Transactions on Automation Science and Engineering"
   },
@@ -2025,7 +2037,9 @@
     "github": [
       "https://github.com/inclusionAI/qsafe"
     ],
-    "projects": [],
+    "projects": [
+      "https://www.inclusion-ai.org/SafeRobo/"
+    ],
     "basis": "公告"
   },
   {
@@ -2091,7 +2105,9 @@
     "github": [
       "https://github.com/boss-server-ops/LiveRUA"
     ],
-    "projects": [],
+    "projects": [
+      "https://boss-server-ops.github.io/LiveRUA-Page/"
+    ],
     "basis": "公告"
   },
   {
@@ -2985,7 +3001,9 @@
     "github": [
       "https://github.com/manupareekk/micro-slip-reflex"
     ],
-    "projects": [],
+    "projects": [
+      "https://manupareekk.github.io/micro-slip-reflex/"
+    ],
     "basis": "更新"
   },
   {
@@ -3202,7 +3220,9 @@
     "topic": "Dex Hand",
     "title": "UniHM: Unified Dexterous Hand Manipulation with Vision Language Model",
     "paper": "https://www.alphaxiv.org/abs/2603.00732",
-    "github": [],
+    "github": [
+      "https://github.com/Zhenhao-Zhang/UniHM"
+    ],
     "projects": [
       "https://unihm.github.io"
     ],
@@ -3261,8 +3281,12 @@
     "topic": "Manipulation",
     "title": "Prompting Depth Anything for 4K Resolution Accurate Metric Depth Estimation",
     "paper": "https://www.alphaxiv.org/abs/2412.14015",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/DepthAnything/PromptDA"
+    ],
+    "projects": [
+      "https://PromptDA.github.io/"
+    ],
     "basis": "更新"
   },
   {
@@ -3755,7 +3779,9 @@
     "github": [
       "https://github.com/Keviny2007/nearmiss"
     ],
-    "projects": [],
+    "projects": [
+      "https://nearmiss-eval.github.io/"
+    ],
     "basis": "公告"
   },
   {
@@ -3999,7 +4025,9 @@
     "github": [
       "https://github.com/JIAjindou/SuperServo"
     ],
-    "projects": [],
+    "projects": [
+      "https://jiajindou.com/precise-control/"
+    ],
     "basis": "更新"
   },
   {
@@ -4039,7 +4067,9 @@
     "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
     "paper": "https://www.alphaxiv.org/abs/2612.18668",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
+    ],
     "basis": "更新"
   },
   {
@@ -4062,7 +4092,9 @@
     "topic": "Manipulation",
     "title": "NeuroAction: Aligning EEG to Discrete Motion Primitives for Continuous Motion Decoding",
     "paper": "https://www.alphaxiv.org/abs/2611.30817",
-    "github": [],
+    "github": [
+      "https://github.com/Liuyi2351433/NeuroAction"
+    ],
     "projects": [],
     "basis": "更新"
   },
@@ -4089,7 +4121,9 @@
     "github": [
       "https://github.com/PoirotJin/kinora"
     ],
-    "projects": [],
+    "projects": [
+      "https://poirotjin.github.io/kinora/"
+    ],
     "basis": "更新"
   },
   {
@@ -4100,8 +4134,12 @@
     "topic": "Manipulation",
     "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
     "paper": "https://www.alphaxiv.org/abs/2609.39601",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/groundingpi/GroundingPI"
+    ],
+    "projects": [
+      "https://groundingpi.github.io/"
+    ],
     "basis": "更新"
   },
   {
@@ -4145,7 +4183,9 @@
     "github": [
       "https://github.com/88runaway/tacforcing"
     ],
-    "projects": [],
+    "projects": [
+      "https://88runaway.github.io/tacforcing/"
+    ],
     "basis": "更新"
   },
   {
@@ -4198,7 +4238,9 @@
     "topic": "Manipulation",
     "title": "Diffusion Models are Open-World Affordance Learners: Leveraging Generative Priors for 3D Affordance Learning",
     "paper": "https://www.alphaxiv.org/abs/2508.01651",
-    "github": [],
+    "github": [
+      "https://github.com/hq-King/DAG"
+    ],
     "projects": [],
     "basis": "更新"
   },
@@ -4431,7 +4473,9 @@
     "title": "PGMT: Perceptive General Motion Tracking for Humanoid Robots",
     "paper": "https://doi.org/10.1109/lra.2026.3766334",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://luyili.github.io/pgmt/"
+    ],
     "basis": "DOI 登记",
     "venue": "IEEE Robotics and Automation Letters"
   },
@@ -4472,7 +4516,9 @@
     "github": [
       "https://github.com/upstream001/Uni-MemRSI-page"
     ],
-    "projects": [],
+    "projects": [
+      "https://upstream001.github.io/Uni-MemRSI-page/"
+    ],
     "basis": "报告提交"
   },
   {
@@ -4514,7 +4560,9 @@
     "github": [
       "https://github.com/manyuan97/spar"
     ],
-    "projects": [],
+    "projects": [
+      "https://manyuan97.github.io/spar/"
+    ],
     "basis": "更新"
   },
   {
@@ -4611,7 +4659,9 @@
     "topic": "Manipulation",
     "title": "NEEDLEWORK: Offline Rewriting of Robot Data with Verified Local Stitches",
     "paper": "https://www.alphaxiv.org/abs/2610.02339",
-    "github": [],
+    "github": [
+      "https://github.com/jren03/needlework"
+    ],
     "projects": [
       "https://needle-work.github.io"
     ],
@@ -4649,8 +4699,12 @@
     "topic": "Humanoid",
     "title": "MIND: Multi-Scale Intent Diffusion for Text-Driven Physics-Based Humanoid Control",
     "paper": "https://www.alphaxiv.org/abs/2605.26006",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/BinLee26/MIND"
+    ],
+    "projects": [
+      "https://binlee26.github.io/MIND_page/"
+    ],
     "basis": "更新"
   },
   {
@@ -4910,7 +4964,9 @@
     "title": "DynamicHOI: Coupled Dynamics for Physics-aware HOI Reconstruction",
     "paper": "https://www.alphaxiv.org/abs/2609.36454",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://wenliangguo.github.io/HOI-Reconstruction-Page/"
+    ],
     "basis": "更新"
   },
   {
@@ -5204,7 +5260,9 @@
     "github": [
       "https://github.com/czg1225/PEAR-Go"
     ],
-    "projects": [],
+    "projects": [
+      "https://czg1225.github.io/PEAR-Go-Project-Page/"
+    ],
     "basis": "提交"
   },
   {
@@ -5270,7 +5328,9 @@
     "github": [
       "https://github.com/egox-dream/egox"
     ],
-    "projects": [],
+    "projects": [
+      "https://egox-dream.github.io/"
+    ],
     "basis": "更新"
   },
   {
@@ -5350,7 +5410,9 @@
     "title": "HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments",
     "paper": "https://www.alphaxiv.org/abs/2609.25363",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://toannguyen1904.github.io/HOTICE/index.html"
+    ],
     "basis": "更新"
   },
   {
@@ -5387,7 +5449,9 @@
     "topic": "Manipulation",
     "title": "ParticleSplat: Self-supervised Object-centric Latent Particle Splatting",
     "paper": "https://www.alphaxiv.org/abs/2609.19463",
-    "github": [],
+    "github": [
+      "https://github.com/lyuxinghe/ParticleSplat"
+    ],
     "projects": [
       "https://lyuxinghe.github.io/ParticleSplat-website/"
     ],
@@ -5564,7 +5628,9 @@
     "github": [
       "https://github.com/yanglei18/EmboDive-Project"
     ],
-    "projects": [],
+    "projects": [
+      "https://yanglei18.github.io/EmboDive-Project/"
+    ],
     "basis": "报告提交"
   },
   {
@@ -5592,7 +5658,9 @@
     "github": [
       "https://github.com/hooosberg/tedcub-robot"
     ],
-    "projects": [],
+    "projects": [
+      "https://hooosberg.com/en/apps/tedcub-robot/"
+    ],
     "basis": "报告提交"
   },
   {
@@ -5652,7 +5720,9 @@
     "github": [
       "https://github.com/WZDTHU/NativeRUA"
     ],
-    "projects": [],
+    "projects": [
+      "https://wzdthu.github.io/NativeRUA/"
+    ],
     "basis": "提交"
   },
   {
@@ -5800,7 +5870,9 @@
     "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.28265",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://tsingqingyun.github.io/AOE-Act-Observe-Evolve/"
+    ],
     "basis": "提交"
   },
   {
@@ -5959,8 +6031,12 @@
     "topic": "Manipulation",
     "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.27334",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/allenai/ToyBlocks"
+    ],
+    "projects": [
+      "https://allenai.github.io/ToyBlocks/"
+    ],
     "basis": "提交"
   },
   {
@@ -6280,7 +6356,9 @@
     "github": [
       "https://github.com/lipzh5/REALM"
     ],
-    "projects": [],
+    "projects": [
+      "https://lipzh5.github.io/REALM/"
+    ],
     "basis": "更新"
   },
   {
@@ -6315,7 +6393,9 @@
     "topic": "Dex Hand",
     "title": "Vision-Based Hand Shadowing for Robotic Manipulation via Inverse Kinematics",
     "paper": "https://www.alphaxiv.org/abs/2603.11383",
-    "github": [],
+    "github": [
+      "https://github.com/chichonnade/Vision-Based-Hand-Shadowing"
+    ],
     "projects": [],
     "basis": "更新"
   },
@@ -6561,8 +6641,12 @@
     "topic": "Manipulation",
     "title": "DREAM: Dynamic Resilient Spatio-Semantic Memory With Hybrid Localization for Mobile Manipulation",
     "paper": "https://doi.org/10.1109/tmech.2026.3751359",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/BJHYZJ/DREAM"
+    ],
+    "projects": [
+      "https://bjhyzj.github.io/dream-web/"
+    ],
     "basis": "DOI 登记",
     "venue": "IEEE/ASME Transactions on Mechatronics"
   },
@@ -6577,7 +6661,9 @@
     "github": [
       "https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter"
     ],
-    "projects": [],
+    "projects": [
+      "https://lyan-x.github.io/Agent-Conditioned-Action-Adapter/"
+    ],
     "basis": "报告提交"
   },
   {
@@ -6683,7 +6769,9 @@
     "github": [
       "https://github.com/bear-ty/MooM"
     ],
-    "projects": [],
+    "projects": [
+      "https://bear-ty.github.io/MooM_web/"
+    ],
     "basis": "提交"
   },
   {
@@ -6873,7 +6961,9 @@
     "topic": "Dex Hand",
     "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
     "paper": "https://www.alphaxiv.org/abs/2612.25745",
-    "github": [],
+    "github": [
+      "https://github.com/fffstrong/Web-VLA"
+    ],
     "projects": [
       "https://fffstrong.github.io/Web-VLA/"
     ],
@@ -6953,7 +7043,9 @@
     "topic": "Humanoid",
     "title": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
     "paper": "https://www.alphaxiv.org/abs/2612.25410",
-    "github": [],
+    "github": [
+      "https://github.com/blinleaf/EgoTrack"
+    ],
     "projects": [],
     "basis": "提交"
   },
@@ -7007,8 +7099,12 @@
     "topic": "Dex Hand",
     "title": "Grounding Dexterous World Action Models in Physical Representations",
     "paper": "https://www.alphaxiv.org/abs/2612.24998",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Sage-PhysicalAI/Sage-DexMan"
+    ],
+    "projects": [
+      "https://sage-physicalai.github.io/sage-dexman.github.io/"
+    ],
     "basis": "提交"
   },
   {
@@ -7160,7 +7256,9 @@
     "title": "EMHO: EMbodied Agent Harness Optimization via Experience Traces",
     "paper": "https://www.alphaxiv.org/abs/2610.08432",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://hyunjung00.github.io/emho/"
+    ],
     "basis": "更新"
   },
   {
@@ -7230,7 +7328,9 @@
     "github": [
       "https://github.com/TimSchneider42/tactile-mnist"
     ],
-    "projects": [],
+    "projects": [
+      "https://timschneider42.github.io/tactile-mnist/"
+    ],
     "basis": "更新"
   },
   {
@@ -7345,8 +7445,12 @@
     "topic": "Manipulation",
     "title": "Video2DoorTraversal: Push Door Traversal Via Simulated Door Twins",
     "paper": "https://doi.org/10.1109/lra.2026.3764832",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Sivan666666/Video2DoorTraversal"
+    ],
+    "projects": [
+      "https://video2doortraversal.github.io/"
+    ],
     "basis": "DOI 登记",
     "venue": "IEEE Robotics and Automation Letters"
   },
@@ -7372,7 +7476,9 @@
     "title": "Posterior Optimization with Clipped Objective for Bridging Efficiency and Stability in Generative Policy Learning",
     "paper": "https://doi.org/10.1109/tro.2026.3763897",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://cccedric.github.io/poco/"
+    ],
     "basis": "DOI 登记",
     "venue": "IEEE Transactions on Robotics"
   },
@@ -7502,7 +7608,9 @@
     "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
     "paper": "https://www.alphaxiv.org/abs/2612.24470",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://www.pair.toronto.edu/know-where-to-go/"
+    ],
     "basis": "提交"
   },
   {
@@ -8550,7 +8658,9 @@
       "https://github.com/limit-case/glassbench",
       "https://github.com/limit-case/ros2"
     ],
-    "projects": [],
+    "projects": [
+      "https://limitcase.tech"
+    ],
     "basis": "提交"
   },
   {
@@ -9150,7 +9260,9 @@
     "title": "ILA: Interaction Latents as Actions for Contact-Rich Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2610.18855",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://mrsecant.github.io/ILA/"
+    ],
     "basis": "更新"
   },
   {
@@ -9209,8 +9321,12 @@
     "topic": "Dex Hand",
     "title": "WorldString: Differentiable Neural Objects from Geometry to Action",
     "paper": "https://www.alphaxiv.org/abs/2605.18743",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/IEILab/worldstring"
+    ],
+    "projects": [
+      "https://ieilab.github.io/neural-object/"
+    ],
     "basis": "更新"
   },
   {
@@ -9535,7 +9651,9 @@
     "topic": "Manipulation",
     "title": "Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes",
     "paper": "https://www.alphaxiv.org/abs/2612.20880",
-    "github": [],
+    "github": [
+      "https://github.com/Linzeyin/RoboClutter"
+    ],
     "projects": [],
     "basis": "提交"
   },
@@ -9647,7 +9765,9 @@
     "topic": "Manipulation",
     "title": "Unified, fast, and complete algebraic inverse kinematics for 6R manipulators",
     "paper": "https://www.alphaxiv.org/abs/2612.20644",
-    "github": [],
+    "github": [
+      "https://github.com/wanweiwei07/ufca_ik"
+    ],
     "projects": [
       "https://wanweiwei07.github.io/ufca_ik/"
     ],
@@ -9814,7 +9934,9 @@
     "github": [
       "https://github.com/CownowAn/mllm-active-perception"
     ],
-    "projects": [],
+    "projects": [
+      "https://cownowan.github.io/mllm-active-perception/"
+    ],
     "basis": "提交"
   },
   {
@@ -10464,8 +10586,12 @@
     "topic": "Dex Hand",
     "title": "A tactile-informed bi-level framework with complementary motion-contact planning and tracking for robust model-based in-hand manipulation",
     "paper": "https://doi.org/10.1177/02783649261511968",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Director-of-G/in_hand_manipulation_2"
+    ],
+    "projects": [
+      "https://director-of-g.github.io/in_hand_manipulation_2/"
+    ],
     "basis": "公开",
     "venue": "The International Journal of Robotics Research"
   },
@@ -10975,7 +11101,9 @@
     "topic": "Manipulation",
     "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
     "paper": "https://www.alphaxiv.org/abs/2612.17163",
-    "github": [],
+    "github": [
+      "https://github.com/Zijian-Wu/TouchMeter"
+    ],
     "projects": [
       "https://zijian-wu.github.io/TouchMeter/"
     ],
@@ -11227,7 +11355,9 @@
     "topic": "Manipulation",
     "title": "Actuator Dynamics Curricula for Narrow-Viability Tasks in Legged Robot Learning",
     "paper": "https://www.alphaxiv.org/abs/2609.09492",
-    "github": [],
+    "github": [
+      "https://github.com/SaxionMechatronics/spot_rl_train"
+    ],
     "projects": [
       "https://saxionmechatronics.github.io/adc/"
     ],
@@ -11489,7 +11619,9 @@
     "topic": "Manipulation",
     "title": "SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time",
     "paper": "https://www.alphaxiv.org/abs/2612.16675",
-    "github": [],
+    "github": [
+      "https://github.com/JDi-5701/SHEAR"
+    ],
     "projects": [
       "https://jdi-5701.github.io/SHEAR/"
     ],
@@ -11515,8 +11647,12 @@
     "topic": "Manipulation",
     "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
     "paper": "https://www.alphaxiv.org/abs/2612.16642",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Boxjod/LoopROS_Client"
+    ],
+    "projects": [
+      "https://loopmaster.ai/loopros/?lang=en"
+    ],
     "basis": "提交"
   },
   {
@@ -12083,8 +12219,12 @@
     "topic": "Manipulation",
     "title": "An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
     "paper": "https://www.alphaxiv.org/abs/2609.24170",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/RoboProbe/RoboProbe"
+    ],
+    "projects": [
+      "https://roboprobe.org/blog/gpt-6-astra-eval/"
+    ],
     "basis": "更新"
   },
   {
@@ -12138,7 +12278,9 @@
     "github": [
       "https://github.com/iit-DLSLab/croSTAta"
     ],
-    "projects": [],
+    "projects": [
+      "https://iit-dlslab.github.io/croSTAta/"
+    ],
     "basis": "更新"
   },
   {
@@ -12386,7 +12528,9 @@
     "github": [
       "https://github.com/GVSRobotics/sorosimpp"
     ],
-    "projects": [],
+    "projects": [
+      "https://gvsrobotics.github.io/sorosimpp/"
+    ],
     "basis": "提交"
   },
   {
@@ -12440,7 +12584,9 @@
     "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
     "paper": "https://www.alphaxiv.org/abs/2612.14886",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://gabrielpeixoto-cvai.github.io/en/projects/presage/"
+    ],
     "basis": "提交"
   },
   {
@@ -12789,8 +12935,12 @@
     "topic": "Manipulation",
     "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
     "paper": "https://www.alphaxiv.org/abs/2612.13611",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/hu-zijing/VAGA"
+    ],
+    "projects": [
+      "https://hu-zijing.github.io/VAGA/"
+    ],
     "basis": "提交"
   },
   {
@@ -12875,8 +13025,12 @@
     "topic": "RUA",
     "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
     "paper": "https://www.alphaxiv.org/abs/2612.06021",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/roboterax/Fast-RUA"
+    ],
+    "projects": [
+      "https://roboterax.github.io/Fast-RUA/"
+    ],
     "basis": "更新"
   },
   {
@@ -12983,8 +13137,12 @@
     "topic": "Manipulation",
     "title": "TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning",
     "paper": "https://www.alphaxiv.org/abs/2610.10288",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/phai-lab/touchscale"
+    ],
+    "projects": [
+      "https://touch-scale.github.io/"
+    ],
     "basis": "更新"
   },
   {
@@ -13039,8 +13197,12 @@
     "topic": "Dex Hand",
     "title": "DASH: Physics-based Dexterous Character Animation from Imitating Synthetic Human-Object Interaction Videos",
     "paper": "https://www.alphaxiv.org/abs/2604.20841",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/snuvclab/dash"
+    ],
+    "projects": [
+      "https://snuvclab.github.io/dash/"
+    ],
     "basis": "更新"
   },
   {
@@ -13194,7 +13356,9 @@
     "title": "FA-RDP: A Frequency-Adaptive Reactive Diffusion Policy for Contact-Rich Manipulation",
     "paper": "https://doi.org/10.1109/lra.2026.3761585",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://fa-rdp.github.io/"
+    ],
     "basis": "DOI 登记",
     "venue": "IEEE Robotics and Automation Letters"
   },
@@ -13219,8 +13383,12 @@
     "topic": "Dex Hand",
     "title": "MANGO-Grasp: Mahalanobis Fields Over Geometry-Oriented 3D Gaussians for Cross-Embodiment Dexterous Grasping",
     "paper": "https://doi.org/10.1109/lra.2026.3761214",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Connor-ZH/MANGO-Grasp_Official"
+    ],
+    "projects": [
+      "https://connor-zh.github.io/MANGO-Grasp/"
+    ],
     "basis": "DOI 登记",
     "venue": "IEEE Robotics and Automation Letters"
   },
@@ -13285,7 +13453,9 @@
     "title": "AutoIntervene: Calibrated Intervention for Action-Chunking Imitation Learning Policies",
     "paper": "https://doi.org/10.1109/lra.2026.3761663",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://aus.bot/research/autointervene/"
+    ],
     "basis": "DOI 登记",
     "venue": "IEEE Robotics and Automation Letters"
   },
@@ -13323,7 +13493,9 @@
     "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
     "paper": "https://www.alphaxiv.org/abs/2612.13404",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://pbench-team.github.io/PrototypeBench/"
+    ],
     "basis": "提交"
   },
   {
@@ -13744,8 +13916,12 @@
     "topic": "Humanoid",
     "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
     "paper": "https://www.alphaxiv.org/abs/2612.11989",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/HumanoidDojo/HumanoidDojo-Benchmark"
+    ],
+    "projects": [
+      "https://humanoiddojo.github.io/"
+    ],
     "basis": "提交"
   },
   {
@@ -13812,7 +13988,9 @@
     "topic": "RUA",
     "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
     "paper": "https://www.alphaxiv.org/abs/2612.06252",
-    "github": [],
+    "github": [
+      "https://github.com/YolandaXZhu/agentic-data-curation"
+    ],
     "projects": [],
     "basis": "更新"
   },
@@ -13860,8 +14038,12 @@
     "topic": "Humanoid",
     "title": "CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors",
     "paper": "https://www.alphaxiv.org/abs/2611.30449",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/han-li-jun/CHAMP-official"
+    ],
+    "projects": [
+      "https://han-li-jun.github.io/CHAMP/index.html"
+    ],
     "basis": "更新"
   },
   {
@@ -13923,7 +14105,9 @@
     "github": [
       "https://github.com/wangwen-banban/EMPIRE"
     ],
-    "projects": [],
+    "projects": [
+      "https://wangwen-banban.github.io/EMPIRE/"
+    ],
     "basis": "更新"
   },
   {
@@ -14153,7 +14337,9 @@
     "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
     "paper": "https://www.alphaxiv.org/abs/2612.10940",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://zhuikicn.github.io/OneExo-project-page/"
+    ],
     "basis": "提交"
   },
   {
@@ -14447,7 +14633,9 @@
     "title": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.10240",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://zhaooo1166.github.io/Sisyphus/"
+    ],
     "basis": "提交"
   },
   {
@@ -14524,8 +14712,12 @@
     "topic": "Manipulation",
     "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
     "paper": "https://www.alphaxiv.org/abs/2612.10080",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Rookie143/physicalharm"
+    ],
+    "projects": [
+      "https://physicalharm.pages.dev/"
+    ],
     "basis": "提交"
   },
   {
@@ -14548,8 +14740,12 @@
     "topic": "Manipulation",
     "title": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
     "paper": "https://www.alphaxiv.org/abs/2612.09980",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/CSCG-FIT/roboshadow"
+    ],
+    "projects": [
+      "https://cscg.fit/roboshadow/"
+    ],
     "basis": "提交"
   },
   {
@@ -14601,7 +14797,9 @@
     "github": [
       "https://github.com/LogSSim/Ego2Multi"
     ],
-    "projects": [],
+    "projects": [
+      "https://logssim.github.io/Ego2Multi-website/"
+    ],
     "basis": "提交"
   },
   {
@@ -14669,7 +14867,9 @@
     "github": [
       "https://github.com/google-research/x-as-policies"
     ],
-    "projects": [],
+    "projects": [
+      "https://google-research.github.io/x-as-policies/"
+    ],
     "basis": "更新"
   },
   {
@@ -15461,7 +15661,9 @@
     "topic": "Manipulation",
     "title": "YUBI-Real2Sim: 3DGS Scene Verification for Reliable Policy Evaluation",
     "paper": "https://www.alphaxiv.org/abs/2610.17521",
-    "github": [],
+    "github": [
+      "https://github.com/airoa-org/yubi-real2sim"
+    ],
     "projects": [
       "https://research.airoa.io/publications/yubi-real2sim/"
     ],
@@ -15554,7 +15756,9 @@
     "github": [
       "https://github.com/denglinc/legged_estimation"
     ],
-    "projects": [],
+    "projects": [
+      "https://denglinc.github.io/legged_estimation/"
+    ],
     "basis": "更新"
   },
   {
@@ -15568,7 +15772,9 @@
     "github": [
       "https://github.com/TEA-Lab/TwoByTwo"
     ],
-    "projects": [],
+    "projects": [
+      "https://tea-lab.github.io/TwoByTwo/"
+    ],
     "basis": "更新"
   },
   {
@@ -15579,8 +15785,12 @@
     "topic": "Manipulation",
     "title": "mmEgoHand: Egocentric Hand Pose Estimation and Gesture Recognition with Head-mounted Millimeter-wave Radar and IMU",
     "paper": "https://www.alphaxiv.org/abs/2501.13805",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/airslab2020/mmEgoHand"
+    ],
+    "projects": [
+      "https://airslab2020.github.io/labpages/papers/mmegohand-egocentric-hand-pose-estimation-and-gesture-recognition-with-head-mounted-millimeter-wave-radar-and-imu/index.html"
+    ],
     "basis": "更新"
   },
   {
@@ -15717,8 +15927,12 @@
     "topic": "Dex Hand",
     "title": "SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation",
     "paper": "https://www.alphaxiv.org/abs/2612.08689",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/QyroTech/SG2Dex"
+    ],
+    "projects": [
+      "https://sg2dex.caicai0052.workers.dev"
+    ],
     "basis": "提交"
   },
   {
@@ -16389,7 +16603,9 @@
     "title": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.06431",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://psi-lab.ai/Psi01/"
+    ],
     "basis": "提交"
   },
   {
@@ -16415,7 +16631,9 @@
     "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
     "paper": "https://www.alphaxiv.org/abs/2612.06306",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://circle-group.github.io/research/DexNDF/"
+    ],
     "basis": "提交"
   },
   {
@@ -17130,7 +17348,9 @@
     "github": [
       "https://github.com/yws0322/reusable-actions"
     ],
-    "projects": [],
+    "projects": [
+      "https://yws0322.github.io/reusable-actions/"
+    ],
     "basis": "提交"
   },
   {
@@ -17216,7 +17436,9 @@
     "title": "QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains",
     "paper": "https://www.alphaxiv.org/abs/2612.04860",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://qlimb-loco.github.io/Qlimb/"
+    ],
     "basis": "提交"
   },
   {
@@ -17374,7 +17596,9 @@
     "github": [
       "https://github.com/yy-yi/StageCraft"
     ],
-    "projects": [],
+    "projects": [
+      "https://yy-yi.github.io/StageCraft/"
+    ],
     "basis": "提交"
   },
   {
@@ -17598,7 +17822,9 @@
     "github": [
       "https://github.com/Annike-val/GraspFoM"
     ],
-    "projects": [],
+    "projects": [
+      "https://annike-val.github.io/GraspFoM/"
+    ],
     "basis": "更新"
   },
   {
@@ -18127,7 +18353,9 @@
     "topic": "RUA",
     "title": "Measuring Agentic Physical Reasoning",
     "paper": "https://www.alphaxiv.org/abs/2612.03204",
-    "github": [],
+    "github": [
+      "https://github.com/Kyunnilee/apro"
+    ],
     "projects": [
       "https://kyunnilee.github.io/blog/2026/apro/"
     ],
@@ -18397,7 +18625,9 @@
     "topic": "Manipulation",
     "title": "FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation",
     "paper": "https://www.alphaxiv.org/abs/2612.02196",
-    "github": [],
+    "github": [
+      "https://github.com/nvidia-isaac/FoundationFlow"
+    ],
     "projects": [
       "https://nvidia-isaac.github.io/FoundationFlow/"
     ],
@@ -18565,8 +18795,12 @@
     "topic": "Manipulation",
     "title": "RoboTrack: Point Tracking for Real-World Robotic Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2611.35306",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/allenai/robotrack"
+    ],
+    "projects": [
+      "https://robotrack.allen.ai"
+    ],
     "basis": "更新"
   },
   {
@@ -18625,8 +18859,12 @@
     "topic": "Dex Hand",
     "title": "Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2610.21180",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/MINT-SJTU/Evo-DexBench"
+    ],
+    "projects": [
+      "https://mint-sjtu.github.io/Evo-DexBench.io/"
+    ],
     "basis": "更新"
   },
   {
@@ -18699,8 +18937,12 @@
     "topic": "Manipulation",
     "title": "Implicit Drifting Policy: One-Step Action Generation via Conditional Expert Geometry",
     "paper": "https://www.alphaxiv.org/abs/2606.01098",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/4DVLab/IDP"
+    ],
+    "projects": [
+      "https://implicit-drifting-policy.github.io/"
+    ],
     "basis": "更新"
   },
   {
@@ -19090,7 +19332,9 @@
     "github": [
       "https://github.com/Alice-in-oven/PoolBot"
     ],
-    "projects": [],
+    "projects": [
+      "https://alice-in-oven.github.io/PoolBot/"
+    ],
     "basis": "提交"
   },
   {
@@ -19126,7 +19370,9 @@
     "title": "DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.01427",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://dq-flow.github.io/"
+    ],
     "basis": "提交"
   },
   {
@@ -19764,7 +20010,9 @@
     "github": [
       "https://github.com/intelligent-control-lab/BrickSim"
     ],
-    "projects": [],
+    "projects": [
+      "https://intelligent-control-lab.github.io/BrickSim/"
+    ],
     "basis": "更新"
   },
   {
@@ -20005,8 +20253,12 @@
     "topic": "Humanoid",
     "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
     "paper": "https://www.alphaxiv.org/abs/2611.37854",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/GalaxyGeneralRobotics/ALV"
+    ],
+    "projects": [
+      "https://galaxygeneralrobotics.github.io/alv/"
+    ],
     "basis": "更新（12 月公告批次）"
   },
   {

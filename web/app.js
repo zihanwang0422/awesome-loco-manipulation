@@ -151,7 +151,7 @@ function card(p){
   const save=weekly?`<button class="save" data-save="${p.saveKey}" ${marked||waiting?'disabled':''}>${icon(marked?'check':'saved',16)}${marked?'已收录':waiting?'同步中':'收藏入库'}</button>`:'';
   return `<article><div class="meta"><time>${esc(weekly?[p.date,p.basis].filter(Boolean).join(' '):p.month||'持续更新')}</time>${weekly?'<span>'+(p.kind==='Publication'?'出版与索引':kind[p.kind])+'</span>':''}
   ${p.venue?'<span>'+esc(p.venue)+'</span>':''}
-  ${p.sections.map(k=>'<span class="tag">'+esc(label(k))+'</span>').join('')}</div>
+  ${weekly?p.sections.map(k=>'<span class="tag">'+esc(label(k))+'</span>').join(''):''}</div>
   <h3>${heading}</h3><div class="links">${urls.join('')}${save}</div></article>`;
 }
 function projectCard(p){
