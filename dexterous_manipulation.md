@@ -85,6 +85,7 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.40532) | [GitHub](https://github.com/worldEngineDev/WEDex-Harness) |
 | 2026 | **RoboEdit: Turning Human Manipulation Videos into Scalable Robot Experience** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.18948) | — |
 | 2026 | **Lucid-XR: An Extended-Reality Data Engine for Robotic Manipulation** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.00244) | — |
 | 2026 | **Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.00033) | [GitHub](https://github.com/nvidia-isaac/video_to_data) |
