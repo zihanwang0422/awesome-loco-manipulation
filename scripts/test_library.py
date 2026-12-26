@@ -51,6 +51,32 @@ class TestLibrary(unittest.TestCase):
             self.assertEqual([k for k in initial if initial[k]!=self.files[k]],['dexterous_manipulation.md'])
             self.assertEqual(len(self.files['dexterous_manipulation.md'])-len(initial['dexterous_manipulation.md']),1)
 
+    def test_december_selection_beyond_week(self):
+        from unittest.mock import patch
+        from datetime import date
+        end=date(2027,1,20)
+        old=dict(self.record,date='2026-12-03')
+        tables,_=library.curated(self.files)
+        key=library.selection_key(old)
+        with patch.object(library,'backfill',return_value=[old,old]):
+            self.assertFalse(any(r['saveKey']==key for r in library.weekly(end,tables)[0]))
+            self.assertEqual(sum(r['saveKey']==key for r in library.december(end,tables)),1)
+            self.assertEqual(library.selected(self.files,key,end)['section'],old['section'])
+            self.assertIsNone(library.selected(self.files,key,end))
+
+    def test_december_archive(self):
+        from datetime import date
+        tables,_=library.curated(self.files)
+        rows=library.backfill()
+        self.assertGreater(len(rows),0)
+        self.assertEqual(len(rows),len({library.identity(r) for r in rows}))
+        self.assertEqual(len(rows),len({library.normalized(r['title']) for r in rows}))
+        for r in rows:
+            library.check(r)
+            self.assertIn(r['section'],tables)
+            self.assertIn(r['topic'],['Humanoid','RUA','Dex Hand','Manipulation'])
+        self.assertEqual(library.december(date(2026,11,30),tables),[])
+
     def test_issue_subject(self):
         from save import requested_key
         key='deadbeef'*3
@@ -68,7 +94,7 @@ class TestLibrary(unittest.TestCase):
         tables,items=library.curated(self.files)
         self.assertFalse(any(library.excluded(v["title"],k) for k,v in items.items()))
         self.assertFalse(any("survey" in key for key in tables))
-        with patch.object(library,"read_feed",side_effect=lambda folder,d:filtered if folder=="daily" else []):
+        with patch.object(library,"backfill",return_value=[]), patch.object(library,"read_feed",side_effect=lambda folder,d:filtered if folder=="daily" else []):
             self.assertEqual(library.weekly(end,tables),([],[]))
             with self.assertRaises(ValueError):
                 library.selected(self.files,library.selection_key(self.record),end)

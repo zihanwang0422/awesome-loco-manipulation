@@ -104,3 +104,15 @@
 | `7.4.3` | Motion Synthesis | Physics-Based Latent Skill / Generative Controller |
 | `7.4.4` | Motion Synthesis | Physics-Based Tracking / Planning / Control |
 | `7.4.5` | Motion Synthesis | Supporting Motion Models |
+
+## 12 月回溯
+
+[2026 年 12 月候选](DECEMBER-2026.md) · [在网页中筛选](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers&period=2026-12)
+
+本次补录截至北京时间 2026 年 12 月 26 日。新增记录保存在 `archive/2026-12.json`，与原有日报合并展示。近七天按事件日期滚动，12 月汇总会保留，后续 12 月日报也会纳入汇总。两个入口使用同一个收藏标识。只有主动收藏的候选才进入正式清单。
+
+- 以 [arXiv cs.RO 月表](https://arxiv.org/list/cs.RO/2026-12?show=2000) 和 [续页](https://arxiv.org/list/cs.RO/2026-12?skip=2000&show=2000) 为底稿，核对 1,820 篇主分类及 400 篇交叉投稿。用 arXiv API 补查修订、其他分类及题名和摘要，结合 alphaXiv、作者项目页和 GitHub 公开报告核对链接。月表总数是筛选前的记录数。
+- 范围涵盖 RUA、Agentic Manipulation、普通操作、灵巧手和人形机器人。普通操作排除以 VLA、WAM 或世界模型为核心的工作，灵巧手及人形方向保留。排除综述，按主要任务或平台归类。跨方向论文只展示一张卡片。
+- 公告日期来自可核对的 arXiv 列表。其余预印本标注提交或更新时间，按北京时间显示。[arXiv 规则](https://info.arxiv.org/help/availability.html)规定编号月份对应首次公告月。11 月 27 日美东时间 14 时之后提交的修订，最早进入北京时间 12 月 1 日的公告批次，表中保留实际更新时间。
+- 期刊与会议用 OpenAlex 和 Crossref 交叉检索。能核对在线发表日期的标为「公开」，只有 DOI 登记日期的标为「DOI 登记」。技术报告以仓库中 PDF 首次提交日期为准。未能核验的代码链接留空。
+- IEEE Xplore API 未能直连，部分会议、未编入索引的论文和跨站修订可能有遗漏。候选基于公开元数据筛选，可使用「仅看未收录」逐篇复核。

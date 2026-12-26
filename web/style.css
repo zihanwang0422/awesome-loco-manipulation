@@ -41,3 +41,13 @@ header,button,select,.repo,.search,article{background:var(--surface)}
 @media(max-width:1000px){aside{width:240px}.nest{margin-left:10px;padding-left:4px}.tree{padding:7px 5px}.tools .search{min-width:0}}
 @media(max-width:820px){aside{width:100%;max-height:none;overflow:visible;padding:0}aside h2{display:block;flex-basis:100%;margin:8px 0 5px;padding-top:10px}nav{display:block;max-height:32vh;overflow:auto}.tree{width:100%;white-space:normal;margin:0;min-height:35px}nav .tree{background:none}.tools .search{flex-basis:auto}.nest{margin-left:16px;padding-left:8px}.heading{flex-wrap:wrap}.heading h2{font-size:1.18rem}aside>.nav{flex:1}.tools{flex-wrap:nowrap}.search{padding:0 10px}.search input{font-size:.93rem}#stats span:last-child{display:inline}}
 @media(max-width:570px){.hero{background-position:right -65px top,center;padding:16px 14px}.hero h1{max-width:70%}#stats{gap:5px 10px;font-size:.79rem}#stats span:last-child{display:block}.meta{padding-right:0}.links .save{margin-left:0}.brand{font-size:1rem}.controls{gap:6px}#theme,.repo{height:34px}.repo{padding:0 9px}aside>.nav{font-size:.82rem;gap:4px;padding:0 1px}aside>.nav svg{width:16px}#range{font-size:.78rem}#filters button{font-size:.82rem;height:32px;padding:0 9px}.heading{row-gap:4px}#code{padding:0 10px}.heading #range:not(:empty){flex-basis:100%;margin:0}.tools .search{min-width:0}.nav.tree{padding:5px 8px}.nav.tree small{display:block}}
+
+#periods:not([hidden]),#periods>div{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+#periods{justify-content:space-between;margin-bottom:14px}
+#periods button{min-height:35px;font-size:.87rem;padding:5px 12px}
+#periods #unread:before{content:'';display:inline-block;width:11px;height:11px;margin-right:7px;border:1px solid currentColor;border-radius:3px;vertical-align:-1px}
+#periods #unread[aria-pressed=true]:before{background:currentColor;box-shadow:inset 0 0 0 2px var(--tint)}
+@media(max-width:420px){#periods button{padding:5px 8px;font-size:.8rem}}
+#paperType{height:35px;font-size:.87rem;padding:4px 10px;appearance:auto;background-image:none}
+#periods>div{align-items:center}
+@media(max-width:600px){#periods>div{flex:1 0 100%}#periods button,#paperType{flex:1}#periods #unread{flex:0 0 auto}}

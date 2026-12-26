@@ -15,7 +15,7 @@ SECONDARY = re.compile(r'\bsurveys?\b|\b(?:systematic|literature|scoping|compreh
 # These records have non-descriptive titles. Keep later revisions out too.
 EXCLUDED_IDS = {'2102.02915','2406.01152','2501.02116','2607.00836','2607.11689','2612.40767',
                 '2412.06264','2612.24999','2510.20808','2610.27045','2610.20442','2610.20134',
-                '2610.19366','2609.36012'}
+                '2610.19366','2609.36012','2611.39809','2612.13773','2612.37938'}
 
 
 def excluded(title, aid, section=''):
@@ -168,9 +168,14 @@ def selection_key(item):
     return hashlib.sha256(identity(item).encode()).hexdigest()[:24]
 
 
-def weekly(end, tables):
-    papers, projects = {}, {}
-    for row in sorted(read_feed("daily",end),key=lambda r:r["date"]):
+def backfill():
+    path=Path('archive/2026-12.json')
+    return json.loads(path.read_text()) if path.is_file() else []
+
+
+def paper_index(rows, tables):
+    papers = {}
+    for row in sorted(rows,key=lambda r:r["date"]):
         if excluded(row['title'],identity(row),row['section']):
             continue
         check(row)
@@ -180,6 +185,9 @@ def weekly(end, tables):
         item=papers.setdefault(key,dict(id=key,saveKey=selection_key(row),events={},sections=[],github=[],projects=[]))
         for field in ["date","month","paper","title","kind","section"]:
             item[field]=row[field]
+        item['basis']=row.get('basis','')
+        if row.get('venue'):
+            item['venue']=row['venue']
         item['events'][row['date']]=row['kind']
         for field in ['github','projects','sections']:
             for value in ([row['section']] if field=='sections' else row.get(field,[])):
@@ -189,6 +197,31 @@ def weekly(end, tables):
             "Dex Hand" if row["section"].startswith("2.") else
             "RUA" if row["section"]=="1.8" else
             "Humanoid" if row["section"][0] in "3567" else "Manipulation")
+    result=[]
+    titles=set()
+    for paper in sorted(papers.values(), key=lambda p:p['date'],reverse=True):
+        title=normalized(paper['title'])
+        if title not in titles:
+            titles.add(title)
+            result.append(paper)
+    return result
+
+
+def december(end,tables):
+    if str(end)<'2026-12-01':
+        return []
+    rows=[row for row in backfill() if row['date']<=str(end)]
+    cutoff=min(str(end),'2026-12-31')
+    for path in sorted(Path('daily').glob('**/*.json')):
+        if '2026-12-01'<=path.stem<='2027-01-07':
+            rows.extend(r for r in json.loads(path.read_text()) if '2026-12-01'<=r['date']<=cutoff)
+    return paper_index(rows,tables)
+
+
+def weekly(end,tables):
+    rows=[row for row in backfill() if recent(row['date'],end)]
+    papers=paper_index(rows+list(read_feed('daily',end)),tables)
+    projects={}
     for row in read_feed("projects",end):
         repo=row["repo"]
         if not re.fullmatch(r'[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+',repo) or not row["evidence"]:
@@ -207,7 +240,7 @@ def weekly(end, tables):
             events.append(row)
     for group in projects.values():
         group['events'].sort(key=lambda x:x["date"],reverse=True)
-    return (sorted(papers.values(), key=lambda p:p['date'],reverse=True),
+    return (papers,
             sorted(projects.values(),key=lambda p:p['events'][0]['date'],reverse=True))
 
 
@@ -216,7 +249,9 @@ def selected(files, key, end):
     papers,_=weekly(end,tables)
     record=next((r for r in papers if r['saveKey']==key),None)
     if not record:
-        raise ValueError("Selection not present in the current seven-day feed")
+        record=next((r for r in december(end,tables) if r['saveKey']==key),None)
+    if not record:
+        raise ValueError("Selection not present in the weekly feed or December archive")
     if record["id"] in library or any(normalized(r['title'])==normalized(record['title']) for r in library.values()):
         return None
     if record["kind"]=='Code':
@@ -238,7 +273,7 @@ def save(key):
         (folder/(key+'.json')).write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
 
 
-def weekly_markdown(papers,projects,start,end):
+def weekly_markdown(papers,projects,start,end,month):
     def cell(s):
         return s.replace('|','｜').replace('\n',' ').replace('<','&lt;').replace('>','&gt;')
     def links(label,urls):
@@ -246,10 +281,26 @@ def weekly_markdown(papers,projects,start,end):
     def heading(name,count,view):
         return [f'# {name}', '', f'{start} 至 {end} · 北京时间 · {count} 条', '',
                 f'[网页浏览](https://zihanwang0422.github.io/awesome-loco-manipulation/?view={view}) · [正式清单](README.md)', '']
-    rows=heading('每周 Paper',len(papers),'papers')+['| 日期 | 方向 | 论文 | 项目 | 代码 |','|---|---|---|---|---|']
-    for p in papers:
-        rows.append(f"| {p['date']} | {cell(p['topic'])} | [{cell(p['title'])}]({p['paper']}) | {links('Project',p['projects'])} | {links('GitHub',p['github'])} |")
-    Path('WEEKLY.md').write_text('\n'.join(rows)+'\n')
+    for name,entries,header in [
+        ('WEEKLY.md',papers,heading('每周 Paper',len(papers),'papers')+['[2026 年 12 月汇总](DECEMBER-2026.md)','']),
+        ('DECEMBER-2026.md',month,['# 2026 年 12 月 · 每周 Paper','',
+         f'共 {len(month)} 篇候选 · [网页筛选与收藏](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers&period=2026-12) · [近七天](WEEKLY.md)','',
+         '包含 12 月首发、修订和期刊记录。部分论文的提交或更新早于 12 月，按 [arXiv 公告批次](https://info.arxiv.org/help/availability.html) 归档。DOI 登记日期仅代表索引时间。[回溯范围与来源](TOPICS.md#12-月回溯)',''])]:
+        columns=['| 日期 | 方向 | 论文 | 项目 | 代码 |','|---|---|---|---|---|']
+        rows=header.copy()
+        if name=='WEEKLY.md':
+            rows.extend(columns)
+        previous=None
+        for p in entries:
+            if name=='DECEMBER-2026.md':
+                day=int(p['date'][-2:]) if p['date'].startswith('2026-12') else 1
+                first=1+7*((day-1)//7)
+                if first!=previous:
+                    rows.extend(['',f'## 12 月 {first} 日至 {min(first+6,31,end.day if str(end).startswith("2026-12") else 31)} 日','',*columns])
+                    previous=first
+            stamp=(p['date']+' '+p['basis']).strip()
+            rows.append(f"| {stamp} | {cell(p['topic'])} | [{cell(p['title'])}]({p['paper']}) | {links('Project',p['projects'])} | {links('GitHub',p['github'])} |")
+        Path(name).write_text('\n'.join(rows)+'\n')
     rows=heading('每周开源项目',len(projects),'projects')+['| 日期 | 方向 | 仓库 | 事件 | 变化 | 证据 |','|---|---|---|---|---|---|']
     for project in projects:
         repo=project['repo']
@@ -269,9 +320,10 @@ def build():
         if p['id'] in library:
             library[p['id']]['projects']=p['projects']
     titles={normalized(r['title']) for r in library.values()}
-    for p in papers:
+    month=december(end,tables)
+    for p in papers+month:
         p["included"]=p['id'] in library or normalized(p['title']) in titles
-    weekly_markdown(papers,projects,start,end)
+    weekly_markdown(papers,projects,start,end,month)
     out=Path("dist")
     shutil.copytree("web",out,dirs_exist_ok=True)
     # GitHub Pages may cache scripts independently of the HTML that uses them.
@@ -282,9 +334,10 @@ def build():
         html=html.replace(f'"{asset}"', f'"{asset}?v={version}"')
     page.write_text(html)
     dataset=dict(groups=GROUPS,topics={k:v[-2:] for k,v in tables.items()},items=list(library.values()),
-                 papers=papers,projects=projects,start=str(start),end=str(end))
+                 papers=papers,december=month,projects=projects,start=str(start),end=str(end))
     (out/'index.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')))
-    print(len(library),"curated entries,",len(tables),"tables,",len(papers),"weekly papers,",len(projects),"weekly repositories")
+    print(len(library),"curated entries,",len(tables),"tables,",len(papers),"weekly papers,",
+          len(month),"December candidates,",len(projects),"weekly repositories")
 
 
 if __name__=='__main__':

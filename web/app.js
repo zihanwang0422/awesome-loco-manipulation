@@ -23,6 +23,7 @@ const titles={all:'全部文献',papers:'每周 Paper',projects:'每周开源项
 const repo='https://github.com/zihanwang0422/awesome-loco-manipulation';
 const expanded=new Set(),pending=new Set();
 const icons={all:'all',papers:'day',projects:'github'};
+let monthly=new URLSearchParams(location.search).get('period')==='2026-12', onlyNew=false;
 let mode='all', section='', filter='', limit=30, db, branches;
 const family={'1.2':'Data & Benchmarks','1.3':'Learning-Based · RL / IL','1.6':'Foundation Models · VLA','2.2':'Dexterous Data Toolkit','2.3':'Dexterous Grasping','2.4':'In-Hand Manipulation','2.5':'Tactile / Deformable','6.2':'Loco-Manipulation','6.3':'Real2Sim & Parkour','7.4':'MimicGen'};
 const theme=()=>document.documentElement.dataset.theme==='dark'?'dark':'light';
@@ -80,13 +81,21 @@ function navigation(){
   }
   $('groups').innerHTML=branches.map(n=>branch(n)).join('');
 }
+function showPeriod(){
+  db.papers=monthly?db.december:db.week;
+  $('periods').hidden=mode!=='papers';
+  $('week').setAttribute('aria-pressed',!monthly);
+  $('dec').setAttribute('aria-pressed',monthly);
+  const search=mode==='all'?'':'?view='+mode+(mode==='papers'&&monthly?'&period=2026-12':'');
+  history.replaceState(null,'',location.pathname+search);
+  navigation();refresh();
+}
 function change(tab){
   $('notice').hidden=true;
   mode=tab; section=filter=''; $('query').value='';
   $('code').setAttribute('aria-pressed','false');
   $('code').hidden=mode==='projects';
-  history.replaceState(null,'',location.pathname+(tab==='all'?'':'?view='+tab));
-  navigation();refresh();
+  showPeriod();
 }
 $('groups').onclick=e=>{
   const b=e.target.closest('[data-section]'); if(!b)return;
@@ -112,7 +121,8 @@ function card(p){
   p.projects.forEach((u,i)=>urls.push(link(u,icon('project',15)+'项目页'+(i?i+1:''))));
   p.github.forEach((u,i)=>urls.push(link(u,icon('github',16)+'GitHub'+(i?i+1:''))));
   const save=weekly?`<button class="save" data-save="${p.saveKey}" ${marked||waiting?'disabled':''}>${icon(marked?'check':'saved',16)}${marked?'已收录':waiting?'同步中':'收藏入库'}</button>`:'';
-  return `<article><div class="meta"><time>${esc(weekly?p.date:p.month||'持续更新')}</time>${weekly?'<span>'+kind[p.kind]+'</span>':''}
+  return `<article><div class="meta"><time>${esc(weekly?[p.date,p.basis].filter(Boolean).join(' '):p.month||'持续更新')}</time>${weekly?'<span>'+(p.kind==='Publication'?'出版与索引':kind[p.kind])+'</span>':''}
+  ${p.venue?'<span>'+esc(p.venue)+'</span>':''}
   ${p.sections.map(k=>'<span class="tag">'+esc(label(k))+'</span>').join('')}</div>
   <h3>${link(p.paper||p.github[0]||'',esc(p.title.replace('$η_0$','η₀')))}</h3><div class="links">${urls.join('')}${save}</div></article>`;
 }
@@ -131,11 +141,15 @@ function refresh(more=false){
   const query=$('query').value.trim().toLowerCase().split(/\s+/);
   const code=$('code').getAttribute('aria-pressed')==='true';
   const repos=mode==='projects';
+  const type=mode==='papers'?$('paperType').value:'';
+  const types={new:['New','Cross'],revision:['Replacement'],publication:['Publication']};
   const rows=(mode==='all'?db.items:db[mode]).filter(p=>
     (repos?(!filter||p.events.some(r=>r.topic===filter)):matches(p,section)&&(!code||p.github.length)&&(!filter||p.topic===filter))
+    &&(!type||types[type].includes(p.kind))
+    &&(mode!=='papers'||!onlyNew||!p.included)
     &&query.every(q=>p.text.includes(q)));
   $('heading').textContent=titles[mode];
-  $('range').textContent=mode==='all'?'':db.start+' — '+db.end;
+  $('range').textContent=mode==='all'?'':mode==='papers'&&monthly?'2026 年 12 月汇总':db.start+' — '+db.end;
   $('filters').innerHTML=mode==='all'?'':['','RUA','Manipulation','Dex Hand','Humanoid'].map(t=>`<button data-topic="${t}" aria-pressed="${filter===t}">${t||'全部方向'}</button>`).join('');
   $('hint').textContent=section?'当前分类 · '+(family[section]||db.groups[Number(section)-1]||label(section)):mode==='papers'?'点击收藏入库，论文将加入对应的研究方向。':'';
   $('query').placeholder=repos?'搜索仓库、主题或更新内容':'搜索标题、arXiv ID、主题或仓库';
@@ -169,7 +183,7 @@ async function collect(b){
     await new Promise(resolve=>setTimeout(resolve,7000));
     try{
       const data=await getData(true);
-      if(data.papers.some(p=>p.saveKey===key&&p.included)){
+      if(data.papers.concat(data.december||[]).some(p=>p.saveKey===key&&p.included)){
         populate(data);pending.delete(key);navigation();refresh(true);notice('已加入正式清单。',6000);return;
       }
     }catch{}
@@ -178,7 +192,7 @@ async function collect(b){
   notice('尚未确认写入结果。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
 }
 async function getData(fresh=false){
-  const response=await fetch('index.json?schema=weekly3'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
+  const response=await fetch('index.json?schema=weekly4'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
   if(!response.ok)throw Error('Index unavailable');
   return response.json();
 }
@@ -188,20 +202,30 @@ function populate(data){
   const start=new Date(Date.parse(now)-6*86400000).toISOString().slice(0,10);
   const recent=p=>p.date>=start&&p.date<=now;
   db.start=start;db.end=now;
-  db.papers=db.papers.filter(recent);
+  db.week=db.papers.filter(recent);
+  db.december=data.december||[];
+  db.papers=monthly?db.december:db.week;
   db.projects=db.projects.filter(p=>(p.events=p.events.filter(recent)).length);
-  for(const p of db.items.concat(db.papers)){
-    p.text=[p.title,p.id,p.topic,...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
+  for(const p of db.items.concat(db.week,db.december)){
+    p.text=[p.title,p.id,p.topic,p.venue||'',p.date||'',...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
   }
   for(const p of db.projects)p.text=[p.repo,...p.events.flatMap(r=>[r.topic,r.kind,r.summary])].join(' ').toLowerCase();
   db.items.sort((a,b)=>b.month.localeCompare(a.month)||b.stars-a.stars);
   branches=buildTree();
-  $('stats').innerHTML=`<span><strong>${number(db.items.length)}</strong> 条已收录</span><span>近七天 <strong>${db.papers.length}</strong> 篇论文</span><span><strong>${db.projects.length}</strong> 个开源项目</span>`;
+  $('stats').innerHTML=`<span><strong>${number(db.items.length)}</strong> 条已收录</span><span>近七天 <strong>${db.week.length}</strong> 篇论文</span><span><strong>${db.projects.length}</strong> 个开源项目</span>`;
 }
 async function start(){
   document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon));
   populate(await getData());
   $('query').oninput=refresh;
+  $('paperType').onchange=refresh;
+  $('week').onclick=()=>{monthly=false;showPeriod()};
+  $('dec').onclick=()=>{monthly=true;showPeriod()};
+  $('unread').onclick=()=>{
+    onlyNew=!onlyNew;
+    $('unread').setAttribute('aria-pressed',onlyNew);
+    refresh();
+  };
   $('filters').onclick=e=>{const b=e.target.closest('[data-topic]');if(b){filter=b.dataset.topic;refresh()}};
   $('code').onclick=()=>{$('code').setAttribute('aria-pressed',$('code').getAttribute('aria-pressed')!=='true');refresh()};
   $('more').onclick=()=>{limit+=30;refresh(true)};
