@@ -212,8 +212,6 @@ def prepare(files,folders,call):
     tables,curated = library.curated(files)
     existing={library.normalized(r['title']) for r in curated.values()}
     entries=public_entries(folders)
-    if not entries:
-        raise ValueError('No public bookmarks visible')
     pending={k:p for k,p in entries.items() if k not in curated and library.normalized(p['title']) not in existing
              and not library.excluded(p['title'],k)}
     info=metadata([k for k in pending if ARXIV.fullmatch(k)])

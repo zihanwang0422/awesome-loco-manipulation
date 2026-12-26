@@ -73,3 +73,26 @@ jobs:
       - name: Publish library
         id: deployment
         uses: actions/deploy-pages@v4
+  clear-bookmarks:
+    needs: publish
+    if: >-
+      github.event_name == 'workflow_run' &&
+      github.event.workflow_run.name == 'Sync alphaXiv bookmarks' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 -m pip install beautifulsoup4==4.13.5
+      - run: python3 scripts/test_clear_bookmarks.py
+      - name: Clear only public bookmarks present in the published library
+        env:
+          ALPHAXIV_API_KEY: ${{ secrets.ALPHAXIV_API_KEY }}
+        run: python3 scripts/clear_bookmarks.py

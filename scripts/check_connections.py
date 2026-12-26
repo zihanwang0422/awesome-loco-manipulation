@@ -11,7 +11,8 @@ assert result.get("content"), "Missing answer from alphaXiv"
 print("alphaXiv initialize + tools/list + get_paper_code succeeded")
 reply = mcp("tools/call",dict(name="list_library",arguments={"include_papers":True}))
 folders = json.loads(reply["content"][0]["text"])["folders"]
-assert any(p.get("type")=="public" for f in folders for p in f.get("papers",[])), "No public bookmarks visible"
+assert folders and all("paper_count" in f for f in folders), "Invalid library response"
+assert any(t["name"] == "remove_papers_from_folder" for t in tools)
 print("Authenticated bookmark read succeeded")
 repo=json.loads(fetch(GH+"worldEngineDev/WEDex-Harness",os.environ["GH_TOKEN"]))
 assert not repo["private"]
