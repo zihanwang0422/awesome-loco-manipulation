@@ -51,6 +51,7 @@ jobs:
       - name: Fill empty link cells and rebuild weekly reports
         run: |
           python3 scripts/test_library.py
+          python3 scripts/test_categories.py
           python3 scripts/test_resources.py
           for try in 1 2 3 4; do
             git pull --ff-only origin main

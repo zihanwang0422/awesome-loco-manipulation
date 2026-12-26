@@ -5,9 +5,17 @@ on:
   workflow_dispatch:
     inputs:
       paper:
-        description: Weekly paper key
+        description: Candidate or saved paper key
         required: true
         type: string
+      destination:
+        description: Target table ID (empty uses the recommendation)
+        type: string
+        required: false
+      source:
+        description: Current table ID when moving a saved paper
+        type: string
+        required: false
       preview:
         description: Validate without saving
         type: boolean
@@ -30,10 +38,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Save the requested paper from this week's feed
+      - name: Save or reclassify the selected paper
         env:
           PAPER: ${{ inputs.paper }}
           SUBJECT: ${{ github.event.issue.title }}
+          DESTINATION: ${{ inputs.destination }}
+          SOURCE: ${{ inputs.source }}
           PREVIEW: ${{ inputs.preview }}
         run: |
           set -eu
@@ -48,7 +58,7 @@ jobs:
             if [ -d selected ]; then git add selected; fi
             git diff --cached --check
             if git diff --cached --quiet; then exit 0; fi
-            git commit -m "Add owner-selected paper to its topic"
+            git commit -m "Save owner-selected paper category"
             if git push origin HEAD:main; then exit 0; fi
             sleep $((RANDOM % 4 + 2))
           done

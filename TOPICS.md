@@ -20,7 +20,11 @@
 
 ## 收藏入库
 
-在每周 Paper 中选择「收藏入库」。本机服务仅监听回环地址，通过本机 GitHub CLI 发起请求。其他设备或浏览器禁用回环访问时，可以点击提示中的 GitHub 链接，由仓库所有者提交预填的 Issue。Save selected paper 工作流核对所有者和有效候选 ID，按 section 对应的原表格式写入，重复收藏不会重复加行。正式清单不会随候选过期而清空。
+在每周 Paper 或月度候选中，点右上角「收藏」写入推荐分类，点旁边的箭头可以先选其他分类。在全部文献或候选中，点「已收藏」可修改现有分类。如果一篇论文属于多个分类，选择要替换的那一项，其余分类保持原样。
+
+网页按 Whole-Body Control、Motion Synthesis、Dexterous Hand、Manipulation、Locomotion、Mobile Manipulation、Legged Loco-Manipulation、Supporting Methods 的顺序连续编号。日报、Markdown 表格和工作流沿用下方的固定主题编号。网页会自动转换编号。
+
+本机服务仅监听回环地址，通过本机 GitHub CLI 发起请求。其他设备可用仓库所有者账号提交预填的 GitHub Issue。Save selected paper 工作流校验所有者身份、论文和分类，再写入正式表格。重复收藏不会重复添加。正式清单不会随候选过期而清空。
 
 ## alphaXiv 收藏
 

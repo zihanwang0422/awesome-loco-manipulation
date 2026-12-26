@@ -153,16 +153,22 @@ def merge(files, events):
         files[name][pos:pos] = new
 
 
-def curated(files):
+def resolved_rows(files):
     tables,rows = parse(files)
     # Resolve legacy search links or GitHub placeholders when another
     # section already gives the exact same title a stable paper ID.
     canonical = {normalized(r['title']): r for r in rows if AID.search(r['paper'])}
-    library = {}
     for row in rows:
         if not AID.search(row['paper']) and normalized(row['title']) in canonical:
             source = canonical[normalized(row['title'])]
             row.update(paper=source['paper'], month=source['month'])
+    return tables, rows
+
+
+def curated(files):
+    tables, rows = resolved_rows(files)
+    library = {}
+    for row in rows:
         key = identity(row)
         item = library.setdefault(key,dict(id=key,title=row['title'],paper=row['paper'],month=row['month'],
                                             github=[],projects=[],sections=[],events={},stars=0))
@@ -197,7 +203,11 @@ def read_feed(folder, end):
 
 
 def selection_key(item):
-    return hashlib.sha256(identity(item).encode()).hexdigest()[:24]
+    return paper_key(identity(item))
+
+
+def paper_key(identifier):
+    return hashlib.sha256(identifier.encode()).hexdigest()[:24]
 
 
 def backfill():
@@ -290,33 +300,92 @@ def weekly(end,tables):
     return papers,ordered
 
 
-def selected(files, key, end):
+def move_selection(files, item, destination, source):
+    """Move only the chosen membership. Preserve the original Markdown verbatim."""
+    if destination in item['sections']:
+        return None
+    if not source and len(item['sections']) == 1:
+        source = item['sections'][0]
+    if source not in item['sections']:
+        raise ValueError('Select a current category before moving this paper')
+    tables, rows = resolved_rows(files)
+    if tables[source][2] != tables[destination][2]:
+        raise ValueError('Incompatible table columns')
+    origin = tables[source][0]
+    indices = [r['line'] for r in rows if r['section']==source and identity(r)==item['id']]
+    if not indices:
+        raise ValueError('Original row not found')
+    lines = [files[origin][i] for i in indices]
+    for i in reversed(indices):
+        del files[origin][i]
+    # Removing a row can change the target offset in the same file.
+    name, pos, *_ = parse(files)[0][destination]
+    files[name][pos:pos] = lines
+    updated = curated(files)[1][item['id']]
+    expected = (set(item['sections']) - {source}) | {destination}
+    if set(updated['sections']) != expected:
+        raise ValueError('Failed to move category')
+    return dict(updated, section=destination, moved=True)
+
+
+def selected(files, key, end, destination='', source=''):
     tables,library=curated(files)
+    if (destination and destination not in tables) or (source and (not destination or source not in tables)):
+        raise ValueError('Unknown category')
+    existing=next((r for k,r in library.items() if paper_key(k)==key),None)
+    if existing:
+        return move_selection(files,existing,destination,source) if destination else None
     papers,_=weekly(end,tables)
     record=next((r for r in papers if r['saveKey']==key),None)
     if not record:
         record=next((r for r in december(end,tables) if r['saveKey']==key),None)
     if not record:
-        raise ValueError("Selection not present in the weekly feed or December archive")
-    if record["id"] in library or any(normalized(r['title'])==normalized(record['title']) for r in library.values()):
-        return None
-    if record["kind"]=='Code':
-        raise ValueError("No matching paper")
+        raise ValueError("Selection not present in the library or candidate feeds")
+    existing=next((r for r in library.values() if normalized(r['title'])==normalized(record['title'])),None)
+    if existing:
+        return move_selection(files,existing,destination,source) if destination else None
+    if record['kind']=='Code' or (source and source!=record['section']):
+        raise ValueError("No matching paper or stale source")
+    if destination:
+        record.update(section=destination,sections=[destination])
     merge(files,[record])
     return record
 
 
-def save(key):
+def save(key, destination='', source=''):
     files={f:Path(f).read_text().splitlines() for f in FILES}
-    record=selected(files,key,today())
+    record=selected(files,key,today(),destination,source)
+    if not record:
+        return
+    folder=Path('selected')
+    path=folder/(paper_key(record['id'])+'.json')
+    if record.get('moved'):
+        # Existing manual entries need no new feed record.
+        if path.is_file():
+            prior=json.loads(path.read_text())
+            prior.update(section=record['section'],sections=record['sections'])
+            record=prior
+        else:
+            record=None
+    for name,lines in files.items():
+        data='\n'.join(lines)+'\n'
+        if data!=Path(name).read_text():
+            Path(name).write_text(data)
     if record:
-        for name,lines in files.items():
-            data='\n'.join(lines)+'\n'
-            if data!=Path(name).read_text():
-                Path(name).write_text(data)
-        folder=Path('selected')
         folder.mkdir(exist_ok=True)
-        (folder/(key+'.json')).write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
+        path.write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
+
+
+def bookmark_state(library, candidates):
+    by_title={normalized(r['title']):r for r in library.values()}
+    for r in library.values():
+        r.update(saveKey=paper_key(r['id']),included=True)
+    for p in candidates:
+        saved=library.get(p['id']) or by_title.get(normalized(p['title']))
+        p['included']=bool(saved)
+        if saved:
+            # Retain the feed recommendation in section, filter by actual memberships.
+            p.update(saveKey=saved['saveKey'],sections=saved['sections'].copy())
 
 
 def weekly_markdown(papers,projects,start,end,month):
@@ -391,10 +460,8 @@ def build():
         if p['id'] in library:
             item=library[p['id']]
             item['projects']=list(dict.fromkeys(item['projects']+p['projects']))
-    titles={normalized(r['title']) for r in library.values()}
     month=december(end,tables)
-    for p in papers+month:
-        p["included"]=p['id'] in library or normalized(p['title']) in titles
+    bookmark_state(library,papers+month)
     attach_abstracts(papers,abstract_cache())
     weekly_markdown(papers,projects,start,end,month)
     out=Path("dist")
