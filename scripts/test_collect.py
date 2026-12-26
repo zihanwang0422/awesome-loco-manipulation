@@ -20,12 +20,14 @@ class TestBulletins(unittest.TestCase):
             with self.assertRaises(ValueError):
                 collect.recent_roster(bad,day)
 
-    def test_new_rollover_does_not_replace_yesterday(self):
+    @patch('builtins.print')
+    def test_new_rollover_does_not_replace_yesterday(self,output):
         with patch.object(collect,'today',return_value=date(2026,12,26)), \
              patch.object(collect,'fetch',side_effect=['',HTML]), \
              patch.object(collect,'listing',return_value={'date':'2026-12-26'}), \
              patch.object(Path,'exists',return_value=False), patch.object(collect,'enrich') as save:
             collect.collect()
+            self.assertTrue(any('::warning::Historical' in str(call) for call in output.call_args_list))
             self.assertEqual([c.args[0]['date'] for c in save.call_args_list],['2026-12-25','2026-12-26'])
 
 
