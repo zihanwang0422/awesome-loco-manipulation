@@ -24,6 +24,9 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **SURE: Safe Uncertainty-Aware Robot-Environment Interaction using Trajectory Optimization** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06864) | — |
+| 2026 | **Reproducible Dynamic Parameter Identification for a Low-Cost Robot Arm: A Positive-Definiteness Audit for Model Acceptance** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.15949) | — |
+| 2026 | **Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.35689) | — |
 | 2026 | **A Unified Calibration Framework for Coordinate and Kinematic Parameters in Dual-Arm Robots** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.14809) | — |
 | 2026 | **GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.00946) | [GitHub](https://github.com/Minakanmi-Yuki/GraRe) |
 | 2026 | **Deciding If, When, and Where to Replan for Robust Manipulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.28075) | — |
@@ -105,6 +108,7 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.39800) | — |
 | 2026 | **What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.39999) | — |
 | 2026 | **Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.40520) | — |
 | Ongoing | **InternDataEngine: Pioneering High-Fidelity Synthetic Data Generator for Robotic Manipulation** | — | [GitHub](https://github.com/InternRobotics/InternDataEngine) |
@@ -224,6 +228,7 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **Screw Attention: Rigid-Body Algebra Inside a Transformer** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.00904) | — |
 | 2026 | **O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.39984) | — |
 | 2026 | **The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.40286) | — |
 | 2026 | **One-shot contact-rich manipulation via keypoint-anchored retargeting** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.41192) | — |
@@ -600,6 +605,7 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **Qumus: Realization of An Embodied AI Quantum Material Experimentalist** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.18407) | — |
 | 2026 | **Open-Ended Capability Expansion for Robots with General-Purpose Agents** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.40243) | — |
 | 2026 | **STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.40330) | — |
 | 2026 | **SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.40507) | [GitHub](https://github.com/SII-ESILab/SkydivetoLab) |
