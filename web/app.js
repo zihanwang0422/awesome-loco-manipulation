@@ -377,16 +377,15 @@ function populate(data){
   db=data;
   branches=buildTree();
   const now=new Date(Date.now()+8*3600000).toISOString().slice(0,10);
-  const start=new Date(Date.parse(now)-6*86400000).toISOString().slice(0,10);
-  const recent=p=>p.date>=start&&p.date<=now;
-  db.start=start;db.end=now;
+  // Keep the exact seven complete days of the published snapshot until refresh.
+  const recent=p=>p.date>=db.start&&p.date<=db.end;
   db.week=db.papers.filter(recent);
   db.december=data.december||[];
   db.papers=monthly?db.december:db.week;
   const offset=(iso,n)=>new Date(Date.parse(iso)+n*86400000).toISOString().slice(0,10);
-  db.projectEnd=data.projectEnd===now?now:offset(now,-1);
-  db.projectStart=offset(db.projectEnd,-6);
-  db.projects=db.projects.filter(p=>p.createdAt&&p.date>=db.projectStart&&p.date<=db.projectEnd);
+  db.projectEnd=db.end;
+  db.projectStart=db.start;
+  db.projects=db.projects.filter(p=>p.createdAt&&recent(p));
   const selectedDate=$('projectDate').value;
   $('projectDate').innerHTML='<option value="">全部 7 天</option>'+Array.from({length:7},(_,i)=>{
     const date=offset(db.projectEnd,-i);

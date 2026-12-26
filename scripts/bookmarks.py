@@ -238,7 +238,7 @@ def prepare(files,folders,call):
     pending={k:p for k,p in entries.items() if k not in curated and library.normalized(p['title']) not in existing
              and not library.excluded(p['title'],k)}
     info=metadata([k for k in pending if ARXIV.fullmatch(k)])
-    weekly={library.identity(r):r for r in library.read_feed('daily',library.today())}
+    weekly={library.identity(r):r for r in library.read_feed('daily',library.week_end(library.today()))}
     additions=[]
     unresolved=0
     for k,p in pending.items():
@@ -305,7 +305,7 @@ def main():
     mcp('initialize',dict(protocolVersion='2025-11-25',capabilities={},clientInfo=dict(name='paper-list',version='1')))
     folders=read_library(call)
     if any(f.get('papers_truncated') for f in folders):
-        print('Incremental folder window in use. Local reconciliation checks coverage.')
+        print('::warning::Truncated bookmark window. Retry after confirmed imports are cleared.')
     files={n:Path(n).read_text().splitlines() for n in library.FILES}
     additions,unresolved=prepare(files,folders,call)
     count=apply(files,additions)

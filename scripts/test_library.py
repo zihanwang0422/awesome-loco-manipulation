@@ -73,6 +73,23 @@ class TestLibrary(unittest.TestCase):
         self.assertTrue(library.recent("2026-12-26",end))
         self.assertFalse(library.recent("2026-12-27",end))
 
+    def test_completed_days_across_new_year(self):
+        from datetime import date
+        from unittest.mock import patch
+        from tempfile import TemporaryDirectory
+        run=date(2027,1,1)
+        tables,_=library.curated(self.files)
+        rows=[dict(self.record, date=d, title='Test '+str(i),
+                   paper='https://www.alphaxiv.org/abs/9912.1234'+str(i))
+              for i,d in enumerate(['2026-12-24','2026-12-25','2026-12-31','2027-01-01'])]
+        with TemporaryDirectory() as tmp:
+            path=Path(tmp)/'2027-01-01.json'
+            path.write_text(json.dumps(rows))
+            with patch.object(library,'backfill',return_value=[]), patch.object(
+                    Path,'glob',lambda base,pattern:[path] if str(base)=='daily' else []):
+                papers,_=library.weekly(run,tables)
+                self.assertEqual([p['date'] for p in papers],['2026-12-31','2026-12-25'])
+
     def test_only_explicit_selection_writes(self):
         from unittest.mock import patch
         from datetime import date

@@ -317,7 +317,7 @@ def due(items,today):
     newest,recent,older=[],[],[]
     for key,p in sorted(items.items()):
         if p['github'] and p['projects']:continue
-        if p.get('arrival','')==str(today) or p.get('date','')==str(today):
+        if max(p.get('arrival',''),p.get('date',''))>=str(today-timedelta(days=1)):
             newest.append(key)
         elif max(p.get('date',''),p.get('arrival',''))>=str(today-timedelta(days=2)):
             recent.append(key)
@@ -331,9 +331,11 @@ def due(items,today):
     return result
 
 
-def run(path):
+def run(path, *, preview=False):
     items=inventory()
     keys=due(items,library.today())
+    if preview:
+        keys=keys[:5]
     bodies=metadata(keys)
     alpha=[True] if os.getenv('ALPHAXIV_API_KEY') else []
     if alpha:
@@ -367,6 +369,7 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('path',type=Path)
     parser.add_argument('--apply',action='store_true')
+    parser.add_argument('--preview',action='store_true')
     args=parser.parse_args()
     if args.apply:apply(json.loads(args.path.read_text()))
-    else:run(args.path)
+    else:run(args.path,preview=args.preview)

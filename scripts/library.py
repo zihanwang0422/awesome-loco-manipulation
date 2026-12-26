@@ -196,7 +196,7 @@ def recent(day, end):
 def read_feed(folder, end):
     for f in sorted(Path(folder).glob('**/*.json')):
         # The 09:00 reports store yesterday's events under the run date.
-        if not recent(f.stem,end) and not (folder=='projects' and f.stem==str(end+timedelta(days=1))):
+        if not recent(f.stem,end) and f.stem!=str(end+timedelta(days=1)):
             continue
         for item in json.loads(f.read_text()):
             if recent(item['date'],end):
@@ -275,21 +275,20 @@ def new_project(row):
     return str(created.date())==row.get('date') and not outside_scope(re.sub('[-_]+',' ',row['repo'].split('/')[1]))
 
 
-def project_end(end):
-    if any(r['date']==str(end) and new_project(r) for r in read_feed('projects',end)):
-        return end
-    return end-timedelta(days=1)
+def week_end(run_day):
+    return run_day-timedelta(days=1)
 
 
-def weekly(end,tables):
+def weekly(run_day,tables):
+    end=week_end(run_day)
     rows=[row for row in backfill() if recent(row['date'],end)]
     papers=paper_index(rows+list(read_feed('daily',end)),tables)
     projects={}
-    for row in read_feed('projects',project_end(end)):
+    for row in read_feed('projects',end):
         if not new_project(row):
             continue
         key=row['repo'].casefold()
-        # The two reports supply individual Chinese descriptions. The scan
+        # The daily feeds supply individual Chinese descriptions. The scan
         # supplies the latest public metadata even when a report already exists.
         if key not in projects:
             projects[key]=row.copy()
@@ -424,8 +423,7 @@ def weekly_markdown(papers,projects,start,end,month):
                 title+=f'<details><summary>{label}</summary>{safe}</details>'
             rows.append(f"| {stamp} | {cell(p['topic'])} | {title} | {links('Project',p['projects'])} | {links('GitHub',p['github'])} |")
         Path(name).write_text('\n'.join(rows)+'\n')
-    last=project_end(end)
-    rows=heading('每周开源项目',len(projects),'projects',last-timedelta(days=6),last)+[
+    rows=heading('每周开源项目',len(projects),'projects')+[
         '仅列出七天内新建的公开非 Fork 仓库，按 Star 数和创建时间降序排列。','',
         '| 创建日期 | 方向 | 仓库 | Stars | 项目介绍 |','|---|---|---|---:|---|']
     for project in projects:
@@ -459,9 +457,10 @@ def attach_abstracts(papers, cache):
 def build():
     files = {f:Path(f).read_text().splitlines() for f in FILES}
     tables,library=curated(files)
-    end=today()
+    run_day=today()
+    end=week_end(run_day)
     start=end-timedelta(days=6)
-    papers,projects=weekly(end,tables)
+    papers,projects=weekly(run_day,tables)
     for f in Path('selected').glob('*.json'):
         p=json.loads(f.read_text())
         if p['id'] in library:
@@ -481,7 +480,7 @@ def build():
         html=html.replace(f'"{asset}"', f'"{asset}?v={version}"')
     page.write_text(html)
     dataset=dict(groups=GROUPS,topics={k:v[-2:] for k,v in tables.items()},items=list(library.values()),
-                 papers=papers,december=month,projects=projects,projectEnd=str(project_end(end)),start=str(start),end=str(end))
+                 papers=papers,december=month,projects=projects,projectEnd=str(end),start=str(start),end=str(end))
     (out/'index.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')))
     print(len(library),"curated entries,",len(tables),"tables,",len(papers),"weekly papers,",
           len(month),"December candidates,",len(projects),"weekly repositories")
