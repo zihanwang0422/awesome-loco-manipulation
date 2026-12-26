@@ -1,8 +1,13 @@
 name: Sync alphaXiv bookmarks
 on:
-  schedule:
-    - cron: '0 1 * * *'
-  workflow_dispatch:
+  workflow_call:
+    inputs:
+      preview:
+        type: boolean
+        required: true
+    secrets:
+      ALPHAXIV_API_KEY:
+        required: true
 permissions:
   contents: read
 concurrency:
@@ -10,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   import:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.actor_id == '115009604')
+    if: github.ref == 'refs/heads/main' && github.actor_id == '115009604'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:
@@ -35,6 +40,7 @@ jobs:
             python3 scripts/bookmarks.py
             python3 scripts/test_library.py
             python3 scripts/library.py
+            if [ "${{ inputs.preview }}" = true ]; then exit 0; fi
             git add README.md manipulation.md dexterous_manipulation.md locomotion.md
             git diff --cached --check
             if git diff --cached --quiet; then exit 0; fi

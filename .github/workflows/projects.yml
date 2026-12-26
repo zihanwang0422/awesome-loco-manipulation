@@ -1,8 +1,10 @@
 name: Scan public robotics projects
 on:
-  schedule:
-    - cron: '0 1 * * *'
-  workflow_dispatch:
+  workflow_call:
+    inputs:
+      preview:
+        type: boolean
+        required: true
 permissions:
   contents: read
 concurrency:
@@ -28,6 +30,7 @@ jobs:
       - name: Validate and publish the scan without overwriting report edits
         run: |
           python3 scripts/library.py
+          if [ "${{ inputs.preview }}" = true ]; then exit 0; fi
           git add -- projects/scan/
           git diff --cached --check
           if git diff --cached --quiet; then exit 0; fi

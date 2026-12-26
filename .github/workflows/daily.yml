@@ -1,0 +1,61 @@
+name: Robotics daily
+on:
+  push:
+    branches: [main]
+    paths: ['automation/request.json']
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: 'Read-only integration test (no commits, deployment or removals)'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: robotics-daily
+  cancel-in-progress: false
+jobs:
+  request:
+    if: github.ref == 'refs/heads/main' && github.actor_id == '115009604'
+    runs-on: ubuntu-latest
+    outputs:
+      preview: ${{ steps.check.outputs.preview }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: check
+        name: Validate the previous Beijing calendar day
+        env:
+          PREVIEW: ${{ inputs.preview }}
+        run: python3 scripts/daily_request.py
+  projects:
+    needs: request
+    uses: ./.github/workflows/projects.yml
+    permissions:
+      contents: write
+    with:
+      preview: ${{ needs.request.outputs.preview == 'true' }}
+  bookmarks:
+    needs: request
+    uses: ./.github/workflows/bookmarks.yml
+    permissions:
+      contents: write
+    with:
+      preview: ${{ needs.request.outputs.preview == 'true' }}
+    secrets:
+      ALPHAXIV_API_KEY: ${{ secrets.ALPHAXIV_API_KEY }}
+  library:
+    needs: [request, projects, bookmarks]
+    if: "!cancelled() && needs.request.result == 'success'"
+    uses: ./.github/workflows/library.yml
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    with:
+      daily: true
+      preview: ${{ needs.request.outputs.preview == 'true' }}
+      clean: ${{ needs.bookmarks.result == 'success' && needs.request.outputs.preview == 'false' }}
+    secrets:
+      ALPHAXIV_API_KEY: ${{ secrets.ALPHAXIV_API_KEY }}
