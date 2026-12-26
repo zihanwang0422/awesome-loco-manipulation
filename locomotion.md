@@ -25,7 +25,6 @@
 | 2026 | **KiRAS: Keyframe Guided Self-Imitation for Robust and Adaptive Skill Learning in Quadruped Robots** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.15179) | — |
 | 2026 | 🌟️ **Flow Policy Gradients for Robot Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.02481) | [GitHub](https://github.com/amazon-far/fpo-control) |
 | 2025 | **PPL: Point Cloud Supervised Proprioceptive Locomotion Reinforcement Learning for Legged Robots in Crawl Spaces** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.09950) | — |
-| 2024 | **Deep Reinforcement Learning for Bipedal Locomotion: A Brief Survey** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.17070) | — |
 | 2025 | **Learning Sim-to-Real Humanoid Locomotion in 15 Minutes** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.01996) | — |
 | 2025 | **Constrained Style Learning from Imperfect Demonstrations under Task Optimality** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.09371) | — |
 | 2025 | 🌟️ **RSL-RL: A Learning Library for Robotics Research** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.10771) | [GitHub](https://github.com/leggedrobotics/rsl_rl) |
@@ -44,7 +43,6 @@
 | 2024 | **Leveraging Symmetry in RL-based Legged Locomotion Control** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.17320) | — |
 | 2025 | **Continuous Control of Diverse Skills in Quadruped Robots Without Complete Expert Datasets** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.03476) | — |
 | 2025 | **Humanoid Whole-Body Locomotion on Narrow Terrain via Dynamic Balance and Reinforcement Learning** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.17219) | — |
-| 2024 | **Learning-based legged locomotion; state of the art and future perspectives** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.01152) | — |
 | 2024 | **RobotKeyframing: Learning Locomotion with High-Level Objectives via Mixture of Dense and Sparse Rewards** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.11562) | — |
 | 2024 | 🌟️ **Learning Smooth Humanoid Locomotion through Lipschitz-Constrained Policies** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.11825) | [GitHub](https://github.com/zixuan417/smooth-humanoid-locomotion) |
 | 2024 | **SLR: Learning Quadruped Locomotion without Privileged Information** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.04835) | — |

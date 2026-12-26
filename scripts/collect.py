@@ -5,6 +5,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from xml.etree import ElementTree as ET
 from bs4 import BeautifulSoup
+from library import excluded
 
 ALPHA = "https://api.alphaxiv.org/mcp/v1"
 GH = "https://api.github.com/repos/"
@@ -70,8 +71,22 @@ def listing(html):
     return dict(date=date,counts=counts,records=rows)
 
 
+def filter_batch(batch):
+    # Validate the full announcement upstream, then publish only eligible records.
+    rows=batch["records"]
+    removed={aid for aid,r in rows.items() if excluded(r["title"],aid)}
+    if removed:
+        batch["source_counts"]=batch["counts"].copy()
+        for aid in removed:
+            batch["counts"][rows.pop(aid)["kind"]]-=1
+        for field in ("missing_version","missing_alpha"):
+            if field in batch:
+                batch[field]=[aid for aid in batch[field] if aid in rows]
+
+
 def collect():
     batch = listing(fetch("https://arxiv.org/list/cs.RO/new"))
+    filter_batch(batch)
     rows = batch["records"]
     print(batch["date"], batch["counts"], flush=True)
     path = Path("batches", batch["date"]+".json")

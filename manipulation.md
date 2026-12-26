@@ -42,18 +42,6 @@
 
 ## 1.2 Data & Benchmarks
 
-### Surveys
-
-| Title | Paper | github |
-|-------|-------|--------|
-|   |   | [Back to top ↑](#table-of-contents) |
-- https://github.com/InternRobotics/InternManip
-| **Awesome Embodied AI Datasets** | — | [GitHub](https://github.com/freekatz/awesome-embodied-ai-datasets) |
-| **Awesome Robotic Benchmarks** | — | [GitHub](https://github.com/HaoranZhangumich/Awesome-Robotic-Benchmarks) |
-| **Awesome VLA / WAM Datasets & Benchmarks** | — | [GitHub](https://github.com/ziyaow1010/vla-datasets-benchmarks) |
-| **Awesome Robot Learning** | — | [GitHub](https://github.com/RayYoh/Awesome-Robot-Learning) |
-|   |   | [Back to top ↑](#table-of-contents) |
-
 ### 1.2.1 Benchmark
 
 | Year | Title | Paper | github |
@@ -125,14 +113,6 @@
 
 ### 1.2.4 Ego-Centric Manipulation
 
-#### Surveys
-
-| Title | Paper | github |
-|-------|-------|--------|
-| **Learning by Watching: A Review of Video-based Learning Approaches for Robot Manipulation** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.07127) | — |
-| **Awesome Ego Video Datasets** | — | [GitHub](https://github.com/player0718/awesome-ego-video-datasets) |
-|   |   | [Back to top ↑](#table-of-contents) |
-
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
 | Ongoing | **Hand Tracking Streamer: Meta Quest Hand and Wrist Telemetry for Robotics** | — | [GitHub](https://github.com/wengmister/hand-tracking-streamer) |
@@ -167,16 +147,6 @@
 
 ## 1.3 Learning-Based Manipulation — RL / IL
 
-### Surveys
-
-| Title | Paper | github |
-|-------|-------|--------|
-| **Awesome Manipulation** | — | [GitHub](https://github.com/curieuxjy/Awesome_Manipulation) |
-| **Awesome Robotics Manipulation** | — | [GitHub](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) |
-| **Awesome Bimanual Manipulation** | — | [GitHub](https://github.com/Skylark0924/awesome-bimanual-manipulation) |
-| **Deep Reinforcement Learning for Robotics: A Survey of Real-World Successes** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.03539) | — |
-|   |   | [Back to top ↑](#table-of-contents) |
-
 ### 1.3.1 Reinforcement Learning (RL)
 
 | Year | Title | Paper | github |
@@ -198,7 +168,6 @@
 | 2022 | **Factory: Fast Contact for Robotic Assembly** | [arXiv 2022.05](https://www.alphaxiv.org/abs/2205.03532) | [GitHub](https://research.nvidia.com/publication/2022-05_factory-fast-contact-robotic-assembly) |
 | 2022 | **VIP: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training** | [arXiv 2022](https://www.alphaxiv.org/search?q=VIP%3A+Towards+Universal+Visual+Reward+and+Representation+via+Value-Implicit+Pre-Training) | [GitHub](https://github.com/facebookresearch/vip) |
 | 2021 | **OSCAR: Data-Driven Operational Space Control for Adaptive and Robust Robot Manipulation** | [arXiv 2021.10](https://www.alphaxiv.org/abs/2110.00704) | [GitHub](https://github.com/NVlabs/oscar) |
-| 2021 | **How to Train Your Robot with Deep Reinforcement Learning; Lessons We've Learned** | [arXiv 2021.02](https://www.alphaxiv.org/abs/2102.02915) | — |
 | 2020 | **Accelerating Reinforcement Learning with Learned Skill Priors** | [arXiv 2020.10](https://www.alphaxiv.org/abs/2010.11944) | [GitHub](https://github.com/clvrai/spirl) |
 | 2019 | **Grasping in the Wild:Learning 6DoF Closed-Loop Grasping from Low-Cost Demonstrations** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.04344) | — |
 | 2019 | **IKEA Furniture Assembly Environment for Long-Horizon Complex Manipulation Tasks** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1911.07246) | — |
@@ -305,16 +274,6 @@
 
 ## 1.5 Policy-Based — Diffusion / Flow
 
-### Surveys
-
-| Title | Paper | github |
-|-------|-------|--------|
-| **Awesome UMI** | — | [GitHub](https://github.com/chang-xinhai/Awesome-UMI) |
-| **Awesome Robotics Diffusion** | — | [GitHub](https://github.com/showlab/Awesome-Robotics-Diffusion) |
-| **VLA-Diffusion-Policy-Robotics / Diffusion Models for Robotic Manipulation: A Survey** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.08438) | [GitHub](https://github.com/EmbodiedMind/VLA-Diffusion-Policy-Robotics) |
-| **VLA-Diffusion-Policy-Robotics** | — | [GitHub](https://github.com/iLearn-Lab/VLA-Diffusion-Policy-Robotics) |
-|   |   | [Back to top ↑](#table-of-contents) |
-
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
 | 2026 | **B-spline Policy: Accelerating Manipulation Policies via B-spline Action Representations** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.09648) | [GitHub](https://github.com/B-spline-policy/bspline-policy) |
@@ -371,27 +330,6 @@
 |  |  |  | [Back to top ↑](#table-of-contents) |
 
 ## 1.6 Foundation Models — VLA
-
-### Surveys
-
-| Title | Paper | github |
-|-------|-------|--------|
-|   |   | [Back to top ↑](#table-of-contents) |
-- https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List
-- https://github.com/JeffreyYH/Awesome-Generalist-Robots-via-Foundation-Models
-- https://github.com/GT-RIPL/Awesome-LLM-Robotics
-- https://github.com/AoqunJin/Awesome-VLA-Post-Training
-- https://github.com/avanturist322/awesome-memory-vla
-| **Large-VLM-based VLA for Robotic Manipulation / Large VLM-based Vision-Language-Action Models for Robotic Manipulation: A Survey** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.13073) | [GitHub](https://github.com/JiuTian-VL/Large-VLM-based-VLA-for-Robotic-Manipulation) |
-| **A Survey on Vision-Language-Action Models: An Action Tokenization Perspective** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.01925) | — |
-| **A Survey on Vision-Language-Action Models for Embodied AI** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.14093) | — |
-| **Awesome Embodied VLA** | — | [GitHub](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) |
-| **Awesome RL-VLA for Robotic Manipulation** | — | [GitHub](https://github.com/Denghaoyuan123/Awesome-RL-VLA) |
-| **Awesome VLA Robotics** | — | [GitHub](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics) |
-| **Awesome VLA** | — | [GitHub](https://github.com/yueen-ma/awesome-vla) |
-| **Awesome Robotics Foundation Models** | — | [GitHub](https://github.com/robotics-survey/Awesome-Robotics-Foundation-Models) |
-| **Awesome-Memory-for-Robotics** | — | [GitHub](https://github.com/Everloom-129/Awesome-Memory-for-Robotics) |
-|   |   | [Back to top ↑](#table-of-contents) |
 
 ### 1.6.1 VLA + Action Expert
 
@@ -485,30 +423,12 @@
 
 ## 1.7 World Action Models (WAM)
 
-### Surveys
-
-| Title | Paper | github |
-|-------|-------|--------|
-| **From World Models to World Action Models: A Concise Tutorial for Robotics** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.00836) | [GitHub](https://github.com/clearlab-sustech/WorldModelSurvey) |
-| **Awesome World Model for Robotics Policy / World Model for Robot Learning: A Comprehensive Survey** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.00080) | [GitHub](https://github.com/NTUMARS/Awesome-World-Model-for-Robotics-Policy) |
-| **Awesome WAM** | — | [GitHub](https://github.com/OpenMOSS/Awesome-WAM) |
-| **Awesome VLA WAM** | — | [GitHub](https://github.com/DravenALG/awesome-vla-wam) |
-| **Awesome World Models for Manipulation** | — | [GitHub](https://github.com/jacob-zietek/awesome-world-models-manipulation) |
-| **Awesome World Action Models** | — | [GitHub](https://github.com/HyperbolicCurve/Awesome-World-Action-Model) |
-| **Awesome World Models for Robots** | — | [GitHub](https://github.com/operator22th/awesome-world-models-for-robots) |
-| **World Action Models: A Survey** | — | [GitHub](https://github.com/world-action-models/awesome-world-action-models) |
-| **Awesome Robot Learning from Human Videos** | — | [GitHub](https://github.com/IRMVLab/awesome-robot-learning-from-human-videos) |
-| **Awesome-Video-Robotic-Papers** | — | [GitHub](https://github.com/H-Freax/Awesome-Video-Robotic-Papers) |
-| **Awesome-Video-Action-Models** | — | [GitHub](https://github.com/BofangJia/Awesome-Video-Action-Model) |
-|   |   | [Back to top ↑](#table-of-contents) |
-
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
 | 2026 | **Masked Visual Actions for Unified World Modeling** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.19343) | — |
 | 2026 | **DriftWorld: Fast World Modeling through Drifting** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.15065) | — |
 | 2026 | 🌟️ **GigaWorld-Policy-0.5: A Faster and Stronger WAM Empowered by AutoResearch** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13960) | [GitHub](https://github.com/open-gigaai/giga-world-policy) |
 | 2026 | **FlowWAM: Optical Flow as a Unified Action Representation for World Action Models** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13017) | — |
-| 2026 | **From World Action Models to Embodied Brains: A Roadmap for Open-World Physical Intelligence** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.11689) | — |
 | 2026 | 🌟️ **Xiaomi-Robotics-U0: Unified Embodied Synthesis with World Foundation Model** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.11643) | — |
 | 2026 | **Towards Predictive, Aligned, and Scalable Robot Learning** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.11270) | — |
 | 2026 | **WAM-TTT: Steering World-Action Models by Watching Human Play at Test Time** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.06988) | — |

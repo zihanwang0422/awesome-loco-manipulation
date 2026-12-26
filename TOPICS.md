@@ -10,6 +10,8 @@
 
 ## 日报数据
 
+仅收录原创研究、数据集、基准和实际开源项目。核对摘要，排除文献回顾、调研问卷、教程和资源汇编，即使题名未标明类型也应跳过。
+
 每次运行分别更新下列两个文件，YYYY-MM-DD 为北京时间运行日，feed 为 dex 或 humanoid。重跑合并已有记录。各文件均为 JSON 数组，无已核实条目用空数组。只提交公开元数据，不得加入私人笔记、访问密钥或聊天内容。
 
 - `daily/<feed>/YYYY-MM-DD.json` 保存已核实论文，每条含 title、paper、github 和 projects 两个 HTTPS 链接数组、section 字符串、month 原始年月 YYYY-MM、date 事件日期 YYYY-MM-DD、topic 方向、kind 类型。kind 使用 New、Cross、Replacement、Publication 之一。arXiv 链接优先使用 https://www.alphaxiv.org/abs/ 加无版本 ID。缺失链接保留空数组。只在原文核实后收录。参考 [论文数据](daily/humanoid/2026-12-26.json)。
@@ -23,28 +25,22 @@
 ## 主题编号
 
 
-3.2 视觉运动按原目录归入 6.3。2.3 为灵巧抓取，2.4 为手内操作，2.5 为触觉与可变形物体，6.2.3 为接触丰富的全身操作。综述表的编号带有 survey 后缀。
+3.2 视觉运动按原目录归入 6.3。2.3 为灵巧抓取，2.4 为手内操作，2.5 为触觉与可变形物体，6.2.3 为接触丰富的全身操作。
 
 | section | 方向 | 主题 |
 | --- | --- | --- |
 | `1.1` | Manipulation | Model-Based Manipulation |
-| `1.2.survey` | Manipulation | Data & Benchmarks · Surveys |
 | `1.2.1` | Manipulation | Benchmark |
 | `1.2.2` | Manipulation | Dataset |
 | `1.2.3` | Manipulation | Data Generation |
-| `1.2.4.survey` | Manipulation | Ego-Centric Manipulation · Surveys |
 | `1.2.4` | Manipulation | Ego-Centric Manipulation |
-| `1.3.survey` | Manipulation | Learning-Based Manipulation — RL / IL · Surveys |
 | `1.3.1` | Manipulation | Reinforcement Learning (RL) |
 | `1.3.2` | Manipulation | Imitation Learning (IL) |
 | `1.4` | Manipulation | Real2Sim |
-| `1.5.survey` | Manipulation | Policy-Based — Diffusion / Flow · Surveys |
 | `1.5` | Manipulation | Policy-Based — Diffusion / Flow |
-| `1.6.survey` | Manipulation | Foundation Models — VLA · Surveys |
 | `1.6.1` | Manipulation | VLA + Action Expert |
 | `1.6.2` | Manipulation | Generalist Robot Foundation Policy |
 | `1.6.3` | Manipulation | VLM → Action |
-| `1.7.survey` | Manipulation | World Action Models (WAM) · Surveys |
 | `1.7` | Manipulation | World Action Models (WAM) |
 | `1.8` | Manipulation | Agentic / Code as Policy |
 | `2.1` | Dexterous Hand | Dexterous Hand Hardware |
@@ -57,14 +53,12 @@
 | `2.3.4` | Dexterous Hand | Diffusion / Generative |
 | `2.3.5` | Dexterous Hand | VLA |
 | `2.3.6` | Dexterous Hand | World Model |
-| `2.4.survey` | Dexterous Hand | In-Hand Manipulation · Surveys |
 | `2.4.1` | Dexterous Hand | Planning / Optimization |
 | `2.4.2` | Dexterous Hand | Reinforcement Learning |
 | `2.4.3` | Dexterous Hand | Imitation Learning / Human Demonstration Learning |
 | `2.4.4` | Dexterous Hand | Diffusion Policy |
 | `2.4.5` | Dexterous Hand | VLA |
 | `2.4.6` | Dexterous Hand | World Model |
-| `2.5.survey` | Dexterous Hand | Dexterous Tactile/Deformable Manipulation · Surveys |
 | `2.5.1` | Dexterous Hand | Tactile |
 | `2.5.2` | Dexterous Hand | Deformable |
 | `3.1` | Locomotion | Blind Locomotion |
@@ -100,4 +94,3 @@
 | `7.4.3` | Motion Synthesis | Physics-Based Latent Skill / Generative Controller |
 | `7.4.4` | Motion Synthesis | Physics-Based Tracking / Planning / Control |
 | `7.4.5` | Motion Synthesis | Supporting Motion Models |
-| `surveys` | Surveys | Surveys |

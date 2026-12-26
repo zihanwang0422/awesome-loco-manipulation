@@ -10,12 +10,6 @@
 
 ## 1. Generative Models
 
-### Surveys
-
-| Title | Paper | Project | GitHub |
-|-------|-------|---------|--------|
-|   |   |   | [Back to top ↑](#table-of-contents) |
-
 ### 1.1 Diffusion Models
 
 | Year | Title | Core Method | Paper | Project | GitHub |
@@ -30,30 +24,12 @@
 
 ## 2. Vision-Language Models (VLM)
 
-### Surveys
-
-| Title | Paper | Project | GitHub |
-|-------|-------|---------|--------|
-|   |   |   | [Back to top ↑](#table-of-contents) |
-
 | Year | Model / Title | Backbone / Scale | Input Modality | Main Capability | Paper | Project | GitHub |
 |:----:|---------------|------------------|----------------|-----------------|-------|---------|--------|
 |   |   |   |   |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ## 3. World Models
 
-### Surveys
-
-| Title | Paper | Project | GitHub |
-|-------|-------|---------|--------|
-|   |   |   | [Back to top ↑](#table-of-contents) |
-
 | Year | Model / Title | World Representation | Conditioning | Prediction Target | Paper | Project | GitHub |
 |:----:|---------------|----------------------|--------------|-------------------|-------|---------|--------|
 |   |   |   |   |   |   |   | [Back to top ↑](#table-of-contents) |
-
-## Surveys
-
-| Title | Scope | Paper | GitHub |
-|-------|-------|-------|--------|
-|   |   |   | [Back to top ↑](#table-of-contents) |

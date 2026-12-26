@@ -201,17 +201,6 @@
     "date": "2026-12-25",
     "kind": "New",
     "month": "2026-12",
-    "section": "surveys",
-    "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
-    "paper": "https://www.alphaxiv.org/abs/2612.40767",
-    "github": [],
-    "projects": [],
-    "topic": "Humanoid"
-  },
-  {
-    "date": "2026-12-25",
-    "kind": "New",
-    "month": "2026-12",
     "section": "1.8",
     "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
     "paper": "https://www.alphaxiv.org/abs/2612.40783",

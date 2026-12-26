@@ -123,10 +123,6 @@
 
 ## 6. Whole-Body Control & Loco-Manipulation
 
-### Surveys
-
-- https://github.com/jonyzhang2023/awesome-humanoid-learning
-
 ### [6.1 Motion Tracking](#71-mimic)
 
 | Year | Title | Paper | GitHub |
@@ -243,7 +239,6 @@
 | 2024 | 🌟️ **Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.04436) | [GitHub](https://github.com/LeCAR-Lab/human2humanoid) |
 | 2023 | **Deep Imitation Learning for Humanoid Loco-manipulation through Human Teleoperation** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.01952) | [GitHub](https://github.com/UT-Austin-RPL/TRILL) |
 | 2023 | **EgoPoser: Robust Real-Time Egocentric Pose Estimation from Sparse and Intermittent Observations Everywhere** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.06493) | [GitHub](https://github.com/eth-siplab/EgoPoser) |
-| 2023 | **Teleoperation of Humanoid Robots: A Survey** | [arXiv 2023.01](https://www.alphaxiv.org/abs/2301.04317) | — |
 | 2022 | **AvatarPoser: Articulated Full-Body Pose Tracking from Sparse Motion Sensing** | [arXiv 2022.07](https://www.alphaxiv.org/abs/2207.13784) | [GitHub](https://github.com/eth-siplab/AvatarPoser) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
@@ -589,7 +584,6 @@
 | 2025 | **From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.14952) | [GitHub](https://github.com/gentlefress/RoboGhost) |
 | 2025 | 🌟️ **Behavior Foundation Model for Humanoid Robots** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.13780) | — |
 | 2025 |  🌟️ **BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.08241) | [GitHub](https://github.com/HybridRobotics/whole_body_tracking) |
-| 2025 | 🌟️ **A Survey of Behavior Foundation Model: Next-Generation Whole-Body Control System of Humanoid Robots** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.20487) | [GitHub](https://github.com/yuanmingqi/awesome-bfm-papers) |
 | 2025 | **LeVERB: Humanoid Whole-Body Control with Latent Vision-Language Instruction** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.13751) | — |
 | 2025 | **RL from Physical Feedback: Aligning Large Motion Models with Humanoid Control** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.12769) | [GitHub](https://github.com/BeingBeyond/RLPF) |
 | 2025 | **From Motion to Behavior: Hierarchical Modeling of Humanoid Generative Behavior Control** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.00043) | [GitHub](https://github.com/jushengzhang/PHYLOMAN) |
@@ -851,32 +845,4 @@
 | 2023 | 🌟️ **Motion-X: A Large-scale 3D Expressive Whole-body Human Motion Dataset** | [arXiv 2023.07](https://www.alphaxiv.org/abs/2307.00818) | [GitHub](https://github.com/IDEA-Research/Motion-X) |
 | 2023 | 🌟️ **TMR: Text-to-Motion Retrieval Using Contrastive 3D Human Motion Synthesis** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.00976) | [GitHub](https://github.com/Mathux/TMR) |
 | 2018 | **Exploration by Random Network Distillation** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.12894) | [GitHub](https://github.com/openai/random-network-distillation) |
-|   |   |   | [Back to top ↑](#table-of-contents) |
-
-## Surveys
-
-### Locomotion
-
-- [GitHub](https://github.com/aCodeDog/awesome-loco-manipulation)
-
-### Humanoid
-
-- [GitHub](https://github.com/YanjieZe/awesome-humanoid-robot-learning)
-- [GitHub](https://github.com/Tsunami-kun/awesome-humanoid-manipulation)
-- [GitHub](https://github.com/OpenDriveLab/WholebodyVLA)
-
-## Surveys
-
-| Year | Title | Paper | github |
-|:----:|-------|-------|--------|
-| 2026 | **Vision-Language-Action Models for Robotics: A Survey** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.23001) | — |
-| 2026 | **A Survey on Learning-Based Whole-Body Control for Humanoid Robots** | [arXiv 2026](https://www.alphaxiv.org/search?q=A+Survey+on+Learning-Based+Whole-Body+Control+for+Humanoid+Robots) | [GitHub](https://github.com/Earl000333/humanoid-wbc-review) |
-| 2025 | **Towards a Unified Understanding of Robot Manipulation: A Comprehensive Survey** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.10903) | — |
-| 2025 | **Large VLM-based Vision-Language-Action Models for Robotic Manipulation: A Survey** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.13073) | [GitHub](https://github.com/JiuTian-VL/Large-VLM-based-VLA-for-Robotic-Manipulation) |
-|   |   |   | [Back to top ↑](#table-of-contents) |
-
-| 2025 | **Dexterous Manipulation through Imitation Learning: A Survey** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.03515) | — |
-| 2025 | 🌟️ **Humanoid Locomotion and Manipulation: Current Progress and Challenges** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.02116) | — |
-| 2024 | **A Survey of Embodied Learning for Object-Centric Robotic Manipulation** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.11537) | — |
-| 2024 | **A Systematic Review on Custom Data Gloves** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.15417) | — |
 |   |   |   | [Back to top ↑](#table-of-contents) |

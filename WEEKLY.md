@@ -1,6 +1,6 @@
 # 每周 Paper
 
-2026-12-20 至 2026-12-26 · 北京时间 · 70 条
+2026-12-20 至 2026-12-26 · 北京时间 · 69 条
 
 [网页浏览](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers) · [正式清单](README.md)
 
@@ -28,7 +28,6 @@
 | 2026-12-25 | Humanoid | [SteerWBC: Precise and Steerable Whole-Body Control for Humanoids](https://www.alphaxiv.org/abs/2612.40660) | — | — |
 | 2026-12-25 | Manipulation | [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://www.alphaxiv.org/abs/2612.40699) | — | — |
 | 2026-12-25 | Humanoid | [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://www.alphaxiv.org/abs/2612.40758) | — | — |
-| 2026-12-25 | Humanoid | [Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use](https://www.alphaxiv.org/abs/2612.40767) | — | — |
 | 2026-12-25 | RUA | [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://www.alphaxiv.org/abs/2612.40783) | — | — |
 | 2026-12-25 | Dex Hand | [DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos](https://www.alphaxiv.org/abs/2612.40788) | [Project](https://haoxuanxu1024.github.io/DexTrust/) | — |
 | 2026-12-25 | Humanoid | [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://www.alphaxiv.org/abs/2612.40954) | [Project](https://wan-research-group.github.io/EmbodiedPerf/) | [GitHub](https://github.com/wan-research-group/EmbodiedPerf) |

@@ -37,15 +37,13 @@ $('theme').onclick=()=>{
   themeButton();
 };
 function label(key){
-  const prefix=key.startsWith('2.3.')?'Grasping · ':key.startsWith('2.4.')&&!key.endsWith('survey')?'In-Hand · ':'';
-  return (key==='surveys'?'':key.replace('.survey','')+' ')+prefix+db.topics[key][0];
+  const prefix=key.startsWith('2.3.')?'Grasping · ':key.startsWith('2.4.')?'In-Hand · ':'';
+  return key+' '+prefix+db.topics[key][0];
 }
 function buildTree(){
   const roots=db.groups.map((name,i)=>({name,id:String(i+1),children:[]}));
   const nodes=Object.fromEntries(roots.map(n=>[n.id,n]));
   for(const [key,[name,g]] of Object.entries(db.topics).sort(([a],[b])=>a.localeCompare(b,'en',{numeric:true}))){
-    // Surveys stay searchable, but are not research directions.
-    if(key==='surveys'||key.endsWith('.survey'))continue;
     let parent=roots[g-1];
     const parts=key.split('.');
     for(let i=1;i<parts.length;i++){
@@ -180,7 +178,7 @@ async function collect(b){
   notice('尚未确认写入结果。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
 }
 async function getData(fresh=false){
-  const response=await fetch('index.json?schema=weekly2'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
+  const response=await fetch('index.json?schema=weekly3'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
   if(!response.ok)throw Error('Index unavailable');
   return response.json();
 }

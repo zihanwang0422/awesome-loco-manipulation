@@ -8,9 +8,17 @@ from urllib.parse import urlsplit
 
 FILES = ['manipulation.md','dexterous_manipulation.md','locomotion.md','README.md']
 GROUPS = ['Manipulation','Dexterous Hand','Locomotion','Mobile Manipulation','Legged Loco-Manipulation',
-          'Whole-Body Control','Motion Synthesis','Surveys']
+          'Whole-Body Control','Motion Synthesis']
 AID = re.compile(r'(?:arxiv|alphaxiv)\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})',re.I)
 URL = re.compile(r'\]\((https?://[^)\s]+)\)')
+SECONDARY = re.compile(r'\bsurveys?\b|\b(?:systematic|literature|scoping|comprehensive|a) review\b|综述', re.I)
+# These records have non-descriptive titles. Keep later revisions out too.
+EXCLUDED_IDS = {'2102.02915','2406.01152','2501.02116','2607.00836','2607.11689','2612.40767'}
+
+
+def excluded(title, aid, section=''):
+    return (aid in EXCLUDED_IDS or bool(SECONDARY.search(title))
+            or section=='surveys' or section.endswith('.survey'))
 
 
 def normalized(title):
@@ -38,19 +46,15 @@ def parse(files):
                 if head:
                     section, caption = head.groups()
                     group = int(section[0])
-                elif label=='Surveys' and line.startswith('## '):
-                    section, caption, group = 'surveys','Surveys',8
-                sub = label=='Surveys'
             if not line.startswith('|'):
                 continue
             cells = [x.strip() for x in line.strip().strip('|').split('|')]
             if 'Paper' in cells and 'Title' in cells:
                 year = cells[0]=='Year'
-                key = section + ('.survey' if not year or (sub and group==2) else '')
-                topic = caption + (' · Surveys' if key.endswith('.survey') else '')
+                key = section
                 if key in tables:
                     raise ValueError('Duplicate table '+key)
-                tables[key] = (name,i+2,year,topic,group)
+                tables[key] = (name,i+2,year,caption,group)
             elif '**' in line:
                 if len(cells)!=3+int(year):
                     raise ValueError(f'{name}:{i+1} invalid table')
@@ -64,6 +68,8 @@ def parse(files):
 
 
 def check(p):
+    if excluded(p["title"],identity(p),p["section"]):
+        raise ValueError("Only primary research may be saved")
     date.fromisoformat(p["date"])
     if not re.fullmatch(r'20\d{2}-(0[1-9]|1[0-2])',p["month"]):
         raise ValueError(p["month"])
@@ -163,6 +169,8 @@ def selection_key(item):
 def weekly(end, tables):
     papers, projects = {}, {}
     for row in sorted(read_feed("daily",end),key=lambda r:r["date"]):
+        if excluded(row['title'],identity(row),row['section']):
+            continue
         check(row)
         if row["section"] not in tables:
             raise ValueError("Unknown section "+row["section"])

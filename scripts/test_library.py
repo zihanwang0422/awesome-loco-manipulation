@@ -58,5 +58,24 @@ class TestLibrary(unittest.TestCase):
         with self.assertRaises(ValueError):
             requested_key('', '[Loco Papers] '+key+' extra')
 
+    def test_primary_research_only(self):
+        from unittest.mock import patch
+        from datetime import date
+        end=date(2026,12,26)
+        filtered=[dict(self.record,**change) for change in (
+            dict(title="A Survey of Motion Control"),dict(title="A systematic review of grasping"),
+            dict(section="surveys"),dict(section="2.4.survey"))]
+        tables,items=library.curated(self.files)
+        self.assertFalse(any(library.excluded(v["title"],k) for k,v in items.items()))
+        self.assertFalse(any("survey" in key for key in tables))
+        with patch.object(library,"read_feed",side_effect=lambda folder,d:filtered if folder=="daily" else []):
+            self.assertEqual(library.weekly(end,tables),([],[]))
+            with self.assertRaises(ValueError):
+                library.selected(self.files,library.selection_key(self.record),end)
+        for record in filtered:
+            with self.assertRaises(ValueError):
+                library.merge(self.files,[record])
+        self.assertFalse(library.excluded("TelePreview: Robot Teleoperation",""))
+
 if __name__=='__main__':
     unittest.main()

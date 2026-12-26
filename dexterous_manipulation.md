@@ -220,22 +220,6 @@
 
 ## 2.4 In-Hand Manipulation
 
-### Surveys
-
-| Year | Title | Paper | GitHub |
-|:----------:|-------|-------|-------|
-| Ongoing | **Awesome Dexterous Manipulation** | — | [GitHub](https://github.com/chang-xinhai/Awesome-Dexterous-Manipulation) |
-| Ongoing | **Dexterous Manipulation** | — | [GitHub](https://github.com/kingchou007/Dexterous-Manipulation) |
-| Ongoing | **Awesome Humanoid & Dexterous Manipulation** | — | [GitHub](https://github.com/tsunami-kun/awesome-humanoid-manipulation) |
-| 2025/2026 | **WholebodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.11047) | [GitHub](https://github.com/OpenDriveLab/WholebodyVLA) |
-| 2026 | **From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.00054) | — |
-| 2026 | **Towards Robotic Dexterous Hand Intelligence: A Survey** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.13925) | — |
-| 2026 | **Robot Learning from Human Videos: A Survey** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.27621) | — |
-| 2025 | **Interactive Imitation Learning for Dexterous Robotic Manipulation: Challenges and Perspectives -- A Survey** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.00098) | — |
-| 2025 | **Dexterous Manipulation through Imitation Learning: A Survey** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.03515) | — |
-| 2025 | **Diffusion Models for Robotic Manipulation: A Survey** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.08438) | — |
-|  |  |  | [Back to top ↑](#table-of-contents) |
-
 ### 2.4.1 Planning / Optimization
 
 | Year | Title | Paper | GitHub |
@@ -396,15 +380,6 @@
 |  |  |  | [Back to top ↑](#table-of-contents) |
 
 ## 2.5 Dexterous Tactile/Deformable Manipulation
-
-### Surveys
-
-| Year | Title | Paper | GitHub |
-|:----------:|-------|-------|-------|
-| Ongoing | **Awesome Touch** | — | [GitHub](https://github.com/linchangyi1/Awesome-Touch) |
-| Ongoing | **Awesome Force/Tactile VLA** | — | [GitHub](https://github.com/OpenHelix-Team/Awesome-Force-Tactile-VLA) |
-https://github.com/jack-sherman01/Awesome-Learning4Safe-Contact-rich-tasks
-|  |  |  | [Back to top ↑](#table-of-contents) |
 
 ### 2.5.1 Tactile
 

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "counts": {
-    "New": 72,
+    "New": 71,
     "Cross": 17,
     "Replacement": 45
   },
@@ -489,16 +489,6 @@
       "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
       "links": [],
       "version": "2612.40758v1",
-      "first": "2026-12-24",
-      "updated": "2026-12-24",
-      "alpha": [],
-      "verified_repos": []
-    },
-    "2612.40767": {
-      "kind": "New",
-      "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
-      "links": [],
-      "version": "2612.40767v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
       "alpha": [],
@@ -1534,5 +1524,10 @@
     }
   },
   "missing_version": [],
-  "missing_alpha": []
+  "missing_alpha": [],
+  "source_counts": {
+    "New": 72,
+    "Cross": 17,
+    "Replacement": 45
+  }
 }
