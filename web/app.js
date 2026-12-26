@@ -80,6 +80,7 @@ function navigation(){
   $('groups').innerHTML=branches.map(n=>branch(n)).join('');
 }
 function change(tab){
+  $('notice').hidden=true;
   mode=tab; section=filter=''; $('query').value='';
   $('code').setAttribute('aria-pressed','false');
   $('code').hidden=mode==='projects';
@@ -91,6 +92,7 @@ $('groups').onclick=e=>{
   if(mode==='projects')change('all');
   const key=b.dataset.section;
   if(expanded.has(key))expanded.delete(key);else expanded.add(key);
+  $('notice').hidden=true;
   section=section===key?'':key;
   navigation();refresh();
   $('groups').querySelector('[data-section="'+key+'"]')?.focus({preventScroll:true});
@@ -136,9 +138,12 @@ function refresh(more=false){
   $('list').innerHTML=rows.slice(0,limit).map(repos?projectCard:card).join('')||'<div class="empty">没有符合条件的条目</div>';
   $('more').hidden=rows.length<=limit;
 }
-function notice(message){
+let noticeExpiry;
+function notice(message,timeout=0){
+  clearTimeout(noticeExpiry);
   $('notice').hidden=false;
   $('notice').innerHTML=message;
+  if(timeout)noticeExpiry=setTimeout(()=>{$('notice').hidden=true},timeout);
 }
 async function collect(b){
   const key=b.dataset.save;
@@ -160,7 +165,7 @@ async function collect(b){
     try{
       const data=await getData(true);
       if(data.papers.some(p=>p.saveKey===key&&p.included)){
-        populate(data);pending.delete(key);navigation();refresh(true);notice('已加入正式清单。');return;
+        populate(data);pending.delete(key);navigation();refresh(true);notice('已加入正式清单。',6000);return;
       }
     }catch{}
   }
