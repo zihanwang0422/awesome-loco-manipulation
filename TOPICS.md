@@ -34,6 +34,18 @@
 
 ## 主题编号
 
+[Manipulation](manipulation.md) 按主要贡献分为八类。1.2、1.3、1.5 是分组，入库时使用下表中的三级编号。
+
+- 1.1 Model 收录基于模型的规划、优化与控制。
+- 1.2 Dataset 下按基准、数据集、数据生成和第一视角操作分别使用 1.2.1 至 1.2.4。
+- 1.3 Learning-Based 下的强化学习用 1.3.1，模仿学习用 1.3.2。
+- 1.4 Policy-Based 收录扩散策略、流匹配策略等。
+- 1.5 VLA 下按动作专家、通用机器人基础策略和 VLM 到动作分别使用 1.5.1 至 1.5.3。
+- 1.6 WAM 收录世界动作模型和用于操作的世界模型。
+- 1.7 Real2Sim 收录从真实场景到仿真的工作。人形机器人 Real2Sim 沿用 6.3.4。
+- 1.8 RUA 收录 Robot-Use Agents、智能体操作与 Code as Policy。
+
+[Supporting Methods](README.md#8-supporting-methods) 下的 8.7 收录 Sim2Real 与域随机化，8.8 收录模拟器与机器人动力学。
 
 3.2 视觉运动按原目录归入 6.3，6.2.3 为接触丰富的全身操作。
 
@@ -47,22 +59,20 @@
 
 | section | 方向 | 主题 |
 | --- | --- | --- |
-| `1.1` | Manipulation | Model-Based Manipulation |
+| `1.1` | Manipulation | Model |
 | `1.2.1` | Manipulation | Benchmark |
 | `1.2.2` | Manipulation | Dataset |
 | `1.2.3` | Manipulation | Data Generation |
 | `1.2.4` | Manipulation | Ego-Centric Manipulation |
 | `1.3.1` | Manipulation | Reinforcement Learning (RL) |
 | `1.3.2` | Manipulation | Imitation Learning (IL) |
-| `1.4` | Manipulation | Real2Sim |
-| `1.5` | Manipulation | Policy-Based — Diffusion / Flow |
-| `1.6.1` | Manipulation | VLA + Action Expert |
-| `1.6.2` | Manipulation | Generalist Robot Foundation Policy |
-| `1.6.3` | Manipulation | VLM → Action |
-| `1.7` | Manipulation | World Action Models (WAM) |
-| `1.8` | Manipulation | Agentic / Code as Policy |
-| `1.9` | Manipulation | Sim2Real & Domain Randomization |
-| `1.10` | Manipulation | Simulators & Robot Dynamics |
+| `1.4` | Manipulation | Policy-Based |
+| `1.5.1` | Manipulation | VLA + Action Expert |
+| `1.5.2` | Manipulation | Generalist Robot Foundation Policy |
+| `1.5.3` | Manipulation | VLM → Action |
+| `1.6` | Manipulation | WAM |
+| `1.7` | Manipulation | Real2Sim |
+| `1.8` | Manipulation | RUA |
 | `2.1` | Dexterous Hand | Sensor Hardware |
 | `2.2` | Dexterous Hand | TeleOp |
 | `2.3` | Dexterous Hand | Dataset |
@@ -104,6 +114,14 @@
 | `7.4.3` | Motion Synthesis | Physics-Based Latent Skill / Generative Controller |
 | `7.4.4` | Motion Synthesis | Physics-Based Tracking / Planning / Control |
 | `7.4.5` | Motion Synthesis | Supporting Motion Models |
+| `8.1` | Supporting Methods | Visual Perception & 3D Reconstruction |
+| `8.2` | Supporting Methods | Vision-Language & Language Models |
+| `8.3` | Supporting Methods | Generative Models |
+| `8.4` | Supporting Methods | Autonomous Driving |
+| `8.5` | Supporting Methods | Aerial Robotics |
+| `8.6` | Supporting Methods | Dynamics, Planning & Control |
+| `8.7` | Supporting Methods | Sim2Real & Domain Randomization |
+| `8.8` | Supporting Methods | Simulators & Robot Dynamics |
 
 ## 12 月回溯
 

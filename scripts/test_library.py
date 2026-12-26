@@ -9,6 +9,21 @@ class TestLibrary(unittest.TestCase):
         self.record = dict(date='2026-12-26',month='2026-12',kind='New',title='Testing the daily importer',
                            section='2.5',paper='https://www.alphaxiv.org/abs/9912.12345',github=[],projects=[])
 
+    def test_manipulation_and_supporting_methods(self):
+        tables,_=library.curated(self.files)
+        headings=[line for line in self.files['manipulation.md'] if line.startswith('## 1.')]
+        labels=['Model','Dataset','Learning-Based','Policy-Based','VLA','WAM','Real2Sim','RUA']
+        self.assertEqual(headings,[f'## 1.{i} {name}' for i,name in enumerate(labels,1)])
+        for key,name in [('8.7','Sim2Real & Domain Randomization'),('8.8','Simulators & Robot Dynamics')]:
+            self.assertEqual(tables[key][0],'README.md')
+            self.assertEqual(tables[key][-2:],(name,8))
+        topics=Path('TOPICS.md').read_text().splitlines()
+        for key,(_,_,_,name,group) in tables.items():
+            self.assertIn(f'| `{key}` | {library.GROUPS[group-1]} | {name} |',topics)
+        for path in Path('archive').glob('*.json'):
+            for record in json.loads(path.read_text()):
+                self.assertIn(record['section'],tables)
+
     def test_hand_sections_and_feeds(self):
         tables, library_items=library.curated(self.files)
         expected={'2.1':'Sensor Hardware','2.2':'TeleOp','2.3':'Dataset',

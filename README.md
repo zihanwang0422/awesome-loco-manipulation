@@ -48,6 +48,8 @@
    - [8.4 Autonomous Driving](#84-autonomous-driving)
    - [8.5 Aerial Robotics](#85-aerial-robotics)
    - [8.6 Dynamics, Planning & Control](#86-dynamics-planning--control)
+   - [8.7 Sim2Real & Domain Randomization](#87-sim2real--domain-randomization)
+   - [8.8 Simulators & Robot Dynamics](#88-simulators--robot-dynamics)
 
 ## 4. Mobile Manipulation
 
@@ -1316,4 +1318,81 @@
 | 2018 | **The Control Toolbox - An Open-Source C++ Library for Robotics, Optimal and Model Predictive Control** | [arXiv 2018.01](https://www.alphaxiv.org/abs/1801.04290) | [GitHub](https://github.com/ethz-adrl/control-toolbox) |
 | 2017 | **OSQP: An Operator Splitting Solver for Quadratic Programs** | [arXiv 2017.11](https://www.alphaxiv.org/abs/1711.08013) | [Project](https://osqp.org/)<br>[GitHub](https://github.com/osqp/osqp) |
 | 2017 | **Robotics Library: An Object-Oriented Approach to Robot Applications** | [Paper 2017.09](https://doi.org/10.1109/iros.2017.8202232) | [GitHub](https://github.com/roboticslibrary/rl) |
+|   |   |   | [Back to top ↑](#table-of-contents) |
+
+### 8.7 Sim2Real & Domain Randomization
+
+| Year | Title | Paper | GitHub |
+|:----:|-------|-------|--------|
+| 2026 | **Blind Precise Assembly: Proprioceptive Sim-to-Real Peg-in-Hole for Diverse Parts** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.23849) | [Project](https://younghyopark.me/blind-proprioceptive-assembly/)<br>[GitHub](https://github.com/younghyopark/mjfit) |
+| 2026 | **SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06598) | [Project](https://wang-xiaodong1899.github.io/SimForcing/)<br>[GitHub](https://github.com/Wang-Xiaodong1899/SimForcing) |
+| 2026 | **A Mechanistic Analysis of Sim-and-Real Co-Training in Generative Robot Policies** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.13645) | [Project](https://science-of-co-training.github.io) |
+| 2026 | **Maximum Entropy Behavior Exploration for Sim2Real Zero-Shot Reinforcement Learning** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.25464) | [Project](https://math-286-pro.github.io/FB-MEBE-Web/)<br>[GitHub](https://github.com/MATH-286-Pro/FB-MEBE) |
+| 2025 | **Statistical Guarantees for Offline Domain Randomization** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.10133) | — |
+| 2024 | **TRANSIC: Sim-to-Real Policy Transfer by Learning from Online Correction** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.10315) | [Project](https://transic-robot.github.io/)<br>[GitHub](https://github.com/transic-robot/transic) |
+| 2024 | **Continual Domain Randomization** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.12193) | [Project](https://continual-dr.github.io)<br>[GitHub](https://github.com/continual-dr/continual-dr) |
+| 2023 | **Domain Randomization via Entropy Maximization** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.01885) | [Project](https://gabrieletiboni.github.io/doraemon/)<br>[GitHub](https://github.com/gabrieletiboni/doraemon) |
+| 2023 | **BayRnTune: Adaptive Bayesian Domain Randomization via Strategic Fine-tuning** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.10606) | — |
+| 2022 | **Analysis of Randomization Effects on Sim2Real Transfer in Reinforcement Learning for Robotic Manipulation Tasks** | [arXiv 2022.06](https://www.alphaxiv.org/abs/2206.06282) | — |
+| 2022 | **DROPO: Sim-to-Real Transfer with Offline Domain Randomization** | [arXiv 2022.01](https://www.alphaxiv.org/abs/2201.08434) | [Project](https://gabrieletiboni.github.io/dropo/)<br>[GitHub](https://github.com/gabrieletiboni/dropo) |
+| 2021 | **Understanding Domain Randomization for Sim-to-real Transfer** | [arXiv 2021.10](https://www.alphaxiv.org/abs/2110.03239) | — |
+| 2021 | **Auto-Tuned Sim-to-Real Transfer** | [arXiv 2021.04](https://www.alphaxiv.org/abs/2104.07662) | [Project](https://yuqingd.github.io/autotuned-sim2real/)<br>[GitHub](https://github.com/yuqingd/sim2real2sim_rad) |
+| 2020 | **Data-efficient Domain Randomization with Bayesian Optimization** | [arXiv 2020.03](https://www.alphaxiv.org/abs/2003.02471) | — |
+| 2019 | **TuneNet: One-Shot Residual Tuning for System Identification and Sim-to-Real Robot Task Transfer** | [arXiv 2019.07](https://www.alphaxiv.org/abs/1907.11200) | — |
+| 2019 | **BayesSim: adaptive domain randomization via probabilistic inference for robotics simulators** | [arXiv 2019.06](https://www.alphaxiv.org/abs/1906.01728) | [GitHub](https://github.com/rafaelpossas/bayes_sim) |
+| 2019 | **Active Domain Randomization** | [arXiv 2019.04](https://www.alphaxiv.org/abs/1904.04762) | [GitHub](https://github.com/montrealrobotics/active-domainrand) |
+| 2019 | **DeceptionNet: Network-Driven Domain Randomization** | [arXiv 2019.04](https://www.alphaxiv.org/abs/1904.02750) | — |
+| 2019 | **How to pick the domain randomization parameters for sim-to-real transfer of reinforcement learning policies?** | [arXiv 2019.03](https://www.alphaxiv.org/abs/1903.11774) | — |
+| 2019 | **Domain Randomization for Active Pose Estimation** | [arXiv 2019.03](https://www.alphaxiv.org/abs/1903.03953) | — |
+| 2018 | **Sim-to-Real via Sim-to-Sim: Data-efficient Robotic Grasping via Randomized-to-Canonical Adaptation Networks** | [arXiv 2018.12](https://www.alphaxiv.org/abs/1812.07252) | — |
+| 2018 | **Structured Domain Randomization: Bridging the Reality Gap by Context-Aware Synthetic Data** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.10093) | — |
+| 2018 | **Policy Transfer with Strategy Optimization** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.05751) | — |
+| 2018 | **Closing the Sim-to-Real Loop: Adapting Simulation Randomization with Real World Experience** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.05687) | — |
+| 2018 | **AutoAugment: Learning Augmentation Policies from Data** | [arXiv 2018.05](https://www.alphaxiv.org/abs/1805.09501) | — |
+| 2017 | **Sim-to-Real Transfer of Robotic Control with Dynamics Randomization** | [arXiv 2017.10](https://www.alphaxiv.org/abs/1710.06537) | [Implementation](https://github.com/little-nem/dynamic_randomization) |
+| 2017 | **Domain Randomization and Generative Models for Robotic Grasping** | [arXiv 2017.10](https://www.alphaxiv.org/abs/1710.06425) | — |
+| 2017 | **Mutual Alignment Transfer Learning** | [arXiv 2017.07](https://www.alphaxiv.org/abs/1707.07907) | — |
+| 2017 | **Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World** | [arXiv 2017.03](https://www.alphaxiv.org/abs/1703.06907) | [Implementation](https://github.com/matwilso/domrand) |
+| 2017 | **Preparing for the Unknown: Learning a Universal Policy with Online System Identification** | [arXiv 2017.02](https://www.alphaxiv.org/abs/1702.02453) | — |
+| 2016 | **Unsupervised Pixel-Level Domain Adaptation with Generative Adversarial Networks** | [arXiv 2016.12](https://www.alphaxiv.org/abs/1612.05424) | [Implementation](https://github.com/rhythm92/Unsupervised-Pixel-Level-Domain-Adaptation-with-GAN) |
+| 2016 | **Transfer from Simulation to Real World through Learning Deep Inverse Dynamics Model** | [arXiv 2016.10](https://www.alphaxiv.org/abs/1610.03518) | — |
+| 2015 | **Adapting Deep Visuomotor Representations with Weak Pairwise Constraints** | [arXiv 2015.11](https://www.alphaxiv.org/abs/1511.07111) | — |
+|   |   |   | [Back to top ↑](#table-of-contents) |
+
+### 8.8 Simulators & Robot Dynamics
+
+| Year | Title | Paper | GitHub |
+|:----:|-------|-------|--------|
+| 2026 | **Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.29337) | [GitHub](https://github.com/bulletphysics/metamorphysics) |
+| 2026 | **Gym-Anything for Robotics: Scaling physical simulations with digital agents** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.40565) | [Project](https://gym-anything.github.io/robotics/)<br>[GitHub](https://github.com/gym-anything/robotics) |
+| 2026 | **UniLab: A Heterogeneous Architecture for Robot RL Beyond GPU-Dominant Paradigms** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.30313) | [Project](https://unilabsim.github.io)<br>[GitHub](https://github.com/Motphys/UniLab) |
+| 2026 | **GE-Sim 2.0: A Roadmap Towards Comprehensive Closed-loop Video World Simulators for Robotic Manipulation** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.27491) | [Project](https://ge-sim-v2.github.io/)<br>[GitHub](https://github.com/AgibotTech/GE-Sim-V2) |
+| 2026 | **Interactive World Simulator for Robot Policy Training and Evaluation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.08546) | [Project](https://www.yixuanwang.me/interactive_world_sim/)<br>[GitHub](https://github.com/WangYixuan12/interactive_world_sim) |
+| 2026 | **Contact-Aware Morphology Optimization via Physically Consistent Differentiable Simulation** | [Paper 2026.03](https://doi.org/10.1109/lra.2026.3678125) | [GitHub](https://github.com/gbionics/jaxsim) |
+| 2026 | **ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.12185) | [Project](https://irislab.tech/comfree-sim/)<br>[GitHub](https://github.com/asu-iris/comfree_warp) |
+| 2026 | **Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.02078) | [GitHub](https://github.com/AgibotTech/genie_sim) |
+| 2026 | **mjlab: A Lightweight Framework for GPU-Accelerated Robot Learning** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.22074) | [Project](https://mujocolab.github.io/mjlab/nightly/)<br>[GitHub](https://github.com/mujocolab/mjlab) |
+| 2025 | **MujocoROS2Control: Seamless MuJoCo Integration with ROS 2 for Robot Simulation and Control** | [Paper 2025.12](https://doi.org/10.21105/joss.09140) | [GitHub](https://github.com/dfki-ric/mujoco_ros2_control) |
+| 2025 | **Neural Robot Dynamics** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.15755) | [Project](https://neural-robot-dynamics.github.io/)<br>[GitHub](https://github.com/NVlabs/neural-robot-dynamics) |
+| 2025 | **DISCOVERSE: Efficient Robot Simulation in Complex High-Fidelity Environments** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.21981) | [Project](https://air-discoverse.github.io/)<br>[GitHub](https://github.com/discoverse-dev/DISCOVERSE) |
+| 2025 | **Whole-body physics simulation of fruit fly locomotion** | [Paper 2025.04](https://doi.org/10.1038/s41586-025-09029-4) | [GitHub](https://github.com/TuragaLab/flybody) |
+| 2025 | **Unreal Robotics Lab: A High-Fidelity Robotics Simulator with Advanced Physics and Rendering** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.14135) | [GitHub](https://github.com/URLab-Sim/UnrealRoboticsLab) |
+| 2025 | **MuJoCo Playground** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.08844) | [Project](https://playground.mujoco.org)<br>[GitHub](https://github.com/google-deepmind/mujoco_playground) |
+| 2024 | **Enabling Novel Mission Operations and Interactions with ROSA: The Robot Operating System Agent** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.06472) | [GitHub](https://github.com/nasa-jpl/rosa) |
+| 2024 | **GRUtopia: Dream General Robots in a City at Scale** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.10943) | [GitHub](https://github.com/Sage-PhysicalAI/InternUtopia) |
+| 2023 | **RoboHive: A Unified Framework for Robot Learning** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.06828) | [GitHub](https://github.com/vikashplus/robohive) |
+| 2023 | **FluidLab: A Differentiable Environment for Benchmarking Complex Fluid Manipulation** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.02346) | [Project](https://fluidlab2023.github.io/)<br>[GitHub](https://github.com/zhouxian/FluidLab) |
+| 2023 | **Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments** | [arXiv 2023.01](https://www.alphaxiv.org/abs/2301.04195) | [Project](https://isaac-orbit.github.io)<br>[GitHub](https://github.com/isaac-sim/IsaacLab) |
+| 2022 | **MyoSuite -- A contact-rich simulation suite for musculoskeletal motor control** | [arXiv 2022.05](https://www.alphaxiv.org/abs/2205.13600) | [Project](https://www.myosuite.org)<br>[GitHub](https://github.com/MyoHub/myosuite) |
+| 2022 | **Accelerated Policy Learning with Parallel Differentiable Simulation** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.07137) | [Project](https://short-horizon-actor-critic.github.io/)<br>[GitHub](https://github.com/NVlabs/DiffRL) |
+| 2022 | **Dojo: A Differentiable Physics Engine for Robotics** | [arXiv 2022.03](https://www.alphaxiv.org/abs/2203.00806) | [GitHub](https://github.com/dojo-sim/Dojo.jl) |
+| 2021 | **Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning** | [arXiv 2021.08](https://www.alphaxiv.org/abs/2108.10470) | [Project](https://developer.nvidia.com/isaac-gym) |
+| 2021 | **Brax -- A Differentiable Physics Engine for Large Scale Rigid Body Simulation** | [arXiv 2021.06](https://www.alphaxiv.org/abs/2106.13281) | [GitHub](https://github.com/google/brax) |
+| 2021 | **Fast and Feature-Complete Differentiable Physics for Articulated Rigid Bodies with Contact** | [arXiv 2021.03](https://www.alphaxiv.org/abs/2103.16021) | [GitHub](https://github.com/keenon/nimblephysics) |
+| 2020 | **NeuralSim: Augmenting Differentiable Simulators with Neural Networks** | [arXiv 2020.11](https://www.alphaxiv.org/abs/2011.04217) | [GitHub](https://github.com/bulletphysics/tiny-differentiable-simulator) |
+| 2020 | **Flightmare: A Flexible Quadrotor Simulator** | [arXiv 2020.09](https://www.alphaxiv.org/abs/2009.00563) | [GitHub](https://github.com/uzh-rpg/flightmare) |
+| 2018 | **Gibson Env: Real-World Perception for Embodied Agents** | [arXiv 2018.08](https://www.alphaxiv.org/abs/1808.10654) | [GitHub](https://github.com/StanfordVL/GibsonEnv) |
+| 2017 | **AI2-THOR: An Interactive 3D Environment for Visual AI** | [arXiv 2017.12](https://www.alphaxiv.org/abs/1712.05474) | [GitHub](https://github.com/allenai/ai2thor) |
+| 2017 | **AirSim: High-Fidelity Visual and Physical Simulation for Autonomous Vehicles** | [arXiv 2017.05](https://www.alphaxiv.org/abs/1705.05065) | [Project](https://microsoft.github.io/AirSim/build_windows/)<br>[GitHub](https://github.com/microsoft/AirSim) |
+| 2012 | **MuJoCo: A physics engine for model-based control** | [Paper 2012.10](https://doi.org/10.1109/iros.2012.6386109) | [GitHub](https://github.com/google-deepmind/mujoco) |
 |   |   |   | [Back to top ↑](#table-of-contents) |

@@ -25,7 +25,7 @@ const icons={all:'all',papers:'day',projects:'github'};
 let monthly=new URLSearchParams(location.search).get('period')==='2026-12', onlyNew=false;
 const pageSize=50;
 let mode='all', section='', filter='', currentPage=1, db, branches;
-const family={'1.2':'Data & Benchmarks','1.3':'Learning-Based · RL / IL','1.6':'Foundation Models · VLA','2.6':'Texture','6.2':'Loco-Manipulation','6.3':'Real2Sim & Parkour','7.4':'MimicGen'};
+const family={'1.2':'Dataset','1.3':'Learning-Based','1.5':'VLA','2.6':'Texture','6.2':'Loco-Manipulation','6.3':'Real2Sim & Parkour','7.4':'MimicGen'};
 const theme=()=>document.documentElement.dataset.theme==='dark'?'dark':'light';
 function themeButton(){
   $('theme').innerHTML=icon(theme()==='light'?'moon':'sun',19);
@@ -239,7 +239,7 @@ async function collect(b){
   notice('尚未确认写入结果。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
 }
 async function getData(fresh=false){
-  const response=await fetch('index.json?schema=weekly5'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
+  const response=await fetch('index.json?schema=weekly6'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
   if(!response.ok)throw Error('Index unavailable');
   return response.json();
 }
