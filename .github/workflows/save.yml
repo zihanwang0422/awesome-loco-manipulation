@@ -1,0 +1,61 @@
+name: Save selected paper
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      paper:
+        description: Weekly paper key
+        required: true
+        type: string
+      preview:
+        description: Validate without saving
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  select:
+    if: >-
+      github.actor_id == '115009604' &&
+      ((github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+       (github.event_name == 'issues' && github.event.issue.user.id == 115009604 &&
+        startsWith(github.event.issue.title, '[Loco Papers] ')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Save the requested paper from this week's feed
+        env:
+          PAPER: ${{ inputs.paper }}
+          SUBJECT: ${{ github.event.issue.title }}
+          PREVIEW: ${{ inputs.preview }}
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for try in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/save.py
+            if [ "$PREVIEW" = "true" ]; then exit 0; fi
+            git add README.md manipulation.md dexterous_manipulation.md locomotion.md
+            if [ -d selected ]; then git add selected; fi
+            git diff --cached --check
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Add owner-selected paper to its topic"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((RANDOM % 4 + 2))
+          done
+          exit 1
+      - name: Close processed request
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$NUMBER"

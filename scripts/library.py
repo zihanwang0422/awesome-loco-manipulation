@@ -1,6 +1,8 @@
-"""Merge verified daily records into the existing tables and generate a static index."""
+"""Build independent curated and weekly views. Only explicit owner selections may update tables."""
 import json, re, shutil, unicodedata
-from datetime import date
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+import hashlib
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -112,10 +114,7 @@ def merge(files, events):
         files[name][pos:pos] = new
 
 
-def build():
-    files = {f:Path(f).read_text().splitlines() for f in FILES}
-    events = [p for f in sorted(Path('daily').glob('**/*.json')) for p in json.loads(f.read_text())]
-    merge(files,events)
+def curated(files):
     tables,rows = parse(files)
     # Resolve legacy search links or GitHub placeholders when another
     # section already gives the exact same title a stable paper ID.
@@ -137,26 +136,132 @@ def build():
                     item['projects'].append(link)
             elif link not in item["github"]:
                 item["github"].append(link)
-    for p in events:
-        target = p["target"]
-        if target not in library:
-            target = identity(canonical[normalized(p['title'])])
-        item = library[target]
-        item["events"][p["date"]] = p["kind"]
-        if not item["paper"] or '/search?' in item["paper"]:
-            item["paper"]=p["paper"]
-        for url in p.get("projects",[]):
-            if url not in item["projects"]:
-                item["projects"].append(url)
-    for name,lines in files.items():
-        data = '\n'.join(lines)+'\n'
-        if data!=Path(name).read_text():
-            Path(name).write_text(data)
+    return tables, library
+
+
+def today():
+    return datetime.now(ZoneInfo("Asia/Shanghai")).date()
+
+
+def recent(day, end):
+    return 0 <= (end - date.fromisoformat(day)).days < 7
+
+
+def read_feed(folder, end):
+    for f in sorted(Path(folder).glob('**/*.json')):
+        if not recent(f.stem,end):
+            continue
+        for item in json.loads(f.read_text()):
+            if recent(item['date'],end):
+                yield item
+
+
+def selection_key(item):
+    return hashlib.sha256(identity(item).encode()).hexdigest()[:24]
+
+
+def weekly(end, tables):
+    papers, projects = {}, {}
+    for row in sorted(read_feed("daily",end),key=lambda r:r["date"]):
+        check(row)
+        if row["section"] not in tables:
+            raise ValueError("Unknown section "+row["section"])
+        key=identity(row)
+        item=papers.setdefault(key,dict(id=key,saveKey=selection_key(row),events={},sections=[],github=[],projects=[]))
+        for field in ["date","month","paper","title","kind","section"]:
+            item[field]=row[field]
+        item['events'][row['date']]=row['kind']
+        for field in ['github','projects','sections']:
+            for value in ([row['section']] if field=='sections' else row.get(field,[])):
+                if value not in item[field]:
+                    item[field].append(value)
+        item["topic"]=row.get("topic") or (
+            "Dex Hand" if row["section"].startswith("2.") else
+            "RUA" if row["section"]=="1.8" else
+            "Humanoid" if row["section"][0] in "3567" else "Manipulation")
+    for row in read_feed("projects",end):
+        repo=row["repo"]
+        if not re.fullmatch(r'[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+',repo) or not row["evidence"]:
+            raise ValueError("Invalid repository or missing evidence")
+        for url in row['evidence']+row.get('resources',[]):
+            if not re.fullmatch(r'https://[^\s<>|]+',url):
+                raise ValueError("Invalid project link")
+        events=projects.setdefault(repo.casefold(),dict(repo=repo,events=[]))['events']
+        if row not in events:
+            events.append(row)
+    for group in projects.values():
+        group['events'].sort(key=lambda x:x["date"],reverse=True)
+    return (sorted(papers.values(), key=lambda p:p['date'],reverse=True),
+            sorted(projects.values(),key=lambda p:p['events'][0]['date'],reverse=True))
+
+
+def selected(files, key, end):
+    tables,library=curated(files)
+    papers,_=weekly(end,tables)
+    record=next((r for r in papers if r['saveKey']==key),None)
+    if not record:
+        raise ValueError("Selection not present in the current seven-day feed")
+    if record["id"] in library or any(normalized(r['title'])==normalized(record['title']) for r in library.values()):
+        return None
+    if record["kind"]=='Code':
+        raise ValueError("No matching paper")
+    merge(files,[record])
+    return record
+
+
+def save(key):
+    files={f:Path(f).read_text().splitlines() for f in FILES}
+    record=selected(files,key,today())
+    if record:
+        for name,lines in files.items():
+            data='\n'.join(lines)+'\n'
+            if data!=Path(name).read_text():
+                Path(name).write_text(data)
+        folder=Path('selected')
+        folder.mkdir(exist_ok=True)
+        (folder/(key+'.json')).write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
+
+
+def weekly_markdown(papers,projects,start,end):
+    def cell(s):
+        return s.replace('|','｜').replace('\n',' ').replace('<','&lt;').replace('>','&gt;')
+    def links(label,urls):
+        return ' · '.join(f'[{label}{i or ""}]({u})' for i,u in enumerate(urls)) or '—'
+    def heading(name,count,view):
+        return [f'# {name}', '', f'{start} 至 {end} · 北京时间 · {count} 条', '',
+                f'[网页浏览](https://zihanwang0422.github.io/awesome-loco-manipulation/?view={view}) · [正式清单](README.md)', '']
+    rows=heading('每周 Paper',len(papers),'papers')+['| 日期 | 方向 | 论文 | 项目 | 代码 |','|---|---|---|---|---|']
+    for p in papers:
+        rows.append(f"| {p['date']} | {cell(p['topic'])} | [{cell(p['title'])}]({p['paper']}) | {links('Project',p['projects'])} | {links('GitHub',p['github'])} |")
+    Path('WEEKLY.md').write_text('\n'.join(rows)+'\n')
+    rows=heading('每周开源项目',len(projects),'projects')+['| 日期 | 方向 | 仓库 | 事件 | 变化 | 证据 |','|---|---|---|---|---|---|']
+    for project in projects:
+        repo=project['repo']
+        for p in project['events']:
+            rows.append(f"| {p['date']} | {cell(p['topic'])} | [{repo}](https://github.com/{repo}) | {cell(p['kind'])} | {cell(p['summary'])} | {links('来源',p['evidence'])} |")
+    Path('PROJECTS.md').write_text('\n'.join(rows)+'\n')
+
+
+def build():
+    files = {f:Path(f).read_text().splitlines() for f in FILES}
+    tables,library=curated(files)
+    end=today()
+    start=end-timedelta(days=6)
+    papers,projects=weekly(end,tables)
+    for f in Path('selected').glob('*.json'):
+        p=json.loads(f.read_text())
+        if p['id'] in library:
+            library[p['id']]['projects']=p['projects']
+    titles={normalized(r['title']) for r in library.values()}
+    for p in papers:
+        p["included"]=p['id'] in library or normalized(p['title']) in titles
+    weekly_markdown(papers,projects,start,end)
     out=Path("dist")
     shutil.copytree("web",out,dirs_exist_ok=True)
-    dataset=dict(groups=GROUPS,topics={k:v[-2:] for k,v in tables.items()},items=list(library.values()))
+    dataset=dict(groups=GROUPS,topics={k:v[-2:] for k,v in tables.items()},items=list(library.values()),
+                 papers=papers,projects=projects,start=str(start),end=str(end))
     (out/'index.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')))
-    print(len(rows),"rows,",len(library),"unique entries,",len(tables),"tables,",len(events),"events")
+    print(len(library),"curated entries,",len(tables),"tables,",len(papers),"weekly papers,",len(projects),"weekly repositories")
 
 
 if __name__=='__main__':

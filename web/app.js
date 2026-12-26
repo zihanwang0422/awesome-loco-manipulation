@@ -8,106 +8,196 @@ const paths = {
   saved:'M6 3h12v18l-6-4-6 4z',
   paper:'M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5',
   project:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20m-10 10q-9-10 0-20 9 10 0 20Z',
+  sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5',
+  moon:'M21 14a9 9 0 0 1-11-11 9.2 9.2 0 1 0 11 11Z',
+  chevron:'M9 5l7 7-7 7',
+  check:'m4 12 5 5L20 6',
   layers:'m2 8 10-5 10 5-10 5zm0 5 10 5 10-5M2 17l10 5 10-5'
 };
 const icon = (name,size=18) => `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24"><path d="${paths[name]}" fill="${name==='github'?'currentColor':'none'}" stroke="currentColor" stroke-width="${name==='github'?0:1.8}" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const esc = s => String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const kind = {New:'新稿',Cross:'交叉投稿',Replacement:'修订',Code:'代码更新',Publication:'正式发表'};
 const number = n => n.toLocaleString('en-US');
-const saved = new Set(JSON.parse(localStorage.getItem('loco.saves')||'[]'));
-const latest = p => Object.keys(p.events).sort().pop()||'';
 const link = (url,label) => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="${esc(url)}">${label}</a>` : label;
-const option = (id,text) => new Option(text,id);
-const titles = {all:'全部文献',day:'每日更新',saved:'我的收藏'};
-let mode='all', limit=30, db, dates;
-function topicLabel(key) {
-  const prefix = key.startsWith('2.3.')?'Grasping · ':key.startsWith('2.4.')&&!key.endsWith('survey')?'In-Hand · ':'';
+const titles={all:'全部文献',papers:'每周 Paper',projects:'每周开源项目'};
+const repo='https://github.com/zihanwang0422/awesome-loco-manipulation';
+const expanded=new Set(),pending=new Set();
+const icons={all:'all',papers:'day',projects:'github'};
+let mode='all', section='', filter='', limit=30, db, branches;
+const family={'1.2':'Data & Benchmarks','1.3':'Learning-Based · RL / IL','1.6':'Foundation Models · VLA','2.2':'Dexterous Data Toolkit','2.3':'Dexterous Grasping','2.4':'In-Hand Manipulation','2.5':'Tactile / Deformable','6.2':'Loco-Manipulation','6.3':'Real2Sim & Parkour','7.4':'MimicGen'};
+const theme=()=>document.documentElement.dataset.theme==='dark'?'dark':'light';
+function themeButton(){
+  $('theme').innerHTML=icon(theme()==='light'?'moon':'sun',19);
+  $('theme').title=$('theme').ariaLabel=theme()==='dark'?'切换浅色模式':'切换深色模式';
+}
+themeButton();
+$('theme').onclick=()=>{
+  document.documentElement.dataset.theme=theme()==='dark'?'light':'dark';
+  try{localStorage.setItem('loco.theme',theme())}catch{}
+  themeButton();
+};
+function label(key){
+  const prefix=key.startsWith('2.3.')?'Grasping · ':key.startsWith('2.4.')&&!key.endsWith('survey')?'In-Hand · ':'';
   return (key==='surveys'?'':key.replace('.survey','')+' ')+prefix+db.topics[key][0];
 }
-function change(tab) {
-  mode=tab;
-  if(tab==='day')history.replaceState(null,'','?day='+$('dates').value);
-  else if(location.search)history.replaceState(null,'',location.pathname);
-  $('query').value='';
-  $('code').setAttribute('aria-pressed',false);
-  const options=[option('','全部细分主题')];
-  for (const [key,[,group]] of Object.entries(db.topics).sort((a,b)=>a[0].localeCompare(b[0],'en',{numeric:true}))) {
-    if(typeof mode!=='number'||mode===group) options.push(option(key,topicLabel(key)));
+function buildTree(){
+  const roots=db.groups.map((name,i)=>({name,id:String(i+1),children:[]}));
+  const nodes=Object.fromEntries(roots.map(n=>[n.id,n]));
+  for(const [key,[name,g]] of Object.entries(db.topics).sort(([a],[b])=>a.localeCompare(b,'en',{numeric:true}))){
+    let parent=roots[g-1];
+    const parts=key.split('.');
+    for(let i=1;i<parts.length;i++){
+      const id=parts.slice(0,i+1).join('.');
+      if(!nodes[id]){
+        nodes[id]={id,name:parts[i]==='survey'?'Surveys':family[id]||db.topics[id]?.[0]||name,children:[]};
+        parent.children.push(nodes[id]);
+      }
+      parent=nodes[id];
+    }
   }
-  $('topic').replaceChildren(...options);
-  refresh();
+  return roots;
 }
-function button(b,id,title,count) {
-  b.className='nav'+(mode===id?' active':'');
-  b.setAttribute('aria-pressed',mode===id);
-  b.innerHTML=(titles[id]?icon(id):'')+'<span>'+esc(title)+'</span><small>'+number(count)+'</small>';
-  b.onclick=()=>change(id);
+function matches(p,id){
+  return !id||p.sections.some(k=>k===id||k.startsWith(id+'.')||(id==='8'&&k==='surveys'));
 }
-function card(p) {
-  const date = mode==='day' ? $('dates').value : latest(p);
-  const tag = date ? `<span>${kind[p.events[date]]}</span>` : '';
-  const marked=saved.has(p.id);
-  let urls=[];
+function branch(n,depth=0){
+  const selected=n.id===section;
+  const open=expanded.has(n.id);
+  const child=n.children.length>0;
+  const count=(mode==='papers'?db.papers:db.items).filter(p=>matches(p,n.id)).length;
+  const head=`<button class="nav tree ${selected?'active':''}" data-section="${n.id}" aria-pressed="${selected}" ${child?'aria-expanded="'+open+'"':''}>
+  ${child?icon('chevron',15):'<i></i>'}<span>${esc(n.name)}</span><small>${count}</small></button>`;
+  return head+(child&&open?'<div class="nest">'+n.children.map(c=>branch(c,depth+1)).join('')+'</div>':'');
+}
+function navigation(){
+  for(const [id,title] of Object.entries(titles)){
+    const b=$(id);
+    b.className='nav'+(mode===id?' active':'');
+    b.setAttribute('aria-pressed',mode===id);
+    b.innerHTML=icon(icons[id])+'<span>'+title+'</span><small>'+number((id==='all'?db.items:db[id]).length)+'</small>';
+    b.onclick=()=>change(id);
+  }
+  $('groups').innerHTML=branches.map(n=>branch(n)).join('');
+}
+function change(tab){
+  mode=tab; section=filter=''; $('query').value='';
+  $('code').setAttribute('aria-pressed','false');
+  $('code').hidden=mode==='projects';
+  history.replaceState(null,'',location.pathname+(tab==='all'?'':'?view='+tab));
+  navigation();refresh();
+}
+$('groups').onclick=e=>{
+  const b=e.target.closest('[data-section]'); if(!b)return;
+  if(mode==='projects')change('all');
+  const key=b.dataset.section;
+  if(expanded.has(key))expanded.delete(key);else expanded.add(key);
+  section=section===key?'':key;
+  navigation();refresh();
+  $('groups').querySelector('[data-section="'+key+'"]')?.focus({preventScroll:true});
+};
+function card(p){
+  const weekly=mode==='papers';
+  const marked=p.included, waiting=pending.has(p.saveKey);
+  const urls=[];
   const arxiv=/^\d{4}\.\d{4,5}$/.test(p.id);
-  if(p.paper) urls.push(link(arxiv?'https://arxiv.org/abs/'+p.id:p.paper,icon('paper',15)+(arxiv?'arXiv':p.paper.includes('/search?')?'检索':'Paper')));
-  if(arxiv) urls.push(link('https://www.alphaxiv.org/abs/'+p.id,'αXiv'),link('https://arxiv.org/pdf/'+p.id,'PDF'));
+  if(p.paper)urls.push(link(arxiv?'https://arxiv.org/abs/'+p.id:p.paper,icon('paper',15)+(arxiv?'arXiv':p.paper.includes('/search?')?'检索':'Paper')));
+  if(arxiv)urls.push(link('https://www.alphaxiv.org/abs/'+p.id,'αXiv'),link('https://arxiv.org/pdf/'+p.id,'PDF'));
   p.projects.forEach((u,i)=>urls.push(link(u,icon('project',15)+'项目页'+(i?i+1:''))));
   p.github.forEach((u,i)=>urls.push(link(u,icon('github',16)+'GitHub'+(i?i+1:''))));
-  return `<article><div class="meta"><time>${esc(date||p.month||'持续更新')}</time>${tag}
-  ${p.sections.map(k=>'<span class="tag">'+esc(topicLabel(k))+'</span>').join('')}
-  <button class="save" data-save="${esc(p.id)}" aria-pressed="${marked}" aria-label="${marked?'取消收藏':'收藏'}" title="${marked?'取消收藏':'收藏'}">${icon('saved',19)}</button></div>
-  <h3>${link(p.paper||p.github[0]||'',esc(p.title.replace('$η_0$','η₀')))}</h3><div class="links">${urls.join('')}</div></article>`;
+  const save=weekly?`<button class="save" data-save="${p.saveKey}" ${marked||waiting?'disabled':''}>${icon(marked?'check':'saved',16)}${marked?'已收录':waiting?'同步中':'收藏入库'}</button>`:'';
+  return `<article><div class="meta"><time>${esc(weekly?p.date:p.month||'持续更新')}</time>${weekly?'<span>'+kind[p.kind]+'</span>':''}
+  ${p.sections.map(k=>'<span class="tag">'+esc(label(k))+'</span>').join('')}</div>
+  <h3>${link(p.paper||p.github[0]||'',esc(p.title.replace('$η_0$','η₀')))}</h3><div class="links">${urls.join('')}${save}</div></article>`;
 }
-function refresh(more=false) {
-  if(more!==true) limit=30;
-  const day=$('dates').value;
+function projectCard(p){
+  const url='https://github.com/'+p.repo;
+  const entries=p.events.filter(r=>!filter||r.topic===filter).map(r=>{
+    const links=r.evidence.map((u,i)=>link(u,(u.includes('/commit/')?'Commit':u.includes('/releases/')?'Release':'证据')+(i?' '+(i+1):'')));
+    for(const u of r.resources||[])links.push(link(u,u.includes('huggingface.co')?'Hugging Face':/onnx|\.pt$|checkpoint/i.test(u)?'权重':'相关资源'));
+    return `<div class="event"><div class="meta"><time>${esc(r.date)}</time><span class="tag">${esc(r.topic)}</span>${esc(r.kind)}</div>
+    <p>${esc(r.summary)}</p><div class="links">${link(url,icon('github',16)+'GitHub')}${links.join('')}</div></div>`;
+  });
+  return '<article class="project"><h3>'+link(url,esc(p.repo))+'</h3>'+entries.join('')+'</article>';
+}
+function refresh(more=false){
+  if(more!==true)limit=30;
   const query=$('query').value.trim().toLowerCase().split(/\s+/);
   const code=$('code').getAttribute('aria-pressed')==='true';
-  const section=$('topic').value;
-  const rows=db.items.filter(p=>
-    (mode==='all'||(mode==='saved'&&saved.has(p.id))||(mode==='day'&&p.events[day])||p.groups.includes(mode))&&
-    (!code||p.github.length)&&(!section||p.sections.includes(section))&&query.every(q=>p.text.includes(q)));
-  $('heading').textContent=titles[mode]||db.groups[mode-1];
-  $('dates').hidden=mode!=='day';
-  $('hint').textContent=mode==='day'?'按公告或公开事件日期归档，修订保留原论文链接。':mode==='saved'?'收藏保存在当前浏览器中。':'';
+  const repos=mode==='projects';
+  const rows=(mode==='all'?db.items:db[mode]).filter(p=>
+    (repos?(!filter||p.events.some(r=>r.topic===filter)):matches(p,section)&&(!code||p.github.length)&&(!filter||p.topic===filter))
+    &&query.every(q=>p.text.includes(q)));
+  $('heading').textContent=titles[mode];
+  $('range').textContent=mode==='all'?'':db.start+' — '+db.end;
+  $('filters').innerHTML=mode==='all'?'':['','RUA','Manipulation','Dex Hand','Humanoid'].map(t=>`<button data-topic="${t}" aria-pressed="${filter===t}">${t||'全部方向'}</button>`).join('');
+  $('hint').textContent=section?'当前分类 · '+(family[section]||db.groups[Number(section)-1]||label(section)):mode==='papers'?'点击收藏入库，论文将加入对应的研究方向。':'';
+  $('query').placeholder=repos?'搜索仓库、主题或更新内容':'搜索标题、arXiv ID、主题或仓库';
   $('count').textContent=number(rows.length)+' 条';
-  for(const id of Object.keys(titles)) button($(id),id,titles[id],id==='all'?db.items.length:id==='day'?db.items.filter(p=>p.events[day]).length:saved.size);
-  [...$('groups').children].forEach((b,i)=>button(b,i+1,db.groups[i],db.items.filter(p=>p.groups.includes(i+1)).length));
-  $('list').innerHTML=rows.slice(0,limit).map(card).join('')||'<div class="empty">没有符合条件的条目</div>';
+  $('list').innerHTML=rows.slice(0,limit).map(repos?projectCard:card).join('')||'<div class="empty">没有符合条件的条目</div>';
   $('more').hidden=rows.length<=limit;
 }
-async function start() {
+function notice(message){
+  $('notice').hidden=false;
+  $('notice').innerHTML=message;
+}
+async function collect(b){
+  const key=b.dataset.save;
+  b.disabled=true;
+  b.textContent='正在提交…';
+  try{
+    const reply=await fetch('http://127.0.0.1:18771/save',{method:'POST',headers:{'Content-Type':'application/json','X-Loco-Papers':'save'},referrerPolicy:'unsafe-url',signal:AbortSignal.timeout(18000),body:JSON.stringify({paper:key})});
+    if(reply.status!==202)throw Error();
+  }catch{
+    const url=repo+'/issues/new?title='+encodeURIComponent('[Loco Papers] '+key)+'&body='+encodeURIComponent('收藏入库 · '+db.papers.find(p=>p.saveKey===key).title);
+    notice('本机收藏服务不可用。请用仓库所有者账号'+link(url,'在 GitHub 提交收藏请求')+'，提交后自动归档。');
+    $('notice').scrollIntoView({block:'nearest'});
+    b.disabled=false;b.textContent='重试收藏';return;
+  }
+  pending.add(key);refresh(true);
+  notice('收藏请求已提交，正在等待 GitHub 写入。'+link(repo+'/actions/workflows/save.yml','查看进度'));
+  for(let i=0;i<18;i++){
+    await new Promise(resolve=>setTimeout(resolve,7000));
+    try{
+      const data=await getData(true);
+      if(data.papers.some(p=>p.saveKey===key&&p.included)){
+        populate(data);pending.delete(key);navigation();refresh(true);notice('已加入正式清单。');return;
+      }
+    }catch{}
+  }
+  pending.delete(key);refresh(true);
+  notice('尚未确认写入结果。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
+}
+async function getData(fresh=false){
+  const response=await fetch('index.json'+(fresh?'?t='+Date.now():''),{cache:'no-cache'});
+  if(!response.ok)throw Error('Index unavailable');
+  return response.json();
+}
+function populate(data){
+  db=data;
+  const now=new Date(Date.now()+8*3600000).toISOString().slice(0,10);
+  const start=new Date(Date.parse(now)-6*86400000).toISOString().slice(0,10);
+  const recent=p=>p.date>=start&&p.date<=now;
+  db.start=start;db.end=now;
+  db.papers=db.papers.filter(recent);
+  db.projects=db.projects.filter(p=>(p.events=p.events.filter(recent)).length);
+  for(const p of db.items.concat(db.papers)){
+    p.text=[p.title,p.id,p.topic,...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
+  }
+  for(const p of db.projects)p.text=[p.repo,...p.events.flatMap(r=>[r.topic,r.kind,r.summary])].join(' ').toLowerCase();
+  db.items.sort((a,b)=>b.month.localeCompare(a.month)||b.stars-a.stars);
+  branches=buildTree();
+  $('stats').innerHTML=`<span><strong>${number(db.items.length)}</strong> 条已收录</span><span>近七天 <strong>${db.papers.length}</strong> 篇论文</span><span><strong>${db.projects.length}</strong> 个开源项目</span>`;
+}
+async function start(){
   document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon));
-  const response=await fetch('index.json',{cache:'no-cache'});
-  if(!response.ok)throw new Error('Index unavailable');
-  db=await response.json();
-  dates=[...new Set(db.items.flatMap(p=>Object.keys(p.events)))].sort().reverse();
-  dates.forEach(d=>$('dates').add(option(d,d)));
-  db.groups.forEach(()=>$('groups').append(document.createElement('button')));
-  db.items.forEach(p=>{
-    p.groups=p.sections.map(k=>db.topics[k][1]);
-    p.text=[p.title,p.id,...p.github,...p.sections.map(topicLabel),...p.groups.map(g=>db.groups[g-1])].join(' ').toLowerCase();
-  });
-  db.items.sort((a,b)=>latest(b).localeCompare(latest(a))||b.month.localeCompare(a.month)||b.github.length-a.github.length);
-  $('stats').innerHTML=`<span><strong>${number(db.items.length)}</strong> 条文献与资源</span><span><strong>${number(db.items.filter(p=>p.github.length).length)}</strong> 条附代码</span><span>最近收录 <strong>${dates[0]||'—'}</strong></span>`;
+  populate(await getData());
   $('query').oninput=refresh;
-  $('topic').onchange=refresh;
-  $('dates').onchange=()=>{history.replaceState(null,'','?day='+$('dates').value);refresh()};
+  $('filters').onclick=e=>{const b=e.target.closest('[data-topic]');if(b){filter=b.dataset.topic;refresh()}};
   $('code').onclick=()=>{$('code').setAttribute('aria-pressed',$('code').getAttribute('aria-pressed')!=='true');refresh()};
   $('more').onclick=()=>{limit+=30;refresh(true)};
-  $('list').onclick=e=>{
-    const b=e.target.closest('[data-save]');
-    if(!b)return;
-    const id=b.dataset.save;
-    if(!saved.delete(id))saved.add(id);
-    localStorage.setItem('loco.saves',JSON.stringify([...saved]));
-    refresh(true);
-  };
-  document.addEventListener('keydown',e=>{
-    if(e.key==='/'&&document.activeElement!==$('query')){e.preventDefault();$('query').focus()}
-  });
-  const requested=new URLSearchParams(location.search).get('day');
-  if(dates.includes(requested)) $('dates').value=requested;
-  change(requested==='latest'||dates.includes(requested)?'day':'all');
+  $('list').onclick=e=>{const b=e.target.closest('[data-save]');if(b&&!b.disabled)collect(b)};
+  document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('query')){e.preventDefault();$('query').focus()}});
+  const q=new URLSearchParams(location.search);
+  change(q.has('day')?'papers':['papers','projects'].includes(q.get('view'))?q.get('view'):'all');
 }
 start().catch(e=>{$('stats').textContent='目录加载失败，请刷新重试。';console.error(e)});

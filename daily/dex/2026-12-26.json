@@ -65,5 +65,79 @@
     "projects": [
       "https://qumus.ai"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "month": "2026-12",
+    "section": "1.6.1",
+    "topic": "Manipulation",
+    "kind": "New",
+    "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.40603",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "section": "1.8",
+    "topic": "RUA",
+    "kind": "New",
+    "title": "What Makes a Good Harness for Robot-Use Agents?",
+    "paper": "https://www.alphaxiv.org/abs/2612.38661",
+    "github": [],
+    "projects": [
+      "https://henryliu0405.github.io/robo-pi/"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "section": "1.8",
+    "topic": "RUA",
+    "kind": "New",
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.38446",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "section": "1.8",
+    "topic": "RUA",
+    "kind": "New",
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "paper": "https://www.alphaxiv.org/abs/2612.38306",
+    "github": [],
+    "projects": [
+      "https://wuro-ai.github.io/WorldRUA/"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "section": "1.2.1",
+    "topic": "RUA",
+    "kind": "New",
+    "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.37516",
+    "github": [],
+    "projects": [
+      "https://xwzhang221.github.io/RUA-Arena/"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "section": "1.8",
+    "topic": "RUA",
+    "kind": "New",
+    "title": "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.37232",
+    "github": [
+      "https://github.com/mikamikasuki/StreamingRUA"
+    ],
+    "projects": []
   }
 ]

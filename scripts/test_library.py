@@ -28,5 +28,35 @@ class TestLibrary(unittest.TestCase):
             with self.assertRaises(ValueError):
                 library.merge(self.files,[dict(self.record,**change)])
 
+    def test_week_boundaries(self):
+        from datetime import date
+        end=date(2026,12,26)
+        self.assertFalse(library.recent("2026-12-19",end))
+        self.assertTrue(library.recent("2026-12-20",end))
+        self.assertTrue(library.recent("2026-12-26",end))
+        self.assertFalse(library.recent("2026-12-27",end))
+
+    def test_only_explicit_selection_writes(self):
+        from unittest.mock import patch
+        from datetime import date
+        end=date(2026,12,26)
+        with patch.object(library,"read_feed",side_effect=lambda folder,d:[dict(self.record)] if folder=="daily" else []):
+            initial={k:v.copy() for k,v in self.files.items()}
+            with self.assertRaises(ValueError):
+                library.selected(self.files,"bad-key",end)
+            self.assertEqual(initial,self.files)
+            key=library.selection_key(self.record)
+            library.selected(self.files,key,end)
+            self.assertIsNone(library.selected(self.files,key,end))
+            self.assertEqual([k for k in initial if initial[k]!=self.files[k]],['dexterous_manipulation.md'])
+            self.assertEqual(len(self.files['dexterous_manipulation.md'])-len(initial['dexterous_manipulation.md']),1)
+
+    def test_issue_subject(self):
+        from save import requested_key
+        key='deadbeef'*3
+        self.assertEqual(requested_key('', '[Loco Papers] '+key),key)
+        with self.assertRaises(ValueError):
+            requested_key('', '[Loco Papers] '+key+' extra')
+
 if __name__=='__main__':
     unittest.main()

@@ -1,16 +1,27 @@
-# Daily paper archive
+# 每周候选和正式清单
 
-[论文库](https://zihanwang0422.github.io/awesome-loco-manipulation/) · [自动构建](https://github.com/zihanwang0422/awesome-loco-manipulation/actions/workflows/library.yml)
+[全部文献](https://zihanwang0422.github.io/awesome-loco-manipulation/) · [每周 Paper](WEEKLY.md) · [每周开源项目](PROJECTS.md)
 
-仓库中的 Markdown 表格沿用已有目录。两份日报分别写入 `daily/dex/YYYY-MM-DD.json` 和 `daily/humanoid/YYYY-MM-DD.json`。路径日期为北京时间任务运行日，内容日期为实际公告或公开事件日。先核实原文、项目和仓库归属，未确认的链接留空。仓库只保存公开元数据。
+每周视图按北京时间保留今天和前六个自然日，依据事件日期筛选，源记录按运行日归档。每日自动构建只刷新候选和周报，不更改正式清单。原论文表格是正式清单的数据源。
 
-每个文件为 JSON 数组，可参考 [首批数据](daily/2026-12-25.json)。每条含 `title`、`paper`、`github` 和 `projects` 两个网址数组、`section` 字符串、`month` 原始年月、`date` 事件日期以及 `kind`。New 为新稿，Cross 为交叉发布，Replacement 为修订，Publication 为正式发表，Code 用于补充已有论文的代码。空数组表示当次没有确认条目，不能据此推断所有来源都无更新。
+## 收藏入库
 
-北京时间 08:17 和 12:17 计划抓取 cs.RO 公告，按三类计数核对 ID，分批查询 arXiv API 并记录缺口。实际运行时间可能延迟。`batches/` 保存候选清单，`verified_repos` 仅说明仓库公开可访问。alphaXiv MCP 可通过 Actions Secret `ALPHAXIV_API_KEY` 启用，缺失时由已授权的本机补查。候选需经过日报筛选才进入主题表。手动重试可在 Actions 运行 Paper library。
+在每周 Paper 中选择「收藏入库」。本机服务仅监听回环地址，通过本机 GitHub CLI 发起请求。其他设备或浏览器禁用回环访问时，可以点击提示中的 GitHub 链接，由仓库所有者提交预填的 Issue。Save selected paper 工作流核对所有者和有效候选 ID，按 section 对应的原表格式写入，重复收藏不会重复加行。正式清单不会随候选过期而清空。
 
-运行 `python3 scripts/library.py` 会合并记录并将静态网页生成至 `dist/`。推送日报后自动提交表格并发布 GitHub Pages。历史清单中只有年月的项目不分配虚构的公告日期。
+## 日报数据
+
+每次运行分别更新下列两个文件，YYYY-MM-DD 为北京时间运行日，feed 为 dex 或 humanoid。重跑合并已有记录。各文件均为 JSON 数组，无已核实条目用空数组。只提交公开元数据，不得加入私人笔记、访问密钥或聊天内容。
+
+- `daily/<feed>/YYYY-MM-DD.json` 保存已核实论文，每条含 title、paper、github 和 projects 两个 HTTPS 链接数组、section 字符串、month 原始年月 YYYY-MM、date 事件日期 YYYY-MM-DD、topic 方向、kind 类型。kind 使用 New、Cross、Replacement、Publication 之一。arXiv 链接优先使用 https://www.alphaxiv.org/abs/ 加无版本 ID。缺失链接保留空数组。只在原文核实后收录。参考 [论文数据](daily/humanoid/2026-12-26.json)。
+- `projects/<feed>/YYYY-MM-DD.json` 逐条对应日报 GitHub 部分，包括没有论文的独立项目。每条含 repo（owner/repo）、date（YYYY-MM-DD）、topic、kind（中文事件类型）、summary（简短的实际变更）、evidence（非空的提交、发布、权重或数据证据 HTTPS 直链数组）、resources（可选的其他 HTTPS 资源数组）。同一仓库多次更新在网页中合并展示。参考 [项目数据](projects/humanoid/2026-12-26.json)。
+- topic 可用 RUA、Manipulation、Dex Hand、Humanoid。人形机器人含全身控制、双足运动、导航、感知、硬件、仿真等所有原日报范围。仅收录新开源、实质更新、权重或数据集发布。例行文档、空仓库、仅有推送时间的项目不收录。
+
+北京时间 08:17 和 12:17 计划核对 arXiv cs.RO 公告。batches 是检索用的候选清单，不能代替原始日报的独立检索。00:03 刷新滚动七天的边界。GitHub Actions 可能延迟。云端 MCP 读取仓库 Secret ALPHAXIV_API_KEY。Check cloud connections 可独立验证连接。
+
+运行 `python3 scripts/test_library.py` 测试，`python3 scripts/library.py` 生成周报和 dist 网页。禁止让日报调用 save.py 或修改 selected。
 
 ## 主题编号
+
 
 3.2 视觉运动按原目录归入 6.3。2.3 为灵巧抓取，2.4 为手内操作，2.5 为触觉与可变形物体，6.2.3 为接触丰富的全身操作。综述表的编号带有 survey 后缀。
 

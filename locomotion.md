@@ -13,7 +13,6 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.08853) | — |
 | 2026 | **Physics-Guided Biomechanical Gait Adaptation for Humanoid Locomotion on Extreme Sloped Terrains** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.07830) | — |
 | 2026 | **Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.24975) | [GitHub](https://github.com/leggedrobotics/rsl_rl_sac) |
 | 2025 | **Contrastive Representation Learning for Robust Sim-to-Real Transfer of Adaptive Humanoid Locomotion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.12858) | — |
@@ -116,7 +115,6 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.12860) | — |
 | 2026 | **GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.10449) | — |
 | 2026 | **Terrain Consistent Reference-Guided RL for Humanoid Navigation Autonomy** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.15517) | — |
 | 2026 | **DreamFlow: Local Navigation Beyond Observation via Conditional Flow Matching in the Latent Space** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.02976) | — |

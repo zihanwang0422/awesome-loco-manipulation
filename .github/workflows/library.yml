@@ -4,8 +4,13 @@ on:
     branches: [main]
     paths-ignore: ['batches/**']
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Save selected paper"]
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: '17 0,4 * * *'
+    - cron: '3 16 * * *'
 permissions:
   contents: read
 concurrency:
@@ -13,6 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -22,7 +28,7 @@ jobs:
         with:
           ref: main
       - name: Check official announcements and repository links
-        if: github.event_name != 'push'
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule != '3 16 * * *')
         id: scan
         continue-on-error: true
         env:
@@ -31,18 +37,19 @@ jobs:
         run: |
           python3 -m pip install beautifulsoup4==4.13.5
           python3 -u scripts/collect.py
-      - name: Apply verified reports and rebuild
+      - name: Rebuild weekly reports without editing curated tables
         run: |
           python3 scripts/test_library.py
           for try in 1 2 3 4; do
             git pull --ff-only origin main
             python3 scripts/library.py
-            git add README.md manipulation.md dexterous_manipulation.md locomotion.md batches/
+            git diff --exit-code -- README.md manipulation.md dexterous_manipulation.md locomotion.md
+            git add WEEKLY.md PROJECTS.md batches/
             git diff --cached --check
             if git diff --cached --quiet; then exit 0; fi
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Refresh paper list and announcement records'
+            git commit -m 'Refresh weekly feeds and announcement records'
             if git push origin HEAD:main; then exit 0; fi
             git reset --hard HEAD~1
             sleep 4

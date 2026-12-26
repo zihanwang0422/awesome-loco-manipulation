@@ -1,0 +1,298 @@
+[
+  {
+    "repo": "Junshan-Huang/SimpleRUA",
+    "topic": "RUA",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "将 Linux、macOS、Windows 的进程管理、通信、计时器和可视化后端独立实现，共用 Episode 调度、MCP 权限和记录模块。",
+    "evidence": [
+      "https://github.com/Junshan-Huang/SimpleRUA/commit/e780f9eb5e28f4f5232714c2dac26f9a3fca4c23"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "LeowayZC/RUA",
+    "topic": "RUA",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "新增 MuJoCo 右夹爪方块搬运验证，包含 RGB 几何定位、抓取候选生成、场景建模及成对实验。",
+    "evidence": [
+      "https://github.com/LeowayZC/RUA/commit/c74c89abe5001a188eb69e94df84a49fc44e6042"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "Hebbian-Robotics/rua",
+    "topic": "RUA",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "同步 SO-101 驱动与机器人模型，调整校准标识及通信协议，并将工作空间机器人查询从实时视频模块独立出来。",
+    "evidence": [
+      "https://github.com/Hebbian-Robotics/rua/commit/5434dd4068543e887d6d747f9d76cd5a69f93cef",
+      "https://github.com/Hebbian-Robotics/rua/commit/e23bbc81c4c6b40597063e2f80cb0b366c70dc9b"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "SENSIA814/Teleoperation-piper",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "公开 PICO 双 Piper 机械臂遥操作和数据采集实现。",
+    "evidence": [
+      "https://github.com/SENSIA814/Teleoperation-piper/commit/3cab4bc4a26e897224ace1261d681dd3431b1301"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "SENSIA814/Teleoperation-openarm",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "修复 PICO 跟踪恢复后的控制权接管问题，调整双夹爪开合速度、位置比例项力矩限制和右夹爪反向逻辑。",
+    "evidence": [
+      "https://github.com/SENSIA814/Teleoperation-openarm/commit/e2d049df73823f98b37c4bb2a98edfb851266b50"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "murobotics-ai/handumi-sw",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "优化 UMI 数据集处理，按流式方式比较状态和动作，仅加载候选初始状态，复用筛选归档，同时根据 CPU 可用核心配置并行任务。",
+    "evidence": [
+      "https://github.com/murobotics-ai/handumi-sw/commit/d0a4d5352b9ee1a032ff7d05726ce2e39fe5eae1",
+      "https://github.com/murobotics-ai/handumi-sw/commit/69e4e735cbe0154be5d6854b455492bb6dadb7d1",
+      "https://github.com/murobotics-ai/handumi-sw/commit/b29cb6a67cdba6f52b53e4ef6a0179a7ce92a361"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "howtrue317/regrip-lab",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "新开源、实质性更新",
+    "summary": "公开 MuJoCo 抓取失败与重新抓取实验框架，包含成对轨迹、预测模型、相机观察策略及动作条件恢复。",
+    "evidence": [
+      "https://github.com/howtrue317/regrip-lab/commit/63bccc5b55f5ded073ba894ae30ed060d222398f",
+      "https://github.com/howtrue317/regrip-lab/commit/355ee5b7557a72be6c8eb5447eccc501e00a4520",
+      "https://github.com/howtrue317/regrip-lab/commit/7fd56d975c3025c742c47fd741411096e2d90367"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "lhh010/robot-grasp-sim",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "完善 SO-101 抓取策略对新物体、连续传感器丢帧及抓取失败的评测。将起始高度、目标放置高度、抬升与搬运时间独立控制。",
+    "evidence": [
+      "https://github.com/lhh010/robot-grasp-sim/commit/fcdfbaad1492dfd917fd8edd040373590635b186",
+      "https://github.com/lhh010/robot-grasp-sim/commit/243aeaad545b9ebe546d9de7d88d0dce44044d9d",
+      "https://github.com/lhh010/robot-grasp-sim/commit/cd3381ab43dc144a2fafe7796608f13c4a7a2788"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "wafikwara2/Robust-RL-Robotic-Grasping",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "实质性源码发布",
+    "summary": "新增 MuJoCo 抓取环境、不同物体碰撞模型、接触参数设计和策略评估程序，涵盖圆柱、立方体、偏心质量物体及不规则几何形状。",
+    "evidence": [
+      "https://github.com/wafikwara2/Robust-RL-Robotic-Grasping/commit/be22c9f41da0fb3d74718b85fdfe2d29a17e9264"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "NithishNadumane/autonomous-mobile-manipulator",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "公开端到端移动操作任务，包括底盘导航、目标定位、机械臂操作、对接重试和异常恢复。",
+    "evidence": [
+      "https://github.com/NithishNadumane/autonomous-mobile-manipulator/commit/44910e940a82683a5f815bd4679296fd2699b047"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "francescomarani/albert-mobile-manipulator",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "实现 PyBullet 移动机械臂环境，通过 PRM、RRT、RRT* 和 MPC 完成拾取、运输、放置，并新增 42 条路线的对照测试。",
+    "evidence": [
+      "https://github.com/francescomarani/albert-mobile-manipulator/commit/b62359998e831548db026626409dfe05656e5ca7",
+      "https://github.com/francescomarani/albert-mobile-manipulator/commit/7b3ded4aaa3c82edf6457d9301cb5f14acbb6c89",
+      "https://github.com/francescomarani/albert-mobile-manipulator/commit/373f3794c282e50228b6e6e6fc35a5bee48f2dd6"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "dharmik114/Mobile-Manipulation",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "更新 ROS2 行为树、导航 Action、机械臂任务服务器和启动配置，增加运行状态管理。",
+    "evidence": [
+      "https://github.com/dharmik114/Mobile-Manipulation/commit/ab67b170f1383e380c26142b3292129aaa446e6d"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "RLinf/RLinf",
+    "topic": "RUA",
+    "date": "2026-12-25",
+    "kind": "训练代码更新、权重发布",
+    "summary": "RUA-R1 训练、异步 Rollout、环境组合、奖励及消融配置已公开。12 月 25 日 01:59 完成最后一个模型分片上传，已核实全部 18 个 Safetensors 分片记录。",
+    "evidence": [
+      "https://github.com/RLinf/RLinf/commit/58838257843ae83245571e29ee6d8e1bf9c1254d",
+      "https://github.com/RLinf/RLinf/commit/d45c347e64c23febb91e6d3eb2de691830ae704f",
+      "https://huggingface.co/RLinf/RUA-R1/commit/548cc2dd464b201e5e03c6146ad4d46caf6d2112"
+    ],
+    "resources": [
+      "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1"
+    ]
+  },
+  {
+    "repo": "StellarEdge-AI/Auriga-Atom",
+    "topic": "Manipulation",
+    "date": "2026-12-22",
+    "kind": "新开源",
+    "summary": "公开双臂动作模型推理、Checkpoint 加载、动作序列生成、置信度评估和轨迹修正实现。",
+    "evidence": [
+      "https://github.com/StellarEdge-AI/Auriga-Atom/commit/447917b2a957d906c8c40d0b277ad4673cdfb06e"
+    ],
+    "resources": [
+      "https://huggingface.co/StellarEdge/Auriga-Atom"
+    ]
+  },
+  {
+    "repo": "SII-ESILab/SkydivetoLab",
+    "topic": "RUA",
+    "date": "2026-12-23",
+    "kind": "源码及实验数据发布",
+    "summary": "公开 Agent 实验室任务、操作示范、适配器和测量记录，包含大量实验数据与验证程序。",
+    "evidence": [
+      "https://github.com/SII-ESILab/SkydivetoLab/commit/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "Minakanmi-Yuki/GraRe",
+    "topic": "Manipulation",
+    "date": "2026-12-24",
+    "kind": "源码及模型更新",
+    "summary": "公开抓取候选重排序、评估、模型下载与 GraspNet 实验代码，修复默认模型和数据仓库地址。",
+    "evidence": [
+      "https://github.com/Minakanmi-Yuki/GraRe/commit/f52eb8574b7b4caea287f8297d8c3bbc3e6ab576",
+      "https://github.com/Minakanmi-Yuki/GraRe/commit/df13cf6f425be658165c5abc5e9c97de066c301b",
+      "https://huggingface.co/jibaoyuan/GraRe-Models/commit/7ea4d16ca99bc9fb34f2aa27b8673a1d64fe14d8"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "mikamikasuki/StreamingRUA",
+    "topic": "RUA",
+    "date": "2026-12-25",
+    "kind": "源码及实验更新",
+    "summary": "公开流式指令控制器、实验脚本和边界条件数据，修复恢复实验时忽略指定布局的问题。",
+    "evidence": [
+      "https://github.com/mikamikasuki/StreamingRUA/commit/c9686c9b57adab3fdbeb8609bdbae8429062abf7",
+      "https://github.com/mikamikasuki/StreamingRUA/commit/284b56f23d377f7cd7d1cb44006eb2c76c91651f"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "robotdeploybench/deploybench",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "调整操作示范并行生成流程，跳过已丢弃轨迹，在启动求解器前复用通过验证的轨迹，并使用流式数据表合并减少内存占用。",
+    "evidence": [
+      "https://github.com/robotdeploybench/deploybench/commit/ed631afe6f38326cf029b76e7b58c26e51b34117",
+      "https://github.com/robotdeploybench/deploybench/commit/59bba90b6c72724b6d4d9d15b274327258fc3112"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "roboticslab-uc3m/teleop-yarp-devices",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "关键硬件控制修复",
+    "summary": "修复 XTrainer 的力矩计算遗漏负载摩擦补偿项的问题，使其与黏性摩擦及死区补偿共同进入电机指令。",
+    "evidence": [
+      "https://github.com/roboticslab-uc3m/teleop-yarp-devices/commit/9a0a157e03033d89424ebbbbe807237c1bd6ea94"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "alej96/quality-scoring-robot-learning",
+    "topic": "Manipulation",
+    "date": "2026-12-26",
+    "kind": "数据加载修复",
+    "summary": "修复 LeRobot 数据目录混入其他 Parquet 文件时导致加载崩溃的问题，增加文件识别和回归测试。",
+    "evidence": [
+      "https://github.com/alej96/quality-scoring-robot-learning/commit/e20c1be8a7a76a3527250298abad24f20e5594f0"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "MoallaMelek/GhostHands",
+    "topic": "Dex Hand",
+    "date": "2026-12-26",
+    "kind": "实质性代码修复",
+    "summary": "修复遥操作滤波器状态污染，校验数据集元数据与仿真策略观测。",
+    "evidence": [
+      "https://github.com/MoallaMelek/GhostHands/commit/878b0365c6b6d8131c875dabcc407782ffc5afe1",
+      "https://github.com/MoallaMelek/GhostHands/commit/4c623ae75caef3a4f47a0579c0233af77fbdc0f4",
+      "https://github.com/MoallaMelek/GhostHands/commit/2bbb4d860fe04c9ab38dc39f4f0154c32bfa1e05"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "DexRetargetBench/h2r-bench",
+    "date": "2026-12-26",
+    "topic": "Dex Hand",
+    "kind": "实质性代码更新",
+    "summary": "灵巧手重定向基准新增多机器人场景导出，可以在同一任务中对照人手示范和机器人动作。",
+    "evidence": [
+      "https://github.com/DexRetargetBench/h2r-bench/commit/fcea4710a93926545dac1b757b12dfcdbcde42c1"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "Yinshaoo/dexterous-screwing",
+    "date": "2026-12-26",
+    "topic": "Dex Hand",
+    "kind": "实质性代码更新",
+    "summary": "修正触觉量纲和实机部署输入检查，更新多螺钉任务的随机化与触觉处理。",
+    "evidence": [
+      "https://github.com/Yinshaoo/dexterous-screwing/commit/c7c7484003cb3085650ddbfa33a70eee502c40a6"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "NatureWill/Ymir",
+    "date": "2026-12-26",
+    "topic": "Dex Hand",
+    "kind": "实质性代码更新",
+    "summary": "双手操作仿真平台支持按对象延迟加载、资源镜像和选择性准备场景。",
+    "evidence": [
+      "https://github.com/NatureWill/Ymir/commit/ed7c9534147a8db61c4bb3b9515ef38f66901ae0"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "NatureWill/ymir-tasks",
+    "date": "2026-12-26",
+    "topic": "Dex Hand",
+    "kind": "实质性代码更新",
+    "summary": "更新灵巧操作基准的对象准备脚本，统一镜像来源并接入按需加载。",
+    "evidence": [
+      "https://github.com/NatureWill/ymir-tasks/commit/455bb1d0a2fddbeb34fb1bd4f22930f9a04cbfed"
+    ],
+    "resources": []
+  }
+]

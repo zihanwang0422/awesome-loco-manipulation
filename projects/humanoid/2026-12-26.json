@@ -1,0 +1,454 @@
+[
+  {
+    "repo": "reyuri/g1-santa-delivery",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源、权重发布",
+    "summary": "Unitree G1 单策略搬运、行走、放置，mjlab 训练。",
+    "evidence": [
+      "https://github.com/reyuri/g1-santa-delivery/commit/10d364f01dc72bc3ae5e3c2d065b53a131d7ce0c"
+    ],
+    "resources": [
+      "https://github.com/reyuri/g1-santa-delivery/blob/main/policy/policy.onnx",
+      "https://reyuri.github.io/g1-santa-delivery/"
+    ]
+  },
+  {
+    "repo": "USE-jx/Tiangong-LoNG",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "第三方复现首次开源、权重发布",
+    "summary": "在 Isaac Lab 中将 LoNG 视觉导航与全身运动控制方法适配至天工3.0。",
+    "evidence": [
+      "https://github.com/USE-jx/Tiangong-LoNG/commit/e3967d5430e4c160240522de49bd6272861e25d0"
+    ],
+    "resources": [
+      "https://github.com/USE-jx/Tiangong-LoNG/blob/main/checkpoints/actor_13450.pt",
+      "https://arxiv.org/abs/2612.15247"
+    ]
+  },
+  {
+    "repo": "srigan-s/baseball-humanoid-29DOF",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源、实质性代码更新",
+    "summary": "基于29自由度人形机器人的 MuJoCo 双手棒球击打系统。",
+    "evidence": [
+      "https://github.com/srigan-s/baseball-humanoid-29DOF/commit/fe2b1f68f0c6e7010d087817bc1893de1d4c4855",
+      "https://github.com/srigan-s/baseball-humanoid-29DOF/commit/833e0aa6d21e1105eb0dd40889bb10e9919ac192",
+      "https://github.com/srigan-s/baseball-humanoid-29DOF/commit/a9b260692e32334a2a62ab04668e612cf9999777"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "solidSnakesado/Humanoid_AI-Sapiens-K1",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "针对 Booster K1 23自由度人形机器人的 BeyondMimic 风格下蹲与起立训练。",
+    "evidence": [
+      "https://github.com/solidSnakesado/Humanoid_AI-Sapiens-K1/commit/957326e905ccc4e3846c8f043a08b300d37ee97a"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "tranphukhang/biped_locomotion",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "双足机器人模型控制与仿真工程。",
+    "evidence": [
+      "https://github.com/tranphukhang/biped_locomotion/commit/797737af2ec3f8f472b2dbe48057356dcbc26707",
+      "https://github.com/tranphukhang/biped_locomotion/commit/0911b2bbcea589d84d99892c970397694f375126"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "hussainzia/FORGE-H1",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "31自由度固定基座人形机器人双手连接器装配仿真。",
+    "evidence": [
+      "https://github.com/hussainzia/FORGE-H1/commit/c175841c88f3a9e3dc137737dc9df54fdc8b144d"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "YUYU20061107/humanoid-tour-guide",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源、代码及数据更新",
+    "summary": "提供语义地图、A*、动态封边、导览状态机和可插拔语言规划接口。",
+    "evidence": [
+      "https://github.com/YUYU20061107/humanoid-tour-guide/commit/1c69ddc1ebef07c7cf5a28487ff6204354f5a9f5",
+      "https://github.com/YUYU20061107/humanoid-tour-guide/commit/8f10ccb998d63ab3bc98fe50432789e77812e087"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "seochan99/RobotEtiquette",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源、数据集发布",
+    "summary": "公开文化规范数据、语言模型输出、动作规划评测及统计分析脚本。",
+    "evidence": [
+      "https://github.com/seochan99/RobotEtiquette/commit/a55e0d54857be95cea17668a99415222dd04cc33"
+    ],
+    "resources": [
+      "https://github.com/seochan99/RobotEtiquette/tree/main/data"
+    ]
+  },
+  {
+    "repo": "TamarHoory/unitree-g1-music-dance",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "Unitree G1 29自由度自主节拍同步舞蹈仿真。",
+    "evidence": [
+      "https://github.com/TamarHoory/unitree-g1-music-dance/commit/c31c7b1668befd535e2bb18b54c176477fe60d79"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "bti5aa/robotfoot-ros2-gazebo",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源、硬件控制更新",
+    "summary": "ROS 2 Jazzy、Gazebo Harmonic 人形足球机器人项目。",
+    "evidence": [
+      "https://github.com/bti5aa/robotfoot-ros2-gazebo/commit/cdf03189f89883fcf04cb0ff6025deb306f17759",
+      "https://github.com/bti5aa/robotfoot-ros2-gazebo/commit/4c02faeb2e02d1b5ce3aaff30dd834ff1ab9dc3e",
+      "https://github.com/bti5aa/robotfoot-ros2-gazebo/commit/c5c0c20f84b3cdcb0a05cecdf4595466e67452f1"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "monterey-ai-labs/a3",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "公开 A3 人形机器人模型、零件清单、关节姿态交互和三维结构查看代码。",
+    "evidence": [
+      "https://github.com/monterey-ai-labs/a3/commit/85d169bc781fb7ea6d747efafe01a2f2c0da23b8"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "zujianzhao4-coder/MujoLab",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "修正部署接口中的 RobotState 数据类型、陀螺仪字段和时间戳处理。",
+    "evidence": [
+      "https://github.com/zujianzhao4-coder/MujoLab/commit/ded8656a695a9b9c73db9b30d1fb9c9070f4729b",
+      "https://github.com/zujianzhao4-coder/MujoLab/commit/b33e349b682b43370104a5d6422cf74a5799d2e0"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "BenHuHuan/Xmimic_sdk3",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "天工3.0 人形机器人运动控制与遥操作部署框架。",
+    "evidence": [
+      "https://github.com/BenHuHuan/Xmimic_sdk3/commit/2f43ef49f87d41fdd4a366542b2f6dfa11fd7af4",
+      "https://github.com/BenHuHuan/Xmimic_sdk3/commit/662caa011c7e8997856293ff17096884a077f4a8",
+      "https://github.com/BenHuHuan/Xmimic_sdk3/commit/1d717bc2038399a5707431d42cbe48cb51e2abe7"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "lucidrains/supermimic-pytorch",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "第三方复现实质更新",
+    "summary": "SuperMimic 全身控制第三方 PyTorch 实现。",
+    "evidence": [
+      "https://github.com/lucidrains/supermimic-pytorch/commit/4c032225c6e97d6f59d61b18c0e015c3b9526a84",
+      "https://github.com/lucidrains/supermimic-pytorch/commit/44abb4beb999a46f68ce3e3a714a073375c91ab3"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "mkhoshnam/Sim-to-real-humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新、权重发布",
+    "summary": "G1 搭配 Dex3 右手的视觉巡检与操作系统。",
+    "evidence": [
+      "https://github.com/mkhoshnam/Sim-to-real-humanoid/commit/16bf700bfcdbeede0d9b5918114cdfee05ed7ae5"
+    ],
+    "resources": [
+      "https://github.com/mkhoshnam/Sim-to-real-humanoid/tree/main/output",
+      "https://github.com/mkhoshnam/Sim-to-real-humanoid/tree/main/logs/rsl_rl"
+    ]
+  },
+  {
+    "repo": "nguyenhau442001/YuHou-Humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "今日集中改进人形 PPO 训练系统。",
+    "evidence": [
+      "https://github.com/nguyenhau442001/YuHou-Humanoid/commit/2d5258307d3ecc045613da916a6df09371e2e840",
+      "https://github.com/nguyenhau442001/YuHou-Humanoid/commit/1f14da5f78049b3886c3b4ce759b6a744c33cadb",
+      "https://github.com/nguyenhau442001/YuHou-Humanoid/commit/b1da207cbe6e8b9cbac966ad0773d11986310937"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "lms199909/hierarchical-hybrid-action-ladder-climbing",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "Webots 人形机器人斜梯攀爬与抓取。",
+    "evidence": [
+      "https://github.com/lms199909/hierarchical-hybrid-action-ladder-climbing/commit/c316976d1384c08611ce798ad64e4c777a1b155c",
+      "https://github.com/lms199909/hierarchical-hybrid-action-ladder-climbing/commit/29473bf76c76648cbac06aafcd998178c813c5e4"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "alexis779/slobot-humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "修正 G1 在 MuJoCo 回放阶段与 mjlab 训练阶段的执行器不一致问题。",
+    "evidence": [
+      "https://github.com/alexis779/slobot-humanoid/commit/bca45eb078109148c74927d387407f48cf9cc12d"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "sailab-ai/NablaEngine",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "可微人形机器人物理引擎。",
+    "evidence": [
+      "https://github.com/sailab-ai/NablaEngine/commit/ac6f419878f4da47dfe6859a8316b5a409fbd656"
+    ],
+    "resources": [
+      "https://arxiv.org/abs/2610.41654"
+    ]
+  },
+  {
+    "repo": "thanhndv212/figaroh-plus",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "支持人形机器人全身几何标定与系统辨识的通用框架。",
+    "evidence": [
+      "https://github.com/thanhndv212/figaroh-plus/commit/20400d4b7946f71994ea07424d94ae758467e16f",
+      "https://github.com/thanhndv212/figaroh-plus/commit/b40f351a564ab8f9884c8a88cdf6cf5e5b091bde",
+      "https://github.com/thanhndv212/figaroh-plus/commit/fca7d0b25071ade7bd68d8effb15f8b3ba324aef"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "cs-yb633/g1-isaac-fastlio-nav2",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "Unitree G1、Isaac Sim、ROS 2 Humble、Nav2 导航系统。",
+    "evidence": [
+      "https://github.com/cs-yb633/g1-isaac-fastlio-nav2/commit/7e8a70afb7077d3e88f05f30cfedd3b5e24d98b4",
+      "https://github.com/cs-yb633/g1-isaac-fastlio-nav2/commit/685ae44ecfd52dd708baf2a3342af79d5a131553",
+      "https://github.com/cs-yb633/g1-isaac-fastlio-nav2/commit/c9784155e390711b62f2a8cb71cbd01b28710f18"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "yzy-0/g1-r258-lidar-fusion",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "G1 视觉与激光雷达融合感知系统。",
+    "evidence": [
+      "https://github.com/yzy-0/g1-r258-lidar-fusion/commit/3bd21d900dece21bf1931846dbf3a404074f5ddc",
+      "https://github.com/yzy-0/g1-r258-lidar-fusion/commit/ec1a776ba087ccb5b4e15d4e6ed2160e582bb7ec",
+      "https://github.com/yzy-0/g1-r258-lidar-fusion/commit/39167bd043d7ec1d15714894620dcaac30c3a1a7"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "WATonomous/pioneer_humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "滑铁卢大学 Pioneer 人形机器人 SLAM 系统更新。",
+    "evidence": [
+      "https://github.com/WATonomous/pioneer_humanoid/commit/fbf21ae2655978de4ecb7959a5266d612396e9bd"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "legion1581/unitree_ui",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "新增 G1 SLAM 页面、23自由度三维模型和地图巡逻操作，并扩展 Android 控制能力。",
+    "evidence": [
+      "https://github.com/legion1581/unitree_ui/commit/7fe4fc3b61c0c370fcbb0e6f15a39063b007af38",
+      "https://github.com/legion1581/unitree_ui/commit/036a157acabce7b28c909d514a0cc03d13938971",
+      "https://github.com/legion1581/unitree_ui/commit/871bf9d9efa0cce982734b43f09ac13c9c0a32f5"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "austinchao886/humanoid_social_interaction",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "新增 MuJoCo 海报参观交互场景和五种已有社交技能的评估流程，包含接近规划、试验检查和视频记录功能。",
+    "evidence": [
+      "https://github.com/austinchao886/humanoid_social_interaction/commit/a610f22f68530343c59f9e7c5d9a1ce9505046fd",
+      "https://github.com/austinchao886/humanoid_social_interaction/commit/3d70f2da44bb259d7e87e543b2f7e128334a8c6a"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "Robit-humanoid-final-project/navigation",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "人形足球机器人将旋转和直线行走指令分开。",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/navigation/commit/91a67df7bfb66b3d5c071b40263a295a91534b0f",
+      "https://github.com/Robit-humanoid-final-project/navigation/commit/1cc401c5100030feebaaac18ed8a87729ee1bef8"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "Robit-humanoid-final-project/robot_vision",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "调整人形足球场地 L、T 形标记检测阈值，两类检测置信度分别从0.30调至0.42、0.40调至0.45。",
+    "evidence": [
+      "https://github.com/Robit-humanoid-final-project/robot_vision/commit/1e041f7ac86a228bddc574d1a1a93e2b09581187"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "CGmoke/robot-forge",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "天翼25人形机器人 ROS 2 迎宾系统新增语音交互控制包。",
+    "evidence": [
+      "https://github.com/CGmoke/robot-forge/commit/cead22f92d783dd355644bae81ce39ce3253650a"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "mathieudenelle/bbot",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "约30 cm、12关节的小型双足机器人。",
+    "evidence": [
+      "https://github.com/mathieudenelle/bbot/commit/ab77dc2c037a8129698746556fd13197fa7803cc",
+      "https://github.com/mathieudenelle/bbot/commit/8069a4551dac85fdc07cf1a5e6e6f5bdd3613ebe",
+      "https://github.com/mathieudenelle/bbot/commit/4f61be1245144431b1e2eb335fae6f54dd7c3988"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "Iva5858/juan_learns_to_walk",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "43 cm、1.6 kg 的3D打印双足机器人。",
+    "evidence": [
+      "https://github.com/Iva5858/juan_learns_to_walk/commit/3b0e827ae499b39d88b6a385d4a1ba84f285fd90"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "psBrilliance/humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "新增人形机器人手指及测试台参数化 CAD，并实现牵引传感器仿真、步态指标和策略网络扩展工具。",
+    "evidence": [
+      "https://github.com/psBrilliance/humanoid/commit/78ea85fef9c96cb911c1057be861ff819341b636"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "muni-works/rook",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "新增脱离旧机械臂配置的硬件扫描能力，调整全尺寸机器人腿长、肩部和电机模型，并更新控制板构建及布线工程。",
+    "evidence": [
+      "https://github.com/muni-works/rook/commit/dba5af7ef02828131f71ca527a691eae8be0c3e5",
+      "https://github.com/muni-works/rook/commit/1eb89119309eaa226270347c4fc443308a06b6a5",
+      "https://github.com/muni-works/rook/commit/8ee656aee9b306321457fb38c1db0fa807c041d6"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "blade-mx4/PhysxSim",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "面向人形机器人训练的 C++、OpenGL 仿真工程。",
+    "evidence": [
+      "https://github.com/blade-mx4/PhysxSim/commit/ea6d3c90840f1e980ee99c77dfce7f429cd84b14"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "Gen-aplha/HUMANOID-CONTROLLER",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "NEXORA LIFE 人形机器人外部手机控制原型。",
+    "evidence": [
+      "https://github.com/Gen-aplha/HUMANOID-CONTROLLER/commit/3daaaa38c485da0485a0884c20f3bb6514ca5e16",
+      "https://github.com/Gen-aplha/HUMANOID-CONTROLLER/commit/bf57e3947e5ed50414ef8d2e145cbdade9fe586d"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "Gen-aplha/HUMANOID-ACCESS",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "新开源",
+    "summary": "与 C34 配套的机器人机内手机应用，实现面部状态及语音事件接收。",
+    "evidence": [
+      "https://github.com/Gen-aplha/HUMANOID-ACCESS/commit/95165fed04477999fd888ebd34602aa6601acc7e",
+      "https://github.com/Gen-aplha/HUMANOID-ACCESS/commit/44d57f09b007d6b4a9175ba054458a4f430a1b5e"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "DanielMcSheehy/zero-to-humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "实质性代码更新",
+    "summary": "浏览器端 MuJoCo 机器人教学环境。",
+    "evidence": [
+      "https://github.com/DanielMcSheehy/zero-to-humanoid/commit/c111c947ae340e8b63e8367890d345518b8de9ad",
+      "https://github.com/DanielMcSheehy/zero-to-humanoid/commit/cc955be0d3698854651528571ee15d373f1be46c"
+    ],
+    "resources": []
+  },
+  {
+    "repo": "humanoidrecord/humanoidrecord-data",
+    "topic": "Humanoid",
+    "date": "2026-12-26",
+    "kind": "数据集更新",
+    "summary": "公开人形机器人产品参数和证据来源数据库。",
+    "evidence": [
+      "https://github.com/humanoidrecord/humanoidrecord-data/commit/df6ce55d446a5dfb016da301c8cf82b3baf57018"
+    ],
+    "resources": [
+      "https://huggingface.co/datasets/humanoidrecord/humanoid-robots"
+    ]
+  }
+]
