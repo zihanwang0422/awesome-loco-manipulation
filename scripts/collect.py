@@ -5,7 +5,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from xml.etree import ElementTree as ET
 from bs4 import BeautifulSoup
-from library import excluded
+from library import excluded, today, week_end
 
 ALPHA = "https://api.alphaxiv.org/mcp/v1"
 GH = "https://api.github.com/repos/"
@@ -84,14 +84,85 @@ def filter_batch(batch):
                 batch[field]=[aid for aid in batch[field] if aid in rows]
 
 
+def recent_roster(html, target):
+    """The recent list retains new/cross-list dates even after /new rolls over."""
+    page = BeautifulSoup(html, "html.parser")
+    dates = set()
+    for header in page.select("h3"):
+        label = " ".join(header.stripped_strings)
+        match = re.match(r"(\w+, \d+ \w+ \d{4}) \(showing (\d+) of (\d+)", label)
+        if not match:
+            continue
+        day = dt.datetime.strptime(match[1], "%a, %d %b %Y").date()
+        dates.add(day)
+        if day != target:
+            continue
+        rows = {}
+        for item in header.find_next_siblings("dt"):
+            aid = item.select_one('a[title="Abstract"]')["id"]
+            meta = item.find_next_sibling("dd")
+            title = " ".join(meta.select_one(".list-title").stripped_strings).removeprefix("Title:").strip()
+            kind = "Cross" if "cross-list from" in item.get_text() else "New"
+            rows[aid] = dict(title=title, kind=kind, links=[])
+        if not rows or len(rows) != int(match[3]) or match[2] != match[3]:
+            raise ValueError("Incomplete or duplicate cs.RO recent entries")
+        counts = {kind:sum(row['kind']==kind for row in rows.values()) for kind in ('New','Cross')}
+        return dict(date=str(target),counts=counts,records=rows,source="recent")
+    if not dates or target < min(dates):
+        raise ValueError("Recent roster does not cover the target date")
+    return None
+
+
 def collect():
-    batch = listing(fetch("https://arxiv.org/list/cs.RO/new"))
+    target = week_end(today())
+    print("Requested cs.RO announcement date", target)
+    # Stage each full bulletin under its real date. A newer bulletin is
+    # available for tomorrow's reconciliation, never relabelled as yesterday's.
+    try:
+        current = listing(fetch("https://arxiv.org/list/cs.RO/new?show=2000"))
+    except Exception as error:
+        print("::warning::Current bulletin unavailable",type(error).__name__)
+        current = None
+    stored = Path("batches", str(target)+".json")
+    if current and current["date"] == str(target):
+        enrich(current)
+        return
+    if stored.exists() and "Replacement" in json.loads(stored.read_text())["counts"]:
+        batch = json.loads(stored.read_text())
+        if batch["date"] != str(target):
+            raise ValueError("Stored bulletin has wrong date")
+        print("Using full archived bulletin",target,batch["counts"])
+        if batch.get("missing_alpha") or batch.get("missing_version"):
+            enrich(batch)
+    else:
+        historical = recent_roster(fetch("https://arxiv.org/list/cs.RO/recent?show=2000"),target)
+        if historical:
+            print("::warning::Historical new and cross-listed entries only. Verify revisions independently.")
+            enrich(historical)
+        elif target.weekday() >= 5:
+            print("No weekend cs.RO bulletin listed for",target)
+        else:
+            print("::warning::No target-day bulletin found. Verify holidays and delayed indexing.")
+    if current and current["date"] != str(target):
+        print("Separate bulletin with original date",current["date"])
+        path = Path("batches", current["date"]+".json")
+        old = json.loads(path.read_text()) if path.exists() else {}
+        if not old or "Replacement" not in old["counts"] or old.get("missing_version") or old.get("missing_alpha"):
+            enrich(current)
+    if not current:
+        raise ValueError("Incomplete /new coverage, check the stored roster")
+
+
+def enrich(batch):
     filter_batch(batch)
     rows = batch["records"]
     print(batch["date"], batch["counts"], flush=True)
     path = Path("batches", batch["date"]+".json")
     previous = json.loads(path.read_text())["records"] if path.exists() else {}
-    if previous and previous.keys()!=rows.keys():
+    if previous and previous.keys()!=rows.keys() and not (
+        "Replacement" not in json.loads(path.read_text())["counts"] and
+        previous.keys()=={aid for aid,r in rows.items() if r["kind"]!="Replacement"}
+    ):
         raise ValueError("Changed batch IDs, review before replacing")
     ids = list(rows)
     for n in range(0,len(ids),50):

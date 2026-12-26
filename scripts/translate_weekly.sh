@@ -26,7 +26,7 @@ tar -xzf "$work/runtime.tar.gz" -C "$work" --strip-components=1
 server=$!
 for attempt in {1..60}; do
   if curl -fs http://127.0.0.1:18983/health >/dev/null; then
-    python3 -u scripts/translate.py "$feed" 18983 8 1200
+    python3 -u scripts/translate.py "$feed" 18983 8 4200
     exit 0
   fi
   kill -0 "$server" 2>/dev/null || break

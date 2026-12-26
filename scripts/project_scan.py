@@ -348,6 +348,7 @@ def window(now):
 
 def scan(now,cache):
     low,high=window(now)
+    print('Beijing creation dates:',low.date(),'through',high.date(),flush=True)
     repos=run_search(QUERIES,low,high,cache)
     previous={p['node']:p for f in Path('projects/scan').glob('*.json')
               if str(low.date())<=f.stem<=str(high.date()) for p in json.loads(f.read_text())}
@@ -374,6 +375,7 @@ def scan(now,cache):
                          date=day(d['createdAt']),stars=d['stargazerCount'],topic=topic,summary=summary))
     save_rows(rows)
     print('New repositories in window:',len(rows))
+    print('Created yesterday:',sum(r['date']==str(high.date()) for r in rows))
 
 
 if __name__=='__main__':
