@@ -58,5 +58,17 @@ class Bookmarks(unittest.TestCase):
                             ('Sim2Real with Domain Randomization','1.9'),('Perceptive Locomotion','6.3.2')]:
             self.assertEqual(b.classify(title,'',[]),topic)
 
+    def test_verified_project_code(self):
+        from io import BytesIO
+        url='https://github.com/example/robot'
+        html='<a href="https://github.com/example/template">Website template</a><a href="'+url+'">Code</a>'
+        with patch.object(b,'build_opener') as client,patch('collect.fetch') as fetch:
+            client.return_value.open.return_value=BytesIO(html.encode())
+            fetch.return_value=json.dumps({'html_url':url,'private':False})
+            self.assertEqual(b.links('9912.12345','See https://example.github.io/robot/',lambda *_:''),
+                             ([url],['https://example.github.io/robot/']))
+            self.assertEqual(b.project_code('https://example.github.io.example.com/'),([],''))
+            client.return_value.open.assert_called_once()
+
 if __name__=='__main__':
     unittest.main()

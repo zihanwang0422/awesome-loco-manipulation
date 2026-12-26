@@ -5,7 +5,7 @@ import re
 import time
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.request import HTTPRedirectHandler, build_opener
 from xml.etree import ElementTree
 
 import library
@@ -48,11 +48,11 @@ def classify(title, abstract, hints):
     """Prefer a task or embodiment over a method. Folder hints stay in memory."""
     t = title.casefold().replace('-', ' ')
     h = ' '.join(sorted(hints)).replace('_',' ').replace('-',' ')
-    context = t+' '+abstract[:460].casefold().replace('-',' ')
+    context = t+' '+abstract.casefold().replace('-',' ')
     def has(expr, text=t):
         return bool(re.search(expr,text))
     bench = has('benchmark|dataset|testbed|bench[: ]|evaluation suite')
-    agent = has(r'robot use agent|agentic robot|coding agent|code as polic|robot agent|\brua|rua[: ]|agentic manipulat')
+    agent = has(r'robot use agent|agentic|coding agent|code as polic|robot agent|\brua|rua[: ]|robotic harness')
     humanoid = has('humanoid|whole body|biped|人形',t+' '+h) or has(r'\bwbc\b',h)
     dex = has('dexter|dex hand|in hand|tactile|dexhand|灵巧|触觉',t+' '+h)
     if agent:
@@ -71,8 +71,8 @@ def classify(title, abstract, hints):
     if has('navigation|path planning|\bvln\b|导航'): return '3.3'
     if humanoid and bench: return '6.6'
     if has('simulator|physics engine|simulation framework|robot dynamics|模拟器|仿真器'): return '1.10'
-    if has('sim ?2 ?real|sim to real|domain randomization|reality gap'): return '1.9'
     if has('real ?2 ?sim|real to sim'): return '6.3.4' if humanoid else '1.4'
+    if has('sim ?2 ?real|sim to real|domain randomization|reality gap'): return '1.9'
     if has('locomotion|legged|biped|行走') and not has('manipulat'):
         if has('perceptive|vision|visual|depth|terrain'): return '6.3.2'
         if has('generalist|world model'): return '3.4'
@@ -109,13 +109,15 @@ def classify(title, abstract, hints):
     if has('vla|vision language action|foundation polic'): return '1.6.1' if has('action expert') else '1.6.2'
     if has('vlm|vision language model'): return '1.6.3'
     if has('diffusion|flow matching|flow polic'): return '1.5'
-    if has('reinforcement|actor critic|\\brl\\b|policy gradient',t+' '+h): return '1.3.1'
     if has('planning|optimization|model based'): return '1.1'
     if has('sim ?2 ?real',h): return '1.9'
     if has('simulator',h): return '1.10'
     if has('agent',h): return '1.8'
     if has('locomotion',h): return '3.1'
     if has('nav',h): return '3.3'
+    if has(r'reinforcement|actor critic|\brl\b|policy gradient',t+' '+h): return '1.3.1'
+    if has('robot use agents|robot use agent|agentic robot',context): return '1.8'
+    if has(r'vision language action|\bvlas?\b',context): return '1.6.2'
     if has('imitation|manipulat|robot polic|demonstration|robot learning|操作',context+' '+h): return '1.3.2'
     return None
 
@@ -154,9 +156,38 @@ def metadata(keys):
     return records
 
 
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+def project_code(text):
+    """Only read an explicitly cited public Pages site, with no API credentials."""
+    from bs4 import BeautifulSoup
+    match=re.search(r'https://[A-Za-z0-9-]+\.github\.io(?:/[\w./~-]*)?(?=[\s,;)}\]]|[.!]?(?:\s|$))',text)
+    if not match:
+        return [],''
+    url=match[0].rstrip('.,')
+    if not url.endswith('/') and '.' not in url.split('/')[-1]:
+        url+='/'
+    try:
+        with build_opener(NoRedirect).open(url,timeout=10) as response:
+            doc=BeautifulSoup(response.read(1200000),'html.parser')
+        for anchor in doc.select('a[href^="https://github.com/"]'):
+            label=anchor.get_text(' ',strip=True)+' '+anchor.get('aria-label','')
+            if re.search(r'\b(code|github|implementation|repository)\b',label,re.I) and not re.search(
+                    'website|page source|template|nerfies|baseline|dependency',label+' '+anchor['href'],re.I):
+                return [url],anchor['href']
+        return [url],''
+    except Exception:
+        return [],''
+
+
 def links(key, text, call):
     from collect import GH, fetch
-    github,projects = [],[]
+    github=[]
+    projects,author_code=project_code(text)
+    text=author_code+' '+text
     try:
         code = call('get_paper_code',{'url':'https://www.alphaxiv.org/abs/'+key})
         text += ' '+' '.join(re.findall(r'github_url:\s*(https://github\.com/\S+)',code))
@@ -174,11 +205,6 @@ def links(key, text, call):
                 break
         except Exception:
             continue
-    for url in re.findall(r'https://[\w.-]+(?:/[\w./~-]*)?',text):
-        url=url.rstrip('.,')
-        if re.fullmatch(r'[\w-]+\.github\.io',urlsplit(url).hostname or ''):
-            projects.append(url)
-            break
     return github,projects
 
 
