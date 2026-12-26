@@ -345,7 +345,14 @@ def weekly_markdown(papers,projects,start,end,month):
                     rows.extend(['',f'## 12 月 {first} 日至 {min(first+6,31,end.day if str(end).startswith("2026-12") else 31)} 日','',*columns])
                     previous=first
             stamp=(p['date']+' '+p['basis']).strip()
-            rows.append(f"| {stamp} | {cell(p['topic'])} | [{cell(p['title'])}]({p['paper']}) | {links('Project',p['projects'])} | {links('GitHub',p['github'])} |")
+            title=f"[{cell(p['title'])}]({p['paper']})"
+            if name=='WEEKLY.md' and (p.get('abstract') or p.get('brief')):
+                text=p.get('abstract') or p['brief']
+                # Keep external text literal even inside a Markdown table.
+                safe=re.sub(r'[&<>|\\\[\]*_`~$!]',lambda m:f'&#{ord(m[0])};',text)
+                label='Abstract · '+p['abstractSource'] if p.get('abstract') else '题名导读 · 暂无原文摘要'
+                title+=f'<details><summary>{label}</summary>{safe}</details>'
+            rows.append(f"| {stamp} | {cell(p['topic'])} | {title} | {links('Project',p['projects'])} | {links('GitHub',p['github'])} |")
         Path(name).write_text('\n'.join(rows)+'\n')
     last=project_end(end)
     rows=heading('每周开源项目',len(projects),'projects',last-timedelta(days=6),last)+[
@@ -355,6 +362,22 @@ def weekly_markdown(papers,projects,start,end,month):
         repo=project['repo']
         rows.append(f"| {project['date']} | {cell(project['topic'])} | [{repo}](https://github.com/{repo}) | {project['stars']} | {cell(project['summary'])} |")
     Path('PROJECTS.md').write_text('\n'.join(rows)+'\n')
+
+
+def abstract_cache():
+    path=Path('abstracts/weekly.json')
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
+def attach_abstracts(papers, cache):
+    for p in papers:
+        record=cache.get(p['id'],{})
+        if record.get('date') != p['date']:
+            continue
+        if record.get('abstract'):
+            p.update(abstract=record['abstract'],abstractSource=record['source'])
+        elif record.get('brief'):
+            p['brief']=record['brief']
 
 
 def build():
@@ -372,6 +395,7 @@ def build():
     month=december(end,tables)
     for p in papers+month:
         p["included"]=p['id'] in library or normalized(p['title']) in titles
+    attach_abstracts(papers,abstract_cache())
     weekly_markdown(papers,projects,start,end,month)
     out=Path("dist")
     shutil.copytree("web",out,dirs_exist_ok=True)

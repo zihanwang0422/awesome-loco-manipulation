@@ -70,3 +70,21 @@ header,button,select,.repo,.search,article{background:var(--surface)}
 .project .meta{padding-right:0}
 .project .meta .stars{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
 .project p{line-height:1.7}
+
+/* Weekly paper abstracts */
+.abstract{margin:0 0 15px;padding-left:13px;border-left:2px solid var(--line)}
+.abstract p{line-height:1.67;font-size:.95rem;margin:5px 0 0;overflow-wrap:anywhere}
+.abs-toggle,.abs-caption{display:flex;align-items:center;gap:6px;color:var(--green);font-size:.82rem;font-weight:650}
+.abs-toggle{width:100%;padding:2px 0;border:0;background:none;border-radius:3px}
+.abs-source{font-weight:400;color:var(--muted)}
+.abs-source:before{content:"·";margin-right:6px}
+.abs-action{margin-left:auto;font-weight:500}
+.abs-toggle:hover .abs-action{text-decoration:underline}
+.abs-toggle svg{transform:rotate(90deg)}
+.abs-toggle[aria-expanded=true] svg{transform:rotate(-90deg)}
+.abs-toggle[aria-expanded=false]+p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;color:var(--muted)}
+@media(max-width:570px){
+  .abstract{padding-left:10px}
+  .abs-toggle[aria-expanded=false]+p{-webkit-line-clamp:6}
+  .abs-toggle{min-height:32px}
+}

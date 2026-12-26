@@ -140,6 +140,20 @@ function sharePaperLinks(rows){
     if(!p.github.length && info.github)p.github=info.github;
   }
 }
+function abstractBlock(p){
+  if(!p.abstract){
+    if(p.brief)return `<div class="abstract"><span class="abs-caption">题名导读 · 暂无原文摘要</span><p>${esc(p.brief)}</p></div>`;
+    return '<div class="abstract"><span class="abs-caption">暂未获取原文摘要</span></div>';
+  }
+  const id='abs-'+p.saveKey;
+  return `<div class="abstract">
+    <button type="button" class="abs-toggle" aria-expanded="false" aria-controls="${id}">
+      <span>Abstract</span><span class="abs-source">${esc(p.abstractSource)}</span>
+      <span class="abs-action">展开全文</span>${icon('chevron',14)}
+    </button>
+    <p id="${id}">${esc(p.abstract)}</p>
+  </div>`;
+}
 function card(p){
   const weekly=mode==='papers';
   const marked=p.included, waiting=pending.has(p.saveKey);
@@ -156,7 +170,7 @@ function card(p){
   return `<article><div class="meta"><time>${esc(weekly?[p.date,p.basis].filter(Boolean).join(' '):p.month||'持续更新')}</time>${weekly?'<span>'+(p.kind==='Publication'?'出版与索引':kind[p.kind])+'</span>':''}
   ${p.venue?'<span>'+esc(p.venue)+'</span>':''}
   ${weekly?p.sections.map(k=>'<span class="tag">'+esc(label(k))+'</span>').join(''):''}</div>
-  <h3>${heading}</h3><div class="links">${urls.join('')}${save}</div></article>`;
+  <h3>${heading}</h3>${weekly&&!monthly?abstractBlock(p):''}<div class="links">${urls.join('')}${save}</div></article>`;
 }
 function matchesProject(r){
   return (!filter||r.topic===filter)&&(!$('projectDate').value||r.date===$('projectDate').value);
@@ -212,7 +226,7 @@ function refresh(requestedPage=1){
     return `<button data-topic="${t}" aria-pressed="${filter===t}">${t||'全部方向'}${repos?' · '+number(count):''}</button>`;
   }).join('');
   $('hint').textContent=repos?'仅显示近七天新建的仓库 · 北京时间 · 按 Star 数排序':section?'当前分类 · '+(family[section]||db.groups[Number(section)-1]||label(section)):mode==='papers'?'点击收藏入库，论文将加入对应的研究方向。':'';
-  $('query').placeholder=repos?'搜索仓库、主题或项目用途':'搜索标题、arXiv ID、主题或仓库';
+  $('query').placeholder=repos?'搜索仓库、主题或项目用途':mode==='papers'&&!monthly?'搜索标题、摘要、主题或 arXiv ID':'搜索标题、arXiv ID、主题或仓库';
   const total=Math.ceil(rows.length/pageSize);
   currentPage=Math.max(1,Math.min(requestedPage,total));
   const start=(currentPage-1)*pageSize;
@@ -255,7 +269,7 @@ async function collect(b){
   notice('尚未确认写入结果。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
 }
 async function getData(fresh=false){
-  const response=await fetch('index.json?schema=creations1'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
+  const response=await fetch('index.json?schema=abstracts1'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
   if(!response.ok)throw Error('Index unavailable');
   return response.json();
 }
@@ -281,7 +295,7 @@ function populate(data){
   const rows=db.items.concat(db.week,db.december);
   sharePaperLinks(rows);
   for(const p of rows){
-    p.text=[p.title,p.id,p.topic,p.venue||'',p.date||'',...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
+    p.text=[p.title,p.id,p.abstract||p.brief||'',p.topic,p.venue||'',p.date||'',...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
   }
   for(const p of db.projects)p.text=[p.repo,p.topic,p.summary].join(' ').toLowerCase();
   db.items.sort((a,b)=>b.month.localeCompare(a.month)||b.stars-a.stars);
@@ -310,7 +324,17 @@ async function start(){
     $('heading').focus({preventScroll:true});
     $('heading').scrollIntoView({block:'start'});
   };
-  $('list').onclick=e=>{const b=e.target.closest('[data-save]');if(b&&!b.disabled)collect(b)};
+  $('list').onclick=e=>{
+    const toggle=e.target.closest('.abs-toggle');
+    if(toggle){
+      const open=toggle.getAttribute('aria-expanded')!=='true';
+      toggle.setAttribute('aria-expanded',String(open));
+      toggle.querySelector('.abs-action').textContent=open?'收起':'展开全文';
+      return;
+    }
+    const b=e.target.closest('[data-save]');
+    if(b&&!b.disabled)collect(b);
+  };
   document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('query')){e.preventDefault();$('query').focus()}});
   const q=new URLSearchParams(location.search);
   change(q.has('day')?'papers':['papers','projects'].includes(q.get('view'))?q.get('view'):'all');
