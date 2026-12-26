@@ -3,6 +3,7 @@ import json, re, shutil, unicodedata
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 import hashlib
+import translate
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -419,7 +420,7 @@ def weekly_markdown(papers,projects,start,end,month):
                 text=p.get('abstract') or p['brief']
                 # Keep external text literal even inside a Markdown table.
                 safe=re.sub(r'[&<>|\\\[\]*_`~$!]',lambda m:f'&#{ord(m[0])};',text)
-                label='Abstract · '+p['abstractSource'] if p.get('abstract') else '题名导读 · 暂无原文摘要'
+                label='摘要' if p.get('abstract') else '题名导读'
                 title+=f'<details><summary>{label}</summary>{safe}</details>'
             rows.append(f"| {stamp} | {cell(p['topic'])} | {title} | {links('Project',p['projects'])} | {links('GitHub',p['github'])} |")
         Path(name).write_text('\n'.join(rows)+'\n')
@@ -444,7 +445,13 @@ def attach_abstracts(papers, cache):
         if record.get('date') != p['date']:
             continue
         if record.get('abstract'):
-            p.update(abstract=record['abstract'],abstractSource=record['source'])
+            zh=translate.render(record)
+            if zh:
+                p['abstract']=zh
+                if zh!=record['abstract']:
+                    p['abstractOriginal']=record['abstract']
+            else:
+                p['awaitingTranslation']=True
         elif record.get('brief'):
             p['brief']=record['brief']
 

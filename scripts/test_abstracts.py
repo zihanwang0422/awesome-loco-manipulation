@@ -3,6 +3,7 @@ import unittest
 
 import abstracts
 import library
+import translate
 
 KEY = '2612.12345'
 TODAY = '2026-12-26'
@@ -33,7 +34,25 @@ class AbstractTests(unittest.TestCase):
         library.attach_abstracts([p], old)
         self.assertNotIn('abstract', p)
         library.attach_abstracts([p], result)
-        self.assertEqual(p['abstractSource'], 'arXiv')
+        self.assertTrue(p['awaitingTranslation'])
+        self.assertNotIn('abstract',p)
+        zh='完整的摘要，说明了研究方法、评估过程以及实验结果。'
+        result[KEY].update(zh=zh,translatedFrom=translate.digest(TEXT))
+        p=PAPER.copy()
+        library.attach_abstracts([p], result)
+        self.assertEqual(p['abstract'],zh)
+        self.assertEqual(p['abstractOriginal'],TEXT)
+        self.assertNotIn('abstractSource',p)
+        result[KEY]['abstract']=TEXT+' Revised.'
+        self.assertEqual(translate.pending(result),[KEY])
+        self.assertEqual(translate.render(dict(abstract=zh)),zh)
+
+    def test_quantities_and_terminology(self):
+        src='At 9B, a gain of 6.5 percentage points after 64k steps.'
+        self.assertEqual(translate.polish(src,'90B，64万步后提高6.5%'), '9B，6.4 万步后提高6.5 个百分点')
+        self.assertEqual(translate.polish('a gain of 6.5%', '提高6.5%'),'提高6.5%')
+        self.assertIn('手内操作',translate.instructions('In-hand manipulation using vision.'))
+        self.assertEqual(translate.numbers('11,000 tasks'),translate.numbers('11,000项任务'))
 
     def test_openalex_order_and_crossref(self):
         key = '10.1000/test'

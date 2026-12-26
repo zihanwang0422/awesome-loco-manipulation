@@ -21,7 +21,7 @@ jobs:
   build:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     permissions:
       contents: write
     steps:
@@ -48,6 +48,10 @@ jobs:
         run: |
           python3 scripts/test_abstracts.py
           python3 -u scripts/abstracts.py "$RUNNER_TEMP/weekly-abstracts.json"
+      - name: Translate new abstracts into Simplified Chinese
+        timeout-minutes: 30
+        continue-on-error: true
+        run: bash scripts/translate_weekly.sh "$RUNNER_TEMP/weekly-abstracts.json"
       - name: Fill empty link cells and rebuild weekly reports
         run: |
           python3 scripts/test_library.py

@@ -156,18 +156,24 @@ function sharePaperLinks(rows){
 }
 function abstractBlock(p){
   if(!p.abstract){
-    if(p.brief)return `<div class="abstract"><span class="abs-caption">题名导读 · 暂无原文摘要</span><p>${esc(p.brief)}</p></div>`;
-    return '<div class="abstract"><span class="abs-caption">暂未获取原文摘要</span></div>';
+    if(p.brief)return `<div class="abstract"><strong>题名导读</strong><p>${esc(p.brief)}</p></div>`;
+    return `<div class="abstract">${p.awaitingTranslation?'摘要翻译中':'暂未获取原文摘要'}</div>`;
   }
-  const id='abs-'+p.saveKey;
-  return `<div class="abstract">
-    <button type="button" class="abs-toggle" aria-expanded="false" aria-controls="${id}">
-      <span>Abstract</span><span class="abs-source">${esc(p.abstractSource)}</span>
-      <span class="abs-action">展开全文</span>${icon('chevron',14)}
-    </button>
-    <p id="${id}">${esc(p.abstract)}</p>
-  </div>`;
+  return `<button type="button" class="abstract abs-toggle" aria-expanded="false" lang="zh-CN">
+    <span class="abs-copy"><strong>摘要</strong>${esc(p.abstract)}</span>
+    ${icon('chevron',16)}
+  </button>`;
 }
+const abstractSizing=new ResizeObserver(entries=>{
+  for(const {target} of entries){
+    const button=target.parentElement;
+    if(!button?.isConnected||button.getAttribute('aria-expanded')==='true')continue;
+    const fits=target.scrollHeight<=target.clientHeight+1;
+    button.disabled=fits;
+    if(fits)button.removeAttribute('aria-expanded');
+    else button.setAttribute('aria-expanded','false');
+  }
+});
 function card(p){
   const weekly=mode==='papers';
   const saved=p.included, request=pending.get(p.saveKey);
@@ -250,7 +256,9 @@ function refresh(requestedPage=1){
   currentPage=Math.max(1,Math.min(requestedPage,total));
   const start=(currentPage-1)*pageSize;
   $('count').textContent=number(rows.length)+' 条'+(total>1?' · 第 '+currentPage+' / '+total+' 页':'');
+  abstractSizing.disconnect();
   $('list').innerHTML=rows.slice(start,start+pageSize).map(repos?projectCard:card).join('')||'<div class="empty">没有符合条件的条目</div>';
+  for(const el of $('list').querySelectorAll('.abs-copy'))abstractSizing.observe(el);
   pagination(currentPage,total);
 }
 let noticeExpiry;
@@ -361,7 +369,7 @@ async function collect(p,destination='',source=''){
   notice('尚未确认分类变更。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
 }
 async function getData(fresh=false){
-  const response=await fetch('index.json?schema=bookmarks2'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
+  const response=await fetch('index.json?schema=zhabstracts1'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
   if(!response.ok)throw Error('Index unavailable');
   return response.json();
 }
@@ -388,7 +396,7 @@ function populate(data){
   const rows=db.items.concat(db.week,db.december);
   sharePaperLinks(rows);
   for(const p of rows){
-    p.text=[p.title,p.id,p.abstract||p.brief||'',p.topic,p.venue||'',p.date||'',...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
+    p.text=[p.title,p.id,p.abstract||p.brief||'',p.abstractOriginal||'',p.topic,p.venue||'',p.date||'',...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
   }
   for(const p of db.projects)p.text=[p.repo,p.topic,p.summary].join(' ').toLowerCase();
   db.items.sort((a,b)=>b.month.localeCompare(a.month)||b.stars-a.stars);
@@ -418,9 +426,11 @@ async function start(){
   $('list').onclick=e=>{
     const toggle=e.target.closest('.abs-toggle');
     if(toggle){
+      const selection=window.getSelection();
+      if(e.detail&&selection&&!selection.isCollapsed&&selection.containsNode(toggle,true))return;
       const open=toggle.getAttribute('aria-expanded')!=='true';
       toggle.setAttribute('aria-expanded',String(open));
-      toggle.querySelector('.abs-action').textContent=open?'收起':'展开全文';
+      if(!open&&toggle.getBoundingClientRect().top<0)toggle.closest('article').scrollIntoView({block:'start'});
       return;
     }
     const b=e.target.closest('[data-save],[data-choose]');
