@@ -264,6 +264,13 @@ def build():
     weekly_markdown(papers,projects,start,end)
     out=Path("dist")
     shutil.copytree("web",out,dirs_exist_ok=True)
+    # GitHub Pages may cache scripts independently of the HTML that uses them.
+    page=out/'index.html'
+    html=page.read_text()
+    for asset in ('app.js','style.css','mark.svg'):
+        version=hashlib.sha256((out/asset).read_bytes()).hexdigest()[:16]
+        html=html.replace(f'"{asset}"', f'"{asset}?v={version}"')
+    page.write_text(html)
     dataset=dict(groups=GROUPS,topics={k:v[-2:] for k,v in tables.items()},items=list(library.values()),
                  papers=papers,projects=projects,start=str(start),end=str(end))
     (out/'index.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')))
