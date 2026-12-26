@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 
 FILES = ['manipulation.md','dexterous_manipulation.md','locomotion.md','README.md']
 GROUPS = ['Manipulation','Dexterous Hand','Locomotion','Mobile Manipulation','Legged Loco-Manipulation',
-          'Whole-Body Control','Motion Synthesis']
+          'Whole-Body Control','Motion Synthesis','Supporting Methods']
 AID = re.compile(r'(?:arxiv|alphaxiv)\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})',re.I)
 URL = re.compile(r'\]\((https?://[^)\s]+)\)')
 SECONDARY = re.compile(r'\bsurveys?\b|\b(?:systematic|literature|scoping|comprehensive|a) review\b|综述', re.I)
