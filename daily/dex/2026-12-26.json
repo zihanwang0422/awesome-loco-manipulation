@@ -1,0 +1,69 @@
+[
+  {
+    "date": "2026-12-25",
+    "kind": "Cross",
+    "month": "2026-12",
+    "section": "1.2.3",
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+    "paper": "https://www.alphaxiv.org/abs/2612.39800",
+    "github": [],
+    "projects": [
+      "https://yinoqifu00.github.io/parts-to-sim/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-02",
+    "section": "1.1",
+    "title": "SURE: Safe Uncertainty-Aware Robot-Environment Interaction using Trajectory Optimization",
+    "paper": "https://www.alphaxiv.org/abs/2602.06864",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-05",
+    "section": "1.1",
+    "title": "Reproducible Dynamic Parameter Identification for a Low-Cost Robot Arm: A Positive-Definiteness Audit for Model Acceptance",
+    "paper": "https://www.alphaxiv.org/abs/2605.15949",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-10",
+    "section": "1.3.2",
+    "title": "Screw Attention: Rigid-Body Algebra Inside a Transformer",
+    "paper": "https://www.alphaxiv.org/abs/2610.00904",
+    "github": [],
+    "projects": [
+      "https://www.alymagassouba.com/screw-attention/",
+      "https://amagasso.github.io/screw-attention/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-12",
+    "section": "1.1",
+    "title": "Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification",
+    "paper": "https://www.alphaxiv.org/abs/2612.35689",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-05",
+    "section": "1.8",
+    "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist",
+    "paper": "https://www.alphaxiv.org/abs/2605.18407",
+    "github": [],
+    "projects": [
+      "https://qumus.ai"
+    ]
+  }
+]
