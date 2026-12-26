@@ -1,0 +1,615 @@
+[
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "6.1",
+    "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+    "paper": "https://www.alphaxiv.org/abs/2612.39819",
+    "github": [
+      "https://github.com/Ce1estia1/SSPARC_Pub"
+    ],
+    "projects": [
+      "https://rcl-robotics.github.io/ssparc-project/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.3.2",
+    "title": "O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video",
+    "paper": "https://www.alphaxiv.org/abs/2612.39984",
+    "github": [],
+    "projects": [
+      "https://O2RFlow.github.io"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.2.3",
+    "title": "What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing",
+    "paper": "https://www.alphaxiv.org/abs/2612.39999",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.2.4",
+    "title": "Blink: Efficient Egocentric Video Labeling for Robot Foundation Models",
+    "paper": "https://www.alphaxiv.org/abs/2612.40092",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "Open-Ended Capability Expansion for Robots with General-Purpose Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.40243",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.3.2",
+    "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+    "paper": "https://www.alphaxiv.org/abs/2612.40286",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+    "paper": "https://www.alphaxiv.org/abs/2612.40330",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.5",
+    "title": "Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution",
+    "paper": "https://www.alphaxiv.org/abs/2612.40440",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
+    "paper": "https://www.alphaxiv.org/abs/2612.40507",
+    "github": [
+      "https://github.com/SII-ESILab/SkydivetoLab"
+    ],
+    "projects": [
+      "https://haochengwang23.github.io/SkydivetoLab/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.2.3",
+    "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
+    "paper": "https://www.alphaxiv.org/abs/2612.40520",
+    "github": [],
+    "projects": [
+      "https://semi-supervised-idm.github.io/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.3.1",
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "paper": "https://www.alphaxiv.org/abs/2612.40531",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "2.2.2",
+    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+    "paper": "https://www.alphaxiv.org/abs/2612.40532",
+    "github": [
+      "https://github.com/worldEngineDev/WEDex-Harness"
+    ],
+    "projects": [
+      "https://worldengine.ai/wedex/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
+    "paper": "https://www.alphaxiv.org/abs/2612.40549",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "2.2.3",
+    "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+    "paper": "https://www.alphaxiv.org/abs/2612.40583",
+    "github": [],
+    "projects": [
+      "https://lean-retarget.github.io/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.40608",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "6.1",
+    "title": "SteerWBC: Precise and Steerable Whole-Body Control for Humanoids",
+    "paper": "https://www.alphaxiv.org/abs/2612.40660",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.4",
+    "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+    "paper": "https://www.alphaxiv.org/abs/2612.40699",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "6.2.3",
+    "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+    "paper": "https://www.alphaxiv.org/abs/2612.40758",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "surveys",
+    "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
+    "paper": "https://www.alphaxiv.org/abs/2612.40767",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "paper": "https://www.alphaxiv.org/abs/2612.40783",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "2.4.2",
+    "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+    "paper": "https://www.alphaxiv.org/abs/2612.40788",
+    "github": [],
+    "projects": [
+      "https://haoxuanxu1024.github.io/DexTrust/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "6.4",
+    "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+    "paper": "https://www.alphaxiv.org/abs/2612.40954",
+    "github": [
+      "https://github.com/wan-research-group/EmbodiedPerf"
+    ],
+    "projects": [
+      "https://wan-research-group.github.io/EmbodiedPerf/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+    "paper": "https://www.alphaxiv.org/abs/2612.40976",
+    "github": [
+      "https://github.com/OpenMOSS/OpenETA",
+      "https://github.com/OpenMOSS/OpenETA-RL"
+    ],
+    "projects": [
+      "https://openmoss.ai/OpenETA/index.html"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "2.4.2",
+    "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+    "paper": "https://www.alphaxiv.org/abs/2612.41132",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "When Should Robot-Use Agents Forget?",
+    "paper": "https://www.alphaxiv.org/abs/2612.41181",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.3.2",
+    "title": "One-shot contact-rich manipulation via keypoint-anchored retargeting",
+    "paper": "https://www.alphaxiv.org/abs/2612.41192",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "6.2.3",
+    "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+    "paper": "https://www.alphaxiv.org/abs/2612.41209",
+    "github": [],
+    "projects": [
+      "https://engineai-robotics.github.io/Awaken/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "6.2.3",
+    "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+    "paper": "https://www.alphaxiv.org/abs/2612.41243",
+    "github": [
+      "https://github.com/ForgeAI-Robotics/YanLing"
+    ],
+    "projects": [
+      "https://forgeai-robotics.github.io/YanLing/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "6.2.2",
+    "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+    "paper": "https://www.alphaxiv.org/abs/2612.41247",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "2.1",
+    "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept",
+    "paper": "https://www.alphaxiv.org/abs/2612.41306",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "4",
+    "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.41331",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "2.4.3",
+    "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+    "paper": "https://www.alphaxiv.org/abs/2612.41434",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "New",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.41437",
+    "github": [
+      "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1"
+    ],
+    "projects": [
+      "https://rua-r1.github.io"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Cross",
+    "month": "2026-12",
+    "section": "2.5.1",
+    "title": "Fast Touch Processing via Tactile Token Pruning",
+    "paper": "https://www.alphaxiv.org/abs/2612.40345",
+    "github": [
+      "https://github.com/lasr-lab/tactile-token-pruning"
+    ],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Cross",
+    "month": "2026-12",
+    "section": "1.8",
+    "title": "NetScribe: Learning to Write Robot Policy Networks from Expert Networks",
+    "paper": "https://www.alphaxiv.org/abs/2612.40615",
+    "github": [
+      "https://github.com/primorLee/NetScribe"
+    ],
+    "projects": [
+      "https://primorlee.github.io/NetScribe/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Cross",
+    "month": "2026-12",
+    "section": "2.5.1",
+    "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+    "paper": "https://www.alphaxiv.org/abs/2612.40755",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-03",
+    "section": "1.3.1",
+    "title": "From Prior to Pro: Efficient Skill Mastery via Distribution Contractive RL Finetuning",
+    "paper": "https://www.alphaxiv.org/abs/2603.10263",
+    "github": [
+      "https://github.com/real-stanford/dice-rl"
+    ],
+    "projects": [
+      "https://zhanyisun.github.io/dice.rl.2026/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-03",
+    "section": "2.5.1",
+    "title": "Adaptive Manipulation Potential and Haptic Estimation for Tool-Mediated Interaction",
+    "paper": "https://www.alphaxiv.org/abs/2603.10352",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-03",
+    "section": "1.1",
+    "title": "A Unified Calibration Framework for Coordinate and Kinematic Parameters in Dual-Arm Robots",
+    "paper": "https://www.alphaxiv.org/abs/2603.14809",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-05",
+    "section": "1.3.2",
+    "title": "Action-Prior Denoising for Smooth Real-Time Chunking",
+    "paper": "https://www.alphaxiv.org/abs/2605.25537",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-06",
+    "section": "6.2.3",
+    "title": "Humanoid-DART: Humanoid Loco-Manipulation using Diffusion-guided Augmentation through Relabeling and Tracking",
+    "paper": "https://www.alphaxiv.org/abs/2606.26855",
+    "github": [
+      "https://github.com/Atarilab/humanoid-dart"
+    ],
+    "projects": [
+      "https://pran-d.github.io/Humanoid-DART/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-07",
+    "section": "1.5",
+    "title": "PAC-DP: PAC-Bayesian Diffusion Policy Learning",
+    "paper": "https://www.alphaxiv.org/abs/2607.24296",
+    "github": [
+      "https://github.com/idra-lab/PAC-DP"
+    ],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-08",
+    "section": "2.4.2",
+    "title": "DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation",
+    "paper": "https://www.alphaxiv.org/abs/2608.00554",
+    "github": [],
+    "projects": [
+      "https://dexmani.github.io"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-08",
+    "section": "1.1",
+    "title": "GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors",
+    "paper": "https://www.alphaxiv.org/abs/2608.00946",
+    "github": [
+      "https://github.com/Minakanmi-Yuki/GraRe"
+    ],
+    "projects": [
+      "https://minakanmi-yuki.github.io/GraRe/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-08",
+    "section": "3.3",
+    "title": "HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments",
+    "paper": "https://www.alphaxiv.org/abs/2608.12860",
+    "github": [],
+    "projects": [
+      "https://humanoid-vln.github.io/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-08",
+    "section": "1.1",
+    "title": "Deciding If, When, and Where to Replan for Robust Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2608.28075",
+    "github": [],
+    "projects": [
+      "https://narendhiranv04.github.io/ROBUST-TAMP/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-09",
+    "section": "3.1",
+    "title": "CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning",
+    "paper": "https://www.alphaxiv.org/abs/2609.08853",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-09",
+    "section": "6.2.3",
+    "title": "EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2609.37181",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-10",
+    "section": "2.5.1",
+    "title": "OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework",
+    "paper": "https://www.alphaxiv.org/abs/2610.10384",
+    "github": [],
+    "projects": [
+      "https://fvl-repo.github.io/OpenViTac/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-12",
+    "section": "2.2.3",
+    "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+    "paper": "https://www.alphaxiv.org/abs/2612.06199",
+    "github": [],
+    "projects": [
+      "https://toccata-dex.github.io"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-12",
+    "section": "1.4",
+    "title": "RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real",
+    "paper": "https://www.alphaxiv.org/abs/2612.12589",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-12",
+    "section": "1.4",
+    "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+    "paper": "https://www.alphaxiv.org/abs/2612.18550",
+    "github": [
+      "https://github.com/DexForce/EmbodiChain"
+    ],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-12",
+    "section": "1.3.2",
+    "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.36514",
+    "github": [],
+    "projects": []
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "Replacement",
+    "month": "2026-12",
+    "section": "2.2.3",
+    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.37032",
+    "github": [
+      "https://github.com/ant-research/Touch-AoE"
+    ],
+    "projects": []
+  }
+]

@@ -1,0 +1,1538 @@
+{
+  "date": "2026-12-25",
+  "counts": {
+    "New": 72,
+    "Cross": 17,
+    "Replacement": 45
+  },
+  "records": {
+    "2612.39819": {
+      "kind": "New",
+      "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+      "links": [
+        "https://rcl-robotics.github.io/ssparc-project/"
+      ],
+      "version": "2612.39819v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.39849": {
+      "kind": "New",
+      "title": "Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training",
+      "links": [],
+      "version": "2612.39849v1",
+      "first": "2026-11-13",
+      "updated": "2026-11-13",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.39850": {
+      "kind": "New",
+      "title": "Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft",
+      "links": [],
+      "version": "2612.39850v1",
+      "first": "2026-11-12",
+      "updated": "2026-11-12",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.39860": {
+      "kind": "New",
+      "title": "A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency",
+      "links": [],
+      "version": "2612.39860v1",
+      "first": "2026-11-16",
+      "updated": "2026-11-16",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.39884": {
+      "kind": "New",
+      "title": "SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining",
+      "links": [],
+      "version": "2612.39884v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.39984": {
+      "kind": "New",
+      "title": "O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video",
+      "links": [
+        "https://O2RFlow.github.io"
+      ],
+      "version": "2612.39984v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.39999": {
+      "kind": "New",
+      "title": "What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing",
+      "links": [],
+      "version": "2612.39999v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40013": {
+      "kind": "New",
+      "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+      "links": [],
+      "version": "2612.40013v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40079": {
+      "kind": "New",
+      "title": "PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels",
+      "links": [
+        "https://github.com/khalid2696/pipx-revisited"
+      ],
+      "version": "2612.40079v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [
+        "https://github.com/khalid2696/pipx-revisited"
+      ],
+      "alpha": []
+    },
+    "2612.40092": {
+      "kind": "New",
+      "title": "Blink: Efficient Egocentric Video Labeling for Robot Foundation Models",
+      "links": [],
+      "version": "2612.40092v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40135": {
+      "kind": "New",
+      "title": "DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception",
+      "links": [],
+      "version": "2612.40135v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40144": {
+      "kind": "New",
+      "title": "Mobility General Intelligence: A Conceptual Exploration",
+      "links": [
+        "https://michigan-traffic-lab.github.io/mgi_testing/"
+      ],
+      "version": "2612.40144v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40194": {
+      "kind": "New",
+      "title": "VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB",
+      "links": [
+        "https://yanty123.github.io/voxwam/"
+      ],
+      "version": "2612.40194v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40204": {
+      "kind": "New",
+      "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements",
+      "links": [
+        "https://neufieldrobotics.github.io/NeuROAM/"
+      ],
+      "version": "2612.40204v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40231": {
+      "kind": "New",
+      "title": "Path Following for Formations: Guiding Vector Fields in Relative Coordinates",
+      "links": [],
+      "version": "2612.40231v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40243": {
+      "kind": "New",
+      "title": "Open-Ended Capability Expansion for Robots with General-Purpose Agents",
+      "links": [],
+      "version": "2612.40243v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40245": {
+      "kind": "New",
+      "title": "Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding",
+      "links": [],
+      "version": "2612.40245v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40282": {
+      "kind": "New",
+      "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+      "links": [],
+      "version": "2612.40282v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40285": {
+      "kind": "New",
+      "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+      "links": [],
+      "version": "2612.40285v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40286": {
+      "kind": "New",
+      "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+      "links": [],
+      "version": "2612.40286v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40310": {
+      "kind": "New",
+      "title": "Minimum-Time Escape from the Conic Field of View of a Differential-Drive Pursuer",
+      "links": [],
+      "version": "2612.40310v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40330": {
+      "kind": "New",
+      "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+      "links": [],
+      "version": "2612.40330v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40398": {
+      "kind": "New",
+      "title": "History-Guided Cross-Sensor Attention for Fault-Tolerant Robot State Estimation",
+      "links": [],
+      "version": "2612.40398v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40433": {
+      "kind": "New",
+      "title": "DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic",
+      "links": [],
+      "version": "2612.40433v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40440": {
+      "kind": "New",
+      "title": "Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution",
+      "links": [],
+      "version": "2612.40440v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40455": {
+      "kind": "New",
+      "title": "Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning",
+      "links": [
+        "https://robotzld-lab.github.io/FLIT-DuoFuzzy/"
+      ],
+      "version": "2612.40455v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40507": {
+      "kind": "New",
+      "title": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
+      "links": [
+        "https://haochengwang23.github.io/SkydivetoLab/",
+        "https://github.com/SII-ESILab/SkydivetoLab"
+      ],
+      "version": "2612.40507v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/SII-ESILab/SkydivetoLab"
+      ],
+      "alpha": []
+    },
+    "2612.40509": {
+      "kind": "New",
+      "title": "Learning Snake Robot Locomotion over Challenging Terrain with Adversarial Motion Priors",
+      "links": [],
+      "version": "2612.40509v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40520": {
+      "kind": "New",
+      "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
+      "links": [
+        "https://semi-supervised-idm.github.io/"
+      ],
+      "version": "2612.40520v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40524": {
+      "kind": "New",
+      "title": "A Differentiable Stabilization Layer for Blind Quadruped Stair Locomotion",
+      "links": [],
+      "version": "2612.40524v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40531": {
+      "kind": "New",
+      "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+      "links": [],
+      "version": "2612.40531v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40532": {
+      "kind": "New",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "links": [
+        "https://worldengine.ai/wedex/",
+        "https://github.com/worldEngineDev/WEDex-Harness"
+      ],
+      "version": "2612.40532v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/worldEngineDev/WEDex-Harness"
+      ],
+      "alpha": [
+        "https://github.com/worldEngineDev/WEDex-Harness"
+      ]
+    },
+    "2612.40549": {
+      "kind": "New",
+      "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
+      "links": [],
+      "version": "2612.40549v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40558": {
+      "kind": "New",
+      "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+      "links": [],
+      "version": "2612.40558v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40583": {
+      "kind": "New",
+      "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+      "links": [
+        "https://lean-retarget.github.io/"
+      ],
+      "version": "2612.40583v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40587": {
+      "kind": "New",
+      "title": "EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation",
+      "links": [],
+      "version": "2612.40587v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40588": {
+      "kind": "New",
+      "title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
+      "links": [
+        "https://sentience.run/jasper"
+      ],
+      "version": "2612.40588v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40599": {
+      "kind": "New",
+      "title": "Distributed Guidance for the Coordination of Fixed-Wing Drones on Elliptic Paths",
+      "links": [],
+      "version": "2612.40599v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40603": {
+      "kind": "New",
+      "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+      "links": [
+        "https://xpeng-robotics.github.io/gram/"
+      ],
+      "version": "2612.40603v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40608": {
+      "kind": "New",
+      "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+      "links": [],
+      "version": "2612.40608v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40651": {
+      "kind": "New",
+      "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+      "links": [
+        "https://irvlutd.github.io/IntelX/"
+      ],
+      "version": "2612.40651v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40660": {
+      "kind": "New",
+      "title": "SteerWBC: Precise and Steerable Whole-Body Control for Humanoids",
+      "links": [],
+      "version": "2612.40660v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40699": {
+      "kind": "New",
+      "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+      "links": [],
+      "version": "2612.40699v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40741": {
+      "kind": "New",
+      "title": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+      "links": [],
+      "version": "2612.40741v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40758": {
+      "kind": "New",
+      "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+      "links": [],
+      "version": "2612.40758v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40767": {
+      "kind": "New",
+      "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
+      "links": [],
+      "version": "2612.40767v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40783": {
+      "kind": "New",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "links": [],
+      "version": "2612.40783v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40788": {
+      "kind": "New",
+      "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+      "links": [
+        "https://haoxuanxu1024.github.io/DexTrust/"
+      ],
+      "version": "2612.40788v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40820": {
+      "kind": "New",
+      "title": "Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention",
+      "links": [],
+      "version": "2612.40820v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40834": {
+      "kind": "New",
+      "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
+      "links": [],
+      "version": "2612.40834v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40852": {
+      "kind": "New",
+      "title": "Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition",
+      "links": [
+        "https://github.com/Wenzhuo-Liu/AMPF-Net"
+      ],
+      "version": "2612.40852v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/Wenzhuo-Liu/AMPF-Net"
+      ],
+      "alpha": []
+    },
+    "2612.40879": {
+      "kind": "New",
+      "title": "Applications of world models in autonomous driving",
+      "links": [],
+      "version": "2612.40879v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40948": {
+      "kind": "New",
+      "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+      "links": [
+        "https://vpx-ecnu.github.io/SplatWorlds-web"
+      ],
+      "version": "2612.40948v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40954": {
+      "kind": "New",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "links": [
+        "https://wan-research-group.github.io/EmbodiedPerf/"
+      ],
+      "version": "2612.40954v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40976": {
+      "kind": "New",
+      "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "links": [
+        "https://openmoss.ai/OpenETA/index.html",
+        "https://github.com/OpenMOSS/OpenETA",
+        "https://huggingface.co/collections/OpenMOSS-Team/openeta"
+      ],
+      "version": "2612.40976v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/OpenMOSS/OpenETA"
+      ],
+      "alpha": []
+    },
+    "2612.41035": {
+      "kind": "New",
+      "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+      "links": [],
+      "version": "2612.41035v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41073": {
+      "kind": "New",
+      "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping",
+      "links": [],
+      "version": "2612.41073v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41122": {
+      "kind": "New",
+      "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+      "links": [
+        "https://geneta2580.github.io/HyViGS-SLAM.io/"
+      ],
+      "version": "2612.41122v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41128": {
+      "kind": "New",
+      "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+      "links": [],
+      "version": "2612.41128v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41132": {
+      "kind": "New",
+      "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+      "links": [],
+      "version": "2612.41132v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41181": {
+      "kind": "New",
+      "title": "When Should Robot-Use Agents Forget?",
+      "links": [
+        "https://github.com/yikise/RUA-Forget"
+      ],
+      "version": "2612.41181v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": [
+        "https://github.com/yikise/RUA-Forget"
+      ]
+    },
+    "2612.41192": {
+      "kind": "New",
+      "title": "One-shot contact-rich manipulation via keypoint-anchored retargeting",
+      "links": [],
+      "version": "2612.41192v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41209": {
+      "kind": "New",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "links": [
+        "https://engineai-robotics.github.io/Awaken/"
+      ],
+      "version": "2612.41209v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41243": {
+      "kind": "New",
+      "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+      "links": [
+        "https://forgeai-robotics.github.io/YanLing/",
+        "https://github.com/ForgeAI-Robotics/YanLing"
+      ],
+      "version": "2612.41243v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/ForgeAI-Robotics/YanLing"
+      ],
+      "alpha": []
+    },
+    "2612.41247": {
+      "kind": "New",
+      "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+      "links": [],
+      "version": "2612.41247v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41306": {
+      "kind": "New",
+      "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept",
+      "links": [],
+      "version": "2612.41306v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41331": {
+      "kind": "New",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+      "links": [],
+      "version": "2612.41331v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41434": {
+      "kind": "New",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "links": [],
+      "version": "2612.41434v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41437": {
+      "kind": "New",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "links": [
+        "https://rua-r1.github.io",
+        "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1",
+        "https://huggingface.co/RLinf/RUA-R1"
+      ],
+      "version": "2612.41437v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/RLinf/RLinf"
+      ],
+      "alpha": []
+    },
+    "2612.41439": {
+      "kind": "New",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "links": [
+        "https://seasoned-place.github.io"
+      ],
+      "version": "2612.41439v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41448": {
+      "kind": "New",
+      "title": "Motion World Models for Robot Control",
+      "links": [
+        "https://lostxine.github.io/MWMs/"
+      ],
+      "version": "2612.41448v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41454": {
+      "kind": "New",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "links": [
+        "https://github.com/iPPLab/WAM-vs-VLA"
+      ],
+      "version": "2612.41454v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/iPPLab/WAM-vs-VLA"
+      ],
+      "alpha": [
+        "https://github.com/iPPLab/WAM-vs-VLA"
+      ]
+    },
+    "2612.39800": {
+      "kind": "Cross",
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "links": [
+        "https://yinoqifu00.github.io/parts-to-sim/"
+      ],
+      "version": "2612.39800v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.39836": {
+      "kind": "Cross",
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "links": [
+        "https://github.com/heiko-hamann/retrograde-scalability-benchmark"
+      ],
+      "version": "2612.39836v1",
+      "first": "2026-11-15",
+      "updated": "2026-11-15",
+      "verified_repos": [
+        "https://github.com/heiko-hamann/retrograde-scalability-benchmark"
+      ],
+      "alpha": []
+    },
+    "2612.39846": {
+      "kind": "Cross",
+      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+      "links": [],
+      "version": "2612.39846v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.39901": {
+      "kind": "Cross",
+      "title": "LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors",
+      "links": [
+        "https://github.com/mcdermatt/LiZARD"
+      ],
+      "version": "2612.39901v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": [
+        "https://github.com/mcdermatt/LiZARD"
+      ]
+    },
+    "2612.39975": {
+      "kind": "Cross",
+      "title": "PhysFauna: World-Grounded 3D Quadruped Motion Across Species",
+      "links": [
+        "https://yuhan-wu.xyz/PhysFauna/"
+      ],
+      "version": "2612.39975v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40061": {
+      "kind": "Cross",
+      "title": "Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning",
+      "links": [],
+      "version": "2612.40061v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40082": {
+      "kind": "Cross",
+      "title": "A Hidden Path: Stabilising MPPI via Warm Starts",
+      "links": [],
+      "version": "2612.40082v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40137": {
+      "kind": "Cross",
+      "title": "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency",
+      "links": [],
+      "version": "2612.40137v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40345": {
+      "kind": "Cross",
+      "title": "Fast Touch Processing via Tactile Token Pruning",
+      "links": [
+        "https://github.com/lasr-lab/tactile-token-pruning"
+      ],
+      "version": "2612.40345v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [
+        "https://github.com/lasr-lab/tactile-token-pruning"
+      ],
+      "alpha": []
+    },
+    "2612.40383": {
+      "kind": "Cross",
+      "title": "PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects",
+      "links": [],
+      "version": "2612.40383v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40565": {
+      "kind": "Cross",
+      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+      "links": [],
+      "version": "2612.40565v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40615": {
+      "kind": "Cross",
+      "title": "NetScribe: Learning to Write Robot Policy Networks from Expert Networks",
+      "links": [
+        "https://primorlee.github.io/NetScribe/"
+      ],
+      "version": "2612.40615v1",
+      "first": "2026-12-23",
+      "updated": "2026-12-23",
+      "verified_repos": [
+        "https://github.com/primorLee/NetScribe"
+      ],
+      "alpha": [
+        "https://github.com/primorLee/NetScribe"
+      ]
+    },
+    "2612.40652": {
+      "kind": "Cross",
+      "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+      "links": [],
+      "version": "2612.40652v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40755": {
+      "kind": "Cross",
+      "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+      "links": [],
+      "version": "2612.40755v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40796": {
+      "kind": "Cross",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "links": [],
+      "version": "2612.40796v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.40964": {
+      "kind": "Cross",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "links": [],
+      "version": "2612.40964v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.41052": {
+      "kind": "Cross",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "links": [],
+      "version": "2612.41052v1",
+      "first": "2026-12-24",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2509.17210": {
+      "kind": "Replacement",
+      "title": "In Series with the Human: Wrapped Compliance for Physical Human-Robot Interaction",
+      "links": [],
+      "version": "2509.17210v2",
+      "first": "2025-09-21",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2602.06864": {
+      "kind": "Replacement",
+      "title": "SURE: Safe Uncertainty-Aware Robot-Environment Interaction using Trajectory Optimization",
+      "links": [],
+      "version": "2602.06864v3",
+      "first": "2026-02-06",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2603.10263": {
+      "kind": "Replacement",
+      "title": "From Prior to Pro: Efficient Skill Mastery via Distribution Contractive RL Finetuning",
+      "links": [
+        "https://zhanyisun.github.io/dice.rl.2026/"
+      ],
+      "version": "2603.10263v3",
+      "first": "2026-03-10",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/real-stanford/dice-rl"
+      ],
+      "alpha": [
+        "https://github.com/real-stanford/dice-rl"
+      ]
+    },
+    "2603.10352": {
+      "kind": "Replacement",
+      "title": "Adaptive Manipulation Potential and Haptic Estimation for Tool-Mediated Interaction",
+      "links": [],
+      "version": "2603.10352v2",
+      "first": "2026-03-11",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2603.14809": {
+      "kind": "Replacement",
+      "title": "A Unified Calibration Framework for Coordinate and Kinematic Parameters in Dual-Arm Robots",
+      "links": [],
+      "version": "2603.14809v2",
+      "first": "2026-03-16",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2603.26320": {
+      "kind": "Replacement",
+      "title": "DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching",
+      "links": [
+        "https://chris1220313648.github.io/DFM-VLA/"
+      ],
+      "version": "2603.26320v5",
+      "first": "2026-03-27",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2605.15949": {
+      "kind": "Replacement",
+      "title": "Reproducible Dynamic Parameter Identification for a Low-Cost Robot Arm: A Positive-Definiteness Audit for Model Acceptance",
+      "links": [
+        "https://doi.org/10.15068/0002026153"
+      ],
+      "version": "2605.15949v5",
+      "first": "2026-05-15",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2605.25537": {
+      "kind": "Replacement",
+      "title": "Action-Prior Denoising for Smooth Real-Time Chunking",
+      "links": [],
+      "version": "2605.25537v2",
+      "first": "2026-05-25",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2606.17598": {
+      "kind": "Replacement",
+      "title": "MuseVLA: Adaptive Multimodal Sensing for Robotic Manipulation",
+      "links": [
+        "https://microsoft.github.io/MuseVLA/"
+      ],
+      "version": "2606.17598v3",
+      "first": "2026-06-16",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2606.26855": {
+      "kind": "Replacement",
+      "title": "Humanoid-DART: Humanoid Loco-Manipulation using Diffusion-guided Augmentation through Relabeling and Tracking",
+      "links": [
+        "https://pran-d.github.io/Humanoid-DART/"
+      ],
+      "version": "2606.26855v2",
+      "first": "2026-06-25",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2607.06564": {
+      "kind": "Replacement",
+      "title": "Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation",
+      "links": [
+        "https://lift3dvla.github.io/"
+      ],
+      "version": "2607.06564v2",
+      "first": "2026-07-07",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2607.13429": {
+      "kind": "Replacement",
+      "title": "Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment",
+      "links": [
+        "https://github.com/dwipddalal/Anchor-Align"
+      ],
+      "version": "2607.13429v4",
+      "first": "2026-07-15",
+      "updated": "2026-12-23",
+      "verified_repos": [
+        "https://github.com/dwipddalal/Anchor-Align"
+      ],
+      "alpha": []
+    },
+    "2607.24296": {
+      "kind": "Replacement",
+      "title": "PAC-DP: PAC-Bayesian Diffusion Policy Learning",
+      "links": [
+        "https://github.com/idra-lab/PAC-DP",
+        "https://youtu.be/0DElB7hlshk"
+      ],
+      "version": "2607.24296v2",
+      "first": "2026-07-27",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/idra-lab/PAC-DP"
+      ],
+      "alpha": []
+    },
+    "2607.25219": {
+      "kind": "Replacement",
+      "title": "SONG: A Scenario-Driven Benchmark for Visual Social Navigation",
+      "links": [],
+      "version": "2607.25219v2",
+      "first": "2026-07-28",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2608.00554": {
+      "kind": "Replacement",
+      "title": "DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation",
+      "links": [
+        "https://dexmani.github.io"
+      ],
+      "version": "2608.00554v3",
+      "first": "2026-08-01",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2608.00946": {
+      "kind": "Replacement",
+      "title": "GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors",
+      "links": [
+        "https://minakanmi-yuki.github.io/GraRe/"
+      ],
+      "version": "2608.00946v5",
+      "first": "2026-08-02",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2608.12860": {
+      "kind": "Replacement",
+      "title": "HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments",
+      "links": [
+        "https://humanoid-vln.github.io/"
+      ],
+      "version": "2608.12860v2",
+      "first": "2026-08-13",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2608.28075": {
+      "kind": "Replacement",
+      "title": "Deciding If, When, and Where to Replan for Robust Manipulation",
+      "links": [
+        "https://narendhiranv04.github.io/ROBUST-TAMP/"
+      ],
+      "version": "2608.28075v3",
+      "first": "2026-08-28",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2609.08853": {
+      "kind": "Replacement",
+      "title": "CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning",
+      "links": [],
+      "version": "2609.08853v2",
+      "first": "2026-09-08",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2609.22332": {
+      "kind": "Replacement",
+      "title": "AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation",
+      "links": [],
+      "version": "2609.22332v4",
+      "first": "2026-09-16",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2609.32626": {
+      "kind": "Replacement",
+      "title": "World SLAM Model: Joint World Modeling for SLAM and Navigation",
+      "links": [
+        "https://tsinghua-mars-lab.github.io/WorldSLAMModel/"
+      ],
+      "version": "2609.32626v2",
+      "first": "2026-09-26",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2609.37181": {
+      "kind": "Replacement",
+      "title": "EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation",
+      "links": [],
+      "version": "2609.37181v2",
+      "first": "2026-09-29",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2610.00904": {
+      "kind": "Replacement",
+      "title": "Screw Attention: Rigid-Body Algebra Inside a Transformer",
+      "links": [
+        "https://www.alymagassouba.com/screw-attention/",
+        "https://amagasso.github.io/screw-attention/"
+      ],
+      "version": "2610.00904v5",
+      "first": "2026-10-01",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2610.10384": {
+      "kind": "Replacement",
+      "title": "OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework",
+      "links": [
+        "https://fvl-repo.github.io/OpenViTac/"
+      ],
+      "version": "2610.10384v2",
+      "first": "2026-10-07",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2611.14918": {
+      "kind": "Replacement",
+      "title": "DIVAL: Diffeomorphic Vector-Field Alignment for Nonholonomic Motion Planning",
+      "links": [],
+      "version": "2611.14918v2",
+      "first": "2026-11-11",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2611.17394": {
+      "kind": "Replacement",
+      "title": "Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training",
+      "links": [],
+      "version": "2611.17394v3",
+      "first": "2026-11-12",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.06199": {
+      "kind": "Replacement",
+      "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+      "links": [
+        "https://toccata-dex.github.io"
+      ],
+      "version": "2612.06199v3",
+      "first": "2026-12-03",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.12589": {
+      "kind": "Replacement",
+      "title": "RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real",
+      "links": [],
+      "version": "2612.12589v3",
+      "first": "2026-12-08",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.13137": {
+      "kind": "Replacement",
+      "title": "Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation",
+      "links": [],
+      "version": "2612.13137v2",
+      "first": "2026-12-08",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.18550": {
+      "kind": "Replacement",
+      "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "links": [],
+      "version": "2612.18550v2",
+      "first": "2026-12-11",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/DexForce/EmbodiChain"
+      ],
+      "alpha": [
+        "https://github.com/DexForce/EmbodiChain"
+      ]
+    },
+    "2612.27272": {
+      "kind": "Replacement",
+      "title": "Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders",
+      "links": [],
+      "version": "2612.27272v2",
+      "first": "2026-10-29",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.35689": {
+      "kind": "Replacement",
+      "title": "Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification",
+      "links": [],
+      "version": "2612.35689v2",
+      "first": "2026-12-21",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.36514": {
+      "kind": "Replacement",
+      "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
+      "links": [],
+      "version": "2612.36514v2",
+      "first": "2026-12-22",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.37032": {
+      "kind": "Replacement",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "links": [],
+      "version": "2612.37032v2",
+      "first": "2026-12-22",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/ant-research/Touch-AoE"
+      ],
+      "alpha": [
+        "https://github.com/ant-research/Touch-AoE"
+      ]
+    },
+    "2612.37206": {
+      "kind": "Replacement",
+      "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+      "links": [
+        "https://ecp-jepa.github.io/",
+        "https://github.com/Celveen/ECP-JEPA"
+      ],
+      "version": "2612.37206v2",
+      "first": "2026-12-22",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/Celveen/ECP-JEPA"
+      ],
+      "alpha": []
+    },
+    "2612.39173": {
+      "kind": "Replacement",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "links": [
+        "https://github.com/robbyant-research/DreamTamer"
+      ],
+      "version": "2612.39173v2",
+      "first": "2026-12-23",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/robbyant-research/DreamTamer"
+      ],
+      "alpha": [
+        "https://github.com/robbyant-research/DreamTamer"
+      ]
+    },
+    "2504.11506": {
+      "kind": "Replacement",
+      "title": "Human-inspired Data-light Cultural Alignment for Cross-regional Deployment of Autonomous Vehicles",
+      "links": [],
+      "version": "2504.11506v3",
+      "first": "2025-04-15",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2603.03848": {
+      "kind": "Replacement",
+      "title": "Dual-Interaction-Aware Cooperative Control Strategy for Alleviating Mixed Traffic Congestion",
+      "links": [],
+      "version": "2603.03848v2",
+      "first": "2026-03-04",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2605.18407": {
+      "kind": "Replacement",
+      "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist",
+      "links": [
+        "https://qumus.ai"
+      ],
+      "version": "2605.18407v2",
+      "first": "2026-05-18",
+      "updated": "2026-12-23",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2607.25989": {
+      "kind": "Replacement",
+      "title": "Untangling Co-Drift: Proactive Multi-Intent Failure Prediction and Root-Cause Disambiguation for Self-Driving Networks",
+      "links": [],
+      "version": "2607.25989v2",
+      "first": "2026-07-28",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2609.24787": {
+      "kind": "Replacement",
+      "title": "Toward a foundation model for forest point clouds",
+      "links": [
+        "https://prs-eth.github.io/ForPT",
+        "https://github.com/prs-eth/ForPT"
+      ],
+      "version": "2609.24787v2",
+      "first": "2026-09-21",
+      "updated": "2026-12-24",
+      "verified_repos": [
+        "https://github.com/prs-eth/ForPT"
+      ],
+      "alpha": [
+        "https://github.com/prs-eth/ForPT"
+      ]
+    },
+    "2610.39691": {
+      "kind": "Replacement",
+      "title": "Smartphone Indoor Localization Enhanced by Hierarchical Multi-Sensor Context Recognition",
+      "links": [],
+      "version": "2610.39691v2",
+      "first": "2026-10-29",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    },
+    "2612.06207": {
+      "kind": "Replacement",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "links": [
+        "https://phai-lab.github.io/ViewNext/"
+      ],
+      "version": "2612.06207v3",
+      "first": "2026-12-03",
+      "updated": "2026-12-23",
+      "verified_repos": [
+        "https://github.com/phai-lab/ViewNext"
+      ],
+      "alpha": [
+        "https://github.com/phai-lab/ViewNext"
+      ]
+    },
+    "2612.14247": {
+      "kind": "Replacement",
+      "title": "Evolving Gaussian Subspace: Physics-Based Deformation Reconstruction with Adaptive Skinning Weights",
+      "links": [
+        "https://yoharol.github.io/EvolvingGaussianSubspace/",
+        "https://github.com/yoharol/EvolvingGaussianSubspace"
+      ],
+      "version": "2612.14247v2",
+      "first": "2026-12-09",
+      "updated": "2026-12-23",
+      "verified_repos": [
+        "https://github.com/yoharol/EvolvingGaussianSubspace"
+      ],
+      "alpha": []
+    },
+    "2612.20403": {
+      "kind": "Replacement",
+      "title": "MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting",
+      "links": [],
+      "version": "2612.20403v2",
+      "first": "2026-12-13",
+      "updated": "2026-12-24",
+      "verified_repos": [],
+      "alpha": []
+    }
+  },
+  "missing_version": [],
+  "missing_alpha": []
+}

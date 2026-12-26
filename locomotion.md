@@ -4,8 +4,6 @@
 
 - [3.1 Blind Locomotion](#31-blind-locomotion)
 - [3.2 Vision Locomotion](#32-vision-locomotion)
-  - [3.2.1 Elevation Map Locomotion](#321-elevation-map-locomotion)
-  - [3.2.2 Depth Locomotion](#322-depth-locomotion)
 - [3.3 Navigation Locomotion](#33-navigation-locomotion)
 - [3.4 Generalist Models / World Models Locomotion](#34-generalist-models--world-models-locomotion)
 - [3.5 Cross-Embodied Locomotion](#35-cross-embodied-locomotion)
@@ -15,7 +13,10 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.08853) | — |
+| 2026 | **Physics-Guided Biomechanical Gait Adaptation for Humanoid Locomotion on Extreme Sloped Terrains** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.07830) | — |
 | 2026 | **Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.24975) | [GitHub](https://github.com/leggedrobotics/rsl_rl_sac) |
+| 2025 | **Contrastive Representation Learning for Robust Sim-to-Real Transfer of Adaptive Humanoid Locomotion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.12858) | — |
 | 2025 | **Towards bridging the gap: Systematic sim-to-real transfer for diverse legged robots** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.06342) | — |
 | 2026 | **WARL: Wrench-Augmented Reinforcement Learning for Task-Agnostic Learning in Legged Robots** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.24036) | — |
 | 2026 | **Mixture-of-Experts RL for Fault-Tolerant Legged Locomotion** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.25965) | — |
@@ -24,6 +25,7 @@
 | 2026 | **Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.00678) | [GitHub](https://github.com/robogauge/code) |
 | 2026 | **KiRAS: Keyframe Guided Self-Imitation for Robust and Adaptive Skill Learning in Quadruped Robots** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.15179) | — |
 | 2026 | 🌟️ **Flow Policy Gradients for Robot Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.02481) | [GitHub](https://github.com/amazon-far/fpo-control) |
+| 2025 | **PPL: Point Cloud Supervised Proprioceptive Locomotion Reinforcement Learning for Legged Robots in Crawl Spaces** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.09950) | — |
 | 2024 | **Deep Reinforcement Learning for Bipedal Locomotion: A Brief Survey** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.17070) | — |
 | 2025 | **Learning Sim-to-Real Humanoid Locomotion in 15 Minutes** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.01996) | — |
 | 2025 | **Constrained Style Learning from Imperfect Demonstrations under Task Optimality** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.09371) | — |
@@ -103,129 +105,37 @@
 
 ## 3.2 Vision Locomotion
 
-### 3.2.1 Elevation Map Locomotion
+论文已整合至 [6.3 Real2Sim & Parkour](README.md#63-real2sim--parkour)：
 
-| Year | Title | Paper | GitHub |
-|:----:|-------|-------|--------|
-| 2026 | **Agile perceptive multi-skill locomotion for quadrupedal robots in the wild** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13579) | — |
-| 2026 | **Physics-Guided Biomechanical Gait Adaptation for Humanoid Locomotion on Extreme Sloped Terrains** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.07830) | — |
-| 2026 | **Learning Locomotion on Discrete Terrain via Minimal Proximity Sensing** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.31912) | — |
-| 2026 | **Global-Local Attention Decomposition for Terrain Encoding in Humanoid Perceptive Locomotion** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.00637) | — |
-| 2026 | **TAGA: Terrain-aware Active Gaze Learning for Generalizable Agile Humanoid Locomotion** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.05880) | — |
-| 2025 | **DreamPolicy: A Unified World-model Policy for Scalable Humanoid Locomotion** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.18780) | — |
-| 2026 | **Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.09944) | — |
-| 2026 | **Now You See That: Learning End-to-End Humanoid Locomotion from Raw Pixels** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06382) | [GitHub](https://github.com/Hellod035/Now_You_See_That) |
-| 2026 | **Watch Your Step: Learning Semantically-Guided Locomotion in Cluttered Environment** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.02657) | — |
-| 2026 | **Learning Locomotion on Complex Terrain for Quadrupedal Robots with Foot Position Maps and Stability Rewards** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.02744) | — |
-| 2026 | **AME-2: Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.08485) | [GitHub](https://github.com/Kitjesen/ame2) |
-| 2026 | **Omnidirectional Humanoid Locomotion on Stairs via Unsafe Stepping Penalty and Sparse LiDAR Elevation Mapping** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.07928) | — |
-| 2026 | **APEX: Learning Adaptive High-Platform Traversal for Humanoid Robots** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11143) | — |
-| 2026 | **CMoE: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03067) | [GitHub](https://github.com/Anonymous-ICRA2026/Anonymous-ICRA2026.github.io) |
-| 2024 | **DreamWaQ++: Obstacle-Aware Quadrupedal Locomotion With Resilient Multi-Modal Reinforcement Learning** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.19709) | — |
-| 2025 | **Robust Reinforcement Learning-Based Locomotion for Resource-Constrained Quadrupeds with Exteroceptive Sensing** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.12537) | [GitHub](https://github.com/ETH-PBL/elmap-rl-controller) |
-| 2026 | **CMR: Contractive Mapping Embeddings for Robust Humanoid Locomotion on Unstructured Terrains** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.03511) | — |
-| 2026 | **PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.17440) | — |
-| 2026 | **FocusNav: Spatial Selective Attention with Waypoint Guidance for Humanoid Local Navigation** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.12790) | — |
-| 2026 | **FastStair: Learning to Run Up Stairs with Humanoid Robots** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.10365) | — |
-| 2026 | **Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.06286) | — |
-| 2025 | **Gait-Adaptive Perceptive Humanoid Locomotion with Real-Time Under-Base Terrain Reconstruction** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.07464) | — |
-| 2025 | **PPL: Point Cloud Supervised Proprioceptive Locomotion Reinforcement Learning for Legged Robots in Crawl Spaces** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.09950) | — |
-| 2025 | **MARG: MAstering Risky Gap Terrains for Legged Robots with Elevation Mapping** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.20036) | — |
-| 2025 | **Contrastive Representation Learning for Robust Sim-to-Real Transfer of Adaptive Humanoid Locomotion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.12858) | — |
-| 2025 | **Omni-Perception: Omnidirectional Collision Avoidance for Legged Locomotion in Dynamic Environments** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.19214) | [GitHub](https://github.com/aCodeDog/OmniPerception) |
-| 2025 | **Attention-Based Map Encoding for Learning Generalized Legged Locomotion** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.09588) | — |
-| 2025 | **VB-Com: Learning Vision-Blind Composite Humanoid Locomotion Against Deficient Perception** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.14814) | — |
-| 2025 | **BeamDojo: Learning Agile Humanoid Locomotion on Sparse Footholds** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.10363) | — |
-| 2025 | **Learning Perceptive Humanoid Locomotion over Challenging Terrain** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.00692) | — |
-| 2024 | **Walking with Terrain Reconstruction: Learning to Traverse Risky Sparse Footholds** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.15692) | — |
-| 2024 | **TRIP: Terrain Traversability Mapping With Risk-Aware Prediction for Enhanced Online Quadrupedal Robot Navigation** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.17134) | — |
-| 2024 | **Learning Humanoid Locomotion with Perceptive Internal Model** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.14386) | — |
-| 2023 | **Learning Agile Locomotion on Risky Terrains** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.10484) | — |
-| 2024 | **Pixel to Elevation: Learning to Predict Elevation Maps at Long Range using Images for Autonomous Offroad Navigation** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.17484) | — |
-| 2024 | **CaT: Constraints as Terminations for Legged Locomotion Reinforcement Learning** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.18765) | — |
-| 2024 | **Learning to walk in confined spaces using 3D representation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.00187) | — |
-| 2023 | **Perceptive Locomotion through Whole-Body MPC and Optimal Region Selection** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.08926) | — |
-| 2023 | **DTC: Deep Tracking Control** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.15462) | [GitHub](https://github.com/priest-yang/Deep-Tracking-Control) |
-| 2023 | 🌟️ **MEM: Multi-Modal Elevation Mapping for Robotics and Learning** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.16818) | — |
-| 2022 | **Perceptive Locomotion through Nonlinear Model Predictive Control** | [arXiv 2022.08](https://www.alphaxiv.org/abs/2208.08373) | — |
-| 2022 | **Neural Scene Representation for Locomotion on Structured Terrain** | [arXiv 2022.06](https://www.alphaxiv.org/abs/2206.08077) | — |
-| 2021 | **Learning Perceptual Locomotion on Uneven Terrains using Sparse Visual Observations** | [arXiv 2021.09](https://www.alphaxiv.org/abs/2109.14026) | — |
-| 2020 | **RLOC: Terrain-Aware Legged Locomotion using Reinforcement Learning and Optimal Control** | [arXiv 2020.12](https://www.alphaxiv.org/abs/2012.03094) | — |
-| 2022 | 🌟️ **Elevation Mapping for Locomotion and Navigation using GPU** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.12876) | — |
-| 2022 | 🌟️ **Learning robust perceptive locomotion for quadrupedal robots in the wild** | [arXiv 2022.01](https://www.alphaxiv.org/abs/2201.08117) | [GitHub](https://github.com/awesomericky/quadruped-robot-belief-encoder) |
-| 2020 | 🌟️ **Learning Quadrupedal Locomotion over Challenging Terrain** | [arXiv 2020.10](https://www.alphaxiv.org/abs/2010.11251) | [GitHub](https://github.com/leggedrobotics/learning_quadrupedal_locomotion_over_challenging_terrain_supplementary) |
-| 2020 | **Motion Planning for Quadrupedal Locomotion: Coupled Planning, Terrain Mapping and Whole-Body Control** | [arXiv 2020.03](https://www.alphaxiv.org/abs/2003.05481) | — |
-|  |  |  | [Back to top ↑](#table-of-contents) |
-
-### 3.2.2 Depth Locomotion
-
-| Year | Title | Paper | GitHub |
-|:----:|-------|-------|--------|
-| 2026 | **StairMaster: Learning to Conquer Risky Hollow Stairs for Agile Quadrupedal Robots** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.25765) | — |
-| 2026 | **CReF: Cross-modal and Recurrent Fusion for Depth-conditioned Humanoid Locomotion** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.29452) | [GitHub](https://github.com/cometlogic/cref.github.io) |
-| 2026 | **PUMA: Perception-driven Unified Foothold Prior for Mobility Augmented Quadruped Parkour** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.15995) | — |
-| 2025 | **KiVi: Kinesthetic-Visuospatial Integration for Dynamic and Safe Egocentric Legged Locomotion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.23650) | — |
-| 2026 | **CTS-MoE: Implicit Terrain Adaptation via Mixture-of-Experts for Perceptive Locomotion** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.19633) | — |
-| 2026 | **ParkourFormer: Integrating Predictive Supervision and Sequence Modeling into Parkour Locomotion** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.25782) | — |
-| 2026 | **CoRe-MoE: Contrastive Reweighted Mixture of Experts for Multi-Terrain Humanoid Locomotion with Gait Adaptation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.04718) | — |
-| 2026 | **X-Loco: Towards Generalist Humanoid Locomotion Control via Synergetic Policy Distillation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03733) | — |
-| 2026 | **MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.10288) | — |
-| 2026 | **SSR: Scaling Surefooted and Symmetric Humanoid Traversal to the Open World** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.30770) | — |
-| 2026 | **PRIOR: Perceptive Learning for Humanoid Locomotion with Reference Gait Priors** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.18979) | — |
-| 2026 | **GeoLoco: Leveraging 3D Geometric Priors from Visual Foundation Model for Robust RGB-Only Humanoid Locomotion** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.07624) | [GitHub](https://github.com/liuyufei-nubot/GeoLoco) |
-| 2026 | **RPL: Learning Robust Humanoid Perceptive Locomotion on Challenging Terrains** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.03002) | — |
-| 2026 | 🌟️ **TTT-Parkour: Rapid Test-Time Training for Perceptive Robot Parkour** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.02331) | — |
-| 2026 | 🌟️ **Hiking in the Wild: A Scalable Perceptive Parkour Framework for Humanoids** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.07718) | — |
-| 2026 | **Locomotion Beyond Feet** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.03607) | [GitHub](https://github.com/locomotion-beyond-feet/locomotion-beyond-feet.github.io) |
-| 2025 | **START: Traversing Sparse Footholds with Terrain Reconstruction** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.13153) | — |
-| 2025 | **DPL: Depth-only Perceptive Humanoid Locomotion via Realistic Depth Synthesis and Cross-Attention Terrain Reconstruction** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.07152) | — |
-| 2025 | **RENet: Fault-Tolerant Motion Control for Quadruped Robots via Redundant Estimator Networks under Visual Collapse** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.09283) | — |
-| 2025 | **LocoTouch: Learning Dynamic Quadrupedal Transport with Tactile Sensing** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.23175) | [GitHub](https://github.com/linchangyi1/LocoTouch) |
-| 2025 | **MoRE: Mixture of Residual Experts for Humanoid Lifelike Gaits Learning on Complex Terrains** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.08840) | [GitHub](https://github.com/TeleHuman/MoRE) |
-| 2025 | **Parkour in the Wild: Learning a General and Extensible Agile Locomotion Policy Using Multi-expert Distillation and RL Fine-tuning** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.11164) | — |
-| 2025 | **Learning Diverse Natural Behaviors for Enhancing the Agility of Quadrupedal Robots** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.09979) | [GitHub](https://github.com/NJU-RLC/quadrupedal-agility) |
-| 2025 | **Let Humanoids Hike! Integrative Skill Development on Complex Trails** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.06218) | — |
-| 2024 | **SARO: Space-Aware Robot System for Terrain Crossing via Vision-Language Model** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.16412) | — |
-| 2024 | **MOVE: Multi-skill Omnidirectional Legged Locomotion with Limited View in 3D Environments** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.03353) | — |
-| 2024 | **Real-Time Polygonal Semantic Mapping for Humanoid Robot Stair Climbing** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.01919) | — |
-| 2024 | **Eurekaverse: Environment Curriculum Generation via Large Language Models** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.01775) | [GitHub](https://github.com/eureka-research/eurekaverse) |
-| 2024 | **Humanoid Parkour Learning** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.10759) | — |
-| 2024 | **Agile Continuous Jumping in Discontinuous Terrains** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.10923) | — |
-| 2024 | **PIE: Parkour with Implicit-Explicit Learning Framework for Legged Robots** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.13740) | — |
-| 2023 | **Learning Vision-Based Bipedal Locomotion for Challenging Terrain** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.14594) | — |
-| 2024 | **Agile But Safe: Learning Collision-Free High-Speed Legged Locomotion** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.17583) | [GitHub](https://github.com/LeCAR-Lab/ABS) |
-| 2023 | 🌟️ **Extreme Parkour with Legged Robots** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.14341) | [GitHub](https://github.com/chengxuxin/extreme-parkour) |
-| 2023 | 🌟️ **Robot Parkour Learning** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.05665) | [GitHub](https://github.com/ZiwenZhuang/parkour) |
-| 2023 | **Event-based Agile Object Catching with a Quadrupedal Robot** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.17479) | — |
-| 2022 | **Learning to Walk by Steering: Perceptive Quadrupedal Locomotion in Dynamic Environments** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.09233) | [GitHub](https://github.com/UT-Austin-RPL/PRELUDE) |
-| 2022 | 🌟️ **Legged Locomotion in Challenging Terrains using Egocentric Vision** | [arXiv 2022.11](https://www.alphaxiv.org/abs/2211.07638) | — |
-| 2022 | 🌟️ **Learning Visual Locomotion with Cross-Modal Supervision** | [arXiv 2022.11](https://www.alphaxiv.org/abs/2211.03785) | [GitHub](https://github.com/antonilo/vision_locomotion) |
-| 2022 | **Creating a Dynamic Quadrupedal Robotic Goalkeeper with Reinforcement Learning** | [arXiv 2022.10](https://www.alphaxiv.org/abs/2210.04435) | — |
-| 2021 | **Vision-Guided Quadrupedal Locomotion in the Wild with Multi-Modal Delay Randomization** | [arXiv 2021.09](https://www.alphaxiv.org/abs/2109.14549) | — |
-| 2021 | 🌟️ **Learning Vision-Guided Quadrupedal Locomotion End-to-End with Cross-Modal Transformers** | [arXiv 2021.07](https://www.alphaxiv.org/abs/2107.03996) | [GitHub](https://github.com/Mehooz/vision4leg) |
-| 2021 | **Charge Radius of Neutron-deficient $^{54}$Ni and Symmetry Energy Constraints Using the Difference in Mirror Pair Charge Radii** | [arXiv 2021.06](https://www.alphaxiv.org/abs/2106.10378) | — |
-|  |  |  | [Back to top ↑](#table-of-contents) |
+- [6.3.1 Elevation Map Locomotion](README.md#631-elevation-map-locomotion)
+- [6.3.2 Depth Locomotion](README.md#632-depth-locomotion)
+- [6.3.3 Parkour](README.md#633-parkour)
+- [6.3.4 Real2Sim](README.md#634-real2sim)
 
 ## 3.3 Navigation Locomotion
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.12860) | — |
 | 2026 | **GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.10449) | — |
 | 2026 | **Terrain Consistent Reference-Guided RL for Humanoid Navigation Autonomy** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.15517) | — |
 | 2026 | **DreamFlow: Local Navigation Beyond Observation via Conditional Flow Matching in the Latent Space** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.02976) | — |
 | 2026 | **SEA-Nav: Efficient Policy Learning for Safe and Agile Quadruped Navigation in Cluttered Environments** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.09460) | [GitHub](https://github.com/11chens/SEA-Nav-Code) |
+| 2026 | **FocusNav: Spatial Selective Attention with Waypoint Guidance for Humanoid Local Navigation** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.12790) | — |
 | 2025 | **JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.22548) | [GitHub](https://github.com/MIV-XJTU/JanusVLN) |
 | 2026 | **UEREBot: Learning Safe Quadrupedal Locomotion under Unstructured Environments and High-Speed Dynamic Obstacles** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.07363) | — |
 | 2026 | **Large-Scale Autonomous Gas Monitoring for Volcanic Environments: A Legged Robot on Mount Etna** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.07362) | — |
 | 2026 | **Collision-Free Humanoid Traversal in Cluttered Indoor Scenes** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.16035) | — |
 | 2025 | **AutoOdom: Learning Auto-regressive Proprioceptive Odometry for Legged Locomotion** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.18857) | — |
 | 2025 | **InEKFormer: A Hybrid State Estimator for Humanoid Robots** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.16306) | — |
+| 2025 | **Let Humanoids Hike! Integrative Skill Development on Complex Trails** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.06218) | — |
 | 2025 | **COMPASS: Cross-embodiment Mobility Policy via Residual RL and Skill Synthesis** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.16372) | — |
 | 2025 | **APREBot: Active Perception System for Reflexive Evasion Robot** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.24733) | — |
 | 2025 | **Spatially-Enhanced Recurrent Memory for Long-Range Mapless Navigation via End-to-End Reinforcement Learning** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.05997) | — |
 | 2025 | **Hand-Eye Autonomous Delivery: Learning Humanoid Navigation, Locomotion and Reaching** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.03068) | [GitHub](https://github.com/Stanford-TML/HEAD_release) |
 | 2025 | **FOCI: Trajectory Optimization on Gaussian Splats** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.08510) | — |
 | 2025 | **Humanoid Occupancy: Enabling A Generalized Multimodal Occupancy Perception System on Humanoid Robots** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2507.20217) | [GitHub](https://github.com/Open-X-Humanoid/Humanoid-Occupancy) |
+| 2024 | **TRIP: Terrain Traversability Mapping With Risk-Aware Prediction for Enhanced Online Quadrupedal Robot Navigation** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.17134) | — |
 | 2024 | **X-MOBILITY: End-To-End Generalizable Navigation via World Modeling** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.17491) | [GitHub](https://github.com/NVlabs/X-MOBILITY) |
 | 2024 | **SF-TIM: A Simple Framework for Enhancing Quadrupedal Robot Jumping Agility by Combining Terrain Imagination and Measurement** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.00486) | — |
 | 2025 | **High-speed control and navigation for quadrupedal robots on complex and discrete terrain** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.02835) | — |
@@ -234,7 +144,10 @@
 | 2024 | **NaVILA: Legged Robot Vision-Language-Action Model for Navigation** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.04453) | [GitHub](https://github.com/AnjieCheng/NaVILA) |
 | 2024 | **Traversability-Aware Legged Navigation by Learning from Real-World Visual Data** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.10621) | — |
 | 2024 | **State Estimation Transformers for Agile Legged Locomotion** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.13496) | — |
+| 2024 | **SARO: Space-Aware Robot System for Terrain Crossing via Vision-Language Model** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.16412) | — |
 | 2024 | **Learning Semantic Traversability with Egocentric Video and Automated Annotation Strategy** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.02989) | — |
+| 2024 | **Pixel to Elevation: Learning to Predict Elevation Maps at Long Range using Images for Autonomous Offroad Navigation** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.17484) | — |
+| 2023 | **Active Visual Localization for Multi-Agent Collaboration: A Data-Driven Approach** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.02650) | — |
 | 2023 | 🌟️ **ViPlanner: Visual Semantic Imperative Learning for Local Navigation** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.00982) | [GitHub](https://github.com/leggedrobotics/viplanner) |
 | 2024 | **Learning Robust Autonomous Navigation and Locomotion for Wheeled-Legged Robots** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.01792) | — |
 | 2024 | **Wild Visual Navigation: Fast Traversability Learning via Pre-Trained Models and Online Self-Supervision** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.07110) | [GitHub](https://github.com/leggedrobotics/wild_visual_navigation) |
@@ -249,6 +162,7 @@
 | 2023 | **Barkour: Benchmarking Animal-level Agility with Quadruped Robots** | [arXiv 2023.05](https://www.alphaxiv.org/abs/2305.14654) | — |
 | 2023 | **ArtPlanner: Robust Legged Robot Navigation in the Field** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.01420) | — |
 | 2022 | **Advanced Skills by Learning Locomotion and Local Navigation End-to-End** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.12827) | — |
+| 2022 | **Learning to Walk by Steering: Perceptive Quadrupedal Locomotion in Dynamic Environments** | [arXiv 2022.09](https://www.alphaxiv.org/abs/2209.09233) | [GitHub](https://github.com/UT-Austin-RPL/PRELUDE) |
 | 2021 | **Coupling Vision and Proprioception for Navigation of Legged Robots** | [arXiv 2021.12](https://www.alphaxiv.org/abs/2112.02094) | [GitHub](https://github.com/MarkFzp/navigation-locomotion) |
 | 2022 | **Learning Forward Dynamics Model and Informed Trajectory Sampler for Safe Quadruped Navigation** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.08647) | [GitHub](https://github.com/awesomericky/complex-env-navigation) |
 | 2022 | **Concurrent Training of a Control Policy and a State Estimator for Dynamic and Robust Legged Locomotion** | [arXiv 2022.02](https://www.alphaxiv.org/abs/2202.05481) | — |
@@ -313,7 +227,6 @@
 | 2025 | **Diffusion Forcing for Multi-Agent Interaction Sequence Modeling** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.17900) | [GitHub](https://github.com/Von31/MAGNet-code) |
 | 2026 | **RoboStriker: Hierarchical Decision-Making for Autonomous Humanoid Boxing** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.22517) | — |
 | 2025 | **It Takes Two: Learning Interactive Whole-Body Control Between Humanoid Robots** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.10206) | [GitHub](https://github.com/ZuhongLIU/Harmanoid) |
-| 2025 | **Toward Real-World Cooperative and Competitive Soccer with Quadrupedal Robot Teams** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.13834) | — |
 | 2024 | **Learning Decentralized Multi-Biped Control for Payload Transport** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.17279) | [GitHub](https://github.com/osudrl/decentralized_multibiped_controller) |
 | 2024 | **MQE: Unleashing the Power of Interaction with Multi-agent Quadruped Environment** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.16015) | [GitHub](https://github.com/ziyanx02/multiagent-quadruped-environment) |
 | 2025 | **A Framework for Scalable Heterogeneous Multi-Agent Adversarial Reinforcement Learning in IsaacLab** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.01264) | [GitHub](https://github.com/DIRECTLab/IsaacLab-HARL) |

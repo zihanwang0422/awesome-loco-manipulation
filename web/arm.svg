@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" fill="none">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" stroke="#94efe2" stroke-width=".6" opacity=".25"/></pattern>
+ <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".4" stop-color="white"/></linearGradient>
+ <mask id="mask"><rect width="500" height="200" fill="url(#fade)"/></mask>
+ <g id="joint"><circle r="25" fill="#0f514d"/><circle r="20"/><circle r="11" fill="#276e65"/><circle r="5"/><path d="M-16 0h32M0-16v32" stroke-dasharray="3 3"/></g>
+</defs>
+<rect width="500" height="200" fill="url(#grid)" mask="url(#mask)"/>
+<g stroke="#7ce9d3" opacity=".65" stroke-width="1"><path d="M80 150h413M180 15v176M320 2v191M100 48h399M409 2v193" stroke-dasharray="3 6"/>
+<circle cx="320" cy="48" r="96" stroke-dasharray="3 4"/><path d="M44 177A285 285 0 0 1 480 32M174 189A166 166 0 0 1 381 3"/>
+<circle cx="407" cy="150" r="75"/><circle cx="407" cy="150" r="68" stroke-dasharray="1 6"/></g>
+<g stroke="#9bf0d5" stroke-width="1.45" stroke-linejoin="round" fill="#104f4d">
+<path d="M359 203v-14l11-6h75l12 6v14zM360 190h95M375 183l10-33h45l12 33z"/>
+<path d="M392 164 303 65l33-31 91 100z" fill="#19635b"/>
+<path d="m392 146-67-77 9-9 68 77zM354 66l44 50M372 89l-8 7m16 2-8 7m16 2-8 7"/>
+<use href="#joint" x="407" y="150"/><use href="#joint" x="320" y="48"/>
+<path d="m314 31-127 29-1 27 137-22a17 17 0 1 0-9-34z" fill="#185c54"/>
+<path d="m295 42-90 20 2 13 90-16zM218 66l59-13"/>
+<circle cx="319" cy="48" r="9" fill="#287d69"/><path d="M314 48h10m-5-5v10"/>
+<g transform="translate(183 74) rotate(31)">
+<rect x="-12" y="2" width="24" height="35" rx="4"/><use href="#joint" transform="scale(.72)"/>
+<rect x="-17" y="29" width="34" height="9" rx="2"/><path d="M-12 38h24v10h-24zM-10 48l-10 11 5 14h5l-2-12 8-7v-6zm20 0 10 11-5 14h-5l2-12-8-7v-6z"/>
+</g></g>
+<g stroke="#cffb8f" stroke-width="1.6"><path d="m140 145 12 7-12 7-12-7zM128 152v13l12 7 12-7v-13m-12 7v13"/><circle cx="140" cy="158" r="23" stroke-dasharray="2 5"/><path d="M98 158h17m25 20v12"/></g>
+</svg>
