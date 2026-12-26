@@ -23,7 +23,8 @@ const repo='https://github.com/zihanwang0422/awesome-loco-manipulation';
 const expanded=new Set(),pending=new Set();
 const icons={all:'all',papers:'day',projects:'github'};
 let monthly=new URLSearchParams(location.search).get('period')==='2026-12', onlyNew=false;
-let mode='all', section='', filter='', limit=30, db, branches;
+const pageSize=50;
+let mode='all', section='', filter='', currentPage=1, db, branches;
 const family={'1.2':'Data & Benchmarks','1.3':'Learning-Based · RL / IL','1.6':'Foundation Models · VLA','2.6':'Texture','6.2':'Loco-Manipulation','6.3':'Real2Sim & Parkour','7.4':'MimicGen'};
 const theme=()=>document.documentElement.dataset.theme==='dark'?'dark':'light';
 function themeButton(){
@@ -164,8 +165,23 @@ function projectCard(p){
   });
   return '<article class="project"><h3>'+link(url,esc(p.repo))+'</h3>'+entries.join('')+'</article>';
 }
-function refresh(more=false){
-  if(more!==true)limit=30;
+function pagination(page,total){
+  const bar=$('pagination');
+  bar.hidden=total<2;
+  if(bar.hidden){bar.replaceChildren();return}
+  // Keep the first and last pages visible and use at most seven slots.
+  let pages;
+  if(total<=7)pages=Array.from({length:total},(_,i)=>i+1);
+  else if(page<=4)pages=[1,2,3,4,5,null,total];
+  else if(page>=total-3)pages=[1,null,total-4,total-3,total-2,total-1,total];
+  else pages=[1,null,page-1,page,page+1,null,total];
+  const prev='<button aria-label="上一页" data-page="'+(page-1)+'" '+(page===1?'disabled':'')+'>'+icon('chevron',16)+'<span>上一页</span></button>';
+  const next='<button aria-label="下一页" data-page="'+(page+1)+'" '+(page===total?'disabled':'')+'><span>下一页</span>'+icon('chevron',16)+'</button>';
+  const buttons=pages.map(n=>n===null?'<span aria-hidden="true">…</span>':
+    '<button data-page="'+n+'" aria-label="第 '+n+' 页"'+(n===page?' aria-current="page"':'')+'>'+n+'</button>');
+  bar.innerHTML=prev+buttons.join('')+next;
+}
+function refresh(requestedPage=1){
   const query=$('query').value.trim().toLowerCase().split(/\s+/);
   const code=$('code').getAttribute('aria-pressed')==='true';
   const repos=mode==='projects';
@@ -181,9 +197,12 @@ function refresh(more=false){
   $('filters').innerHTML=mode==='all'?'':['','RUA','Manipulation','Dex Hand','Humanoid'].map(t=>`<button data-topic="${t}" aria-pressed="${filter===t}">${t||'全部方向'}</button>`).join('');
   $('hint').textContent=section?'当前分类 · '+(family[section]||db.groups[Number(section)-1]||label(section)):mode==='papers'?'点击收藏入库，论文将加入对应的研究方向。':'';
   $('query').placeholder=repos?'搜索仓库、主题或更新内容':'搜索标题、arXiv ID、主题或仓库';
-  $('count').textContent=number(rows.length)+' 条';
-  $('list').innerHTML=rows.slice(0,limit).map(repos?projectCard:card).join('')||'<div class="empty">没有符合条件的条目</div>';
-  $('more').hidden=rows.length<=limit;
+  const total=Math.ceil(rows.length/pageSize);
+  currentPage=Math.max(1,Math.min(requestedPage,total));
+  const start=(currentPage-1)*pageSize;
+  $('count').textContent=number(rows.length)+' 条'+(total>1?' · 第 '+currentPage+' / '+total+' 页':'');
+  $('list').innerHTML=rows.slice(start,start+pageSize).map(repos?projectCard:card).join('')||'<div class="empty">没有符合条件的条目</div>';
+  pagination(currentPage,total);
 }
 let noticeExpiry;
 function notice(message,timeout=0){
@@ -205,18 +224,18 @@ async function collect(b){
     $('notice').scrollIntoView({block:'nearest'});
     b.disabled=false;b.textContent='重试收藏';return;
   }
-  pending.add(key);refresh(true);
+  pending.add(key);refresh(currentPage);
   notice('收藏请求已提交，正在等待 GitHub 写入。'+link(repo+'/actions/workflows/save.yml','查看进度'));
   for(let i=0;i<18;i++){
     await new Promise(resolve=>setTimeout(resolve,7000));
     try{
       const data=await getData(true);
       if(data.papers.concat(data.december||[]).some(p=>p.saveKey===key&&p.included)){
-        populate(data);pending.delete(key);navigation();refresh(true);notice('已加入正式清单。',6000);return;
+        populate(data);pending.delete(key);navigation();refresh(currentPage);notice('已加入正式清单。',6000);return;
       }
     }catch{}
   }
-  pending.delete(key);refresh(true);
+  pending.delete(key);refresh(currentPage);
   notice('尚未确认写入结果。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
 }
 async function getData(fresh=false){
@@ -247,8 +266,8 @@ function populate(data){
 async function start(){
   document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon));
   populate(await getData());
-  $('query').oninput=refresh;
-  $('paperType').onchange=refresh;
+  $('query').oninput=()=>refresh();
+  $('paperType').onchange=()=>refresh();
   $('week').onclick=()=>{monthly=false;showPeriod()};
   $('dec').onclick=()=>{monthly=true;showPeriod()};
   $('unread').onclick=()=>{
@@ -258,7 +277,13 @@ async function start(){
   };
   $('filters').onclick=e=>{const b=e.target.closest('[data-topic]');if(b){filter=b.dataset.topic;refresh()}};
   $('code').onclick=()=>{$('code').setAttribute('aria-pressed',$('code').getAttribute('aria-pressed')!=='true');refresh()};
-  $('more').onclick=()=>{limit+=30;refresh(true)};
+  $('pagination').onclick=e=>{
+    const b=e.target.closest('button[data-page]');
+    if(!b||b.disabled||b.hasAttribute('aria-current'))return;
+    refresh(Number(b.dataset.page));
+    $('heading').focus({preventScroll:true});
+    $('heading').scrollIntoView({block:'start'});
+  };
   $('list').onclick=e=>{const b=e.target.closest('[data-save]');if(b&&!b.disabled)collect(b)};
   document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('query')){e.preventDefault();$('query').focus()}});
   const q=new URLSearchParams(location.search);

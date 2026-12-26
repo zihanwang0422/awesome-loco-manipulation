@@ -20,7 +20,7 @@
 <aside><button id="all" class="nav"></button><button id="papers" class="nav"></button><button id="projects" class="nav"></button>
 <h2 id="directions">研究方向</h2><nav id="groups"></nav></aside>
 <section class="content">
-<div class="heading"><h2 id="heading">全部文献</h2><span id="count" aria-live="polite"></span><span id="range"></span></div>
+<div class="heading"><h2 id="heading" tabindex="-1">全部文献</h2><span id="count" aria-live="polite"></span><span id="range"></span></div>
 <div id="periods" hidden>
 <div role="group" aria-label="论文时间范围"><button id="week" aria-pressed="true">近七天</button><button id="dec" aria-pressed="false">2026 年 12 月</button></div>
 <div><select id="paperType" aria-label="稿件类型">
@@ -32,8 +32,8 @@
 
 <button id="code" aria-pressed="false"><span data-icon="github"></span>有代码</button>
 </div>
-<div id="filters"></div><div id="hint"></div><div id="notice" role="status" hidden></div><div id="list" aria-live="polite"></div>
-<button id="more" hidden>加载更多</button>
+<div id="filters"></div><div id="hint"></div><div id="notice" role="status" hidden></div><div id="list"></div>
+<nav id="pagination" aria-label="结果分页" hidden></nav>
 </section></div>
 <footer>Awesome Loco-Manipulation <a href="https://github.com/zihanwang0422/awesome-loco-manipulation/blob/main/PROJECTS.md">每周开源项目</a></footer>
 </main>
