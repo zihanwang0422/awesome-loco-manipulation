@@ -291,7 +291,7 @@
     "date": "2026-12-20",
     "time": "23:28",
     "kind": "版本发布",
-    "summary": "发布 lampos-rows-11974: the vision split's frame-ring bench · rows-11974.zip",
+    "summary": "发布 lampos-rows-11974: the vision split's frame-ring bench",
     "evidence": [
       "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-rows-11974"
     ],
@@ -538,7 +538,7 @@
     "date": "2026-12-20",
     "time": "22:39",
     "kind": "版本发布",
-    "summary": "发布 Go2 线搜索融合、逐世界双流和低开销调度 · pilot-both.zip、pilot-dual.zip、pilot-lean.zip、pilot-move.zip、pilot-ref.zip",
+    "summary": "发布 Go2 线搜索融合、逐世界双流和低开销调度",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-fuse-20261220"
     ],
@@ -1084,7 +1084,7 @@
     "date": "2026-12-20",
     "time": "21:15",
     "kind": "版本发布",
-    "summary": "发布 v4.1.2 · livingproof_robot-4.1.2-py3-none-any.whl",
+    "summary": "发布 v4.1.2",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-robot/releases/tag/v4.1.2"
     ],
@@ -1110,7 +1110,7 @@
     "date": "2026-12-20",
     "time": "21:05",
     "kind": "版本发布",
-    "summary": "发布 Pretrained Unitree G1 Walking Policy (13/13 Readiness Checks) · policy.onnx",
+    "summary": "发布 Pretrained Unitree G1 Walking Policy (13/13 Readiness Checks)",
     "evidence": [
       "https://github.com/plant7-arch/g1_rl/releases/tag/v1.0.2"
     ],
@@ -1357,9 +1357,22 @@
     "date": "2026-12-20",
     "time": "19:29",
     "kind": "版本发布",
-    "summary": "发布 v20.18.0 · livingproof_verifier-20.18.0-py3-none-any.whl",
+    "summary": "发布 v20.18.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.18.0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RLinf/RUAInfer",
+    "topic": "RUA",
+    "date": "2026-12-20",
+    "time": "19:22",
+    "kind": "代码更新",
+    "summary": "refactor(harnesses): organize rpent.py top-down with flat functions · ruainfer",
+    "evidence": [
+      "https://github.com/RLinf/RUAInfer/commit/6efe2b7d37d02c0ca2d1eca4f7f607ad85fde2ff"
     ],
     "resources": [],
     "scan": true
@@ -1513,7 +1526,7 @@
     "date": "2026-12-20",
     "time": "18:48",
     "kind": "版本发布",
-    "summary": "发布 v20.17.0 · livingproof_verifier-20.17.0-py3-none-any.whl",
+    "summary": "发布 v20.17.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.17.0"
     ],
@@ -1721,7 +1734,7 @@
     "date": "2026-12-20",
     "time": "17:53",
     "kind": "版本发布",
-    "summary": "发布 v20.16.0 · livingproof_verifier-20.16.0-py3-none-any.whl",
+    "summary": "发布 v20.16.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.16.0"
     ],
@@ -1747,7 +1760,7 @@
     "date": "2026-12-20",
     "time": "17:49",
     "kind": "版本发布",
-    "summary": "发布 v4.3.3 · livingproof_booster_t1-4.3.3-py3-none-any.whl",
+    "summary": "发布 v4.3.3",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.3.3"
     ],
@@ -1799,7 +1812,7 @@
     "date": "2026-12-20",
     "time": "17:45",
     "kind": "版本发布",
-    "summary": "发布 v4.3.2 · livingproof_booster_t1-4.3.2-py3-none-any.whl",
+    "summary": "发布 v4.3.2",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.3.2"
     ],
@@ -1968,7 +1981,7 @@
     "date": "2026-12-20",
     "time": "17:16",
     "kind": "版本发布",
-    "summary": "发布 v4.3.1 · livingproof_booster_t1-4.3.1-py3-none-any.whl",
+    "summary": "发布 v4.3.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.3.1"
     ],
@@ -1994,7 +2007,7 @@
     "date": "2026-12-20",
     "time": "17:09",
     "kind": "版本发布",
-    "summary": "发布 Go2 逐环境加速 · 分步合并、Newton 融合与 V3 动态补位 · sm-serial.zip、sm-shared.zip、sm-fused.zip、layout-shared.zip、layout-move.zip、layo…",
+    "summary": "发布 Go2 逐环境加速 · 分步合并、Newton 融合与 V3 动态补位",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-accel-20261220"
     ],
@@ -2202,7 +2215,7 @@
     "date": "2026-12-20",
     "time": "16:17",
     "kind": "版本发布",
-    "summary": "发布 v4.3.0 · livingproof_booster_t1-4.3.0-py3-none-any.whl",
+    "summary": "发布 v4.3.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.3.0"
     ],
@@ -2319,7 +2332,7 @@
     "date": "2026-12-20",
     "time": "16:02",
     "kind": "版本发布",
-    "summary": "发布 Go2 公共时钟和 Newton 尾部求解 · 训练与独立控制评测 · sm-gray.zip、sm-joint.zip、sm-groups.zip",
+    "summary": "发布 Go2 公共时钟和 Newton 尾部求解 · 训练与独立控制评测",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-joint-20261220"
     ],
@@ -2488,7 +2501,7 @@
     "date": "2026-12-20",
     "time": "15:23",
     "kind": "版本发布",
-    "summary": "发布 Go2 加速 · 求解器、动态预算与共享调度 · pulse-solo.zip、pulse-batch.zip、pulse-coarse.zip、pulse-fine.zip、pulse-period.zip…",
+    "summary": "发布 Go2 加速 · 求解器、动态预算与共享调度",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-speed-20261220"
     ],
@@ -2722,7 +2735,7 @@
     "date": "2026-12-20",
     "time": "14:20",
     "kind": "版本发布",
-    "summary": "发布 v5.3.0 · livingproof_unitree_g1-5.3.0-py3-none-any.whl",
+    "summary": "发布 v5.3.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.3.0"
     ],
@@ -2748,7 +2761,7 @@
     "date": "2026-12-20",
     "time": "14:15",
     "kind": "版本发布",
-    "summary": "发布 Go2 全身物理误差与风险、随机覆盖 · 2026-12-20 · pilots.zip",
+    "summary": "发布 Go2 全身物理误差与风险、随机覆盖 · 2026-12-20",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-go2-balance-20261220"
     ],
@@ -3151,7 +3164,7 @@
     "date": "2026-12-20",
     "time": "12:10",
     "kind": "版本发布",
-    "summary": "发布 GuiHand v0.1.4 · guihand-extension-v0.1.4.zip",
+    "summary": "发布 GuiHand v0.1.4",
     "evidence": [
       "https://github.com/bshx2024/guihand/releases/tag/v0.1.4"
     ],
@@ -3294,7 +3307,7 @@
     "date": "2026-12-20",
     "time": "11:20",
     "kind": "版本发布",
-    "summary": "发布 v4.2.0 · livingproof_booster_t1-4.2.0-py3-none-any.whl",
+    "summary": "发布 v4.2.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.2.0"
     ],
@@ -3307,7 +3320,7 @@
     "date": "2026-12-20",
     "time": "11:14",
     "kind": "版本发布",
-    "summary": "发布 v5.2.1 · livingproof_unitree_g1-5.2.1-py3-none-any.whl",
+    "summary": "发布 v5.2.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.2.1"
     ],
@@ -3372,7 +3385,7 @@
     "date": "2026-12-20",
     "time": "10:42",
     "kind": "版本发布",
-    "summary": "发布 v4.1.1 · livingproof_robot-4.1.1-py3-none-any.whl",
+    "summary": "发布 v4.1.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-robot/releases/tag/v4.1.1"
     ],
@@ -3411,7 +3424,7 @@
     "date": "2026-12-20",
     "time": "10:19",
     "kind": "版本发布",
-    "summary": "发布 GuiHand v0.1.3 · guihand-extension-v0.1.3.zip",
+    "summary": "发布 GuiHand v0.1.3",
     "evidence": [
       "https://github.com/bshx2024/guihand/releases/tag/v0.1.3"
     ],
@@ -3554,7 +3567,7 @@
     "date": "2026-12-20",
     "time": "09:36",
     "kind": "版本发布",
-    "summary": "发布 v4.1.0 · livingproof_booster_t1-4.1.0-py3-none-any.whl",
+    "summary": "发布 v4.1.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.1.0"
     ],
@@ -3567,7 +3580,7 @@
     "date": "2026-12-20",
     "time": "09:25",
     "kind": "版本发布",
-    "summary": "发布 v5.2.0 · livingproof_unitree_g1-5.2.0-py3-none-any.whl",
+    "summary": "发布 v5.2.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.2.0"
     ],
@@ -3619,7 +3632,7 @@
     "date": "2026-12-20",
     "time": "08:54",
     "kind": "版本发布",
-    "summary": "发布 GuiHand v0.1.2 · guihand-extension-v0.1.2.zip",
+    "summary": "发布 GuiHand v0.1.2",
     "evidence": [
       "https://github.com/bshx2024/guihand/releases/tag/v0.1.2"
     ],
@@ -3749,7 +3762,7 @@
     "date": "2026-12-20",
     "time": "07:17",
     "kind": "版本发布",
-    "summary": "发布 v4.1.0 · livingproof_robot-4.1.0-py3-none-any.whl",
+    "summary": "发布 v4.1.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-robot/releases/tag/v4.1.0"
     ],
@@ -3814,7 +3827,7 @@
     "date": "2026-12-20",
     "time": "07:01",
     "kind": "版本发布",
-    "summary": "发布 v5.1.0 · livingproof_unitree_g1-5.1.0-py3-none-any.whl",
+    "summary": "发布 v5.1.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.1.0"
     ],
@@ -3931,7 +3944,7 @@
     "date": "2026-12-20",
     "time": "05:36",
     "kind": "版本发布",
-    "summary": "发布 v20.15.0 · livingproof_verifier-20.15.0-py3-none-any.whl",
+    "summary": "发布 v20.15.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.15.0"
     ],
@@ -4022,7 +4035,7 @@
     "date": "2026-12-20",
     "time": "05:11",
     "kind": "版本发布",
-    "summary": "发布 v5.0.19 · livingproof_unitree_g1-5.0.19-py3-none-any.whl",
+    "summary": "发布 v5.0.19",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.0.19"
     ],
@@ -4087,7 +4100,7 @@
     "date": "2026-12-20",
     "time": "04:55",
     "kind": "版本发布",
-    "summary": "发布 v4.0.23 · livingproof_booster_t1-4.0.23-py3-none-any.whl",
+    "summary": "发布 v4.0.23",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.0.23"
     ],
@@ -4399,7 +4412,7 @@
     "date": "2026-12-20",
     "time": "03:31",
     "kind": "版本发布",
-    "summary": "发布 v4.0.22 · livingproof_booster_t1-4.0.22-py3-none-any.whl",
+    "summary": "发布 v4.0.22",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.0.22"
     ],
@@ -4412,7 +4425,7 @@
     "date": "2026-12-20",
     "time": "03:27",
     "kind": "版本发布",
-    "summary": "发布 v4.0.21 · livingproof_booster_t1-4.0.21-py3-none-any.whl",
+    "summary": "发布 v4.0.21",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.0.21"
     ],
@@ -4451,7 +4464,7 @@
     "date": "2026-12-20",
     "time": "02:41",
     "kind": "版本发布",
-    "summary": "发布 v5.0.18 · livingproof_unitree_g1-5.0.18-py3-none-any.whl",
+    "summary": "发布 v5.0.18",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.0.18"
     ],
@@ -4594,7 +4607,7 @@
     "date": "2026-12-20",
     "time": "01:32",
     "kind": "版本发布",
-    "summary": "发布 v20.14.2 · livingproof_verifier-20.14.2-py3-none-any.whl",
+    "summary": "发布 v20.14.2",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.14.2"
     ],
@@ -4646,7 +4659,7 @@
     "date": "2026-12-20",
     "time": "01:25",
     "kind": "版本发布",
-    "summary": "发布 v20.14.1 · livingproof_verifier-20.14.1-py3-none-any.whl",
+    "summary": "发布 v20.14.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.14.1"
     ],
@@ -4711,7 +4724,7 @@
     "date": "2026-12-20",
     "time": "01:13",
     "kind": "版本发布",
-    "summary": "发布 lampos-rows-11721 · camrows.zip、summary-fixed.py",
+    "summary": "发布 lampos-rows-11721",
     "evidence": [
       "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-rows-11721"
     ],

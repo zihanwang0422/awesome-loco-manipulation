@@ -785,7 +785,7 @@
     "date": "2026-12-23",
     "time": "22:15",
     "kind": "版本发布",
-    "summary": "发布 v4.6.0 · livingproof_booster_t1-4.6.0-py3-none-any.whl",
+    "summary": "发布 v4.6.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.6.0"
     ],
@@ -1136,7 +1136,7 @@
     "date": "2026-12-23",
     "time": "21:14",
     "kind": "版本发布",
-    "summary": "发布 v4.5.1 · livingproof_booster_t1-4.5.1-py3-none-any.whl",
+    "summary": "发布 v4.5.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.5.1"
     ],
@@ -1526,7 +1526,7 @@
     "date": "2026-12-23",
     "time": "20:24",
     "kind": "版本发布",
-    "summary": "发布 physical-ai-sdk-0.1.113rc13 · physical_ai_sdk-0.1.113rc13-py3-none-any.whl",
+    "summary": "发布 physical-ai-sdk-0.1.113rc13",
     "evidence": [
       "https://github.com/autonomous-ai/physical-ai/releases/tag/physical-ai-sdk-0.1.113rc13"
     ],
@@ -1682,7 +1682,7 @@
     "date": "2026-12-23",
     "time": "19:57",
     "kind": "版本发布",
-    "summary": "发布 v5.6.0 · livingproof_unitree_g1-5.6.0-py3-none-any.whl",
+    "summary": "发布 v5.6.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.6.0"
     ],
@@ -1864,7 +1864,7 @@
     "date": "2026-12-23",
     "time": "19:33",
     "kind": "版本发布",
-    "summary": "发布 v4.5.0 · livingproof_booster_t1-4.5.0-py3-none-any.whl",
+    "summary": "发布 v4.5.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.5.0"
     ],
@@ -1929,7 +1929,7 @@
     "date": "2026-12-23",
     "time": "19:25",
     "kind": "版本发布",
-    "summary": "发布 v5.5.0 · livingproof_unitree_g1-5.5.0-py3-none-any.whl",
+    "summary": "发布 v5.5.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.5.0"
     ],
@@ -2345,7 +2345,7 @@
     "date": "2026-12-23",
     "time": "17:49",
     "kind": "版本发布",
-    "summary": "发布 v5.4.1 · livingproof_unitree_g1-5.4.1-py3-none-any.whl",
+    "summary": "发布 v5.4.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.4.1"
     ],
@@ -2436,7 +2436,7 @@
     "date": "2026-12-23",
     "time": "17:37",
     "kind": "版本发布",
-    "summary": "发布 RoboRunDiff v0.2.1 · roborundiff-0.2.1-py3-none-any.whl",
+    "summary": "发布 RoboRunDiff v0.2.1",
     "evidence": [
       "https://github.com/remote-controlled-man/roborundiff/releases/tag/v0.2.1"
     ],
@@ -2566,7 +2566,7 @@
     "date": "2026-12-23",
     "time": "17:25",
     "kind": "版本发布",
-    "summary": "发布 v4.4.1 · livingproof_booster_t1-4.4.1-py3-none-any.whl",
+    "summary": "发布 v4.4.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.4.1"
     ],
@@ -2826,7 +2826,7 @@
     "date": "2026-12-23",
     "time": "16:42",
     "kind": "版本发布",
-    "summary": "发布 RoboRunDiff v0.2.0 · roborundiff-0.2.0-py3-none-any.whl",
+    "summary": "发布 RoboRunDiff v0.2.0",
     "evidence": [
       "https://github.com/remote-controlled-man/roborundiff/releases/tag/v0.2.0"
     ],
@@ -4737,7 +4737,7 @@
     "date": "2026-12-23",
     "time": "09:55",
     "kind": "版本发布",
-    "summary": "发布 v4.1.5 · livingproof_robot-4.1.5-py3-none-any.whl",
+    "summary": "发布 v4.1.5",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-robot/releases/tag/v4.1.5"
     ],
@@ -4789,7 +4789,7 @@
     "date": "2026-12-23",
     "time": "09:48",
     "kind": "版本发布",
-    "summary": "发布 RoboFidelity 512-update training, E12 and cooperative Warp diagnostics · pilot.zip、robots.zip",
+    "summary": "发布 RoboFidelity 512-update training, E12 and cooperative Warp diagnostics",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-long23-20261223"
     ],
@@ -4841,7 +4841,7 @@
     "date": "2026-12-23",
     "time": "09:32",
     "kind": "版本发布",
-    "summary": "发布 RetLens 0.16.2 · RetLens-0.16.2-win64.zip",
+    "summary": "发布 RetLens 0.16.2",
     "evidence": [
       "https://github.com/rlawlsgus/retarget-lens/releases/tag/v0.16.2"
     ],
@@ -4893,7 +4893,7 @@
     "date": "2026-12-23",
     "time": "09:22",
     "kind": "版本发布",
-    "summary": "发布 v4.4.0 · livingproof_booster_t1-4.4.0-py3-none-any.whl",
+    "summary": "发布 v4.4.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.4.0"
     ],
@@ -5010,7 +5010,7 @@
     "date": "2026-12-23",
     "time": "08:43",
     "kind": "版本发布",
-    "summary": "发布 v5.4.0 · livingproof_unitree_g1-5.4.0-py3-none-any.whl",
+    "summary": "发布 v5.4.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.4.0"
     ],
@@ -5218,7 +5218,7 @@
     "date": "2026-12-23",
     "time": "07:36",
     "kind": "版本发布",
-    "summary": "发布 Praxis v1.0 — Full 20-Clip YouTube Manipulation Demo Corpus · praxis_studio_bundle.zip",
+    "summary": "发布 Praxis v1.0 — Full 20-Clip YouTube Manipulation Demo Corpus",
     "evidence": [
       "https://github.com/silveremartin-dev/Praxis/releases/tag/v1.0-demo-corpus"
     ],
@@ -5231,7 +5231,7 @@
     "date": "2026-12-23",
     "time": "07:36",
     "kind": "版本发布",
-    "summary": "发布 Opsis v1.0 — Full 20-Clip Demo Corpus & Canonical 3D Object Library · opsis_studio_bundle.zip",
+    "summary": "发布 Opsis v1.0 — Full 20-Clip Demo Corpus & Canonical 3D Object Library",
     "evidence": [
       "https://github.com/silveremartin-dev/Opsis/releases/tag/v1.0-demo-corpus"
     ],
@@ -5439,7 +5439,7 @@
     "date": "2026-12-23",
     "time": "06:09",
     "kind": "版本发布",
-    "summary": "发布 v20.19.0 · livingproof_verifier-20.19.0-py3-none-any.whl",
+    "summary": "发布 v20.19.0",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.19.0"
     ],
@@ -6154,7 +6154,7 @@
     "date": "2026-12-23",
     "time": "01:15",
     "kind": "版本发布",
-    "summary": "发布 v1.0: eight dances · g1-dance-policies-v1.0.zip",
+    "summary": "发布 v1.0: eight dances",
     "evidence": [
       "https://github.com/binaryninja/g1-dance-policies/releases/tag/v1.0"
     ],
@@ -6245,7 +6245,7 @@
     "date": "2026-12-23",
     "time": "00:36",
     "kind": "版本发布",
-    "summary": "发布 Open Duck Mini, CADbuildr edition v0.1.0 · open-duck-mini-stl.zip、open-duck-mini-print-and-buy.zip、open-duck-mini-plates-3…",
+    "summary": "发布 Open Duck Mini, CADbuildr edition v0.1.0",
     "evidence": [
       "https://github.com/cadbuildr/open-duck-mini/releases/tag/v0.1.0"
     ],

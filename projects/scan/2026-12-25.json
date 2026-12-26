@@ -109,7 +109,7 @@
     "date": "2026-12-25",
     "time": "23:45",
     "kind": "版本发布",
-    "summary": "发布 Bionic Hand Lab v1.1.0 · Bionic-Hand-Lab-v1.1.0.zip",
+    "summary": "发布 Bionic Hand Lab v1.1.0",
     "evidence": [
       "https://github.com/evangel2022/Bionic-Hand-Lab/releases/tag/v1.1.0"
     ],
@@ -161,7 +161,7 @@
     "date": "2026-12-25",
     "time": "23:40",
     "kind": "版本发布",
-    "summary": "发布 v4.1.7 · livingproof_robot-4.1.7-py3-none-any.whl",
+    "summary": "发布 v4.1.7",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-robot/releases/tag/v4.1.7"
     ],
@@ -226,7 +226,7 @@
     "date": "2026-12-25",
     "time": "23:25",
     "kind": "版本发布",
-    "summary": "发布 v20.19.4 · livingproof_verifier-20.19.4-py3-none-any.whl",
+    "summary": "发布 v20.19.4",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.19.4"
     ],
@@ -707,7 +707,7 @@
     "date": "2026-12-25",
     "time": "21:25",
     "kind": "版本发布",
-    "summary": "发布 Bimanual VLA v2.0.0 · Desktop console and local ACT · join-act.sh",
+    "summary": "发布 Bimanual VLA v2.0.0 · Desktop console and local ACT",
     "evidence": [
       "https://github.com/SUNNYsyy2005/bimanual-vla/releases/tag/v2.0.0"
     ],
@@ -1019,7 +1019,7 @@
     "date": "2026-12-25",
     "time": "19:45",
     "kind": "版本发布",
-    "summary": "发布 v2026.12.25 · wuji-mjlab-v2026.12.25-assets.zip",
+    "summary": "发布 v2026.12.25",
     "evidence": [
       "https://github.com/wuji-technology/wuji-mjlab/releases/tag/v2026.12.25"
     ],
@@ -1266,7 +1266,7 @@
     "date": "2026-12-25",
     "time": "18:42",
     "kind": "版本发布",
-    "summary": "发布 ER-Sim Lab P6 RC3.1 · ER-Sim-Lab-P6-RC3.1.zip",
+    "summary": "发布 ER-Sim Lab P6 RC3.1",
     "evidence": [
       "https://github.com/evangel2022/ER-Sim-Lab/releases/tag/v0.6.1"
     ],
@@ -1435,7 +1435,7 @@
     "date": "2026-12-25",
     "time": "18:10",
     "kind": "版本发布",
-    "summary": "发布 Windows Standalone — Sim Lab · G1 Demo · Ant Train · g1_demo_windows_onedir.zip、ant_train_windows_onedir.zip、sim_lab_windows_onedir.…",
+    "summary": "发布 Windows Standalone — Sim Lab · G1 Demo · Ant Train",
     "evidence": [
       "https://github.com/yacutedev1/vkr/releases/tag/windows-standalone-latest"
     ],
@@ -1552,7 +1552,7 @@
     "date": "2026-12-25",
     "time": "17:52",
     "kind": "版本发布",
-    "summary": "发布 Ant Train Windows (latest) · ant_train_windows_onedir.zip",
+    "summary": "发布 Ant Train Windows (latest)",
     "evidence": [
       "https://github.com/yacutedev1/vkr/releases/tag/ant-train-latest"
     ],
@@ -1578,7 +1578,7 @@
     "date": "2026-12-25",
     "time": "17:49",
     "kind": "版本发布",
-    "summary": "发布 G1 Demo Windows (latest) · g1_demo_windows_onedir.zip",
+    "summary": "发布 G1 Demo Windows (latest)",
     "evidence": [
       "https://github.com/yacutedev1/vkr/releases/tag/g1-demo-latest"
     ],
@@ -2501,7 +2501,7 @@
     "date": "2026-12-25",
     "time": "14:46",
     "kind": "版本发布",
-    "summary": "发布 v5.6.3 · livingproof_unitree_g1-5.6.3-py3-none-any.whl",
+    "summary": "发布 v5.6.3",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.6.3"
     ],
@@ -2592,7 +2592,7 @@
     "date": "2026-12-25",
     "time": "14:23",
     "kind": "版本发布",
-    "summary": "发布 v4.6.2 · livingproof_booster_t1-4.6.2-py3-none-any.whl",
+    "summary": "发布 v4.6.2",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.6.2"
     ],
@@ -3086,7 +3086,7 @@
     "date": "2026-12-25",
     "time": "12:11",
     "kind": "版本发布",
-    "summary": "发布 v20.19.3 · livingproof_verifier-20.19.3-py3-none-any.whl",
+    "summary": "发布 v20.19.3",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.19.3"
     ],
@@ -3099,7 +3099,7 @@
     "date": "2026-12-25",
     "time": "12:09",
     "kind": "版本发布",
-    "summary": "发布 GuiHand v0.2.1 · guihand-extension-v0.2.1.zip",
+    "summary": "发布 GuiHand v0.2.1",
     "evidence": [
       "https://github.com/bshx2024/guihand/releases/tag/v0.2.1"
     ],
@@ -3323,6 +3323,19 @@
     "summary": "发布 lampOS lampos-lamp-voice-25517",
     "evidence": [
       "https://github.com/autonomous-ai/physical-ai/releases/tag/lampos-lamp-voice-25517"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RLinf/RUAInfer",
+    "topic": "RUA",
+    "date": "2026-12-25",
+    "time": "10:28",
+    "kind": "代码更新",
+    "summary": "feat(sglang): add DFlash2 + H100 TP=8 optimizations and preset (#30) · configs、ruainfer、tests",
+    "evidence": [
+      "https://github.com/RLinf/RUAInfer/commit/5cc0d5d6ec4e61d017947640bd7316b1384897a8"
     ],
     "resources": [],
     "scan": true
@@ -3632,7 +3645,7 @@
     "date": "2026-12-25",
     "time": "07:46",
     "kind": "版本发布",
-    "summary": "发布 FIGAROH 1.3.2 — Identification from CSV files · figaroh-1.3.2-py3-none-any.whl",
+    "summary": "发布 FIGAROH 1.3.2 — Identification from CSV files",
     "evidence": [
       "https://github.com/thanhndv212/figaroh-plus/releases/tag/v1.3.2"
     ],
@@ -3658,7 +3671,7 @@
     "date": "2026-12-25",
     "time": "07:42",
     "kind": "版本发布",
-    "summary": "发布 v0.8.0 — A bench drive to print, a sense of balance, and a faster simulator · robot-v0.8.0-stl.zip、robot_standin.xml、robot.xml",
+    "summary": "发布 v0.8.0 — A bench drive to print, a sense of balance, and a faster simulator",
     "evidence": [
       "https://github.com/displague/robot/releases/tag/v0.8.0"
     ],
@@ -3887,6 +3900,19 @@
     "scan": true
   },
   {
+    "repo": "DanielMcSheehy/zero-to-humanoid",
+    "topic": "Humanoid",
+    "date": "2026-12-25",
+    "time": "05:40",
+    "kind": "代码更新",
+    "summary": "Swerve drive and humanoid motor: time enough for one mouse · src",
+    "evidence": [
+      "https://github.com/DanielMcSheehy/zero-to-humanoid/commit/f8197f3184770382041aef14f210701f74ff71f9"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
     "repo": "autonomous-ai/physical-ai",
     "topic": "RUA",
     "date": "2026-12-25",
@@ -3918,7 +3944,7 @@
     "date": "2026-12-25",
     "time": "05:20",
     "kind": "版本发布",
-    "summary": "发布 v5.6.2 · livingproof_unitree_g1-5.6.2-py3-none-any.whl",
+    "summary": "发布 v5.6.2",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.6.2"
     ],
@@ -4009,7 +4035,7 @@
     "date": "2026-12-25",
     "time": "04:25",
     "kind": "版本发布",
-    "summary": "发布 v0.14.1 · pyrobosimulator-0.14.1-cp310-abi3-manylinux_2_28_aarch64.whl、pyrobosimulator-0.…",
+    "summary": "发布 v0.14.1",
     "evidence": [
       "https://github.com/Mullassery/PyRoboSimulator/releases/tag/v0.14.1"
     ],
@@ -4038,6 +4064,19 @@
     "summary": "feat(serve): open the catalog and its motions in a browser (#22) · pyproject.toml、src、tests",
     "evidence": [
       "https://github.com/berkeley-humanoids/lite-motion-retargeting/commit/d7a4a7efbc037b1e37667e0a54cab9c5bdc728d0"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "kubikayrakvr/g1-llm-control",
+    "topic": "Humanoid",
+    "date": "2026-12-25",
+    "time": "04:06",
+    "kind": "代码更新",
+    "summary": "Initial release · examples、experiments、patches",
+    "evidence": [
+      "https://github.com/kubikayrakvr/g1-llm-control/commit/9ea7ba96291a8cc9020d85131556f2efb6f2d960"
     ],
     "resources": [],
     "scan": true
@@ -4074,7 +4113,7 @@
     "date": "2026-12-25",
     "time": "03:48",
     "kind": "版本发布",
-    "summary": "发布 v4.6.1 · livingproof_booster_t1-4.6.1-py3-none-any.whl",
+    "summary": "发布 v4.6.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.6.1"
     ],
@@ -4295,7 +4334,7 @@
     "date": "2026-12-25",
     "time": "02:45",
     "kind": "版本发布",
-    "summary": "发布 v5.6.1 · livingproof_unitree_g1-5.6.1-py3-none-any.whl",
+    "summary": "发布 v5.6.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.6.1"
     ],

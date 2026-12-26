@@ -811,7 +811,7 @@
     "date": "2026-12-24",
     "time": "22:13",
     "kind": "版本发布",
-    "summary": "发布 v20.19.2 · livingproof_verifier-20.19.2-py3-none-any.whl",
+    "summary": "发布 v20.19.2",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.19.2"
     ],
@@ -1357,7 +1357,7 @@
     "date": "2026-12-24",
     "time": "20:36",
     "kind": "版本发布",
-    "summary": "发布 v4.1.6 · livingproof_robot-4.1.6-py3-none-any.whl",
+    "summary": "发布 v4.1.6",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-robot/releases/tag/v4.1.6"
     ],
@@ -1526,7 +1526,7 @@
     "date": "2026-12-24",
     "time": "19:52",
     "kind": "版本发布",
-    "summary": "发布 mj_viser 1.4.0 · ssmjviser-1.4.0-py3-none-any.whl",
+    "summary": "发布 mj_viser 1.4.0",
     "evidence": [
       "https://github.com/personalrobotics/mj_viser/releases/tag/v1.4.0"
     ],
@@ -2761,7 +2761,7 @@
     "date": "2026-12-24",
     "time": "15:33",
     "kind": "版本发布",
-    "summary": "发布 RoboRunDiff v0.6.0 · Native audits and paired report verification · roborundiff-0.6.0-py3-none-any.whl",
+    "summary": "发布 RoboRunDiff v0.6.0 · Native audits and paired report verification",
     "evidence": [
       "https://github.com/remote-controlled-man/roborundiff/releases/tag/v0.6.0"
     ],
@@ -3177,7 +3177,7 @@
     "date": "2026-12-24",
     "time": "14:13",
     "kind": "版本发布",
-    "summary": "发布 v1.0.3 · Shadowbox-windows.zip、Shadowbox-mac-apple-silicon.zip",
+    "summary": "发布 v1.0.3",
     "evidence": [
       "https://github.com/AditiRout/Shadowbox-The-Warden-s-Gate/releases/tag/v1.0.3"
     ],
@@ -3190,7 +3190,7 @@
     "date": "2026-12-24",
     "time": "14:13",
     "kind": "版本发布",
-    "summary": "发布 v1.0.2 · Shadowbox-windows.zip",
+    "summary": "发布 v1.0.2",
     "evidence": [
       "https://github.com/AditiRout/Shadowbox-The-Warden-s-Gate/releases/tag/v1.0.2"
     ],
@@ -3294,7 +3294,7 @@
     "date": "2026-12-24",
     "time": "13:48",
     "kind": "版本发布",
-    "summary": "发布 v1.0.1 · Shadowbox-mac-apple-silicon.zip、Shadowbox-windows.zip",
+    "summary": "发布 v1.0.1",
     "evidence": [
       "https://github.com/AditiRout/Shadowbox-The-Warden-s-Gate/releases/tag/v1.0.1"
     ],
@@ -3333,7 +3333,7 @@
     "date": "2026-12-24",
     "time": "13:24",
     "kind": "版本发布",
-    "summary": "发布 v1.0.0 · Shadowbox-windows.zip",
+    "summary": "发布 v1.0.0",
     "evidence": [
       "https://github.com/AditiRout/Shadowbox-The-Warden-s-Gate/releases/tag/v1.0.0"
     ],
@@ -3463,7 +3463,7 @@
     "date": "2026-12-24",
     "time": "12:36",
     "kind": "版本发布",
-    "summary": "发布 v1.0.0 — Initial release · d435-mount-for-unitree-r1-print-pack-v1.0.0.zip、d435-mount-for-unitree-r1-simul…",
+    "summary": "发布 v1.0.0 — Initial release",
     "evidence": [
       "https://github.com/Kaiyuan-Ma/d435-mount-for-unitree-r1/releases/tag/v1.0.0"
     ],
@@ -3749,7 +3749,7 @@
     "date": "2026-12-24",
     "time": "11:07",
     "kind": "版本发布",
-    "summary": "发布 v20.19.1 · livingproof_verifier-20.19.1-py3-none-any.whl",
+    "summary": "发布 v20.19.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.19.1"
     ],
@@ -4373,7 +4373,7 @@
     "date": "2026-12-24",
     "time": "07:17",
     "kind": "版本发布",
-    "summary": "发布 Pompom 0.1.0 · install.sh",
+    "summary": "发布 Pompom 0.1.0",
     "evidence": [
       "https://github.com/withpompom/pompom/releases/tag/v0.1.0"
     ],
@@ -5101,7 +5101,7 @@
     "date": "2026-12-24",
     "time": "01:26",
     "kind": "版本发布",
-    "summary": "发布 RoboRunDiff v0.5.0 · roborundiff-0.5.0-py3-none-any.whl",
+    "summary": "发布 RoboRunDiff v0.5.0",
     "evidence": [
       "https://github.com/remote-controlled-man/roborundiff/releases/tag/v0.5.0"
     ],
@@ -5140,7 +5140,7 @@
     "date": "2026-12-24",
     "time": "01:21",
     "kind": "版本发布",
-    "summary": "发布 Pompom 0.1.0-rc.5 · install.sh",
+    "summary": "发布 Pompom 0.1.0-rc.5",
     "evidence": [
       "https://github.com/withpompom/pompom/releases/tag/v0.1.0-rc.5"
     ],
@@ -5283,7 +5283,7 @@
     "date": "2026-12-24",
     "time": "00:30",
     "kind": "版本发布",
-    "summary": "发布 RoboRunDiff v0.4.0 · roborundiff-0.4.0-py3-none-any.whl",
+    "summary": "发布 RoboRunDiff v0.4.0",
     "evidence": [
       "https://github.com/remote-controlled-man/roborundiff/releases/tag/v0.4.0"
     ],
@@ -5387,7 +5387,7 @@
     "date": "2026-12-24",
     "time": "00:06",
     "kind": "版本发布",
-    "summary": "发布 RoboRunDiff v0.3.0 · roborundiff-0.3.0-py3-none-any.whl",
+    "summary": "发布 RoboRunDiff v0.3.0",
     "evidence": [
       "https://github.com/remote-controlled-man/roborundiff/releases/tag/v0.3.0"
     ],

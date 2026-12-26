@@ -213,7 +213,7 @@
     "date": "2026-12-21",
     "time": "23:46",
     "kind": "版本发布",
-    "summary": "发布 daemon 0.25.0-dev.2204.e95cf14 (autod-v2) · duckctl-0.25.0-py3-none-macosx_10_12_x86_64.whl、duckctl-0.25.0-py3-none-macosx_…",
+    "summary": "发布 daemon 0.25.0-dev.2204.e95cf14 (autod-v2)",
     "evidence": [
       "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-autod-v2"
     ],
@@ -1110,7 +1110,7 @@
     "date": "2026-12-21",
     "time": "21:38",
     "kind": "版本发布",
-    "summary": "发布 Go2 · 原生双速求解、跨顺序干预与动态 V3 · seed-941001.zip、seed-941003.zip、seed-941005.zip、pilot-common.zip",
+    "summary": "发布 Go2 · 原生双速求解、跨顺序干预与动态 V3",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-blend-20261221"
     ],
@@ -1734,7 +1734,7 @@
     "date": "2026-12-21",
     "time": "19:59",
     "kind": "版本发布",
-    "summary": "发布 daemon 0.25.1-dev.2202.40f02ee (main) · duckctl-0.25.1-py3-none-macosx_10_12_x86_64.whl、duckctl-0.25.1-py3-none-macosx_…",
+    "summary": "发布 daemon 0.25.1-dev.2202.40f02ee (main)",
     "evidence": [
       "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main"
     ],
@@ -2072,7 +2072,7 @@
     "date": "2026-12-21",
     "time": "18:59",
     "kind": "版本发布",
-    "summary": "发布 RetLens 0.16.1 · RetLens-0.16.1-win64.zip",
+    "summary": "发布 RetLens 0.16.1",
     "evidence": [
       "https://github.com/rlawlsgus/retarget-lens/releases/tag/v0.16.1"
     ],
@@ -2449,7 +2449,7 @@
     "date": "2026-12-21",
     "time": "17:48",
     "kind": "版本发布",
-    "summary": "发布 daemon 0.25.0-dev.2191.89b5b9c (claude/compassionate-leakey-a938b0) · duckctl-0.25.0-py3-none-macosx_10_12_x86_64.whl、duckctl-0.25.0-py3-none-macosx_…",
+    "summary": "发布 daemon 0.25.0-dev.2191.89b5b9c (claude/compassionate-leakey-a938b0)",
     "evidence": [
       "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-claude/compassionate-leakey-a938b0"
     ],
@@ -2839,7 +2839,7 @@
     "date": "2026-12-21",
     "time": "16:54",
     "kind": "版本发布",
-    "summary": "发布 RetLens 0.16.0 · RetLens-0.16.0-win64.zip",
+    "summary": "发布 RetLens 0.16.0",
     "evidence": [
       "https://github.com/rlawlsgus/retarget-lens/releases/tag/v0.16.0"
     ],
@@ -3060,7 +3060,7 @@
     "date": "2026-12-21",
     "time": "16:11",
     "kind": "版本发布",
-    "summary": "发布 Go2 · 第七批并行求解与精算干预 · b8445-320-704211.zip、b8446-320-704211.zip、b8447-320-704211.zip、b8448-320-704211…",
+    "summary": "发布 Go2 · 第七批并行求解与精算干预",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-impact-20261221"
     ],
@@ -4256,7 +4256,7 @@
     "date": "2026-12-21",
     "time": "13:10",
     "kind": "版本发布",
-    "summary": "发布 v4.1.3 · livingproof_robot-4.1.3-py3-none-any.whl",
+    "summary": "发布 v4.1.3",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-robot/releases/tag/v4.1.3"
     ],
@@ -4282,7 +4282,7 @@
     "date": "2026-12-21",
     "time": "13:04",
     "kind": "版本发布",
-    "summary": "发布 v4.3.4 · livingproof_booster_t1-4.3.4-py3-none-any.whl",
+    "summary": "发布 v4.3.4",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-booster-t1/releases/tag/v4.3.4"
     ],
@@ -4308,7 +4308,7 @@
     "date": "2026-12-21",
     "time": "13:00",
     "kind": "版本发布",
-    "summary": "发布 Go2 · 实测成本、私有精算预算与 Newton 接触融合 · pilot-auto.zip、pilot-dual.zip、pilot-peers.zip、pilot-rounded.zip、pilot-serial.zip",
+    "summary": "发布 Go2 · 实测成本、私有精算预算与 Newton 接触融合",
     "evidence": [
       "https://github.com/kaiwen123-yang/RoboFidelity/releases/tag/rf-cost-20261221"
     ],
@@ -4503,7 +4503,7 @@
     "date": "2026-12-21",
     "time": "12:23",
     "kind": "版本发布",
-    "summary": "发布 v5.3.1 · livingproof_unitree_g1-5.3.1-py3-none-any.whl",
+    "summary": "发布 v5.3.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-unitree-g1/releases/tag/v5.3.1"
     ],
@@ -4558,6 +4558,19 @@
     "summary": "Add G1 dual-camera guided SRU navigation, mixed Stage 2 scenes and fi… · checkpoints、config、datagen",
     "evidence": [
       "https://github.com/lzj931/g1-sru-nav/commit/0ab6b0b4679b30d98dc9c8ba2740ec04cde8f77a"
+    ],
+    "resources": [],
+    "scan": true
+  },
+  {
+    "repo": "RLinf/RUAInfer",
+    "topic": "RUA",
+    "date": "2026-12-21",
+    "time": "12:01",
+    "kind": "代码更新",
+    "summary": "style: remove section banner comments in rpent harness · ruainfer",
+    "evidence": [
+      "https://github.com/RLinf/RUAInfer/commit/96f99f1bb6aad48d4edcee0a837bc637e3be45c9"
     ],
     "resources": [],
     "scan": true
@@ -4685,7 +4698,7 @@
     "date": "2026-12-21",
     "time": "11:27",
     "kind": "版本发布",
-    "summary": "发布 Tactile Grip Lab v0.3.0 · tactile-grip-lab-v0.3.0.zip",
+    "summary": "发布 Tactile Grip Lab v0.3.0",
     "evidence": [
       "https://github.com/hhdhh/tactile-grip-lab/releases/tag/v0.3.0"
     ],
@@ -4867,7 +4880,7 @@
     "date": "2026-12-21",
     "time": "09:42",
     "kind": "版本发布",
-    "summary": "发布 v20.18.1 · livingproof_verifier-20.18.1-py3-none-any.whl",
+    "summary": "发布 v20.18.1",
     "evidence": [
       "https://github.com/Living-Proof-Labs/livingproof-verifier/releases/tag/v20.18.1"
     ],
@@ -5673,7 +5686,7 @@
     "date": "2026-12-21",
     "time": "02:35",
     "kind": "版本发布",
-    "summary": "发布 FIGAROH 1.3.1 — Geometric calibration export fixes · figaroh-1.3.1-py3-none-any.whl",
+    "summary": "发布 FIGAROH 1.3.1 — Geometric calibration export fixes",
     "evidence": [
       "https://github.com/thanhndv212/figaroh-plus/releases/tag/v1.3.1"
     ],
