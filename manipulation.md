@@ -19,11 +19,14 @@
   - [1.6.3 VLM → Action](#163-vlm--action)
 - [1.7 World Action Models (WAM)](#17-world-action-models-wam)
 - [1.8 Agentic / Code as Policy](#18-agentic--code-as-policy)
+- [1.9 Sim2Real & Domain Randomization](#19-sim2real--domain-randomization)
+- [1.10 Simulators & Robot Dynamics](#110-simulators--robot-dynamics)
 
 ## 1.1 Model-Based Manipulation
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.25785) | [Project](https://distilled-search.github.io)<br>[GitHub](https://github.com/kallol-saha/DISCO) |
 | 2026 | **cuRoboV2: Faster and More Generalizable GPU Motion Generation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.05493) | [GitHub](https://github.com/NVlabs/curobo) |
 | 2024– | **Tesseract Robotics** | [arXiv 2024](https://www.alphaxiv.org/search?q=Tesseract+Robotics) | [GitHub](https://github.com/tesseract-robotics/tesseract) |
 | 2023 | **cuRobo: Parallelized Collision-Free Robot Motion Generation** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.17274) | [GitHub](https://github.com/NVlabs/curobo) |
@@ -46,6 +49,19 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.25287) | [Project](https://ruabench.github.io)<br>[GitHub](https://github.com/RLinf/RUABench) |
+| 2026 | **FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.04960) | [Project](https://awilekong.github.io/FINEST-Paper/)<br>[GitHub](https://github.com/Awilekong/FINEST) |
+| 2026 | **VABAR: A Variational Automation Benchmark for Agentic Robotics** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.06881) | — |
+| 2026 | **RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.26663) | [Project](https://robovalue-benchmark.github.io) |
+| 2026 | **ForceBench: Benchmarking Force Integration for Robotic Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.19604) | [Project](https://forcebench-platform.github.io)<br>[GitHub](https://github.com/forcebench-platform/ForceBench) |
+| 2026 | **WorldOracle: Benchmarking Action-Conditioned World Models against Real-World Executions** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.18826) | [Project](https://worldoracle-benchmark.github.io)<br>[GitHub](https://github.com/WorldOracle-benchmark/WorldOracle) |
+| 2026 | **Are Frontier VLM Agents Ready to Be Robot Generalists? An Empirical Study with the Embodied Agent Arena** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.00854) | [Project](https://embodied-agent-arena.github.io/embodied-agent-arena/)<br>[GitHub](https://github.com/embodied-agent-arena/embodied-agent-arena) |
+| 2026 | **Monkey See, Can Monkey Do? A Benchmark for Evaluating Robot Skill Learning by Observation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.08209) | [Project](https://roboreel.github.io)<br>[GitHub](https://github.com/gupta-anmol99/roboreel) |
+| 2026 | **ZETA: A Controlled Study of Zero-Shot Cross-Embodiment VLA Transfer for Tabletop Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.02546) | — |
+| 2026 | **The Imitator Game: Benchmarking Robot Imitative Ability Beyond Action Prediction** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.22301) | [Project](https://imitator-game.github.io)<br>[GitHub](https://github.com/imitator-game/The-Imitator-Game) |
+| 2026 | **HarnessEval-W: Agentifying the Evaluation of Visual Worlds** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.16859) | [Project](https://mirros-lab.github.io/HarnessEval-W/)<br>[GitHub](https://github.com/MirroS-Lab/HarnessEval-W) |
+| 2026 | **XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.09892) | [Project](https://xpolicylab.github.io)<br>[GitHub](https://github.com/XPolicyLab/XPolicyLab) |
+| 2026 | **RoboVista: Evaluating Vision Language Models for Diverse Robot Applications** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.04610) | [Project](https://berkeleyautomation.github.io/robovista/) |
 | 2026 | **RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.04434) | [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo) |
 | 2026 | **EVA-Client: A Unified Framework for Deployment, Evaluation, and Data Collection on Real Robots** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.02646) | [GitHub](https://github.com/Noietch/EVA-CLIENT) |
 | 2026 | **RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.09860) | [GitHub](https://github.com/NVlabs/RoboLab) |
@@ -74,6 +90,8 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **Scaling Bimanual Household Manipulation from 1,500 hours of Demonstrations to On-Policy Corrections** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.03591) | — |
+| 2026 | **TableVerse: A Large-scale Tabletop Dataset with Real-world Grounded Layouts for Generalizable Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.21017) | — |
 | 2026 | **RoboMIND 2.0** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.24653) | [GitHub](https://github.com/x-humanoid-robomind/RoboMIND-dataset-utils) |
 | 2025 | **What Matters in Learning from Large-Scale Datasets for Robot Manipulation** | [arXiv 2025.07](https://www.alphaxiv.org/abs/2506.13536) | [GitHub](https://github.com/GaTech-RL2/mimiclabs) |
 | 2025 | **RoboInter** | [arXiv 2025](https://www.alphaxiv.org/search?q=RoboInter) | [GitHub](https://github.com/InternRobotics/RoboInter) |
@@ -90,6 +108,12 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.41502) | — |
+| 2026 | **ScheduleGen: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.39429) | [Project](https://njawale42.github.io/ScheduleGen/) |
+| 2026 | **Robotic Data Inoculation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.39054) | — |
+| 2026 | **USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.11322) | [Project](https://xingyoujun.github.io/usdcraft/) |
+| 2026 | **IM-ENGINE: Image Editing for Embodied Data Generation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.06279) | — |
+| 2026 | **AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.21588) | [Project](https://axisaiorg.github.io/AXIS-V1/) |
 | Ongoing | **InternDataEngine: Pioneering High-Fidelity Synthetic Data Generator for Robotic Manipulation** | — | [GitHub](https://github.com/InternRobotics/InternDataEngine) |
 | 2026 | **Worlds in One Demo: A Synthetic Data Engine for Learning Open-World Mobile Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13154) | — |
 | 2026 | **PRISM: Personalized Robotic Dataset Generation via Image-based Scene and Motion Synthesis** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.04880) | — |
@@ -115,6 +139,10 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.17667) | [Project](https://irvlutd.github.io/EgoREACH/)<br>[GitHub](https://github.com/IRVLUTD/egoreach-toolkit) |
+| 2026 | **EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.16728) | [GitHub](https://github.com/egox-dream/egox) |
+| 2026 | **RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.03199) | [Project](https://rice-robotpi-lab.github.io/RoboTok/)<br>[GitHub](https://github.com/Rice-RobotPI-Lab/RoboTok-Code) |
+| 2026 | **ACE-Ego-0: Unifying Egocentric Human and Robotic Data for VLA Pretraining** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.17200) | — |
 | Ongoing | **Hand Tracking Streamer: Meta Quest Hand and Wrist Telemetry for Robotics** | — | [GitHub](https://github.com/wengmister/hand-tracking-streamer) |
 | 2026 | **Open-AoE: An Open Egocentric Manipulation Dataset and Toolchain for Embodied Learning** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.14183) | [GitHub](https://github.com/ant-research/Open-AoE) |
 | 2026 | **EgoWAM: World Action Models Beyond Pixels with In-the-Wild Egocentric Human Data** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.08436) | — |
@@ -151,6 +179,21 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **Semi-Privileged Critics for Real-World RL** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.23433) | [Project](https://spc-rl.github.io) |
+| 2026 | **GSBR: Geometric Support Behavior Regularization for Online RL** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.05295) | [Project](https://charlesxu0124.github.io/gsbr/)<br>[GitHub](https://github.com/charlesxu0124/gsbr) |
+| 2026 | **Learning from Fleet Experience: Collective Experience Learning Across 96 Robots** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.25736) | — |
+| 2026 | **Scaling Online Exploration for Robot Agents** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22496) | [Project](https://robot-agent-exploration.com)<br>[GitHub](https://github.com/robot-agent-exploration/rax) |
+| 2026 | **ACCRUE: Continual Off-Policy Reinforcement Learning for Robot Foundation Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.18596) | [Project](https://accrue-rl.github.io) |
+| 2026 | **AlphaNIST: Emergent Assembly Skills from Binary Task Rewards** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.13354) | [Project](https://alpha-nist.github.io) |
+| 2026 | **A Balanced Data Diet: Addressing the Exploration Bottleneck in Mega-Scale RL for Robot Control** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12465) | [Project](https://sgs-rl.github.io) |
+| 2026 | **QF3: Fast Flow RL with Filtered Q-Gradients** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.08789) | [Project](https://qf3-rl.github.io) |
+| 2026 | **Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.05882) | [Project](https://mulligan.page)<br>[GitHub](https://github.com/ankile/mulligan) |
+| 2026 | **SmoothRL: Online Reinforcement Learning During Asynchronous Execution** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.29768) | — |
+| 2026 | **Efficient Real-World Online Reinforcement Learning for Robot Manipulation via Centralized Training and Critic Decomposition** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.09762) | [Project](https://hil-harc.github.io) |
+| 2026 | **RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.26991) | [Project](https://rl2-vla.github.io)<br>[GitHub](https://github.com/marmotlab/RL2-VLA) |
+| 2026 | **FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.22303) | [Project](https://flowdpg.github.io) |
+| 2026 | **RL Token: Bootstrapping Online RL with Vision-Language-Action Models** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.23073) | [Implementation](https://github.com/yknxh/rlt-openpi) |
+| 2026 | **FASTER: Value-Guided Sampling for Fast RL** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.19730) | [GitHub](https://github.com/alexanderswerdlow/faster) |
 | 2025 | 🌟️ **RL-100: Performant Robotic Manipulation with Real-World Reinforcement Learning** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.14830) | — |
 | 2025 | **Residual Off-Policy RL for Finetuning** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.19301) | [GitHub](https://github.com/amazon-far/residual-offpolicy-rl) |
 | 2025 | 🌟️ **Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.12609) | [GitHub](https://github.com/tylerlum/human2sim2robot) |
@@ -168,29 +211,56 @@
 | 2022 | **Factory: Fast Contact for Robotic Assembly** | [arXiv 2022.05](https://www.alphaxiv.org/abs/2205.03532) | [GitHub](https://research.nvidia.com/publication/2022-05_factory-fast-contact-robotic-assembly) |
 | 2022 | **VIP: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training** | [arXiv 2022](https://www.alphaxiv.org/search?q=VIP%3A+Towards+Universal+Visual+Reward+and+Representation+via+Value-Implicit+Pre-Training) | [GitHub](https://github.com/facebookresearch/vip) |
 | 2021 | **OSCAR: Data-Driven Operational Space Control for Adaptive and Robust Robot Manipulation** | [arXiv 2021.10](https://www.alphaxiv.org/abs/2110.00704) | [GitHub](https://github.com/NVlabs/oscar) |
+| 2021 | **Learning One Representation to Optimize All Rewards** | [arXiv 2021.03](https://www.alphaxiv.org/abs/2103.07945) | [GitHub](https://github.com/facebookresearch/controllable_agent) |
+| 2020 | **Goal-Auxiliary Actor-Critic for 6D Robotic Grasping with Point Clouds** | [arXiv 2020.10](https://www.alphaxiv.org/abs/2010.00824) | — |
 | 2020 | **Accelerating Reinforcement Learning with Learned Skill Priors** | [arXiv 2020.10](https://www.alphaxiv.org/abs/2010.11944) | [GitHub](https://github.com/clvrai/spirl) |
 | 2019 | **Grasping in the Wild:Learning 6DoF Closed-Loop Grasping from Low-Cost Demonstrations** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.04344) | — |
 | 2019 | **IKEA Furniture Assembly Environment for Long-Horizon Complex Manipulation Tasks** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1911.07246) | — |
 | 2019 | **DoorGym: A Scalable Door Opening Environment and Baseline Agent** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1908.01887) | [GitHub](https://github.com/PSVL/DoorGym) |
 | 2019 | **TossingBot: Learning to Throw Arbitrary Objects with Residual Physics** | [arXiv 2019.03](https://www.alphaxiv.org/abs/1911.07246) | [GitHub](https://github.com/clvrai/furniture) |
 | 2018 | **Visual Foresight: Model-Based Deep Reinforcement Learning for Vision-Based Robotic Control** | [arXiv 2018.12](https://www.alphaxiv.org/abs/1812.00568) | — |
+| 2018 | **Supervised Policy Update for Deep Reinforcement Learning** | [arXiv 2018.05](https://www.alphaxiv.org/abs/1805.11706) | — |
+| 2018 | **Simple random search provides a competitive approach to reinforcement learning** | [arXiv 2018.03](https://www.alphaxiv.org/abs/1803.07055) | [Implementation](https://github.com/ashutoshtiwari13/Simple-Random-Search) |
 | 2018 | **Learning Synergies between Pushing and Grasping with Self-supervised Deep Reinforcement Learning** | [arXiv 2018.03](https://www.alphaxiv.org/abs/1803.09956) | [GitHub](https://github.com/andyzeng/visual-pushing-grasping) |
+| 2018 | **Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor** | [arXiv 2018.01](https://www.alphaxiv.org/abs/1801.01290) | [Implementation](https://github.com/akazemipour/SAC) |
 | 2018 | **QT-Opt: Scalable Deep Reinforcement Learning for Vision-Based Robotic Manipulation** | [arXiv 2018](https://www.alphaxiv.org/search?q=QT-Opt%3A+Scalable+Deep+Reinforcement+Learning+for+Vision-Based+Robotic+Manipulation) | — |
 | 2018 | **SAC-X: Scheduled Auxiliary Control for Many-Task Deep Reinforcement Learning** | [arXiv 2018](https://www.alphaxiv.org/search?q=SAC-X%3A+Scheduled+Auxiliary+Control+for+Many-Task+Deep+Reinforcement+Learning) | — |
+| 2017 | **Proximal Policy Optimization Algorithms** | [arXiv 2017.07](https://www.alphaxiv.org/abs/1707.06347) | [Implementation](https://github.com/openai/baselines) |
+| 2016 | **RL$^2$: Fast Reinforcement Learning via Slow Reinforcement Learning** | [arXiv 2016.11](https://www.alphaxiv.org/abs/1611.02779) | [Implementation](https://github.com/lucaslingle/pytorch_rl2) |
 | 2016 | **Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates** | [arXiv 2016.10](https://www.alphaxiv.org/abs/1610.00633) | — |
 | 2015 | **End-to-End Training of Deep Visuomotor Policies (Guided Policy Search)** | [arXiv 2015.04](https://www.alphaxiv.org/abs/1504.00702) | [GitHub](https://github.com/cbfinn/gps) |
+| 2015 | **Trust Region Policy Optimization** | [arXiv 2015.02](https://www.alphaxiv.org/abs/1502.05477) | [Implementation](https://github.com/ikostrikov/pytorch-trpo) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
 ### 1.3.2 Imitation Learning (IL)
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **Cross-Controller Transfer via In-Context Behavior Adaptation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.39280) | [Project](https://controller-transfer.github.io) |
+| 2026 | **When Do Discrete Actions Make Good Continuous Controllers?** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.20429) | [Project](https://iscoyizj.github.io/discrete-action-website/) |
+| 2026 | **Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.14406) | [Project](https://yilin-wu98.github.io/imprint_website/)<br>[GitHub](https://github.com/amazon-far/imprint) |
+| 2026 | **Chronos Policy: Learning Robot Policies on Physical Time** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.13929) | [Project](https://changhaowang.github.io/chronospolicy/) |
+| 2026 | **Robot Learning with Visual Predicted Force** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.04741) | [Project](https://visual-force.github.io)<br>[GitHub](https://github.com/visual-force/visual-force) |
+| 2026 | **EyeRobot 2.0: Active Gaze for Precise Manipulation without Wrist Cameras** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.03710) | [Project](https://eyerobot2.github.io)<br>[GitHub](https://github.com/kerrj/eyerobot2) |
+| 2026 | **3DWay: Generalizing Robot Manipulation via 3D Consistent Waypoints** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.08224) | [GitHub](https://github.com/ziqin-h/3DWay) |
+| 2026 | **One Demonstration, Many Objects: Generalizing Manipulation via Local Contact Geometry** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.01938) | — |
+| 2026 | **What Matters for Latent Actions in Robot Learning** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.19613) | [Project](https://carldegio.github.io/latent_action.github.io/)<br>[GitHub](https://github.com/XizoB/LAM) |
+| 2026 | **Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.15938) | — |
+| 2026 | **SpeedTuning: Speeding Up Policy Execution with Lightweight Reinforcement Learning** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.09138) | [Project](https://davidyuan.space/speed-tuning/)<br>[GitHub](https://github.com/DaivdYuan/SpeedTuning) |
+| 2026 | **Decoupling Intention from Trajectory: A Representational Deduction Framework for World Action Models** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.06994) | — |
+| 2026 | **ARGUS: Aligning Robot Scene Geometry Under Shifting Views with Large 3D Vision Models** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.05579) | [Project](https://rsathua.github.io/ARGUS/) |
+| 2026 | **INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.26056) | — |
+| 2026 | **KAI: A Kinematic-Aware Interface for Data-Efficient Articulated Object Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.24493) | [Project](https://li-yaping.github.io/KAI/) |
 | 2026 | **Robots Acquire Manipulation Skills in Seconds from a Single Human Video** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.20033) | — |
 | 2026 | **NeuralActuator: Neural Actuation Modeling for Robot Dynamics and External Force Perception** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.11734) | — |
+| 2026 | **Behavior Uncloning: Distilling Mode Redirection into Policy Weights without Inference-Time Steering** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.29201) | — |
+| 2026 | **Human2Any: Human-to-Robot Transfer via Constraint-Aware Compositional Planning** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.28813) | [Project](https://human2any.github.io) |
+| 2026 | **Cloak: Zero-Shot Cross-Embodiment Manipulation by Masking the End-Effector from the VLA** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.22836) | — |
 | 2026 | 🌟️ **SIM1: Physics-Aligned Simulator as Zero-Shot Data Scaler in Deformable Worlds** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2604.08544) | [GitHub](https://github.com/InternRobotics/SIM1) |
 | 2026 | 🌟️ **Scalable Behavior Cloning with Open Data, Training, and Evaluation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.27375) | [GitHub](https://github.com/amazon-far/abc) |
 | 2026 | **Learning Dynamic Rope Manipulation Using Task-Level Iterative Learning Control** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.21302) | — |
 | 2026 | **DexImit: Learning Bimanual Dexterous Manipulation from Monocular Human Videos** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.10105) | — |
+| 2025 | **LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.08544) | [GitHub](https://github.com/galilai-group/lejepa) |
 | 2025 | **Robot Learning from Any Images** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.22970) | — |
 | 2025 | **mindmap: Spatial Memory in Deep Feature Maps for 3D Action Policies** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.20297) | — |
 | 2025 | **HERMES: Human-to-Robot Embodied Learning from Multi-Source Motion Data for Mobile Dexterous Manipulation** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.20085) | — |
@@ -215,6 +285,7 @@
 | 2024 | **RoboAgent: Generalization and Efficiency in Robot Manipulation via Semantic Augmentations and Action Chunking** | [arXiv 2024](https://www.alphaxiv.org/search?q=RoboAgent%3A+Generalization+and+Efficiency+in+Robot+Manipulation+via+Semantic+Augmentations+and+Action+Chunking) | [GitHub](https://github.com/robopen/roboagent) |
 | 2024 | **BAKU: An Efficient Transformer for Multi-Task Policy Learning** | [arXiv 2024](https://www.alphaxiv.org/search?q=BAKU%3A+An+Efficient+Transformer+for+Multi-Task+Policy+Learning) | [GitHub](https://github.com/siddhanthaldar/BAKU) |
 | 2023 | 🌟️ **On Bringing Robots Home** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.16098) | [GitHub](https://github.com/notmahi/dobb-e) |
+| 2023 | **Finite Scalar Quantization: VQ-VAE Made Simple** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.15505) | [GitHub](https://github.com/google-research/google-research/tree/master/fsq) |
 | 2023 | **GNFactor: Multi-Task Real Robot Learning with Generalizable Neural Feature Fields** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.16891) | — |
 | 2023 | 🌟️🌟️ **Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware** | [arXiv 2023.04](https://www.alphaxiv.org/abs/2304.13705) | [GitHub](https://github.com/tonyzhaozh/act) |
 | 2023 | 🌟️ **MimicPlay: Long-Horizon Imitation Learning by Watching Human Play** | [arXiv 2023.02](https://www.alphaxiv.org/abs/2302.12422) | [GitHub](https://github.com/j96w/MimicPlay) |
@@ -228,6 +299,7 @@
 | 2021 | 🌟️🌟️ **What Matters in Learning from Offline Human Demonstrations for Robot Manipulation** | [arXiv 2021.08](https://www.alphaxiv.org/abs/2108.03298) | [GitHub](https://github.com/ARISE-Initiative/robomimic) |
 | 2021 | **BC-Z: Zero-Shot Task Generalization with Robotic Imitation Learning** | [arXiv 2021](https://www.alphaxiv.org/search?q=BC-Z%3A+Zero-Shot+Task+Generalization+with+Robotic+Imitation+Learning) | — |
 | 2020 | **Transporter Networks: Rearranging the Visual World for Robotic Manipulation** | [arXiv 2020.10](https://www.alphaxiv.org/abs/2010.14406) | [GitHub](https://github.com/google-research/ravens) |
+| 2017 | **Neural Discrete Representation Learning** | [arXiv 2017.11](https://www.alphaxiv.org/abs/1711.00937) | [Implementation](https://github.com/1Konny/VQ-VAE) |
 | 2011 | **DAgger: A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning** | [arXiv 2011](https://www.alphaxiv.org/search?q=DAgger%3A+A+Reduction+of+Imitation+Learning+and+Structured+Prediction+to+No-Regret+Online+Learning) | — |
 |  |  |  | [Back to top ↑](#table-of-contents) |
 
@@ -235,6 +307,14 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.36418) | [Project](https://roboexpand.github.io)<br>[GitHub](https://github.com/RoboExpand/RoboExpand) |
+| 2026 | **Real2SimLab: A Unified Platform for Real-to-Simulation Transfer** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.34849) | [Project](https://real2simhub.github.io)<br>[GitHub](https://github.com/Real2SimHub/Real2SimLab) |
+| 2026 | **Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.31098) | — |
+| 2026 | **RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.18835) | [Project](https://robosimstudio.github.io)<br>[GitHub](https://github.com/robosimstudio/robosimstudio) |
+| 2026 | **YUBI-Real2Sim: 3DGS Scene Verification for Reliable Policy Evaluation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.17521) | [Project](https://research.airoa.io/publications/yubi-real2sim/) |
+| 2026 | **ActiveAlign: Aligning Egocentric Manipulation via Active Perception** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.36859) | — |
+| 2026 | **RoboRender: Robot-Oriented Video Generation for Visual Sim-to-Real Transfer** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.09254) | [Project](https://robo-render.github.io)<br>[GitHub](https://github.com/robo-render/RoboRender-Video-Model) |
+| 2026 | **Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.02204) | [Project](https://rpg-robot.github.io) |
 | 2026 | **Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.19190) | — |
 | 2026 | **RoboSnap: One-Shot Real-to-Sim Scene Generation for Generalizable Robot Learning and Evaluation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.06699) | [GitHub](https://github.com/robosnap/robosnap) |
 | 2026 | **Zero-Shot Sim-to-Real Robot Learning: A Dexterous Manipulation Study on Reactive Catching** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.09789) | — |
@@ -276,6 +356,7 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.01742) | [Project](https://jiahuilei.com/projects/wmm/)<br>[GitHub](https://github.com/JiahuiLei/WorldMotionModels) |
 | 2026 | **B-spline Policy: Accelerating Manipulation Policies via B-spline Action Representations** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.09648) | [GitHub](https://github.com/B-spline-policy/bspline-policy) |
 | 2026 | **Behavior Prompting Policy Demonstrations as Prompts for Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2606.30457) | [GitHub](https://github.com/real-stanford/behavior_prompting) |
 | 2026 | 🌟️ **StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.05014) | [GitHub](https://github.com/starVLA/starVLA) |
@@ -335,6 +416,10 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.04355) | [Project](https://vla-precision.github.io)<br>[GitHub](https://github.com/scy-v/VLA-Precision) |
+| 2026 | **FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.27384) | [GitHub](https://github.com/z-lab/flashvla) |
+| 2026 | **ForeTime-VLA: Causal Future-Token Distillation from a World Action Model for Conveyor-Belt Manipulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.20735) | — |
+| 2026 | **TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with ＜1 GB VRAM** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.27205) | [GitHub](https://github.com/H-EmbodVis/TurboVLA) |
 | 2026 | **Never Too Late for Force: Accelerating VLA Post-Training with Reactive Force Injection** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.14236) | — |
 | 2026 | **Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2606.14409) | [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA) |
 | 2026 | 🌟️ **InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.04988) | [GitHub](https://github.com/InternRobotics/InternVLA-A-series) |
@@ -363,10 +448,26 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.35793) | [Project](https://mem-ttt.github.io) |
+| 2026 | **OmniAct: One Policy, One Million Embodiments** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.33158) | [Project](https://omniact.github.io)<br>[GitHub](https://github.com/worldio/omniact) |
+| 2026 | **Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.03648) | — |
+| 2026 | **GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation** | [Paper 2026.11](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) | [Project](https://research.nvidia.com/labs/gear/gr00t-2/) |
+| 2026 | **Value as Memory: Online Value-Guided Post-training for General Robot Policies** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22368) | — |
+| 2026 | **Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.19495) | [Project](https://robota-ai.github.io/robota-embed/) |
+| 2026 | **ARC: A Reasoning Recipe for Robot Foundation Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12386) | [Project](https://arc-robot-reasoning.github.io) |
+| 2026 | **FP2: Equipping Robotic Foundation Models with Force Control** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.37433) | [Project](https://force-policy.github.io/fp2/) |
+| 2026 | **ICI-VLA: In-Context Imitation with Spatiotemporally Aligned Demonstrations for Vision-Language-Action Models** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.07581) | — |
+| 2026 | **Proprioception-Anchored Cross-Modal Pretraining for Zero-Shot Sim-to-Real Contact-Rich Assembly** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.07534) | — |
+| 2026 | **Facet-0: A Robotic Foundation Model for Contact-Rich Precise Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.01596) | [Project](https://pine-lab-ntu.github.io/facet-0/)<br>[GitHub](https://github.com/PINE-Lab-NTU/FACET) |
+| 2026 | **Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.27550) | [Project](https://starvla.github.io/VLAct/)<br>[GitHub](https://github.com/starVLA/VLAct) |
+| 2026 | **$τ_0$-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.16885) | [Project](https://tau0-vla.github.io)<br>[GitHub](https://github.com/sii-research/tau-0-vla) |
+| 2026 | **GigaBrain-0.7: Scaling Embodied Foundation Models to Emergent Capabilities with a Three-System Architecture** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.15875) | [Project](https://gigaai.cc/blog/gigabrain07)<br>[GitHub](https://github.com/open-gigaai/giga-brain-0) |
+| 2026 | **JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.05674) | [Project](https://joyai-ra-05.github.io) |
 | 2026 | **RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.17977) | — |
 | 2026 | 🌟️ **Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.15330) | [GitHub](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1) |
 | 2026 | 🌟️ **From Foundation to Application: Improving VLA Models in Practice** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.06403) | [GitHub](https://github.com/Robbyant/lingbot-vla-v2) |
 | 2026 | **Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.17846) | — |
+| 2026 | **Turning Video Models into Generalist Robot Policies** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.27817) | [Project](https://vera.csail.mit.edu)<br>[GitHub](https://github.com/sizhe-li/vera) |
 | 2026 | 🌟️ **Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.30280) | [GitHub](https://github.com/QwenLM/Qwen-VLA) |
 | 2026 | **RLDX-1 Technical Report** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.03269) | [GitHub](https://github.com/RLWRLD/RLDX-1) |
 | 2026 | 🌟️ **$π_{0.7}$: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.15483) | — |
@@ -404,6 +505,10 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **GPT-6 Astra Is a Native Visuo-Tactile Policy for Contact-Rich Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.26846) | [Project](https://tactalent.github.io)<br>[GitHub](https://github.com/PIER-Lab/TacTalent) |
+| 2026 | **Adaptive Vision-Language Grasping via Composable Foundation Priors and Generalizable Grasp Synthesis** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.04096) | [Project](https://adarobovlg.github.io) |
+| 2026 | **LM-X: Explainable Vision--Language--Action Modeling via Progress, Event, and Uncertainty Prediction** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.25757) | [GitHub](https://github.com/loongOpen/LoongWu-LM-X-VLA) |
+| 2026 | **G0.5: One Autoregressive Stream for Robot Reasoning and Action** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.11739) | — |
 | 2026 | **Galaxea G0.5 Technical Report** | [Tech Report 2026.05](https://opengalaxea.github.io/G05/Galaxea_G0_5.pdf) | [GitHub](https://github.com/OpenGalaxea/GalaxeaVLA) |
 | 2026 | 🌟️ **VLA Foundry: A Unified Framework for Training Vision-Language-Action Models** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.19728) | [GitHub](https://github.com/TRI-ML/vla_foundry) |
 | 2026 | **LLaVA-VLA** | [arXiv 2026](https://www.alphaxiv.org/search?q=LLaVA-VLA) | [GitHub](https://github.com/OpenHelix-Team/LLaVA-VLA) |
@@ -425,6 +530,34 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **SANA-Robot: Efficient World Action Model with Hybrid Memory** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.28943) | [Project](https://nvlabs.github.io/Sana/Robot/) |
+| 2026 | **One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.26617) | [Project](https://showlab.github.io/o2laf/)<br>[GitHub](https://github.com/showlab/o2laf) |
+| 2026 | **DreamX: Video Diffusion Model is a Universal Latent Action Learner** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.05377) | [Project](https://cvlab-kaist.github.io/DreamX/) |
+| 2026 | **H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06805) | [GitHub](https://github.com/kevinghst/H-JEPA) |
+| 2026 | **Agentic World Action Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.30136) | [Project](https://agentic-wam.github.io)<br>[GitHub](https://github.com/ZhuoyangLiu2005/agentic-wam) |
+| 2026 | **Dream What I Can: Sparse Visual Planning for Long-Horizon Robot Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.24981) | [Project](https://dreamcan.github.io)<br>[GitHub](https://github.com/HeegerGao/DreamCan) |
+| 2026 | **T2-z: Test-Time Optimization of Environment Latents for Robotic World Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22364) | — |
+| 2026 | **ForceWAM: Decoupling Future and Response Learning from Demo and Play Data for Contact-Rich Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.18852) | [Project](https://force-wam.github.io)<br>[GitHub](https://github.com/SII-ZijunX/ForceWAM) |
+| 2026 | **Diffusion-Steering-Based MPC with a JEPA World Action Model** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12407) | — |
+| 2026 | **RoboJEPA: Scaling Robotic Latent World Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.10515) | [GitHub](https://github.com/facebookresearch/robo_jepa) |
+| 2026 | **Video Prediction Policy 2: Predict Better, Act Better** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.10270) | [Project](https://robert-gyj.github.io/video-prediction-policy-2/)<br>[GitHub](https://github.com/roboterax/video-prediction-policy-2) |
+| 2026 | **Native Action-Prior Learning from Videos for World Action Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.03391) | [Project](https://zhaochongan.github.io/projects/NAVA-WAM/) |
+| 2026 | **Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.40341) | [GitHub](https://github.com/HorizonRobotics/Ego4WAM) |
+| 2026 | **RoboCoach: World Models as Active Coaches for Compositional Robot Skills** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.39685) | [Project](https://robocoach-ai.github.io)<br>[GitHub](https://github.com/RoboCoach-AI/CoachWorld) |
+| 2026 | **PhysWAM: Physically Consistent World Action Model for Autonomous Driving** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.37970) | — |
+| 2026 | **OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.07398) | [Project](https://openwam-official.github.io)<br>[GitHub](https://github.com/OpenWAM-Official/OpenWAM) |
+| 2026 | **GE-Act 2.0: Pretraining and Scaling a World-Action Model for Robotic Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.05588) | [Project](https://ge-act-v2.github.io) |
+| 2026 | **EmbodiedSkills: World Action Model-augmented Cascaded Skills for Vision-Language-Action Agent** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.01281) | — |
+| 2026 | **AnyWorld: Factorized Egocentric World Models for Cross-Embodiment Generalization** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.29242) | [Project](https://xpeng-robotics.github.io/anyworld/)<br>[GitHub](https://github.com/xpeng-robotics/AnyWorld) |
+| 2026 | **Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.26103) | [Project](https://robbyant-research.github.io/Zero-WAM/)<br>[GitHub](https://github.com/robbyant-research/Zero-WAM) |
+| 2026 | **WALL-SS: Scaling Long-horizon World Models via Next-Scale Autoregression** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.26239) | — |
+| 2026 | **GaussianWAM: Distilling Geometry and Semantics from 3D Gaussian Fields into World-Action Models** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.24714) | — |
+| 2026 | **NVIDIA Cosmos-H-Dreams: Real-Time Generative Physics Simulation for Surgical Robotics** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.24199) | — |
+| 2026 | **Hydra-0: Action Flow for Generalist World Modeling and Control** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.18077) | [Project](https://nvidia-isaac.github.io/video_to_data/hydra-0/) |
+| 2026 | **Flex-$π$: A Multi-Stream World-Action Model with Compute Flexibility** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.10860) | [Project](https://flex-pi.github.io)<br>[GitHub](https://github.com/geyan21/flex-pi) |
+| 2026 | **FACT: Failure-Aware Causal Training for World-Action Models** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.10232) | [Project](https://fact-wam.github.io)<br>[GitHub](https://github.com/Bariona/FACT) |
+| 2026 | **GeniWorld: A Generalizable Interactive World Model for Robotic Manipulation via Visual Actions** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.06332) | — |
+| 2026 | **World Action Planner: Generalizable Robot Decision-Making with Action-Conditioned World Models** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.27599) | [Project](https://worldactionplanner.github.io)<br>[GitHub](https://github.com/XiangchengZhang/world-action-planner) |
 | 2026 | **Masked Visual Actions for Unified World Modeling** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.19343) | — |
 | 2026 | **DriftWorld: Fast World Modeling through Drifting** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.15065) | — |
 | 2026 | 🌟️ **GigaWorld-Policy-0.5: A Faster and Stronger WAM Empowered by AutoResearch** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.13960) | [GitHub](https://github.com/open-gigaai/giga-world-policy) |
@@ -436,6 +569,8 @@
 | 2026 | **DSWAM: Dual-Stream World Action Model** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.04927) | — |
 | 2026 | 🌟️ **GigaWorld-1: A Roadmap to Build World Models for Robot Policy Evaluation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.02642) | [GitHub](https://github.com/open-gigaai/giga-world-1) |
 | 2026 | **ABot-M0.5: Unified Mobility-and-Manipulation World Action Model** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.00678) | [GitHub](https://github.com/amap-cvlab/ABot-Manipulation) |
+| 2026 | **Hallucination in World Models is Predictable and Preventable** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.27326) | [Project](https://www.nicklashansen.com/mmbench2/)<br>[GitHub](https://github.com/nicklashansen/mmbench2) |
+| 2026 | **In-Context World Modeling for Robotic Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.26025) | — |
 | 2026 | **Tactile-WAM: Touch-Aware World Action Model with Tactile Asymmetric Attention** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.26663) | — |
 | 2026 | **World Value Models for Robotic Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.24742) | — |
 | 2026 | **IOI: Decoupling Kinematics and Physics for Interactive World Models** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.23296) | — |
@@ -448,6 +583,7 @@
 | 2026 | **World Action Models: The Next Frontier in Embodied AI** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.12090) | — |
 | 2026 | **OA-WAM: Object-Aware World Action Model** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.06481) | — |
 | 2026 | 🌟️ **Being-H0.7: A Latent World-Action Model from Egocentric Videos** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.00078) | [GitHub](https://github.com/BeingBeyond/Being-H) |
+| 2026 | **Hierarchical Planning with Latent World Models** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.03208) | [GitHub](https://github.com/kevinghst/HWM_PLDM) |
 | 2026 | 🌟️ **LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.19312) | [GitHub](https://github.com/lucas-maes/le-wm) |
 | 2026 | **ManiDreams: An Open-Source Library for Robust Object Manipulation via Uncertainty-aware Task-specific Intuitive Physics** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.18336) | [GitHub](https://github.com/Rice-RobotPI-Lab/ManiDreams) |
 | 2026 | 🌟️ **Fast-WAM: Do World Action Models Need Test-time Future Imagination?** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.16666) | [GitHub](https://github.com/yuantianyuan01/FastWAM) |
@@ -468,12 +604,14 @@
 | 2025 | 🌟️ **mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.15692) | [GitHub](https://github.com/mimic-video/mimic-video)<br>[GitHub](https://github.com/lucidrains/mimic-video) |
 | 2025 | 🌟️ **Motus: A Unified Latent Action World Model** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.13030) | [GitHub](https://github.com/thu-ml/Motus) |
 | 2025 | **Evaluating Gemini Robotics Policies in a Veo World Simulator** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.10675) | — |
+| 2025 | **Learning Massively Multitask World Models for Continuous Control** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.19584) | [Project](https://www.nicklashansen.com/NewtWM/)<br>[GitHub](https://github.com/nicklashansen/newt) |
 | 2025 | 🌟️ **GigaWorld-0: World Models as Data Engine to Empower Embodied AI** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.19861) | [GitHub](https://github.com/open-gigaai/giga-world-0) |
 | 2025 | 🌟️ **GigaWorld-0: World Models as Data Engine to Empower Embodied AI** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.19861) | [GitHub](https://github.com/open-gigaai/giga-world-0) |
 | 2025 | **WMPO: World Model-based Policy Optimization for Vision-Language-Action Models** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.09515) | [GitHub](https://github.com/WM-PO/WMPO) |
 | 2025 | **RynnVLA-002: A Unified Vision-Language-Action and World Model** | [arXiv 2025.11](https://www.alphaxiv.org/abs/2511.17502) | [GitHub](https://github.com/alibaba-damo-academy/RynnVLA-002) |
 | 2025 | **GigaBrain-0: A World Model-Powered Vision-Language-Action Model** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.19430) | [GitHub](https://github.com/open-gigaai/giga-brain-0) |
 | 2025 | **Ctrl-World: A Controllable Generative World Model for Robot Manipulation** | [arXiv 2025.10](https://www.alphaxiv.org/abs/2510.10125) | [GitHub](https://github.com/Robert-gyj/Ctrl-World) |
+| 2025 | **Training Agents Inside of Scalable World Models** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.24527) | [Project](https://danijar.com/dreamer4)<br>[Implementation](https://github.com/skr3178/DreamerV4) |
 | 2025 | **Video models are zero-shot learners and reasoners** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.20328) | — |
 | 2025 | 🌟️ **Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.05635) | [GitHub](https://github.com/AgibotTech/Genie-Envisioner) |
 | 2025 | **ParticleFormer: A 3D Point Cloud World Model for Multi-Object, Multi-Material Robotic Manipulation** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.23126) | — |
@@ -495,6 +633,9 @@
 | 2024 | 🌟️ **DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.04983) | [GitHub](https://github.com/gaoyuezhou/dino_wm) |
 | 2024 | 🌟️ **Latent Action Pretraining from Videos** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.11758) | [GitHub](https://github.com/LatentActionPretraining/LAPA) |
 | 2024 | **Learning Manipulation by Predicting Interaction** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.00439) | [GitHub](https://github.com/OpenDriveLab/MPI) |
+| 2023 | **TD-MPC2: Scalable, Robust World Models for Continuous Control** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.16828) | [Project](https://www.tdmpc2.com/)<br>[GitHub](https://github.com/nicklashansen/tdmpc2) |
+| 2022 | **MoDem: Accelerating Visual Model-Based Reinforcement Learning with Demonstrations** | [arXiv 2022.12](https://www.alphaxiv.org/abs/2212.05698) | [Project](https://www.nicklashansen.com/modemrl/)<br>[GitHub](https://github.com/facebookresearch/modem) |
+| 2022 | **Temporal Difference Learning for Model Predictive Control** | [arXiv 2022.03](https://www.alphaxiv.org/abs/2203.04955) | [Project](https://www.nicklashansen.com/td-mpc/)<br>[GitHub](https://github.com/nicklashansen/tdmpc) |
 | 2021 | **Discovering and Achieving Goals via World Models** | [arXiv 2021.10](https://www.alphaxiv.org/abs/2110.09514) | — |
 |  |  |  | [Back to top ↑](#table-of-contents) |
 
@@ -502,10 +643,41 @@
 
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
+| 2026 | **Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.13193) | [Project](https://robota-ai.github.io/robota-rsi/)<br>[GitHub](https://github.com/robota-ai/robota) |
+| 2026 | **Cléo: From Robot-Use To Robot-Dev Agents** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.07934) | — |
+| 2026 | **Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06252) | — |
+| 2026 | **Fast-RUA: Post-Training a Real-Time Robot-Use Agent** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06021) | — |
+| 2026 | **InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.04415) | [Project](https://InSync-robotics.github.io)<br>[GitHub](https://github.com/InSync-robotics/InSync) |
+| 2026 | **REVEAL: Agentic In-Hand Manipulation for Visual Exploration** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.16866) | [Project](https://reveal-inhand.github.io) |
+| 2026 | **Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.34778) | [GitHub](https://github.com/google-research/x-as-policies) |
+| 2026 | **RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.34675) | [Project](https://kaiknower.github.io/RoboEvo2/)<br>[GitHub](https://github.com/kaiknower/RoboEvo2) |
+| 2026 | **Training Reasoning Models in Simulation to Natively Use Real Robots** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.18562) | — |
+| 2026 | **Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.39453) | [Project](https://orangerangeangenge.github.io/Demo2Skill/)<br>[GitHub](https://github.com/OrangeRangeAngeNge/Demo2Skill) |
+| 2026 | **PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.33144) | [Project](https://vme0522.github.io/PyRUA-Dex/) |
+| 2026 | **ACAP: Asynchronous Coding Agents for Efficient Robot Control** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.31205) | [Project](https://projects.zxhezexin.com/acap/) |
+| 2026 | **Democratizing Robot-Use Agents: A Unified Harness with Open Models** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.01560) | — |
+| 2026 | **ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.39194) | [Project](https://atlas-humanoid.github.io) |
+| 2026 | **AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.28589) | — |
+| 2026 | **OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.02459) | [GitHub](https://github.com/terminalworld/OpenRUA) |
+| 2026 | **Has GPT-6-Astra Achieved Embodied Intelligence?** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22471) | [Project](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)<br>[GitHub](https://github.com/OpenSenseNova/SenseNova-RoboRSI) |
+| 2026 | **SEAR: Self-Evolving Agentic Robotics** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.18792) | — |
+| 2026 | **Recursive Video In-Context Learning for Agentic Robot** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06843) | — |
+| 2026 | **Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.01178) | [Project](https://www.liuisabella.com/Recova/) |
+| 2026 | **RoboICL: Embodied In-Context Learning with GPT-6 Astra** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34261) | [GitHub](https://github.com/Mosi-AI/RoboICL) |
+| 2026 | **DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.40306) | [Project](https://denghaoyuan123.github.io/Dynaharness_page/) |
+| 2026 | **SimEX: Simulation-Integrated Robotics AutoResearch** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38982) | [Project](https://robo-simex.github.io) |
+| 2026 | **Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.38537) | — |
+| 2026 | **A Brain-inspired Hierarchical Framework for Zero-Shot Robot Task Reasoning and Execution** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.05985) | — |
+| 2026 | **DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.35318) | [Project](https://dexagent1.github.io)<br>[GitHub](https://github.com/dexagent1/DexAgent) |
+| 2026 | **SUN: Agentic Robot Policy Learning with Persistent Task Programs** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.31167) | — |
+| 2026 | **Revisiting the "Push-T" Robot Manipulation Task with Agentic Robotics** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.18227) | — |
+| 2026 | **Zetta $ζ$: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.16590) | — |
+| 2026 | **Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.08448) | [GitHub](https://github.com/RLinf/RPent) |
 | 2026 | 🌟️ **RoboTTT: Context Scaling for Robot Policies** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.15275) | [GitHub](https://github.com/lucidrains/robo_ttt) |
 | 2026 | **Hy-Embodied-VLM-1.0: Efficient Physical-World Agents** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.12894) | [GitHub](https://github.com/Tencent-Hunyuan/HY-Embodied) |
 | 2026 | 🌟️ **GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.05369) | [GitHub](https://github.com/graph-robots/graph-as-policy) |
 | 2026 | 🌟️ **ASPIRE: Agentic /Skills Discovery for Robotics** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.00272) | — |
+| 2026 | **VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.07723) | [Project](https://chicychen.github.io/VoLo/)<br>[GitHub](https://github.com/NVlabs/VoLoAgent) |
 | 2026 | 🌟️ **ENPIRE: Agentic Robot Policy Self-Improvement in the Real World** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.19980) | — |
 | 2026 | **Playful Agentic Robot Learning** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.19419) | [GitHub](https://github.com/Playful-RATs/RATs) |
 | 2026 | **Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.00416) | — |
@@ -513,7 +685,7 @@
 | 2026 | 🌟️ **RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.11558) | [GitHub](https://github.com/RoboClaw-Robotics/RoboClaw) |
 | 2026 | **Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.12281) | — |
 | 2026 | **BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.09849) | — |
-| 2026 | **VLS: Steering Pretrained Robot Policies via Vision-Language Models** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.03973) | — |
+| 2026 | **VLS: Steering Pretrained Robot Policies via Vision-Language Models** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.03973) | [GitHub](https://github.com/Vision-Language-Steering/code) |
 | 2026 | **RoboBrain 2.5: Depth in Sight, Time in Mind** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.14352) | [GitHub](https://github.com/FlagOpen/RoboBrain2.5) |
 | 2026 | 🌟️ **ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.11404) | [GitHub](https://github.com/AgibotTech/ACoT-VLA) |
 | 2026 | **Fast-ThinkAct: Efficient Vision-Language-Action Reasoning via Verbalizable Latent Planning** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.09708) | — |
@@ -537,4 +709,55 @@
 | 2023 | **RoboCat: A Self-Improving Foundation Agent for Robotic Manipulation** | [arXiv 2023](https://www.alphaxiv.org/search?q=RoboCat%3A+A+Self-Improving+Foundation+Agent+for+Robotic+Manipulation) | — |
 | 2022 | **CLIP-Fields: Weakly Supervised Semantic Fields for Robotic Memory** | [arXiv 2022.10](https://www.alphaxiv.org/abs/2210.05663) | [GitHub](https://github.com/notmahi/clip-fields) |
 | 2022 | **Do As I Can, Not As I Say: Grounding Language in Robotic Affordances** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.01691) | — |
+|   |   |   | [Back to top ↑](#table-of-contents) |
+
+## 1.9 Sim2Real & Domain Randomization
+
+| Year | Title | Paper | GitHub |
+|:----:|-------|-------|--------|
+| 2026 | **Blind Precise Assembly: Proprioceptive Sim-to-Real Peg-in-Hole for Diverse Parts** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.23849) | [Project](https://younghyopark.me/blind-proprioceptive-assembly/) |
+| 2026 | **SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06598) | [GitHub](https://github.com/Wang-Xiaodong1899/SimForcing) |
+| 2026 | **A Mechanistic Analysis of Sim-and-Real Co-Training in Generative Robot Policies** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.13645) | [Project](https://science-of-co-training.github.io) |
+| 2025 | **Statistical Guarantees for Offline Domain Randomization** | [arXiv 2025.06](https://www.alphaxiv.org/abs/2506.10133) | — |
+| 2024 | **Continual Domain Randomization** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.12193) | [Project](https://continual-dr.github.io)<br>[GitHub](https://github.com/continual-dr/continual-dr) |
+| 2023 | **Domain Randomization via Entropy Maximization** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.01885) | [Project](https://gabrieletiboni.github.io/doraemon/)<br>[GitHub](https://github.com/gabrieletiboni/doraemon) |
+| 2023 | **BayRnTune: Adaptive Bayesian Domain Randomization via Strategic Fine-tuning** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.10606) | — |
+| 2022 | **Analysis of Randomization Effects on Sim2Real Transfer in Reinforcement Learning for Robotic Manipulation Tasks** | [arXiv 2022.06](https://www.alphaxiv.org/abs/2206.06282) | — |
+| 2022 | **DROPO: Sim-to-Real Transfer with Offline Domain Randomization** | [arXiv 2022.01](https://www.alphaxiv.org/abs/2201.08434) | [GitHub](https://github.com/gabrieletiboni/dropo) |
+| 2021 | **Understanding Domain Randomization for Sim-to-real Transfer** | [arXiv 2021.10](https://www.alphaxiv.org/abs/2110.03239) | — |
+| 2021 | **Auto-Tuned Sim-to-Real Transfer** | [arXiv 2021.04](https://www.alphaxiv.org/abs/2104.07662) | [Project](https://yuqingd.github.io/autotuned-sim2real/)<br>[GitHub](https://github.com/yuqingd/sim2real2sim_rad) |
+| 2020 | **Data-efficient Domain Randomization with Bayesian Optimization** | [arXiv 2020.03](https://www.alphaxiv.org/abs/2003.02471) | — |
+| 2019 | **TuneNet: One-Shot Residual Tuning for System Identification and Sim-to-Real Robot Task Transfer** | [arXiv 2019.07](https://www.alphaxiv.org/abs/1907.11200) | — |
+| 2019 | **BayesSim: adaptive domain randomization via probabilistic inference for robotics simulators** | [arXiv 2019.06](https://www.alphaxiv.org/abs/1906.01728) | [GitHub](https://github.com/rafaelpossas/bayes_sim) |
+| 2019 | **Active Domain Randomization** | [arXiv 2019.04](https://www.alphaxiv.org/abs/1904.04762) | [GitHub](https://github.com/montrealrobotics/active-domainrand) |
+| 2019 | **DeceptionNet: Network-Driven Domain Randomization** | [arXiv 2019.04](https://www.alphaxiv.org/abs/1904.02750) | — |
+| 2019 | **How to pick the domain randomization parameters for sim-to-real transfer of reinforcement learning policies?** | [arXiv 2019.03](https://www.alphaxiv.org/abs/1903.11774) | — |
+| 2019 | **Domain Randomization for Active Pose Estimation** | [arXiv 2019.03](https://www.alphaxiv.org/abs/1903.03953) | — |
+| 2018 | **Sim-to-Real via Sim-to-Sim: Data-efficient Robotic Grasping via Randomized-to-Canonical Adaptation Networks** | [arXiv 2018.12](https://www.alphaxiv.org/abs/1812.07252) | — |
+| 2018 | **Structured Domain Randomization: Bridging the Reality Gap by Context-Aware Synthetic Data** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.10093) | — |
+| 2018 | **Policy Transfer with Strategy Optimization** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.05751) | — |
+| 2018 | **Closing the Sim-to-Real Loop: Adapting Simulation Randomization with Real World Experience** | [arXiv 2018.10](https://www.alphaxiv.org/abs/1810.05687) | — |
+| 2018 | **AutoAugment: Learning Augmentation Policies from Data** | [arXiv 2018.05](https://www.alphaxiv.org/abs/1805.09501) | — |
+| 2017 | **Sim-to-Real Transfer of Robotic Control with Dynamics Randomization** | [arXiv 2017.10](https://www.alphaxiv.org/abs/1710.06537) | [Implementation](https://github.com/little-nem/dynamic_randomization) |
+| 2017 | **Domain Randomization and Generative Models for Robotic Grasping** | [arXiv 2017.10](https://www.alphaxiv.org/abs/1710.06425) | — |
+| 2017 | **Mutual Alignment Transfer Learning** | [arXiv 2017.07](https://www.alphaxiv.org/abs/1707.07907) | — |
+| 2017 | **Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World** | [arXiv 2017.03](https://www.alphaxiv.org/abs/1703.06907) | [Implementation](https://github.com/matwilso/domrand) |
+| 2017 | **Preparing for the Unknown: Learning a Universal Policy with Online System Identification** | [arXiv 2017.02](https://www.alphaxiv.org/abs/1702.02453) | — |
+| 2016 | **Unsupervised Pixel-Level Domain Adaptation with Generative Adversarial Networks** | [arXiv 2016.12](https://www.alphaxiv.org/abs/1612.05424) | [Implementation](https://github.com/rhythm92/Unsupervised-Pixel-Level-Domain-Adaptation-with-GAN) |
+| 2016 | **Transfer from Simulation to Real World through Learning Deep Inverse Dynamics Model** | [arXiv 2016.10](https://www.alphaxiv.org/abs/1610.03518) | — |
+| 2015 | **Adapting Deep Visuomotor Representations with Weak Pairwise Constraints** | [arXiv 2015.11](https://www.alphaxiv.org/abs/1511.07111) | — |
+|   |   |   | [Back to top ↑](#table-of-contents) |
+
+## 1.10 Simulators & Robot Dynamics
+
+| Year | Title | Paper | GitHub |
+|:----:|-------|-------|--------|
+| 2026 | **Gym-Anything for Robotics: Scaling physical simulations with digital agents** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.40565) | [Project](https://gym-anything.github.io/robotics/)<br>[GitHub](https://github.com/gym-anything/robotics) |
+| 2026 | **mjlab: A Lightweight Framework for GPU-Accelerated Robot Learning** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.22074) | [GitHub](https://github.com/mujocolab/mjlab) |
+| 2025 | **Neural Robot Dynamics** | [arXiv 2025.08](https://www.alphaxiv.org/abs/2508.15755) | — |
+| 2025 | **MuJoCo Playground** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.08844) | [GitHub](https://github.com/google-deepmind/mujoco_playground) |
+| 2023 | **Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments** | [arXiv 2023.01](https://www.alphaxiv.org/abs/2301.04195) | [Project](https://isaac-orbit.github.io)<br>[GitHub](https://github.com/isaac-sim/IsaacLab) |
+| 2022 | **Accelerated Policy Learning with Parallel Differentiable Simulation** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.07137) | [GitHub](https://github.com/NVlabs/DiffRL) |
+| 2021 | **Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning** | [arXiv 2021.08](https://www.alphaxiv.org/abs/2108.10470) | — |
+| 2021 | **Brax -- A Differentiable Physics Engine for Large Scale Rigid Body Simulation** | [arXiv 2021.06](https://www.alphaxiv.org/abs/2106.13281) | [GitHub](https://github.com/google/brax) |
 |   |   |   | [Back to top ↑](#table-of-contents) |

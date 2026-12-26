@@ -7,6 +7,7 @@
   - [2.2.1 TeleOp](#221-teleop)
   - [2.2.2 Datasets & Benchmarks](#222-datasets--benchmarks)
   - [2.2.3 Egocentric Data Generation & Datasets](#223-egocentric-data-generation--datasets)
+  - [2.2.4 Dexterous Retargeting](#224-dexterous-retargeting)
 - [2.3 Dexterous Grasping](#23-dexterous-grasping)
   - [2.3.1 Planning / Optimization](#231-planning--optimization)
   - [2.3.2 RL](#232-rl)
@@ -29,6 +30,7 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **EgoThumb: A Vision-Driven Supernumerary Robotic Thumb for Autonomous Grasp and Holding Assistance** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.37582) | [Project](https://ego-thumb.github.io)<br>[GitHub](https://github.com/JayeFu/ego_thumb_firmware) |
 | 2026 | **Aero Hand Open: A Simulation-Ready Tendon-Driven Hand for Dexterous Manipulation Learning** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.28578) | [GitHub](https://github.com/TetherIA/aero-hand-open) |
 | 2026 | **Handroid: Bridging Dexterous Hand and Humanoid** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.16187) | [GitHub](https://github.com/ruoguliii/handroid) |
 | 2026 | **BiDexGrasp: Coordinated Bimanual Dexterous Grasps across Object Geometries and Sizes** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.06589) | — |
@@ -44,6 +46,8 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.10550) | [Project](https://research.nvidia.com/labs/gear/dex-dagger/) |
+| 2026 | **DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.32969) | — |
 | 2026 | **TopoRetarget: Interaction-Preserving Retargeting for Dexterous Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/pdf/2606.16272) | [GitHub](https://github.com/TashanTec/TactiSim) |
 | Ongoing | **AnyDexRetarget: High-Precision Hand Pose Retargeting for Multiple Dexterous Hands** | — | [GitHub](https://github.com/qqsq12321/AnyDexRetarget) |
 | 2026 | **A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.11874) | — |
@@ -85,7 +89,13 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.04162) | [Project](https://dex-scale-framework.github.io)<br>[GitHub](https://github.com/NVlabs/DexScale) |
 | 2026 | **WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.40532) | [GitHub](https://github.com/worldEngineDev/WEDex-Harness) |
+| 2026 | **DexSuite: An All-in-One Framework for Dexterous Manipulation Across Arms, Hands, and Tasks** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.37799) | [Project](https://dexsuiteorg.github.io)<br>[GitHub](https://github.com/anashoussaini/Dexsuite) |
+| 2026 | **HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.26765) | — |
+| 2026 | **BiDex-100: A Comprehensive Benchmark for Bimanual Dexterous Manipulation Across 100+ Simulation Tasks** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.25459) | [Project](https://robbyant-research.github.io/BiDex-100/)<br>[GitHub](https://github.com/robbyant-research/BiDex-100) |
+| 2026 | **Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.21180) | — |
+| 2026 | **Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.15726) | [Project](https://bench2dex.github.io)<br>[GitHub](https://github.com/Bench2Dex/Bench2Dex) |
 | 2026 | **RoboEdit: Turning Human Manipulation Videos into Scalable Robot Experience** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.18948) | — |
 | 2026 | **Lucid-XR: An Extended-Reality Data Engine for Robotic Manipulation** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.00244) | — |
 | 2026 | **Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.00033) | [GitHub](https://github.com/nvidia-isaac/video_to_data) |
@@ -104,6 +114,10 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.35954) | — |
+| 2026 | **DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.33579) | [Project](https://wongyun-yu.github.io/dexengine/)<br>[GitHub](https://github.com/wongyun-yu/DexEngine) |
+| 2026 | **DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.14092) | [Project](https://robbyant-research.github.io/DexSeed/)<br>[GitHub](https://github.com/robbyant-research/DexSeed) |
+| 2026 | **OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.10855) | [Project](https://hydrofoooil.github.io/OmniHOI/)<br>[GitHub](https://github.com/Hydrofoooil/OmniHOI-Physics) |
 | 2026 | 🌟️ **MINT: A Unified Model for World-Space Camera and Hand Motion Estimation from Scalable Egocentric Pipeline Supervision** | [arXiv 2026.09](https://www.alphaxiv.org/pdf/2609.04958) | [GitHub](https://github.com/wuji-technology/wuji-ego-mint) |
 | 2026 | **HandsOnWorld: Unconstrained Egocentric Video Generation with Camera-Disentangled Hand Control** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.02075) | — |
 | 2026 | **EgoEngine: From Egocentric Human Videos to High-Fidelity Dexterous Robot Demonstrations** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.12604) | — |
@@ -131,6 +145,19 @@
 | 2020 | **Rescaling Egocentric Vision** | [arXiv 2020.06](https://www.alphaxiv.org/abs/2006.13256) | [GitHub](https://github.com/epic-kitchens/epic-kitchens-100-annotations) |
 |  |  |  | [Back to top ↑](#table-of-contents) |
 
+### 2.2.4 Dexterous Retargeting
+
+| Year | Title | Paper | GitHub |
+|:----:|-------|-------|--------|
+| 2026 | **LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.40583) | [Project](https://lean-retarget.github.io)<br>[GitHub](https://github.com/lean-retarget/lean-retarget) |
+| 2026 | **Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.41056) | [Project](https://sanbens.github.io/dexify/)<br>[GitHub](https://github.com/sanbens/dexify) |
+| 2026 | **CARD: Contact-Anchored Retargeting for Dexterous Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.36539) | [Project](https://card-retargeting.github.io) |
+| 2026 | **DexOAK: Object-Aware Kinematic Retargeting** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.26762) | [Project](https://fspinola.github.io/dexoak/) |
+| 2026 | **Generative Neural Retargeting for Human-to-Robot Dexterous Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12440) | [Project](https://yy-gx.github.io/GNR/) |
+| 2026 | **DexForge: High-Fidelity Physics-Informed Dexterous Retargeting** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06331) | [Project](https://wmz1226.github.io/DexForge/)<br>[GitHub](https://github.com/wmz1226/DexForge) |
+| 2026 | **FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.01849) | — |
+|   |   |   | [Back to top ↑](#table-of-contents) |
+
 ## 2.3 Dexterous Grasping
 
 ### 2.3.1 Planning / Optimization
@@ -148,6 +175,9 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **DexGO: Dexterous Grasp Transition with Object Relocation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.36195) | [Project](https://egoista0326.github.io/dexgo/) |
+| 2026 | **HiFun: a Hierarchical Framework for Efficient Functional Dexterous Manipulation Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.19518) | [Project](https://hly-123.github.io/HiFun/) |
+| 2026 | **OmniDex: Scaling Dexterous Hand Grasping to Diverse Cluttered Scenes** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.11194) | — |
 | 2025 | **DemoFunGrasp: Universal Dexterous Functional Grasping via Demonstration-Editing Reinforcement Learning** | [arXiv 2025.12](https://www.alphaxiv.org/pdf/2512.13380) | [GitHub](https://github.com/BeingBeyond/DemoFunGrasp) |
 | 2025 | **DyDexHandover: Human-like Bimanual Dynamic Dexterous Handover using RGB-only Perception** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.17350) | — |
 | 2025 | **End-to-end RL Improves Dexterous Grasping Policies** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.16434) | — |
@@ -224,6 +254,8 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.38281) | [Project](https://dexs0.com) |
+| 2026 | **DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.05119) | [Project](https://dex-hot.github.io)<br>[GitHub](https://github.com/dex-hot/DexHOT-Code) |
 | 2026 | **Contact Modes Are Strata: What Geometric Structure Buys in Discrete-Continuous Planning** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.15541) | — |
 | 2024 | **Sampling-Based Model Predictive Control for Dexterous Manipulation on a Biomimetic Tendon-Driven Hand** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.06183) | — |
 | 2024 | **VQ-ACE: Efficient Policy Search for Dexterous Robotic Manipulation via Action Chunking Embedding** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.03556) | [GitHub](https://github.com/srl-ethz/vq_ace) |
@@ -236,6 +268,20 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06199) | [Project](https://toccata-dex.github.io) |
+| 2026 | **RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.41908) | — |
+| 2026 | **DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.34936) | — |
+| 2026 | **Latent RL Priors for Data-Efficient Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.08458) | [Project](https://yixiaowang7.github.io/latent-rl-prior-page/) |
+| 2026 | **GoalDex: Learning Image-Goal-Conditioned Policies for Dexterous In-Hand Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.02171) | [Project](https://rffr.leggedrobotics.com/works/goaldex/) |
+| 2026 | **Learning Adaptable Dexterous Skills via Hybrid Dexterous Mimicking** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.28628) | [Project](https://yuxuank.com/AdaDex/) |
+| 2026 | **DexMimic: A Generalist Dexterous Hand-Object Tracking Policy via Value-Guided Reset Allocation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.19089) | [Project](https://zhexiluo.github.io/DexMimic/) |
+| 2026 | **DexNinja: Learning Robust Dexterous Cutting Policy with a Real-to-Sim-to-Real Data Engine** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.17208) | — |
+| 2026 | **DexFLEX: Contact-Aware Foundation Controller for Command-Guided Dexterity** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.14372) | — |
+| 2026 | **EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.07681) | [Project](https://eigendexplore.github.io)<br>[GitHub](https://github.com/hgupt3/eigendexplore) |
+| 2026 | **GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.03861) | [Project](https://dex-gott.github.io) |
+| 2026 | **X-Reset: Scaling Object-Centric Reinforcement Learning via Cross-Embodiment Resets** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.35715) | — |
+| 2026 | **FINGR: Learning Dexterous Hand Control for Real-World Rubik's Cube Solving** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.33973) | [Project](https://www.lyt0112.com/projects/FINGR)<br>[GitHub](https://github.com/EmptyBlueBox/FINGR) |
+| 2026 | **Assembling Two Parts in One Hand** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.10137) | [Project](https://ltbgbird.github.io/in-hand-assembly-page/)<br>[GitHub](https://github.com/LTBGbird/in-hand-assembly) |
 | 2026 | **ADEPT: Accelerating Dexterity via Pre-Training and Post-Training using Reinforcement Learning** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.19182) | — |
 | 2026 | **A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/pdf/2607.11874) | [GitHub](https://github.com/yunhaif/regrind) |
 | 2026 | **Cross-Embodiment Robot Manipulation via a Unified Hand Action Space** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.03570) | [GitHub](https://github.com/IRVLUTD/UHAS_sim) |
@@ -247,6 +293,8 @@
 | 2026 | **V2P-Manip: Learning Dexterous Manipulation from Monocular Human Videos** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.16436) | — |
 | 2026 | **EgoAERO: Learning Dexterous Manipulation from a Single Egocentric Video without Object Assets** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08057) | — |
 | 2026 | **ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.11138) | [GitHub](https://github.com/leggedrobotics/ViserDex) |
+| 2026 | **Emergent Dexterity via Diverse Resets and Large-Scale Reinforcement Learning** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.15789) | [Project](https://weirdlabuw.github.io/omnireset/)<br>[GitHub](https://github.com/UW-Lab/UWLab) |
+| 2026 | **ContactExplorer: Contact Coverage-Guided Exploration for General-Purpose Dexterous Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.10971) | [Project](https://contact-explorer.github.io)<br>[GitHub](https://github.com/ruoyiqiao/ContactExplorer) |
 | 2026 | **How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03280) | [GitHub](https://github.com/ToruOwO/how-to-peel) |
 | 2026 | **HandelBot: Real-World Piano Playing via Fast Adaptation of Dexterous Robot Policies** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.12243) | [GitHub](https://github.com/amberxie88/handelbot) |
 | 2026 | 🌟️ **SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.16863) | [GitHub](https://github.com/tylerlum/simtoolreal) |
@@ -291,6 +339,21 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.39252) | [Project](https://robbyant-research.github.io/Ego2Dex/)<br>[GitHub](https://github.com/robbyant-research/Ego2Dex) |
+| 2026 | **Dataset as Policy: Generalizing Dexterity through Agentic Composition** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.14378) | [Project](https://jingliangli.com/DaP/)<br>[GitHub](https://github.com/Lorenzo-0-0/DaP) |
+| 2026 | **DexNDF: Object-Aware Geometric Dexterous Hand Priors** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06306) | — |
+| 2026 | **DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.39288) | [Project](https://dexmimicanything.github.io) |
+| 2026 | **Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.38172) | — |
+| 2026 | **FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.34884) | [Project](https://finedex.github.io)<br>[GitHub](https://github.com/zyjOrz/FineDex) |
+| 2026 | **Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.32101) | — |
+| 2026 | **DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.30495) | [Project](https://rcl-robotics.github.io/Dexduet.io/)<br>[GitHub](https://github.com/HaoranZhangumich/DexDuet) |
+| 2026 | **SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.24585) | [Project](https://li-yaping.github.io/SHAPE/) |
+| 2026 | **DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.29997) | [GitHub](https://github.com/Ropedia/DONIC) |
+| 2026 | **Gen2Dex: Learning Dexterous Manipulation from Simulation-Initialized Generated Video Demonstrations** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.24392) | — |
+| 2026 | **PlayPolicy: Dexterity from Supervised Play** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22340) | [Project](https://play-policy.github.io)<br>[GitHub](https://github.com/play-policy/play_policy) |
+| 2026 | **Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12470) | [Project](https://dex-one2many.github.io) |
+| 2026 | **EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.23755) | — |
+| 2026 | **Morphometric Imitation: From Morphology and Contact Aware Hand Retargeting to Sim-to-Real Visuomotor Policy** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.28660) | [Project](https://morphometricimitation.github.io)<br>[GitHub](https://github.com/tsadja/morphometric) |
 | 2026 | **Pre-training Visual Dexterity in Simulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.15917) | — |
 | 2026 | **NestDex: Nested Policy Learning with Copilot Assisted Teleoperation for Dexterous Manipulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.13362) | — |
 | 2026 | **From Grasps to Dexterity: Large-Scale Grasp Pretraining for Dexterous Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.30749) | — |
@@ -326,6 +389,8 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **Grounding Generated Video Plans in Simulation Towards Versatile Dexterous Controllers** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.10050) | [Project](https://boyuan-an.github.io/GALATEA/) |
+| 2026 | **UniCross: Unified Cross-Skill Dexterous Manipulation Synthesis** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.28198) | [Project](https://zdchan.github.io/UniCross/) |
 | 2026 | **DexPIE: Stable Dexterous Policy Improvement from Real-World Experience** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.09615) | [GitHub](https://github.com/siiuuuuuu/tele_UR) |
 | 2026 | **Structural Action Transformer for 3D Dexterous Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.03960) | — |
 | 2026 | **EgoAVFlow: Robot Policy Learning with Active Vision from Human Egocentric Videos via 3D Flow** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.22461) | — |
@@ -347,6 +412,9 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.08689) | — |
+| 2026 | **Hi3R-VLA: Grounding Semantics and Actions in 3D** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.31535) | [Project](https://cshizhe.github.io/projects/hi3r_vla.html)<br>[GitHub](https://github.com/cshizhe/Hi3R-VLA) |
+| 2026 | **DeCAL: Towards Physically-Grounded Dexterous Vision-Language-Action Models via Contact-Aware Latent Co-Imagination** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.09119) | [Project](https://aureleopku.github.io/DeCAL/)<br>[GitHub](https://github.com/AureleoPKU/DeCAL) |
 | 2026 | **EgoSteer: A Full-Stack System Towards Steerable Dexterous Manipulation from Egocentric Videos** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.09701) | — |
 | 2026 | **Co-training with Ego-centric Video and Demonstration for Robot Navigation Task** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.01951) | — |
 | 2026 |  🌟️ **Dexora: Open-source VLA for High-DoF Bimanual Dexterity** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.18722) | [GitHub](https://github.com/dexoravla/Dexora) |
@@ -369,6 +437,13 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **Grounding Dexterous World Action Models in Physical Representations** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.24998) | — |
+| 2026 | **ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.11705) | [Project](https://contactforge.github.io)<br>[GitHub](https://github.com/contactforge/ContactForge) |
+| 2026 | **DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.09718) | [Project](https://zhaorw02.github.io/DexWAM/)<br>[GitHub](https://github.com/zhaorw02/DexWAM) |
+| 2026 | **DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.11166) | [Project](https://dexforesight.github.io) |
+| 2026 | **DexTacWAM: A Visuo-Tactile World-Action Model for Dexterous Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.24976) | [Project](https://dextacwam.github.io)<br>[GitHub](https://github.com/dextacwam/DexTacWAM) |
+| 2026 | **DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.20649) | — |
+| 2026 | **WM-Craftnet: World Synesthesia Model for Generalizable and Robust Dexterous In-Hand Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.07002) | [Project](https://wmcraftnet.github.io)<br>[GitHub](https://github.com/sharpa-robotics/WM-Craftnet) |
 | 2026 | **Motus2: A Self-Evolving General World Model for Dexterous Manipulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.30237) | — |
 | 2026 | **Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.24885) | — |
 | 2026 | **Dex4D: Task-Agnostic Point Track Policy for Sim-to-Real Dexterous Manipulation** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.15828) | [GitHub](https://github.com/Dex4D/Dex4D-Simulation) |
@@ -385,6 +460,23 @@
 
 | Year | Title | Paper | GitHub |
 |:----------:|-------|-------|-------|
+| 2026 | **TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.14276) | [Project](https://jingliangli.com/TACT/)<br>[GitHub](https://github.com/Lorenzo-0-0/TACT) |
+| 2026 | **RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.38170) | [Project](https://jxyjxyw.github.io/RT2C/) |
+| 2026 | **WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.21057) | [Project](https://wrist-informed-tactile-representations.github.io) |
+| 2026 | **Learning Heterogeneous Tactile Representation for General Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.12806) | — |
+| 2026 | **TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.40349) | — |
+| 2026 | **OpenTac: An Open Ecosystem for Customizable, Scalable, and Transferable 3D Tactile Sensing** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.31661) | [Project](https://opentac.github.io)<br>[GitHub](https://github.com/opentac/opentac) |
+| 2026 | **Ego2Contact: Predicting Touch from Egocentric Human Video for Contact-Rich Robot Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22932) | — |
+| 2026 | **Spark-0: Scaling Spatially Aligned Tactile Pretraining for Robot Dexterous Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22342) | [Project](https://xsparkai.com/Spark-0/)<br>[GitHub](https://github.com/XsparkAI/Spark-0) |
+| 2026 | **FACT: A Multimodal Force-Action-Track Foundation Model for Human-to-Robot Dexterity** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.19155) | — |
+| 2026 | **Force-Modulated Dexterity: Unified Compliance for Contact-Rich Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.17161) | [Project](https://yingyuan0414.github.io/fomo-dex/) |
+| 2026 | **TACROSS: An Efficient and Low-Cost Scalable Human Touch System Across Heterogeneous Tactile Sensors for Dexterous Robot Learning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.11945) | [Project](https://tacross-touch-project.github.io) |
+| 2026 | **OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.10384) | [Project](https://fvl-repo.github.io/OpenViTac/) |
+| 2026 | **Tactile Curiosity Drives Robot Interaction** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.40134) | — |
+| 2026 | **HACo: Learning Haptic Active Compliance for Force-Aware Dexterous Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.36596) | — |
+| 2026 | **Unified Visual-Tactile-Action Modeling from Human Demonstrations for Dexterous Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.34182) | [Project](https://uni-vta.github.io)<br>[GitHub](https://github.com/uni-vta/UVTA) |
+| 2026 | **DexTaG: Tactile-as-Guidance in Reinforcement Learning for Dexterous Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.33882) | — |
+| 2026 | **Dex-X: Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.07747) | [Project](https://dexx-code.github.io/dexx-code/)<br>[GitHub](https://github.com/gcfy63821/dexx_lab) |
 | 2026 | **TacPAC: Tactile Prediction and Real-Time Action Correction in World-Action Models for Contact-Rich Manipulation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.05266) | [GitHub](https://github.com/LogosRoboticsGroup/TacPAC) |
 | 2026 | **$\mathcal{N}_0$-Foundation: Towards the Age of Tactile Intelligence** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.29601) | [GitHub](https://github.com/neoteai/N0-Foundation) |
 | 2026 | **VISTA: Visually Inferred Spatial ConTact Attention for Contact-Rich Manipulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.25872) | — |
@@ -400,6 +492,7 @@
 | 2026 | **TouchWorld: A Predictive and Reactive Tactile Foundation Model for Dexterous Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.07287) | — |
 | 2026 | **VT-WAM: Visual-Tactile World Action Model for Contact-Rich Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.02503) | — |
 | 2026 | **Human-Centric Transferable Tactile Pre-Training for Dexterous Robotic Manipulation** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.01067) | — |
+| 2026 | **UniTac: A Unified Multimodal Model for Cross-Sensor Tactile Understanding and Generation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.31451) | — |
 | 2026 | **UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.31723) | — |
 | 2026 | **ForceBand: Learning Forceful Manipulation with sEMG** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.26093) | [GitHub](https://github.com/Bottle101/ForceBand) |
 | 2026 | **ContactWorld:What Matters in Vision-Tactile World Models for Contact-Rich Manipulation** | [arXiv 2026.06](https://www.alphaxiv.org/pdf/2606.13877) | [GitHub](https://github.com/PokuangZhou/ContactWorld) |
@@ -410,6 +503,8 @@
 | 2026 | **FlexiTac: A Low-Cost, Open-Source, Scalable Tactile Sensing Solution for Robotic Systems** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.28812) | [GitHub](https://github.com/FlexiTac/FlexiTac_Hardware_Repo) |
 | 2026 | **Beyond Binary: Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.28156) | — |
 | 2026 | **TAMEn: Tactile-Aware Manipulation Engine for Closed-Loop Data Collection in Contact-Rich Tasks** | [arXiv 2026.04](https://www.alphaxiv.org/pdf/2604.07335) | [GitHub](https://github.com/OpenDriveLab/TAMEn) |
+| 2026 | **VTAM: Efficient Visuo-Tactile World-Action Models for Contact-Rich Manipulation without Tactile Pretraining** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.23481) | [Project](https://plan-lab.github.io/projects/vtam/)<br>[GitHub](https://github.com/PLAN-Lab/VTAM) |
+| 2026 | **OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.19201) | [Project](https://mrsecant.github.io/OmniVTA/)<br>[GitHub](https://github.com/MrSecant/OmniVTA) |
 | 2026 | **Feel Robot Feels: Tactile Feedback Array Glove for Dexterous Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/pdf/2603.28542) | [GitHub](https://github.com/InternRobotics/TAG) |
 | 2026 | **TransDex: Pre-training Visuo-Tactile Policy with Point Cloud Reconstruction for Dexterous Manipulation of Transparent Objects** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.13869) | — |
 | 2026 | **TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.12665) | — |

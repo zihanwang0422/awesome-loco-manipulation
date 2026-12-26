@@ -13,6 +13,8 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **Toward Lunar Legged Robots: Field Deployment Lessons at LUNA** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12276) | — |
+| 2026 | **TactileStep: Sole Tactile Learning for Regulating Foot-Terrain Interaction in Humanoid Locomotion** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.28959) | — |
 | 2026 | **Physics-Guided Biomechanical Gait Adaptation for Humanoid Locomotion on Extreme Sloped Terrains** | [arXiv 2026.07](https://www.alphaxiv.org/abs/2607.07830) | — |
 | 2026 | **Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.24975) | [GitHub](https://github.com/leggedrobotics/rsl_rl_sac) |
 | 2025 | **Contrastive Representation Learning for Robust Sim-to-Real Transfer of Adaptive Humanoid Locomotion** | [arXiv 2025.09](https://www.alphaxiv.org/abs/2509.12858) | — |
@@ -95,7 +97,7 @@
 | 2019 | **Data Efficient Reinforcement Learning for Legged Robots** | [arXiv 2019.07](https://www.alphaxiv.org/abs/1907.03613) | — |
 | 2019 | **Sim-to-Real Transfer for Biped Locomotion** | [arXiv 2019.03](https://www.alphaxiv.org/abs/1903.01390) | — |
 | 2018 | 🌟️ **Learning to Walk via Deep Reinforcement Learning** | [arXiv 2018.12](https://www.alphaxiv.org/abs/1812.11103) | — |
-| 2019 | 🌟️ **Learning agile and dynamic motor skills for legged robots** | [arXiv 2019.01](https://www.alphaxiv.org/abs/1901.08652) | — |
+| 2019 | 🌟️ **Learning agile and dynamic motor skills for legged robots** | [arXiv 2019.01](https://www.alphaxiv.org/abs/1901.08652) | [GitHub](https://github.com/junja94/anymal_science_robotics_supplementary) |
 | 2018 | **Sim-to-Real: Learning Agile Locomotion For Quadruped Robots** | [arXiv 2018.04](https://www.alphaxiv.org/abs/1804.10332) | — |
 | 2018 | **Learning Symmetric and Low-energy Locomotion** | [arXiv 2018.01](https://www.alphaxiv.org/abs/1801.08093) | — |
 |  |  |  | [Back to top ↑](#table-of-contents) |
@@ -113,6 +115,12 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **E2DRL: End-to-End Differentiable Reinforcement Learning for 3D Obstacle Avoidance in Quadruped Robots** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.19627) | — |
+| 2026 | **ASENA: Self-evolving Agents for Embodied Navigation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.39207) | [Project](https://research.nvidia.com/labs/gear/asena/) |
+| 2026 | **Scaffolding Foundation Models into Physical-World Agents Pushes the Frontier of Long-Horizon Navigation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.30396) | — |
+| 2026 | **TONAV: Task-Oriented Navigation and Action-Velocity Chunk Learning for Articulated Object Quadrupedal Mobile Manipulation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.22296) | [Project](https://haochen611.github.io/TONAV/) |
+| 2026 | **Robot-Body-Aware Traversal Risk Graph Planning for Wheeled-Legged Robots in Complex Terrain** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.16433) | [GitHub](https://github.com/ZhiqiaoGuo/RB-TRG) |
+| 2026 | **HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.12860) | [Project](https://humanoid-vln.github.io) |
 | 2026 | **GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.10449) | — |
 | 2026 | **Terrain Consistent Reference-Guided RL for Humanoid Navigation Autonomy** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.15517) | — |
 | 2026 | **DreamFlow: Local Navigation Beyond Observation via Conditional Flow Matching in the Latent Space** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.02976) | — |
@@ -142,6 +150,8 @@
 | 2024 | **State Estimation Transformers for Agile Legged Locomotion** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.13496) | — |
 | 2024 | **SARO: Space-Aware Robot System for Terrain Crossing via Vision-Language Model** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.16412) | — |
 | 2024 | **Learning Semantic Traversability with Egocentric Video and Automated Annotation Strategy** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.02989) | — |
+| 2024 | **Bootstrapping Reinforcement Learning with Imitation for Vision-Based Agile Flight** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.12203) | — |
+| 2024 | **Splat-Nav: Safe Real-Time Robot Navigation in Gaussian Splatting Maps** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.02751) | [Project](https://chengine.github.io/splatnav/)<br>[GitHub](https://github.com/chengine/splatnav) |
 | 2024 | **Pixel to Elevation: Learning to Predict Elevation Maps at Long Range using Images for Autonomous Offroad Navigation** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.17484) | — |
 | 2023 | **Active Visual Localization for Multi-Agent Collaboration: A Data-Driven Approach** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.02650) | — |
 | 2023 | 🌟️ **ViPlanner: Visual Semantic Imperative Learning for Local Navigation** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.00982) | [GitHub](https://github.com/leggedrobotics/viplanner) |
@@ -162,7 +172,10 @@
 | 2021 | **Coupling Vision and Proprioception for Navigation of Legged Robots** | [arXiv 2021.12](https://www.alphaxiv.org/abs/2112.02094) | [GitHub](https://github.com/MarkFzp/navigation-locomotion) |
 | 2022 | **Learning Forward Dynamics Model and Informed Trajectory Sampler for Safe Quadruped Navigation** | [arXiv 2022.04](https://www.alphaxiv.org/abs/2204.08647) | [GitHub](https://github.com/awesomericky/complex-env-navigation) |
 | 2022 | **Concurrent Training of a Control Policy and a State Estimator for Dynamic and Robust Legged Locomotion** | [arXiv 2022.02](https://www.alphaxiv.org/abs/2202.05481) | — |
+| 2020 | **Graph-based Subterranean Exploration Path Planning Using Aerial and Legged Robots** | [Paper 2020.11](https://doi.org/10.1002/rob.21993) | [Project](https://www.autonomousrobotslab.com/mbplanner.html)<br>[GitHub](https://github.com/ntnu-arl/gbplanner_ros) |
+| 2020 | **Fast Global Motion Planning for Dynamic Legged Robots** | [Paper 2020.10](https://doi.org/10.1109/IROS45743.2020.9341438) | — |
 | 2019 | **Contact-Aided Invariant Extended Kalman Filtering for Robot State Estimation** | [arXiv 2019.04](https://www.alphaxiv.org/abs/1904.09251) | — |
+| 2019 | **Generalization through Simulation: Integrating Simulated and Real Data into Deep Reinforcement Learning for Vision-Based Autonomous Flight** | [arXiv 2019.02](https://www.alphaxiv.org/abs/1902.03701) | — |
 | 2017 | **Legged Robot State-Estimation Through Combined Forward Kinematic and Preintegrated Contact Factors** | [arXiv 2017.12](https://www.alphaxiv.org/abs/1712.05873) | — |
 |  |  |  | [Back to top ↑](#table-of-contents) |
 
@@ -170,6 +183,7 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **UniReLo: Learning a Unified Humanoid Policy from Fall Recovery to Locomotion across Diverse Terrains** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08922) | [Project](https://vsislab.github.io/UniReLo/) |
 | 2026 | **Towards Bridging the Gap between Large-Scale Pretraining and Efficient Finetuning for Humanoid Control** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.21363) | [GitHub](https://github.com/bigai-ai/LIFT-humanoid) |
 | 2025 | **Uncertainty-Aware Robotic World Model Makes Offline Model-Based Reinforcement Learning Work on Real Robots** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.16680) | — |
 | 2025 | 🌟️ **Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.10100) | [GitHub](https://github.com/leggedrobotics/robotic_world_model)<br>[Train](https://github.com/leggedrobotics/robotic_world_model_lite) |
@@ -191,6 +205,7 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **PolyMorph: Learning Locomotion Policy for Cross-Embodiment Adaptation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.19615) | — |
 | 2025 | **Multi-Embodiment Robotic Retargeting via Guided Diffusion Model** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.20857) | — |
 | 2026 | **X-Morph: Human Motion Priors for Scalable Robot Learning Across Morphologies** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.30290) | — |
 | 2026 | **Any2Any: Efficient Cross-Embodiment Transfer for Humanoid Whole-Body Tracking** | [arXiv 2026.05](https://www.alphaxiv.org/abs/2605.23733) | — |

@@ -43,10 +43,13 @@
 | `1.6.3` | Manipulation | VLM → Action |
 | `1.7` | Manipulation | World Action Models (WAM) |
 | `1.8` | Manipulation | Agentic / Code as Policy |
+| `1.9` | Manipulation | Sim2Real & Domain Randomization |
+| `1.10` | Manipulation | Simulators & Robot Dynamics |
 | `2.1` | Dexterous Hand | Dexterous Hand Hardware |
 | `2.2.1` | Dexterous Hand | TeleOp |
 | `2.2.2` | Dexterous Hand | Datasets & Benchmarks |
 | `2.2.3` | Dexterous Hand | Egocentric Data Generation & Datasets |
+| `2.2.4` | Dexterous Hand | Dexterous Retargeting |
 | `2.3.1` | Dexterous Hand | Planning / Optimization |
 | `2.3.2` | Dexterous Hand | Reinforcement Learning |
 | `2.3.3` | Dexterous Hand | Imitation Learning / Human Demonstration Learning |
@@ -86,6 +89,7 @@
 | `6.5.3` | Whole-Body Control | Badminton |
 | `6.5.4` | Whole-Body Control | Football |
 | `6.5.5` | Whole-Body Control | Basketball |
+| `6.6` | Whole-Body Control | Humanoid Datasets & Benchmarks |
 | `7.1` | Motion Synthesis | Mimic |
 | `7.2` | Motion Synthesis | InterMimic |
 | `7.3` | Motion Synthesis | MeshMimic |
