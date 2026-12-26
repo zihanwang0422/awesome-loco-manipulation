@@ -15,8 +15,8 @@
       "version": "2612.39819v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.39849": {
       "kind": "New",
@@ -25,8 +25,8 @@
       "version": "2612.39849v1",
       "first": "2026-11-13",
       "updated": "2026-11-13",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.39850": {
       "kind": "New",
@@ -35,8 +35,8 @@
       "version": "2612.39850v1",
       "first": "2026-11-12",
       "updated": "2026-11-12",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.39860": {
       "kind": "New",
@@ -45,8 +45,8 @@
       "version": "2612.39860v1",
       "first": "2026-11-16",
       "updated": "2026-11-16",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.39884": {
       "kind": "New",
@@ -55,8 +55,8 @@
       "version": "2612.39884v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.39984": {
       "kind": "New",
@@ -67,8 +67,8 @@
       "version": "2612.39984v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.39999": {
       "kind": "New",
@@ -77,8 +77,8 @@
       "version": "2612.39999v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40013": {
       "kind": "New",
@@ -87,8 +87,8 @@
       "version": "2612.40013v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40079": {
       "kind": "New",
@@ -99,10 +99,10 @@
       "version": "2612.40079v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/khalid2696/pipx-revisited"
-      ],
-      "alpha": []
+      ]
     },
     "2612.40092": {
       "kind": "New",
@@ -111,8 +111,8 @@
       "version": "2612.40092v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40135": {
       "kind": "New",
@@ -121,8 +121,8 @@
       "version": "2612.40135v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40144": {
       "kind": "New",
@@ -133,8 +133,8 @@
       "version": "2612.40144v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40194": {
       "kind": "New",
@@ -145,8 +145,8 @@
       "version": "2612.40194v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40204": {
       "kind": "New",
@@ -157,8 +157,8 @@
       "version": "2612.40204v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40231": {
       "kind": "New",
@@ -167,8 +167,8 @@
       "version": "2612.40231v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40243": {
       "kind": "New",
@@ -177,8 +177,8 @@
       "version": "2612.40243v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40245": {
       "kind": "New",
@@ -187,8 +187,8 @@
       "version": "2612.40245v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40282": {
       "kind": "New",
@@ -197,8 +197,8 @@
       "version": "2612.40282v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40285": {
       "kind": "New",
@@ -207,8 +207,8 @@
       "version": "2612.40285v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40286": {
       "kind": "New",
@@ -217,8 +217,8 @@
       "version": "2612.40286v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40310": {
       "kind": "New",
@@ -227,8 +227,8 @@
       "version": "2612.40310v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40330": {
       "kind": "New",
@@ -237,8 +237,8 @@
       "version": "2612.40330v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40398": {
       "kind": "New",
@@ -247,8 +247,8 @@
       "version": "2612.40398v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40433": {
       "kind": "New",
@@ -257,8 +257,8 @@
       "version": "2612.40433v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40440": {
       "kind": "New",
@@ -267,8 +267,8 @@
       "version": "2612.40440v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40455": {
       "kind": "New",
@@ -279,8 +279,8 @@
       "version": "2612.40455v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40507": {
       "kind": "New",
@@ -292,10 +292,10 @@
       "version": "2612.40507v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/SII-ESILab/SkydivetoLab"
-      ],
-      "alpha": []
+      ]
     },
     "2612.40509": {
       "kind": "New",
@@ -304,8 +304,8 @@
       "version": "2612.40509v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40520": {
       "kind": "New",
@@ -316,8 +316,8 @@
       "version": "2612.40520v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40524": {
       "kind": "New",
@@ -326,8 +326,8 @@
       "version": "2612.40524v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40531": {
       "kind": "New",
@@ -336,8 +336,8 @@
       "version": "2612.40531v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40532": {
       "kind": "New",
@@ -349,10 +349,10 @@
       "version": "2612.40532v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/worldEngineDev/WEDex-Harness"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/worldEngineDev/WEDex-Harness"
       ]
     },
@@ -363,8 +363,8 @@
       "version": "2612.40549v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40558": {
       "kind": "New",
@@ -373,8 +373,8 @@
       "version": "2612.40558v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40583": {
       "kind": "New",
@@ -385,8 +385,8 @@
       "version": "2612.40583v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40587": {
       "kind": "New",
@@ -395,8 +395,8 @@
       "version": "2612.40587v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40588": {
       "kind": "New",
@@ -407,8 +407,8 @@
       "version": "2612.40588v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40599": {
       "kind": "New",
@@ -417,8 +417,8 @@
       "version": "2612.40599v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40603": {
       "kind": "New",
@@ -429,8 +429,8 @@
       "version": "2612.40603v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40608": {
       "kind": "New",
@@ -439,8 +439,8 @@
       "version": "2612.40608v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40651": {
       "kind": "New",
@@ -451,8 +451,8 @@
       "version": "2612.40651v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40660": {
       "kind": "New",
@@ -461,8 +461,8 @@
       "version": "2612.40660v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40699": {
       "kind": "New",
@@ -471,8 +471,8 @@
       "version": "2612.40699v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40741": {
       "kind": "New",
@@ -481,8 +481,8 @@
       "version": "2612.40741v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40758": {
       "kind": "New",
@@ -491,8 +491,8 @@
       "version": "2612.40758v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40767": {
       "kind": "New",
@@ -501,8 +501,8 @@
       "version": "2612.40767v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40783": {
       "kind": "New",
@@ -511,8 +511,8 @@
       "version": "2612.40783v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40788": {
       "kind": "New",
@@ -523,8 +523,8 @@
       "version": "2612.40788v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40820": {
       "kind": "New",
@@ -533,8 +533,8 @@
       "version": "2612.40820v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40834": {
       "kind": "New",
@@ -543,8 +543,8 @@
       "version": "2612.40834v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40852": {
       "kind": "New",
@@ -555,10 +555,10 @@
       "version": "2612.40852v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/Wenzhuo-Liu/AMPF-Net"
-      ],
-      "alpha": []
+      ]
     },
     "2612.40879": {
       "kind": "New",
@@ -567,8 +567,8 @@
       "version": "2612.40879v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40948": {
       "kind": "New",
@@ -579,8 +579,8 @@
       "version": "2612.40948v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40954": {
       "kind": "New",
@@ -591,8 +591,8 @@
       "version": "2612.40954v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40976": {
       "kind": "New",
@@ -605,10 +605,10 @@
       "version": "2612.40976v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/OpenMOSS/OpenETA"
-      ],
-      "alpha": []
+      ]
     },
     "2612.41035": {
       "kind": "New",
@@ -617,8 +617,8 @@
       "version": "2612.41035v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41073": {
       "kind": "New",
@@ -627,8 +627,8 @@
       "version": "2612.41073v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41122": {
       "kind": "New",
@@ -639,8 +639,8 @@
       "version": "2612.41122v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41128": {
       "kind": "New",
@@ -649,8 +649,8 @@
       "version": "2612.41128v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41132": {
       "kind": "New",
@@ -659,8 +659,8 @@
       "version": "2612.41132v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41181": {
       "kind": "New",
@@ -671,10 +671,10 @@
       "version": "2612.41181v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
       "alpha": [
         "https://github.com/yikise/RUA-Forget"
-      ]
+      ],
+      "verified_repos": []
     },
     "2612.41192": {
       "kind": "New",
@@ -683,8 +683,8 @@
       "version": "2612.41192v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41209": {
       "kind": "New",
@@ -695,8 +695,8 @@
       "version": "2612.41209v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41243": {
       "kind": "New",
@@ -708,10 +708,10 @@
       "version": "2612.41243v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/ForgeAI-Robotics/YanLing"
-      ],
-      "alpha": []
+      ]
     },
     "2612.41247": {
       "kind": "New",
@@ -720,8 +720,8 @@
       "version": "2612.41247v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41306": {
       "kind": "New",
@@ -730,8 +730,8 @@
       "version": "2612.41306v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41331": {
       "kind": "New",
@@ -740,8 +740,8 @@
       "version": "2612.41331v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41434": {
       "kind": "New",
@@ -750,8 +750,8 @@
       "version": "2612.41434v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41437": {
       "kind": "New",
@@ -764,10 +764,10 @@
       "version": "2612.41437v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/RLinf/RLinf"
-      ],
-      "alpha": []
+      ]
     },
     "2612.41439": {
       "kind": "New",
@@ -778,8 +778,8 @@
       "version": "2612.41439v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41448": {
       "kind": "New",
@@ -790,8 +790,8 @@
       "version": "2612.41448v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41454": {
       "kind": "New",
@@ -802,10 +802,10 @@
       "version": "2612.41454v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/iPPLab/WAM-vs-VLA"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/iPPLab/WAM-vs-VLA"
       ]
     },
@@ -818,8 +818,8 @@
       "version": "2612.39800v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.39836": {
       "kind": "Cross",
@@ -830,10 +830,10 @@
       "version": "2612.39836v1",
       "first": "2026-11-15",
       "updated": "2026-11-15",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/heiko-hamann/retrograde-scalability-benchmark"
-      ],
-      "alpha": []
+      ]
     },
     "2612.39846": {
       "kind": "Cross",
@@ -842,8 +842,8 @@
       "version": "2612.39846v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.39901": {
       "kind": "Cross",
@@ -854,10 +854,10 @@
       "version": "2612.39901v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
       "alpha": [
         "https://github.com/mcdermatt/LiZARD"
-      ]
+      ],
+      "verified_repos": []
     },
     "2612.39975": {
       "kind": "Cross",
@@ -868,8 +868,8 @@
       "version": "2612.39975v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40061": {
       "kind": "Cross",
@@ -878,8 +878,8 @@
       "version": "2612.40061v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40082": {
       "kind": "Cross",
@@ -888,8 +888,8 @@
       "version": "2612.40082v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40137": {
       "kind": "Cross",
@@ -898,8 +898,8 @@
       "version": "2612.40137v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40345": {
       "kind": "Cross",
@@ -910,10 +910,10 @@
       "version": "2612.40345v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/lasr-lab/tactile-token-pruning"
-      ],
-      "alpha": []
+      ]
     },
     "2612.40383": {
       "kind": "Cross",
@@ -922,8 +922,8 @@
       "version": "2612.40383v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40565": {
       "kind": "Cross",
@@ -932,8 +932,8 @@
       "version": "2612.40565v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40615": {
       "kind": "Cross",
@@ -944,10 +944,10 @@
       "version": "2612.40615v1",
       "first": "2026-12-23",
       "updated": "2026-12-23",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/primorLee/NetScribe"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/primorLee/NetScribe"
       ]
     },
@@ -958,8 +958,8 @@
       "version": "2612.40652v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40755": {
       "kind": "Cross",
@@ -968,8 +968,8 @@
       "version": "2612.40755v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40796": {
       "kind": "Cross",
@@ -978,8 +978,8 @@
       "version": "2612.40796v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.40964": {
       "kind": "Cross",
@@ -988,8 +988,8 @@
       "version": "2612.40964v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.41052": {
       "kind": "Cross",
@@ -998,8 +998,8 @@
       "version": "2612.41052v1",
       "first": "2026-12-24",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2509.17210": {
       "kind": "Replacement",
@@ -1008,8 +1008,8 @@
       "version": "2509.17210v2",
       "first": "2025-09-21",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2602.06864": {
       "kind": "Replacement",
@@ -1018,8 +1018,8 @@
       "version": "2602.06864v3",
       "first": "2026-02-06",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2603.10263": {
       "kind": "Replacement",
@@ -1030,10 +1030,10 @@
       "version": "2603.10263v3",
       "first": "2026-03-10",
       "updated": "2026-12-24",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/real-stanford/dice-rl"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/real-stanford/dice-rl"
       ]
     },
@@ -1044,8 +1044,8 @@
       "version": "2603.10352v2",
       "first": "2026-03-11",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2603.14809": {
       "kind": "Replacement",
@@ -1054,8 +1054,8 @@
       "version": "2603.14809v2",
       "first": "2026-03-16",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2603.26320": {
       "kind": "Replacement",
@@ -1066,8 +1066,8 @@
       "version": "2603.26320v5",
       "first": "2026-03-27",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2605.15949": {
       "kind": "Replacement",
@@ -1078,8 +1078,8 @@
       "version": "2605.15949v5",
       "first": "2026-05-15",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2605.25537": {
       "kind": "Replacement",
@@ -1088,8 +1088,8 @@
       "version": "2605.25537v2",
       "first": "2026-05-25",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2606.17598": {
       "kind": "Replacement",
@@ -1100,8 +1100,8 @@
       "version": "2606.17598v3",
       "first": "2026-06-16",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2606.26855": {
       "kind": "Replacement",
@@ -1112,8 +1112,8 @@
       "version": "2606.26855v2",
       "first": "2026-06-25",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2607.06564": {
       "kind": "Replacement",
@@ -1124,8 +1124,8 @@
       "version": "2607.06564v2",
       "first": "2026-07-07",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2607.13429": {
       "kind": "Replacement",
@@ -1136,10 +1136,10 @@
       "version": "2607.13429v4",
       "first": "2026-07-15",
       "updated": "2026-12-23",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/dwipddalal/Anchor-Align"
-      ],
-      "alpha": []
+      ]
     },
     "2607.24296": {
       "kind": "Replacement",
@@ -1151,10 +1151,10 @@
       "version": "2607.24296v2",
       "first": "2026-07-27",
       "updated": "2026-12-24",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/idra-lab/PAC-DP"
-      ],
-      "alpha": []
+      ]
     },
     "2607.25219": {
       "kind": "Replacement",
@@ -1163,8 +1163,8 @@
       "version": "2607.25219v2",
       "first": "2026-07-28",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2608.00554": {
       "kind": "Replacement",
@@ -1175,8 +1175,8 @@
       "version": "2608.00554v3",
       "first": "2026-08-01",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2608.00946": {
       "kind": "Replacement",
@@ -1187,8 +1187,8 @@
       "version": "2608.00946v5",
       "first": "2026-08-02",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2608.12860": {
       "kind": "Replacement",
@@ -1199,8 +1199,8 @@
       "version": "2608.12860v2",
       "first": "2026-08-13",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2608.28075": {
       "kind": "Replacement",
@@ -1211,8 +1211,8 @@
       "version": "2608.28075v3",
       "first": "2026-08-28",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2609.08853": {
       "kind": "Replacement",
@@ -1221,8 +1221,8 @@
       "version": "2609.08853v2",
       "first": "2026-09-08",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2609.22332": {
       "kind": "Replacement",
@@ -1231,8 +1231,8 @@
       "version": "2609.22332v4",
       "first": "2026-09-16",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2609.32626": {
       "kind": "Replacement",
@@ -1243,8 +1243,8 @@
       "version": "2609.32626v2",
       "first": "2026-09-26",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2609.37181": {
       "kind": "Replacement",
@@ -1253,8 +1253,8 @@
       "version": "2609.37181v2",
       "first": "2026-09-29",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2610.00904": {
       "kind": "Replacement",
@@ -1266,8 +1266,8 @@
       "version": "2610.00904v5",
       "first": "2026-10-01",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2610.10384": {
       "kind": "Replacement",
@@ -1278,8 +1278,8 @@
       "version": "2610.10384v2",
       "first": "2026-10-07",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2611.14918": {
       "kind": "Replacement",
@@ -1288,8 +1288,8 @@
       "version": "2611.14918v2",
       "first": "2026-11-11",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2611.17394": {
       "kind": "Replacement",
@@ -1298,8 +1298,8 @@
       "version": "2611.17394v3",
       "first": "2026-11-12",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.06199": {
       "kind": "Replacement",
@@ -1310,8 +1310,8 @@
       "version": "2612.06199v3",
       "first": "2026-12-03",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.12589": {
       "kind": "Replacement",
@@ -1320,8 +1320,8 @@
       "version": "2612.12589v3",
       "first": "2026-12-08",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.13137": {
       "kind": "Replacement",
@@ -1330,8 +1330,8 @@
       "version": "2612.13137v2",
       "first": "2026-12-08",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.18550": {
       "kind": "Replacement",
@@ -1340,10 +1340,10 @@
       "version": "2612.18550v2",
       "first": "2026-12-11",
       "updated": "2026-12-24",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/DexForce/EmbodiChain"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/DexForce/EmbodiChain"
       ]
     },
@@ -1354,8 +1354,8 @@
       "version": "2612.27272v2",
       "first": "2026-10-29",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.35689": {
       "kind": "Replacement",
@@ -1364,8 +1364,8 @@
       "version": "2612.35689v2",
       "first": "2026-12-21",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.36514": {
       "kind": "Replacement",
@@ -1374,8 +1374,8 @@
       "version": "2612.36514v2",
       "first": "2026-12-22",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.37032": {
       "kind": "Replacement",
@@ -1384,10 +1384,10 @@
       "version": "2612.37032v2",
       "first": "2026-12-22",
       "updated": "2026-12-24",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/ant-research/Touch-AoE"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/ant-research/Touch-AoE"
       ]
     },
@@ -1401,10 +1401,10 @@
       "version": "2612.37206v2",
       "first": "2026-12-22",
       "updated": "2026-12-24",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/Celveen/ECP-JEPA"
-      ],
-      "alpha": []
+      ]
     },
     "2612.39173": {
       "kind": "Replacement",
@@ -1415,10 +1415,10 @@
       "version": "2612.39173v2",
       "first": "2026-12-23",
       "updated": "2026-12-24",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/robbyant-research/DreamTamer"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/robbyant-research/DreamTamer"
       ]
     },
@@ -1429,8 +1429,8 @@
       "version": "2504.11506v3",
       "first": "2025-04-15",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2603.03848": {
       "kind": "Replacement",
@@ -1439,8 +1439,8 @@
       "version": "2603.03848v2",
       "first": "2026-03-04",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2605.18407": {
       "kind": "Replacement",
@@ -1451,8 +1451,8 @@
       "version": "2605.18407v2",
       "first": "2026-05-18",
       "updated": "2026-12-23",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2607.25989": {
       "kind": "Replacement",
@@ -1461,8 +1461,8 @@
       "version": "2607.25989v2",
       "first": "2026-07-28",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2609.24787": {
       "kind": "Replacement",
@@ -1474,10 +1474,10 @@
       "version": "2609.24787v2",
       "first": "2026-09-21",
       "updated": "2026-12-24",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/prs-eth/ForPT"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/prs-eth/ForPT"
       ]
     },
@@ -1488,8 +1488,8 @@
       "version": "2610.39691v2",
       "first": "2026-10-29",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     },
     "2612.06207": {
       "kind": "Replacement",
@@ -1500,10 +1500,10 @@
       "version": "2612.06207v3",
       "first": "2026-12-03",
       "updated": "2026-12-23",
-      "verified_repos": [
+      "alpha": [
         "https://github.com/phai-lab/ViewNext"
       ],
-      "alpha": [
+      "verified_repos": [
         "https://github.com/phai-lab/ViewNext"
       ]
     },
@@ -1517,10 +1517,10 @@
       "version": "2612.14247v2",
       "first": "2026-12-09",
       "updated": "2026-12-23",
+      "alpha": [],
       "verified_repos": [
         "https://github.com/yoharol/EvolvingGaussianSubspace"
-      ],
-      "alpha": []
+      ]
     },
     "2612.20403": {
       "kind": "Replacement",
@@ -1529,8 +1529,8 @@
       "version": "2612.20403v2",
       "first": "2026-12-13",
       "updated": "2026-12-24",
-      "verified_repos": [],
-      "alpha": []
+      "alpha": [],
+      "verified_repos": []
     }
   },
   "missing_version": [],
