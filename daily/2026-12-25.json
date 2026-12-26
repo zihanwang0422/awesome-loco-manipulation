@@ -205,7 +205,8 @@
     "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
     "paper": "https://www.alphaxiv.org/abs/2612.40767",
     "github": [],
-    "projects": []
+    "projects": [],
+    "topic": "Humanoid"
   },
   {
     "date": "2026-12-25",
@@ -342,7 +343,8 @@
     "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
     "paper": "https://www.alphaxiv.org/abs/2612.41331",
     "github": [],
-    "projects": []
+    "projects": [],
+    "topic": "RUA"
   },
   {
     "date": "2026-12-25",

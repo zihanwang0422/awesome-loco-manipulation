@@ -28,11 +28,11 @@
 | 2026-12-25 | Humanoid | [SteerWBC: Precise and Steerable Whole-Body Control for Humanoids](https://www.alphaxiv.org/abs/2612.40660) | — | — |
 | 2026-12-25 | Manipulation | [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://www.alphaxiv.org/abs/2612.40699) | — | — |
 | 2026-12-25 | Humanoid | [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://www.alphaxiv.org/abs/2612.40758) | — | — |
-| 2026-12-25 | Manipulation | [Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use](https://www.alphaxiv.org/abs/2612.40767) | — | — |
+| 2026-12-25 | Humanoid | [Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use](https://www.alphaxiv.org/abs/2612.40767) | — | — |
 | 2026-12-25 | RUA | [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://www.alphaxiv.org/abs/2612.40783) | — | — |
 | 2026-12-25 | Dex Hand | [DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos](https://www.alphaxiv.org/abs/2612.40788) | [Project](https://haoxuanxu1024.github.io/DexTrust/) | — |
 | 2026-12-25 | Humanoid | [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://www.alphaxiv.org/abs/2612.40954) | [Project](https://wan-research-group.github.io/EmbodiedPerf/) | [GitHub](https://github.com/wan-research-group/EmbodiedPerf) |
-| 2026-12-25 | RUA | [$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://www.alphaxiv.org/abs/2612.40976) | [Project](https://openmoss.ai/OpenETA/index.html) | [GitHub](https://github.com/OpenMOSS/OpenETA) · [GitHub1](https://github.com/OpenMOSS/OpenETA-RL) |
+| 2026-12-25 | RUA | [$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://www.alphaxiv.org/abs/2612.40976) | [Project](https://openmoss.ai/OpenETA/index.html) | [GitHub1](https://github.com/OpenMOSS/OpenETA) · [GitHub2](https://github.com/OpenMOSS/OpenETA-RL) |
 | 2026-12-25 | Dex Hand | [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](https://www.alphaxiv.org/abs/2612.41132) | — | — |
 | 2026-12-25 | RUA | [When Should Robot-Use Agents Forget?](https://www.alphaxiv.org/abs/2612.41181) | — | — |
 | 2026-12-25 | Manipulation | [One-shot contact-rich manipulation via keypoint-anchored retargeting](https://www.alphaxiv.org/abs/2612.41192) | — | — |
@@ -40,7 +40,7 @@
 | 2026-12-25 | Humanoid | [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](https://www.alphaxiv.org/abs/2612.41243) | [Project](https://forgeai-robotics.github.io/YanLing/) | [GitHub](https://github.com/ForgeAI-Robotics/YanLing) |
 | 2026-12-25 | Humanoid | [PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction](https://www.alphaxiv.org/abs/2612.41247) | — | — |
 | 2026-12-25 | Dex Hand | [A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept](https://www.alphaxiv.org/abs/2612.41306) | — | — |
-| 2026-12-25 | Manipulation | [GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](https://www.alphaxiv.org/abs/2612.41331) | — | — |
+| 2026-12-25 | RUA | [GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](https://www.alphaxiv.org/abs/2612.41331) | — | — |
 | 2026-12-25 | Dex Hand | [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://www.alphaxiv.org/abs/2612.41434) | — | — |
 | 2026-12-25 | RUA | [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://www.alphaxiv.org/abs/2612.41437) | [Project](https://rua-r1.github.io) | [GitHub](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1) |
 | 2026-12-25 | Dex Hand | [Fast Touch Processing via Tactile Token Pruning](https://www.alphaxiv.org/abs/2612.40345) | — | [GitHub](https://github.com/lasr-lab/tactile-token-pruning) |
@@ -67,7 +67,7 @@
 | 2026-12-25 | Manipulation | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](https://www.alphaxiv.org/abs/2612.39800) | [Project](https://yinoqifu00.github.io/parts-to-sim/) | — |
 | 2026-12-25 | Manipulation | [SURE: Safe Uncertainty-Aware Robot-Environment Interaction using Trajectory Optimization](https://www.alphaxiv.org/abs/2602.06864) | — | — |
 | 2026-12-25 | Manipulation | [Reproducible Dynamic Parameter Identification for a Low-Cost Robot Arm: A Positive-Definiteness Audit for Model Acceptance](https://www.alphaxiv.org/abs/2605.15949) | — | — |
-| 2026-12-25 | Manipulation | [Screw Attention: Rigid-Body Algebra Inside a Transformer](https://www.alphaxiv.org/abs/2610.00904) | [Project](https://www.alymagassouba.com/screw-attention/) · [Project1](https://amagasso.github.io/screw-attention/) | — |
+| 2026-12-25 | Manipulation | [Screw Attention: Rigid-Body Algebra Inside a Transformer](https://www.alphaxiv.org/abs/2610.00904) | [Project1](https://www.alymagassouba.com/screw-attention/) · [Project2](https://amagasso.github.io/screw-attention/) | — |
 | 2026-12-25 | Manipulation | [Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification](https://www.alphaxiv.org/abs/2612.35689) | — | — |
 | 2026-12-25 | RUA | [Qumus: Realization of An Embodied AI Quantum Material Experimentalist](https://www.alphaxiv.org/abs/2605.18407) | [Project](https://qumus.ai) | — |
 | 2026-12-25 | Manipulation | [GRAM: Geometric Relational Action Model for Robotic Manipulation](https://www.alphaxiv.org/abs/2612.40603) | — | — |

@@ -187,7 +187,13 @@ def weekly(end, tables):
             if not re.fullmatch(r'https://[^\s<>|]+',url):
                 raise ValueError("Invalid project link")
         events=projects.setdefault(repo.casefold(),dict(repo=repo,events=[]))['events']
-        if row not in events:
+        prior=next((p for p in events if p['date']==row['date'] and set(p['evidence']).intersection(row['evidence'])),None)
+        if prior:
+            for field in ('evidence','resources'):
+                prior[field]=list(dict.fromkeys(prior.get(field,[])+row.get(field,[])))
+            if len(row['summary'])>len(prior['summary']):
+                prior['summary']=row['summary']
+        else:
             events.append(row)
     for group in projects.values():
         group['events'].sort(key=lambda x:x["date"],reverse=True)
@@ -226,7 +232,7 @@ def weekly_markdown(papers,projects,start,end):
     def cell(s):
         return s.replace('|','｜').replace('\n',' ').replace('<','&lt;').replace('>','&gt;')
     def links(label,urls):
-        return ' · '.join(f'[{label}{i or ""}]({u})' for i,u in enumerate(urls)) or '—'
+        return ' · '.join(f'[{label}{i+1 if len(urls)>1 else ""}]({u})' for i,u in enumerate(urls)) or '—'
     def heading(name,count,view):
         return [f'# {name}', '', f'{start} 至 {end} · 北京时间 · {count} 条', '',
                 f'[网页浏览](https://zihanwang0422.github.io/awesome-loco-manipulation/?view={view}) · [正式清单](README.md)', '']

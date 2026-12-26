@@ -1,6 +1,6 @@
 # Awesome-Loco-Manipulation
 
-[在线论文库](https://zihanwang0422.github.io/awesome-loco-manipulation/) · [每周 Paper](WEEKLY.md) · [每周开源项目](PROJECTS.md)
+[在线论文库](https://zihanwang0422.github.io/awesome-loco-manipulation/) · [每周 Paper](https://github.com/zihanwang0422/awesome-loco-manipulation/blob/main/WEEKLY.md) · [每周开源项目](https://github.com/zihanwang0422/awesome-loco-manipulation/blob/main/PROJECTS.md)
 
 ## Table of Contents
 
