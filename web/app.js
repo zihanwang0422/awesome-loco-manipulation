@@ -6,8 +6,7 @@ const paths = {
   all:'M4 3v18M9 3v18M14 4l6 16',
   day:'M3 6h18v15H3zM7 3v6m10-6v6M3 11h18M7 15h2m4 0h2',
   saved:'M6 3h12v18l-6-4-6 4z',
-  paper:'M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5',
-  project:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20m-10 10q-9-10 0-20 9 10 0 20Z',
+  external:'M6 18 18 6M6 6h12v12',
   sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5',
   moon:'M21 14a9 9 0 0 1-11-11 9.2 9.2 0 1 0 11 11Z',
   chevron:'M9 5l7 7-7 7',
@@ -110,20 +109,50 @@ $('groups').onclick=e=>{
   navigation();refresh();
   $('groups').querySelector('[data-section="'+key+'"]')?.focus({preventScroll:true});
 };
+function projectPage(url){
+  if(!/^https?:\/\//i.test(url))return false;
+  try{
+    const {hostname,pathname}=new URL(url);
+    return !/(^|\.)(arxiv\.org|alphaxiv\.org|github\.com|doi\.org|openreview\.net)$/i.test(hostname)
+      && !/\.pdf\/?$/i.test(pathname);
+  }catch{return false}
+}
+function sharePaperLinks(rows){
+  // The same paper may have richer metadata in another view.
+  const links=new Map();
+  for(const p of rows){
+    const info=links.get(p.id)||{};
+    info.project ||= p.projects.find(projectPage);
+    // A few older entries put a GitHub Pages homepage in the paper column.
+    if(!info.project && /^https?:\/\/[^/]+\.github\.io\//i.test(p.paper) && projectPage(p.paper)){
+      info.project=p.paper;
+    }
+    if(!info.github && p.github.length)info.github=p.github;
+    links.set(p.id,info);
+  }
+  for(const p of rows){
+    const info=links.get(p.id);
+    p.homepage=info.project;
+    if(!p.github.length && info.github)p.github=info.github;
+  }
+}
 function card(p){
   const weekly=mode==='papers';
   const marked=p.included, waiting=pending.has(p.saveKey);
+  const title=esc(p.title.replace('$η_0$','η₀'));
+  const heading=p.homepage?link(p.homepage,title+icon('external',16)):title;
   const urls=[];
-  const arxiv=/^\d{4}\.\d{4,5}$/.test(p.id);
-  if(p.paper)urls.push(link(arxiv?'https://arxiv.org/abs/'+p.id:p.paper,icon('paper',15)+(arxiv?'arXiv':p.paper.includes('/search?')?'检索':'Paper')));
-  if(arxiv)urls.push(link('https://www.alphaxiv.org/abs/'+p.id,'αXiv'),link('https://arxiv.org/pdf/'+p.id,'PDF'));
-  p.projects.forEach((u,i)=>urls.push(link(u,icon('project',15)+'项目页'+(i?i+1:''))));
-  p.github.forEach((u,i)=>urls.push(link(u,icon('github',16)+'GitHub'+(i?i+1:''))));
+  if(/^\d{4}\.\d{4,5}$/.test(p.id)){
+    urls.push(link('https://www.alphaxiv.org/abs/'+p.id,'alphaXiv'));
+  }else if(p.paper){
+    urls.push(link('https://www.alphaxiv.org/search?q='+encodeURIComponent(p.title),'alphaXiv 搜索'));
+  }
+  p.github.forEach((u,i)=>urls.push(link(u,icon('github',16)+'GitHub'+(i?' '+(i+1):''))));
   const save=weekly?`<button class="save" data-save="${p.saveKey}" ${marked||waiting?'disabled':''}>${icon(marked?'check':'saved',16)}${marked?'已收录':waiting?'同步中':'收藏入库'}</button>`:'';
   return `<article><div class="meta"><time>${esc(weekly?[p.date,p.basis].filter(Boolean).join(' '):p.month||'持续更新')}</time>${weekly?'<span>'+(p.kind==='Publication'?'出版与索引':kind[p.kind])+'</span>':''}
   ${p.venue?'<span>'+esc(p.venue)+'</span>':''}
   ${p.sections.map(k=>'<span class="tag">'+esc(label(k))+'</span>').join('')}</div>
-  <h3>${link(p.paper||p.github[0]||'',esc(p.title.replace('$η_0$','η₀')))}</h3><div class="links">${urls.join('')}${save}</div></article>`;
+  <h3>${heading}</h3><div class="links">${urls.join('')}${save}</div></article>`;
 }
 function projectCard(p){
   const url='https://github.com/'+p.repo;
@@ -205,7 +234,9 @@ function populate(data){
   db.december=data.december||[];
   db.papers=monthly?db.december:db.week;
   db.projects=db.projects.filter(p=>(p.events=p.events.filter(recent)).length);
-  for(const p of db.items.concat(db.week,db.december)){
+  const rows=db.items.concat(db.week,db.december);
+  sharePaperLinks(rows);
+  for(const p of rows){
     p.text=[p.title,p.id,p.topic,p.venue||'',p.date||'',...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
   }
   for(const p of db.projects)p.text=[p.repo,...p.events.flatMap(r=>[r.topic,r.kind,r.summary])].join(' ').toLowerCase();
