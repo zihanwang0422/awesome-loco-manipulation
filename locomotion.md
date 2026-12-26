@@ -130,6 +130,7 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.15247) | — |
 | 2026 | **E2DRL: End-to-End Differentiable Reinforcement Learning for 3D Obstacle Avoidance in Quadruped Robots** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.19627) | — |
 | 2026 | **ASENA: Self-evolving Agents for Embodied Navigation** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.39207) | [Project](https://research.nvidia.com/labs/gear/asena/) |
 | 2026 | **LightNav-0: Eliciting VLM Spatial Intelligence for Generalist Embodied Navigation** | [arXiv 2026.08](https://www.alphaxiv.org/abs/2608.30935) | [GitHub](https://github.com/lightorigins/LightNav-0) |

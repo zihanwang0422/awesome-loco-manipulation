@@ -1,0 +1,21 @@
+{
+  "id": "2612.15247",
+  "saveKey": "493536ed6f34a9a96d42d39f",
+  "events": {
+    "2026-12-10": "New"
+  },
+  "sections": [
+    "3.3"
+  ],
+  "github": [],
+  "projects": [],
+  "date": "2026-12-10",
+  "month": "2026-12",
+  "paper": "https://www.alphaxiv.org/abs/2612.15247",
+  "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+  "kind": "New",
+  "section": "3.3",
+  "basis": "提交",
+  "topic": "Humanoid",
+  "target": "2612.15247"
+}
