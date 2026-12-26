@@ -44,21 +44,23 @@ function buildTree(){
   const roots=db.groups.map((name,i)=>({name,id:String(i+1),children:[]}));
   const nodes=Object.fromEntries(roots.map(n=>[n.id,n]));
   for(const [key,[name,g]] of Object.entries(db.topics).sort(([a],[b])=>a.localeCompare(b,'en',{numeric:true}))){
+    // Surveys stay searchable, but are not research directions.
+    if(key==='surveys'||key.endsWith('.survey'))continue;
     let parent=roots[g-1];
     const parts=key.split('.');
     for(let i=1;i<parts.length;i++){
       const id=parts.slice(0,i+1).join('.');
       if(!nodes[id]){
-        nodes[id]={id,name:parts[i]==='survey'?'Surveys':family[id]||db.topics[id]?.[0]||name,children:[]};
+        nodes[id]={id,name:family[id]||db.topics[id]?.[0]||name,children:[]};
         parent.children.push(nodes[id]);
       }
       parent=nodes[id];
     }
   }
-  return roots;
+  return roots.filter(n=>n.children.length||db.topics[n.id]);
 }
 function matches(p,id){
-  return !id||p.sections.some(k=>k===id||k.startsWith(id+'.')||(id==='8'&&k==='surveys'));
+  return !id||p.sections.some(k=>k===id||k.startsWith(id+'.'));
 }
 function branch(n,depth=0){
   const selected=n.id===section;
