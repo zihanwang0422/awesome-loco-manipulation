@@ -5,7 +5,7 @@
     "2026-12-25": "New"
   },
   "sections": [
-    "2.2.2"
+    "2.3"
   ],
   "github": [
     "https://github.com/worldEngineDev/WEDex-Harness"
@@ -18,7 +18,7 @@
   "paper": "https://www.alphaxiv.org/abs/2612.40532",
   "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
   "kind": "New",
-  "section": "2.2.2",
+  "section": "2.3",
   "topic": "Dex Hand",
   "target": "2612.40532"
 }

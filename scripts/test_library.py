@@ -1,3 +1,4 @@
+import json
 import unittest
 from pathlib import Path
 import library
@@ -6,7 +7,26 @@ class TestLibrary(unittest.TestCase):
     def setUp(self):
         self.files = {f: Path(f).read_text().splitlines() for f in library.FILES}
         self.record = dict(date='2026-12-26',month='2026-12',kind='New',title='Testing the daily importer',
-                           section='2.4.2',paper='https://www.alphaxiv.org/abs/9912.12345',github=[],projects=[])
+                           section='2.5',paper='https://www.alphaxiv.org/abs/9912.12345',github=[],projects=[])
+
+    def test_hand_sections_and_feeds(self):
+        tables, library_items=library.curated(self.files)
+        expected={'2.1':'Sensor Hardware','2.2':'TeleOp','2.3':'Dataset',
+                  '2.4':'Grasping','2.5':'In-Hand Manipulation',
+                  '2.6.1':'Tactile','2.6.2':'Deformable'}
+        self.assertEqual({k:t[-2] for k,t in tables.items() if k.startswith('2.')},expected)
+        headings=[line for line in self.files['dexterous_manipulation.md'] if line.startswith('## 2.')]
+        self.assertEqual(headings,[f'## {key} {name}' for key,name in expected.items()
+                                   if key.count('.')==1]+['## 2.6 Texture'])
+        self.assertIn('2.3',library_items['2612.40532']['sections'])
+        self.assertIn('2.2',library_items['2607.11874']['sections'])
+        for path in Path('daily').glob('**/*.json'):
+            for record in json.loads(path.read_text()):
+                self.assertIn(record['section'],tables)
+        for path in Path('selected').glob('*.json'):
+            record=json.loads(path.read_text())
+            self.assertIn(record['section'],tables)
+            self.assertTrue(set(record['sections'])<=tables.keys())
 
     def test_revision_and_replay(self):
         library.merge(self.files,[self.record])
@@ -17,7 +37,7 @@ class TestLibrary(unittest.TestCase):
         rows=[r for r in library.parse(self.files)[1] if library.identity(r)=='9912.12345']
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]['github'],change['github'])
-        self.assertEqual(rows[0]['section'],'2.4.2')
+        self.assertEqual(rows[0]['section'],'2.5')
 
     def test_same_paper_in_two_reports(self):
         library.merge(self.files,[self.record,dict(self.record,section='6.2.3')])

@@ -25,7 +25,7 @@ const expanded=new Set(),pending=new Set();
 const icons={all:'all',papers:'day',projects:'github'};
 let monthly=new URLSearchParams(location.search).get('period')==='2026-12', onlyNew=false;
 let mode='all', section='', filter='', limit=30, db, branches;
-const family={'1.2':'Data & Benchmarks','1.3':'Learning-Based · RL / IL','1.6':'Foundation Models · VLA','2.2':'Dexterous Data Toolkit','2.3':'Dexterous Grasping','2.4':'In-Hand Manipulation','2.5':'Tactile / Deformable','6.2':'Loco-Manipulation','6.3':'Real2Sim & Parkour','7.4':'MimicGen'};
+const family={'1.2':'Data & Benchmarks','1.3':'Learning-Based · RL / IL','1.6':'Foundation Models · VLA','2.6':'Texture','6.2':'Loco-Manipulation','6.3':'Real2Sim & Parkour','7.4':'MimicGen'};
 const theme=()=>document.documentElement.dataset.theme==='dark'?'dark':'light';
 function themeButton(){
   $('theme').innerHTML=icon(theme()==='light'?'moon':'sun',19);
@@ -38,8 +38,7 @@ $('theme').onclick=()=>{
   themeButton();
 };
 function label(key){
-  const prefix=key.startsWith('2.3.')?'Grasping · ':key.startsWith('2.4.')?'In-Hand · ':'';
-  return key+' '+prefix+db.topics[key][0];
+  return key+' '+db.topics[key][0];
 }
 function buildTree(){
   const roots=db.groups.map((name,i)=>({name,id:String(i+1),children:[]}));
@@ -192,7 +191,7 @@ async function collect(b){
   notice('尚未确认写入结果。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
 }
 async function getData(fresh=false){
-  const response=await fetch('index.json?schema=weekly4'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
+  const response=await fetch('index.json?schema=weekly5'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
   if(!response.ok)throw Error('Index unavailable');
   return response.json();
 }

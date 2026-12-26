@@ -44,6 +44,41 @@ def public_entries(folders):
     return entries
 
 
+def dex_section(title, abstract='', fallback='2.5'):
+    """Classify a hand paper by its contribution, irrespective of policy family."""
+    t = re.sub(r'[-–—_]', ' ', title.casefold())
+    dataset = re.search(r'data ?sets?|bench(?:mark(?:ing)?)?s?\b|testbed|evaluation suite|数据集', t)
+    introduces_data = re.search(
+        r'\b(?:we (?:introduce|release|present|collect)|this (?:paper|work) introduces) '
+        r'[^.]{0,75}\b(?:dataset|benchmark)\b', abstract, re.I)
+    if dataset or introduces_data:
+        return '2.3'
+    if re.search(r'retarget|重定向|tele ?op(?:eration)? (?:with|for|augmented)', t):
+        return '2.2'
+    if re.search(r'robotic thumb|robotic skin|robotic finger design|tactile (?:skin|glove) for', t):
+        return '2.1'
+    if (re.search(r'data (?:engine|generation|collection|curation|synthesis)|'
+                  r'egocentric|ego centric|\bego\b|第一视角', t) or re.search(r'\bEgo[A-Z0-9]', title)):
+        return '2.3'
+    if re.search(r'tele ?op|遥操作', t):
+        return '2.2'
+    if re.search(r'\bhardware\b(?! grounded)|actuator|prosthetic (?:robotic )?hand|'
+                 r'robotic hand design|design of (?:\w+ ){0,4}hands?\b|'
+                 r'(?:design|co design).{0,48}dexterous hand|robot finger design|'
+                 r'(?:low cost|open source|tendon driven|anthropomorphic|underactuated).{0,48}(?:hand|finger)|'
+                 r'(?:^|: )(?:a |an |novel )[^:]{0,45}tactile sensor\b|'
+                 r'(?:capacitive |multifunctional .{0,40})tactile sensor\b|'
+                 r'(?:dense|wearable) .{0,25}tactile sensor\b|tactile sensors on|硬件', t):
+        return '2.1'
+    if re.search(r'deformable|cloth\b|garment|可变形',t):
+        return '2.6.2'
+    if re.search(r'tactile|haptic|touch|触觉',t):
+        return '2.6.1'
+    if re.search(r'grasp|抓取',t):
+        return '2.4'
+    return fallback
+
+
 def classify(title, abstract, hints):
     """Prefer a task or embodiment over a method. Folder hints stay in memory."""
     t = title.casefold().replace('-', ' ')
@@ -54,7 +89,9 @@ def classify(title, abstract, hints):
     bench = has('benchmark|dataset|testbed|bench[: ]|evaluation suite')
     agent = has(r'robot use agent|agentic|coding agent|code as polic|robot agent|\brua|rua[: ]|robotic harness')
     humanoid = has('humanoid|whole body|biped|人形',t+' '+h) or has(r'\bwbc\b',h)
-    dex = has('dexter|dex hand|in hand|tactile|dexhand|灵巧|触觉',t+' '+h)
+    dex = has(r'dexter|dex hand|in hand|tactile|dexhand|egodex|egohands?|dexgrasp|robot(?:ic)? hands?\b|multi ?finger|hand (?:pose )?(?:retarget|teleop)|灵巧|触觉',t+' '+h)
+    if dex and (has('humanoid hands?') or not has('humanoid|whole body|loco manipulation|biped',t)):
+        return dex_section(title,abstract)
     if agent:
         return '1.2.1' if bench else '1.8'
     if has('quadruped|four legged',context) and has('manipulat|pushing|grasp',t):
@@ -81,20 +118,6 @@ def classify(title, abstract, hints):
         return '3.1'
     if has('motion synthesis|motion generation|text to motion|motion authoring'):
         return '7.4.2' if has('latent|diffusion') else '7.4.1'
-    if dex and not has('humanoid|whole body|loco manipulation'):
-        if has('retarget'): return '2.2.4'
-        if has('teleop|tele operation|data collection'): return '2.2.1'
-        if has('egocentric|data generation') and not has('policy|learning from'): return '2.2.3'
-        if bench: return '2.2.2'
-        if has('hardware|robotic hand design|actuator'): return '2.1'
-        if has('tactile|haptic|visuotactile|touch|触觉'): return '2.5.1'
-        if has('deformable|cloth'): return '2.5.2'
-        base = '2.3.' if has('grasp') else '2.4.'
-        for pattern,method in [('world model|world action|wam','6'),('vla|vision language','5'),
-                               ('diffusion|flow matching|generative','4'),('imitation|demonstration|human video','3'),
-                               ('reinforcement|\\brl\\b','2'),('planning|optimization','1')]:
-            if has(pattern,context): return base+method
-        return base+'3'
     if humanoid:
         for pattern,section in [('teleop','6.2.1'),('retarget','6.2.2'),('force|compliance','6.2.4'),
                                 ('vla|vision language','6.2.5'),('world model|world action|wam','6.2.6'),

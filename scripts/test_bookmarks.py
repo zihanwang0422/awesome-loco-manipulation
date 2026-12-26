@@ -53,10 +53,29 @@ class Bookmarks(unittest.TestCase):
 
     def test_directions(self):
         for title,topic in [('WBC for Humanoid Retargeting','6.2.2'),('Humanoid Dataset','6.6'),
-                            ('Learning Dexterous Grasping with Reinforcement Learning','2.3.2'),
-                            ('Tactile Control of Dexterous Hands','2.5.1'),('Robot-Use Agents for Assembly','1.8'),
+                            ('Learning Dexterous Grasping with Reinforcement Learning','2.4'),
+                            ('Tactile Control of Dexterous Hands','2.6.1'),('Robot-Use Agents for Assembly','1.8'),
                             ('Sim2Real with Domain Randomization','1.9'),('Perceptive Locomotion','6.3.2')]:
             self.assertEqual(b.classify(title,'',[]),topic)
+
+    def test_dexterous_hand_topics(self):
+        cases = [
+            ('An Open-Source Tendon-Driven Robotic Hand','2.1'),
+            ('A Miniature Tactile Sensor for Dexterous Hands','2.1'),
+            ('Hand Pose Retargeting for Dexterous Manipulation','2.2'),
+            ('Teleoperation for Dexterous Hands','2.2'),
+            ('EgoDex: Learning Dexterous Manipulation from Video','2.3'),
+            ('A Tactile Dataset for Dexterous Grasping','2.3'),
+            ('TeleOpBench: A Dexterous Teleoperation Benchmark','2.3'),
+            ('Diffusion for Dexterous Grasping','2.4'),
+            ('A World Model for In-Hand Manipulation','2.5'),
+            ('Tactile Feedback for Dexterous Manipulation','2.6.1'),
+            ('Dexterous Manipulation of Deformable Objects','2.6.2')]
+        for title,expected in cases:
+            with self.subTest(title=title):
+                self.assertEqual(b.classify(title,'',[]),expected)
+        self.assertEqual(b.classify('Grasping with Diffusion','',['dex hand']),'2.4')
+        self.assertEqual(b.classify('EgoHands','We introduce a new hand dataset.',['dex hand']),'2.3')
 
     def test_verified_project_code(self):
         from io import BytesIO

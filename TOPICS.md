@@ -31,7 +31,15 @@
 ## 主题编号
 
 
-3.2 视觉运动按原目录归入 6.3。2.3 为灵巧抓取，2.4 为手内操作，2.5 为触觉与可变形物体，6.2.3 为接触丰富的全身操作。
+3.2 视觉运动按原目录归入 6.3，6.2.3 为接触丰富的全身操作。
+
+[Dexterous Hand](dexterous_manipulation.md) 仅保留六个二级标题。按论文的主要贡献选择编号，收藏和日报使用同一套分类。
+
+- 2.1 Sensor Hardware 收录灵巧手本体、手指、驱动机构、传感器和手套等硬件。
+- 2.2 TeleOp 收录遥操作与手部动作重定向（Retargeting）。
+- 2.3 Dataset 统一收录 Ego 第一视角数据、数据采集与生成、各类数据集和基准。抓取、遥操作或触觉数据集也放在这里。
+- 2.4 Grasping 和 2.5 In-Hand Manipulation 分别收录抓取和手内操作，直接使用二级编号，不再按学习方法细分。
+- 2.6 Texture 只作分组。触觉感知与控制用 2.6.1 Tactile，可变形物体操作用 2.6.2 Deformable。
 
 | section | 方向 | 主题 |
 | --- | --- | --- |
@@ -51,25 +59,13 @@
 | `1.8` | Manipulation | Agentic / Code as Policy |
 | `1.9` | Manipulation | Sim2Real & Domain Randomization |
 | `1.10` | Manipulation | Simulators & Robot Dynamics |
-| `2.1` | Dexterous Hand | Dexterous Hand Hardware |
-| `2.2.1` | Dexterous Hand | TeleOp |
-| `2.2.2` | Dexterous Hand | Datasets & Benchmarks |
-| `2.2.3` | Dexterous Hand | Egocentric Data Generation & Datasets |
-| `2.2.4` | Dexterous Hand | Dexterous Retargeting |
-| `2.3.1` | Dexterous Hand | Planning / Optimization |
-| `2.3.2` | Dexterous Hand | Reinforcement Learning |
-| `2.3.3` | Dexterous Hand | Imitation Learning / Human Demonstration Learning |
-| `2.3.4` | Dexterous Hand | Diffusion / Generative |
-| `2.3.5` | Dexterous Hand | VLA |
-| `2.3.6` | Dexterous Hand | World Model |
-| `2.4.1` | Dexterous Hand | Planning / Optimization |
-| `2.4.2` | Dexterous Hand | Reinforcement Learning |
-| `2.4.3` | Dexterous Hand | Imitation Learning / Human Demonstration Learning |
-| `2.4.4` | Dexterous Hand | Diffusion Policy |
-| `2.4.5` | Dexterous Hand | VLA |
-| `2.4.6` | Dexterous Hand | World Model |
-| `2.5.1` | Dexterous Hand | Tactile |
-| `2.5.2` | Dexterous Hand | Deformable |
+| `2.1` | Dexterous Hand | Sensor Hardware |
+| `2.2` | Dexterous Hand | TeleOp |
+| `2.3` | Dexterous Hand | Dataset |
+| `2.4` | Dexterous Hand | Grasping |
+| `2.5` | Dexterous Hand | In-Hand Manipulation |
+| `2.6.1` | Dexterous Hand | Tactile |
+| `2.6.2` | Dexterous Hand | Deformable |
 | `3.1` | Locomotion | Blind Locomotion |
 | `3.3` | Locomotion | Navigation Locomotion |
 | `3.4` | Locomotion | Generalist Models / World Models Locomotion |
