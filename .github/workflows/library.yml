@@ -33,6 +33,7 @@ jobs:
           python3 -u scripts/collect.py
       - name: Apply verified reports and rebuild
         run: |
+          python3 scripts/test_library.py
           for try in 1 2 3 4; do
             git pull --ff-only origin main
             python3 scripts/library.py

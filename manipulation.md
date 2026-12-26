@@ -198,7 +198,7 @@
 | 2025 | 🌟️ **Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.12609) | [GitHub](https://github.com/tylerlum/human2sim2robot) |
 | 2025 | **SRSA: Skill Retrieval and Adaptation for Robotic Assembly Tasks** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.04538) | [GitHub](https://github.com/NVlabs/SRSA) |
 | 2025 | **A comparison of visual representations for real-world reinforcement learning in the context of vacuum gripping** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.02405) | [GitHub](https://github.com/nisutte/voxel-serl) |
-| 2025 | **(TDMPC)Multi-Stage Manipulation with Demonstration-Augmented Reward, Policy, and World Model Learning** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.02405) | [github](https://www.alphaxiv.org/abs/2503.01837) |
+| 2025 | **(TDMPC)Multi-Stage Manipulation with Demonstration-Augmented Reward, Policy, and World Model Learning** | [arXiv 2025.03](https://www.alphaxiv.org/abs/2503.01837) | — |
 | 2025 | 🌟️🌟️ **HIL-SERL: Precise and Dexterous Robotic Manipulation via Human-in-the-Loop Reinforcement Learning** | [arXiv 2025](https://www.alphaxiv.org/abs/2410.21845) | [GitHub](https://github.com/rail-berkeley/hil-serl) |
 | 2024 | **Precise and Dexterous Robotic Manipulation via Human-in-the-Loop Reinforcement Learning** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.21845) | — |
 | 2024 | **AutoMate: Specialist and Generalist Assembly Policies over Diverse Geometries** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.08028) | — |
@@ -213,7 +213,7 @@
 | 2021 | **How to Train Your Robot with Deep Reinforcement Learning; Lessons We've Learned** | [arXiv 2021.02](https://www.alphaxiv.org/abs/2102.02915) | — |
 | 2020 | **Accelerating Reinforcement Learning with Learned Skill Priors** | [arXiv 2020.10](https://www.alphaxiv.org/abs/2010.11944) | [GitHub](https://github.com/clvrai/spirl) |
 | 2019 | **Grasping in the Wild:Learning 6DoF Closed-Loop Grasping from Low-Cost Demonstrations** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.04344) | — |
-| 2019 | **IKEA Furniture Assembly Environment for Long-Horizon Complex Manipulation Tasks** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1912.04344) | — |
+| 2019 | **IKEA Furniture Assembly Environment for Long-Horizon Complex Manipulation Tasks** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1911.07246) | — |
 | 2019 | **DoorGym: A Scalable Door Opening Environment and Baseline Agent** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1908.01887) | [GitHub](https://github.com/PSVL/DoorGym) |
 | 2019 | **TossingBot: Learning to Throw Arbitrary Objects with Residual Physics** | [arXiv 2019.03](https://www.alphaxiv.org/abs/1911.07246) | [GitHub](https://github.com/clvrai/furniture) |
 | 2018 | **Visual Foresight: Model-Based Deep Reinforcement Learning for Vision-Based Robotic Control** | [arXiv 2018.12](https://www.alphaxiv.org/abs/1812.00568) | — |
@@ -558,7 +558,7 @@
 | 2026 | 🌟️ **World Action Models are Zero-shot Policies** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.15922) | [GitHub](https://github.com/dreamzero0/dreamzero) |
 | 2026 | **RynnBrain: Open Embodied Foundation Models** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.14979) | [GitHub](https://github.com/alibaba-damo-academy/RynnBrain) |
 | 2026 | **LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.12215) | [GitHub](https://github.com/jiangranlv/LDA-1B) |
-| 2026 | **RISE: Self-Improving Robot Policy with Compositional World Model** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.12215) | [GitHub](https://github.com/OpenDriveLab/RISE) |
+| 2026 | **RISE: Self-Improving Robot Policy with Compositional World Model** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.11075) | [GitHub](https://github.com/OpenDriveLab/RISE) |
 | 2026 | 🌟️ **VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.10098) | [GitHub](https://github.com/ginwind/VLA-JEPA) |
 | 2026 | 🌟️ **DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos** | [arXiv 2026.02](https://www.alphaxiv.org/abs/2602.06949) | [GitHub](https://github.com/NVIDIA/DreamDojo) |
 | 2026 | 🌟️ **Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning** | [arXiv 2026.01](https://www.alphaxiv.org/abs/2601.16163) | [GitHub](https://github.com/nvlabs/cosmos-policy) |

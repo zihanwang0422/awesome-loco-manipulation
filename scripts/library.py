@@ -117,8 +117,14 @@ def build():
     events = [p for f in sorted(Path('daily').glob('**/*.json')) for p in json.loads(f.read_text())]
     merge(files,events)
     tables,rows = parse(files)
+    # Resolve legacy search links or GitHub placeholders when another
+    # section already gives the exact same title a stable paper ID.
+    canonical = {normalized(r['title']): r for r in rows if AID.search(r['paper'])}
     library = {}
     for row in rows:
+        if not AID.search(row['paper']) and normalized(row['title']) in canonical:
+            source = canonical[normalized(row['title'])]
+            row.update(paper=source['paper'], month=source['month'])
         key = identity(row)
         item = library.setdefault(key,dict(id=key,title=row['title'],paper=row['paper'],month=row['month'],
                                             github=[],projects=[],sections=[],events={},stars=0))
@@ -126,10 +132,16 @@ def build():
         if row["section"] not in item["sections"]:
             item["sections"].append(row["section"])
         for link in row["github"]:
-            if link not in item["github"]:
+            if urlsplit(link).hostname != 'github.com':
+                if link not in item['projects']:
+                    item['projects'].append(link)
+            elif link not in item["github"]:
                 item["github"].append(link)
     for p in events:
-        item = library[p["target"]]
+        target = p["target"]
+        if target not in library:
+            target = identity(canonical[normalized(p['title'])])
+        item = library[target]
         item["events"][p["date"]] = p["kind"]
         if not item["paper"] or '/search?' in item["paper"]:
             item["paper"]=p["paper"]

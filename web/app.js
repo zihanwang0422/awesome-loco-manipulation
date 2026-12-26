@@ -26,6 +26,8 @@ function topicLabel(key) {
 }
 function change(tab) {
   mode=tab;
+  if(tab==='day')history.replaceState(null,'','?day='+$('dates').value);
+  else if(location.search)history.replaceState(null,'',location.pathname);
   $('query').value='';
   $('code').setAttribute('aria-pressed',false);
   const options=[option('','全部细分主题')];
@@ -89,7 +91,8 @@ async function start() {
   db.items.sort((a,b)=>latest(b).localeCompare(latest(a))||b.month.localeCompare(a.month)||b.github.length-a.github.length);
   $('stats').innerHTML=`<span><strong>${number(db.items.length)}</strong> 条文献与资源</span><span><strong>${number(db.items.filter(p=>p.github.length).length)}</strong> 条附代码</span><span>最近收录 <strong>${dates[0]||'—'}</strong></span>`;
   $('query').oninput=refresh;
-  $('topic').onchange=$('dates').onchange=refresh;
+  $('topic').onchange=refresh;
+  $('dates').onchange=()=>{history.replaceState(null,'','?day='+$('dates').value);refresh()};
   $('code').onclick=()=>{$('code').setAttribute('aria-pressed',$('code').getAttribute('aria-pressed')!=='true');refresh()};
   $('more').onclick=()=>{limit+=30;refresh(true)};
   $('list').onclick=e=>{
@@ -103,6 +106,8 @@ async function start() {
   document.addEventListener('keydown',e=>{
     if(e.key==='/'&&document.activeElement!==$('query')){e.preventDefault();$('query').focus()}
   });
-  change('all');
+  const requested=new URLSearchParams(location.search).get('day');
+  if(dates.includes(requested)) $('dates').value=requested;
+  change(requested==='latest'||dates.includes(requested)?'day':'all');
 }
 start().catch(e=>{$('stats').textContent='目录加载失败，请刷新重试。';console.error(e)});
