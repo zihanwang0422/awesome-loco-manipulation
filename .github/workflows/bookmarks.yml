@@ -1,0 +1,45 @@
+name: Sync alphaXiv bookmarks
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: alphaxiv-bookmarks
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.actor_id == '115009604')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m pip install beautifulsoup4==4.13.5
+      - name: Import verified public papers from the owner's library
+        env:
+          ALPHAXIV_API_KEY: ${{ secrets.ALPHAXIV_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/test_bookmarks.py
+            python3 scripts/bookmarks.py
+            python3 scripts/test_library.py
+            python3 scripts/library.py
+            git add README.md manipulation.md dexterous_manipulation.md locomotion.md
+            git diff --cached --check
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Add verified bookmarks to research topics"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          exit 1

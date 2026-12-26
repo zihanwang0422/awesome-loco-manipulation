@@ -5,7 +5,7 @@ on:
     paths-ignore: ['batches/**']
   workflow_dispatch:
   workflow_run:
-    workflows: ["Save selected paper"]
+    workflows: ["Save selected paper", "Sync alphaXiv bookmarks"]
     types: [completed]
     branches: [main]
   schedule:

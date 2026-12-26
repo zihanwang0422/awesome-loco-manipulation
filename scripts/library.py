@@ -13,7 +13,9 @@ AID = re.compile(r'(?:arxiv|alphaxiv)\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})',re.I)
 URL = re.compile(r'\]\((https?://[^)\s]+)\)')
 SECONDARY = re.compile(r'\bsurveys?\b|\b(?:systematic|literature|scoping|comprehensive|a) review\b|综述', re.I)
 # These records have non-descriptive titles. Keep later revisions out too.
-EXCLUDED_IDS = {'2102.02915','2406.01152','2501.02116','2607.00836','2607.11689','2612.40767'}
+EXCLUDED_IDS = {'2102.02915','2406.01152','2501.02116','2607.00836','2607.11689','2612.40767',
+                '2412.06264','2612.24999','2510.20808','2610.27045','2610.20442','2610.20134',
+                '2610.19366','2609.36012'}
 
 
 def excluded(title, aid, section=''):
