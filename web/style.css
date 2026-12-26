@@ -23,6 +23,13 @@ header,button,select,.repo,.search,article{background:var(--surface)}
 .tree i{width:15px;display:flex;justify-content:center;flex:none}.tree i:after{content:"";display:block;border-radius:50%;height:4px;width:4px;background:var(--muted)}
 .nest{margin:3px 0 10px 16px;border-left:1px solid var(--line);padding-left:8px}
 .nest .tree{font-size:.86rem;min-height:34px;margin-bottom:1px;line-height:1.4}
+#groups>.nest>.tree{font-weight:600}
+#groups>.nest>.tree i{display:none}
+.nest .nest{margin:0 0 7px 8px;padding-left:4px}
+.nest .nest .tree{padding:5px 6px;font-size:.82rem}
+.nest .nest .tree i{width:8px}
+.nest .nest .tree:not(.active){color:var(--muted)}
+.nest .nest .tree.active i:after{background:currentColor}
 .tree span{overflow-wrap:anywhere}.tree small{margin-left:auto}
 #filters{display:flex;flex-wrap:wrap;gap:7px}#filters:not(:empty){margin:0 0 14px}
 #filters button{height:34px;padding:0 11px;font-size:.86rem}

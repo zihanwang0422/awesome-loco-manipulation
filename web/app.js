@@ -62,11 +62,12 @@ function matches(p,id){
 }
 function branch(n,depth=0){
   const selected=n.id===section;
-  const open=expanded.has(n.id);
   const child=n.children.length>0;
+  const toggle=depth===0&&child;
+  const open=!toggle||expanded.has(n.id);
   const count=(mode==='papers'?db.papers:db.items).filter(p=>matches(p,n.id)).length;
-  const head=`<button class="nav tree ${selected?'active':''}" data-section="${n.id}" aria-pressed="${selected}" ${child?'aria-expanded="'+open+'"':''}>
-  ${child?icon('chevron',15):'<i></i>'}<span>${esc(n.name)}</span><small>${count}</small></button>`;
+  const head=`<button class="nav tree ${selected?'active':''}" data-section="${n.id}" aria-pressed="${selected}" ${toggle?'aria-expanded="'+open+'"':''}>
+  ${toggle?icon('chevron',15):'<i></i>'}<span>${esc(n.name)}</span><small>${count}</small></button>`;
   return head+(child&&open?'<div class="nest">'+n.children.map(c=>branch(c,depth+1)).join('')+'</div>':'');
 }
 function navigation(){
@@ -91,9 +92,13 @@ $('groups').onclick=e=>{
   const b=e.target.closest('[data-section]'); if(!b)return;
   if(mode==='projects')change('all');
   const key=b.dataset.section;
-  if(expanded.has(key))expanded.delete(key);else expanded.add(key);
   $('notice').hidden=true;
-  section=section===key?'':key;
+  if(expanded.delete(key)){
+    if(section===key||section.startsWith(key+'.'))section='';
+  }else{
+    if(b.hasAttribute('aria-expanded'))expanded.add(key);
+    section=section===key?'':key;
+  }
   navigation();refresh();
   $('groups').querySelector('[data-section="'+key+'"]')?.focus({preventScroll:true});
 };
