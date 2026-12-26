@@ -222,6 +222,7 @@
 | 2025 | 🌟️ **DexGraspVLA: A Vision-Language-Action Framework Towards General Dexterous Grasping** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.20900) | [Project](https://dexgraspvla.github.io/)<br>[GitHub](https://github.com/Psi-Robot/DexGraspVLA) |
 | 2024/2025 | 🌟️ **BODex: Scalable and Efficient Robotic Dexterous Grasp Synthesis Using Bilevel Optimization** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.16490) | [Project](https://pku-epic.github.io/BODex/)<br>[GitHub](https://github.com/JYChen18/BODex) |
 | 2024 | **DextrAH-RGB: Visuomotor Policies to Grasp Anything with Dexterous Hands** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.01791) | [Project](https://dextrah-rgb.github.io/)<br>[GitHub](https://github.com/NVlabs/DEXTRAH) |
+| 2024 | **vMF-Contact: Uncertainty-aware Evidential Learning for Probabilistic Contact-grasp in Noisy Clutter** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.03591) | [GitHub](https://github.com/YitianShi/MetaIsaacGrasp) |
 | 2024 | **FunGrasp: Functional Grasping for Diverse Dexterous Hands** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.16755) | [Project](https://hly-123.github.io/FunGrasp/)<br>[GitHub](https://github.com/Hly-123/Fungrasp_code) |
 | 2024 | **Cross-Embodiment Dexterous Grasping with Reinforcement Learning** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.02479) | [GitHub](https://github.com/PKU-RL/CrossDex) |
 | 2024 | 🌟️ **$\mathcal{D(R,O)}$ Grasp: A Unified Representation of Robot and Object Interaction for Cross-Embodiment Dexterous Grasping** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.01702) | [Project](https://nus-lins-lab.github.io/drograspweb/)<br>[GitHub](https://github.com/zhenyuwei2003/DRO-Grasp) |
@@ -257,6 +258,7 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.39492) | [Project](https://fastwhirl.github.io/)<br>[GitHub](https://github.com/JiajuYin/FastWhirl) |
 | 2026 | **Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06199) | [Project](https://toccata-dex.github.io) |
 | 2026 | **DexNDF: Object-Aware Geometric Dexterous Hand Priors** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.06306) | [Project](https://circle-group.github.io/research/DexNDF/) |
 | 2026 | **SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.08689) | [Project](https://sg2dex.caicai0052.workers.dev)<br>[GitHub](https://github.com/QyroTech/SG2Dex) |
@@ -484,6 +486,7 @@
 | 2023 | **Sim2Real Bilevel Adaptation for Object Surface Classification using Vision-Based Tactile Sensors** | [arXiv 2023.11](https://www.alphaxiv.org/pdf/2311.01380) | [GitHub](https://github.com/hsp-iit/sim2real-surface-classification) |
 | 2023 | **General In-Hand Object Rotation with Vision and Touch** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.09979) | [Project](https://haozhi.io/rotateit/) |
 | 2023 | **Rotating without Seeing: Towards In-hand Dexterity through Touch** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.10880) | [Project](https://touchdexterity.github.io)<br>[GitHub](https://github.com/YingYuan0414/in-hand-rotation) |
+| 2022 | **Efficient Tactile Simulation with Differentiability for Robotic Manipulation** | [Paper 2022](https://people.csail.mit.edu/jiex/papers/TactileSim/paper.pdf) | [Project](https://people.csail.mit.edu/jiex/papers/TactileSim/)<br>[GitHub](https://github.com/eanswer/TactileSimulation) |
 | 2021 | **Tactile Sim-to-Real Policy Transfer via Real-to-Sim Image Translation** | [arXiv 2021.06](https://www.alphaxiv.org/abs/2106.08796) | [GitHub](https://github.com/ac-93/tactile_gym) |
 | 2020 | **TACTO: A Fast, Flexible, and Open-source Simulator for High-Resolution Vision-based Tactile Sensors** | [arXiv 2020.12](https://www.alphaxiv.org/abs/2012.08456) | [GitHub](https://github.com/facebookresearch/tacto) |
 |  |  |  | [Back to top ↑](#table-of-contents) |

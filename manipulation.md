@@ -265,6 +265,7 @@
 | 2022 | **EnvPool: A Highly Parallel Reinforcement Learning Environment Execution Engine** | [arXiv 2022.06](https://www.alphaxiv.org/abs/2206.10558) | [Project](https://pepy.tech/projects/envpool)<br>[GitHub](https://github.com/sail-sg/envpool) |
 | 2022 | **Factory: Fast Contact for Robotic Assembly** | [arXiv 2022.05](https://www.alphaxiv.org/abs/2205.03532) | [GitHub](https://research.nvidia.com/publication/2022-05_factory-fast-contact-robotic-assembly) |
 | 2022 | **MetaMorph: Learning Universal Controllers with Transformers** | [arXiv 2022.03](https://www.alphaxiv.org/abs/2203.11931) | [GitHub](https://github.com/agrimgupta92/metamorph) |
+| 2022 | **skrl: Modular and Flexible Library for Reinforcement Learning** | [arXiv 2022.02](https://www.alphaxiv.org/abs/2202.03825) | [GitHub](https://github.com/Toni-SM/skrl) |
 | 2022 | **VIP: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training** | [arXiv 2022](https://www.alphaxiv.org/search?q=VIP%3A+Towards+Universal+Visual+Reward+and+Representation+via+Value-Implicit+Pre-Training) | [GitHub](https://github.com/facebookresearch/vip) |
 | 2021 | **CleanRL: High-quality Single-file Implementations of Deep Reinforcement Learning Algorithms** | [arXiv 2021.11](https://www.alphaxiv.org/abs/2111.08819) | [Project](https://docs.cleanrl.dev)<br>[GitHub](https://github.com/vwxyzjn/cleanrl) |
 | 2021 | **Offline Reinforcement Learning with Implicit Q-Learning** | [arXiv 2021.10](https://www.alphaxiv.org/abs/2110.06169) | [GitHub](https://github.com/ikostrikov/implicit_q_learning) |
@@ -282,8 +283,10 @@
 | 2020 | **One Policy to Control Them All: Shared Modular Policies for Agent-Agnostic Control** | [arXiv 2020.07](https://www.alphaxiv.org/abs/2007.04976) | [Project](https://wenlonghuang.com/modular-rl/)<br>[GitHub](https://github.com/huangwl18/modular-rl) |
 | 2020 | **Acme: A Research Framework for Distributed Reinforcement Learning** | [arXiv 2020.06](https://www.alphaxiv.org/abs/2006.00979) | [GitHub](https://github.com/google-deepmind/acme) |
 | 2020 | **Smooth Exploration for Robotic Reinforcement Learning** | [arXiv 2020.05](https://www.alphaxiv.org/abs/2005.05719) | [GitHub](https://github.com/DLR-RM/stable-baselines3) |
+| 2020 | **CURL: Contrastive Unsupervised Representations for Reinforcement Learning** | [arXiv 2020.04](https://www.alphaxiv.org/abs/2004.04136) | [Project](https://mishalaskin.github.io/curl/)<br>[GitHub](https://github.com/MishaLaskin/curl) |
 | 2020 | **D4RL: Datasets for Deep Data-Driven Reinforcement Learning** | [arXiv 2020.04](https://www.alphaxiv.org/abs/2004.07219) | [GitHub](https://github.com/Farama-Foundation/D4RL) |
 | 2020 | **FACMAC: Factored Multi-Agent Centralised Policy Gradients** | [arXiv 2020.03](https://www.alphaxiv.org/abs/2003.06709) | [GitHub](https://github.com/schroederdewitt/multiagent_mujoco) |
+| 2020 | **MushroomRL: Simplifying Reinforcement Learning Research** | [arXiv 2020.01](https://www.alphaxiv.org/abs/2001.01102) | [GitHub](https://github.com/MushroomRL/mushroom-rl) |
 | 2019 | **Leveraging Procedural Generation to Benchmark Reinforcement Learning** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.01588) | [GitHub](https://github.com/openai/procgen) |
 | 2019 | **Grasping in the Wild:Learning 6DoF Closed-Loop Grasping from Low-Cost Demonstrations** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.04344) | [GitHub](https://github.com/vienngo/GiW) |
 | 2019 | **IKEA Furniture Assembly Environment for Long-Horizon Complex Manipulation Tasks** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1911.07246) | [GitHub](https://github.com/clvrai/furniture) |
@@ -765,6 +768,7 @@
 | 2020 | **Mastering Atari with Discrete World Models** | [arXiv 2020.10](https://www.alphaxiv.org/abs/2010.02193) | [Project](https://danijar.com/dreamer2)<br>[GitHub](https://github.com/danijar/dreamerv2) |
 | 2019 | **Dream to Control: Learning Behaviors by Latent Imagination** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.01603) | [Project](https://danijar.com/dreamer)<br>[GitHub](https://github.com/danijar/dreamer) |
 | 2018 | **Learning Latent Dynamics for Planning from Pixels** | [arXiv 2018.11](https://www.alphaxiv.org/abs/1811.04551) | [Project](https://danijar.com/planet)<br>[GitHub](https://github.com/google-research/planet) |
+| 2018 | **World Models** | [arXiv 2018.03](https://www.alphaxiv.org/abs/1803.10122) | [Project](https://worldmodels.github.io/)<br>[GitHub](https://github.com/hardmaru/WorldModelsExperiments) |
 |  |  |  | [Back to top ↑](#table-of-contents) |
 
 ## 1.8 Agentic / Code as Policy

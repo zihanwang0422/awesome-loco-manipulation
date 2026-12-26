@@ -161,6 +161,7 @@
 | 2026 | **Super Visual Mimic: Learning Perceptive Humanoid Control in Hours** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.23596) | [Project](https://supervisualmimic.github.io)<br>[GitHub](https://github.com/SuperVisualMimic/SuperVisualMimic) |
 | 2026 | **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.17239) | [Project](https://yuxuan-xue.com/upmimic/) |
 | 2026 | **Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.12774) | — |
+| 2026 | **BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.16422) | [GitHub](https://github.com/fuyichen0725/blinkmimic) |
 | 2026 | **XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.20452) | [GitHub](https://github.com/nico-bohlinger/xmimic) |
 | 2026 | **Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.40248) | [GitHub](https://github.com/amazon-far/holosoma) |
 | 2026 | **FMP: Flow-Matching Motion Prior for Humanoid Control** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.38630) | [Project](https://fmp-humanoid.github.io/) |
@@ -697,7 +698,7 @@
 | 2026 | **BFMTrack: Latent Sequence Optimization for Physics-Based Motion Tracking with Behavioral Foundation Models** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.25056) | — |
 | 2026 | **TEXEDO: Test Time Scaling for Controller-aware Language-conditioned Humanoid Motion Generation** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.22998) | [Project](https://jianuocao.github.io/TEXEDO/)<br>[GitHub](https://github.com/JianuoCao/TEXEDO) |
 | 2026 | 🌟️ **OMG: Omni-Modal Motion Generation for Generalist Humanoid Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.10340) | [Project](https://tsinghua-mars-lab.github.io/OMG/)<br>[GitHub](https://github.com/Tsinghua-MARS-Lab/OMG) |
-| 2026 | 🌟️ **Perceptive Behavior Foundation Model: Adapting Human Motion Priors to Robot-Centric Terrain** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08059) | — |
+| 2026 | 🌟️ **Perceptive Behavior Foundation Model: Adapting Human Motion Priors to Robot-Centric Terrain** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.08059) | [Project](https://acodedog.github.io/perceptive-bfm/)<br>[GitHub](https://github.com/Mondo-Robotics/PMT) |
 | 2026 | 🌟️ **Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.03985) | [Project](https://qizekun.github.io/Humanoid-GPT/)<br>[GitHub](https://github.com/GalaxyGeneralRobotics/Humanoid-GPT) |
 | 2026 | **CLAW: Composable Language-Annotated Whole-body Motion Generation** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.11251) | [GitHub](https://github.com/JianuoCao/CLAW) |
 | 2026 | **SafeFlow: Real-Time Text-Driven Humanoid Whole-Body Control via Physics-Guided Rectified Flow and Selective Safety Gating** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.23983) | [Project](https://hanbyelcho.info/safeflow/) |
@@ -967,6 +968,7 @@
 |:----:|-------|-------|--------|
 | 2026 | 🌟️ **GPC: Large-Scale Generative Pretraining for Transferable Motor Control** | [arXiv 2026.06](https://www.alphaxiv.org/abs/2606.29148) | — |
 | 2026 | **Spherical Latent Motion Prior for Physics-Based Simulated Humanoid Control** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.01294) | [GitHub](https://github.com/Colin-Jing/SLMP_Combat) |
+| 2025 | **PLT: Part-Wise Latent Tokens as Adaptable Motion Priors for Physically Simulated Characters** | [Paper 2025.07](https://doi.org/10.1145/3721238.3730637) | [Project](https://jinseokbae.github.io/plt)<br>[GitHub](https://github.com/jinseokbae/plt) |
 | 2025 | **ModSkill: Physical Character Skill Modularization** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.14140) | [Project](https://yh2371.github.io/modskill/)<br>[GitHub](https://github.com/yh2371/ModSkill) |
 | 2023 | **MoConVQ: Unified Physics-Based Motion Control via Scalable Discrete Representations** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.10198) | [Project](https://moconvq.github.io/)<br>[GitHub](https://github.com/MoConVQ/MoConVQ) |
 | 2023 | 🌟️ **PULSE: Universal Humanoid Motion Representations for Physics-Based Control** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.04582) | [GitHub](https://github.com/ZhengyiLuo/PULSE) |
@@ -1050,13 +1052,16 @@
 | 2025 | **Video Depth Anything: Consistent Depth Estimation for Super-Long Videos** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.12375) | [Project](https://videodepthanything.github.io/)<br>[GitHub](https://github.com/DepthAnything/Video-Depth-Anything) |
 | 2025 | **FoundationStereo: Zero-Shot Stereo Matching** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.09898) | [Project](https://nvlabs.github.io/FoundationStereo/)<br>[GitHub](https://github.com/NVlabs/FoundationStereo) |
 | 2025 | **Depth Any Camera: Zero-Shot Metric Depth Estimation from Any Camera** | [arXiv 2025.01](https://www.alphaxiv.org/abs/2501.02464) | [Project](https://yuliangguo.github.io/depth-any-camera/)<br>[GitHub](https://github.com/yuliangguo/depth_any_camera) |
+| 2024 | **3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting** | [arXiv 2024.12](https://www.alphaxiv.org/abs/2412.12507) | [GitHub](https://github.com/nv-tlabs/3dgrut) |
 | 2024 | **VLA-3D: A Dataset for 3D Semantic Scene Understanding and Navigation** | [arXiv 2024.11](https://www.alphaxiv.org/abs/2411.03540) | [GitHub](https://github.com/HaochenZ11/VLA-3D) |
 | 2024 | **gsplat: An Open-Source Library for Gaussian Splatting** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.06765) | [GitHub](https://github.com/nerfstudio-project/gsplat) |
 | 2024 | **Sapiens: Foundation for Human Vision Models** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.12569) | [GitHub](https://github.com/facebookresearch/sapiens) |
 | 2024 | **SAM 2: Segment Anything in Images and Videos** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.00714) | [Project](https://ronghanghu.com/)<br>[GitHub](https://github.com/facebookresearch/sam2) |
+| 2024 | **3D Gaussian Ray Tracing: Fast Tracing of Particle Scenes** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.07090) | [GitHub](https://github.com/nv-tlabs/3dgrut) |
 | 2024 | **Point-SAM: Promptable 3D Segmentation Model for Point Clouds** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.17741) | [Project](https://point-sam.github.io)<br>[GitHub](https://github.com/zyc00/Point-SAM) |
 | 2024 | **Grounding Image Matching in 3D with MASt3R** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.09756) | [GitHub](https://github.com/naver/mast3r) |
 | 2024 | **Depth Anything V2** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.09414) | [Project](https://depth-anything-v2.github.io)<br>[GitHub](https://github.com/DepthAnything/Depth-Anything-V2) |
+| 2024 | **Gaussian Splatting Decoder for 3D-aware Generative Adversarial Networks** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.10625) | [GitHub](https://github.com/Florian-Barthel/splatviz) |
 | 2024 | **GauStudio: A Modular Framework for 3D Gaussian Splatting and Beyond** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.19632) | [GitHub](https://github.com/GAP-LAB-CUHK-SZ/gaustudio) |
 | 2024 | **Grounded SAM: Assembling Open-World Models for Diverse Visual Tasks** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.14159) | [GitHub](https://github.com/IDEA-Research/Grounded-SAM-2)<br>[GitHub](https://github.com/IDEA-Research/Grounded-Segment-Anything) |
 | 2024 | **Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.10891) | [Project](https://depth-anything.github.io)<br>[GitHub](https://github.com/LiheYoung/Depth-Anything) |
@@ -1103,6 +1108,7 @@
 | 2018 | **Dynamic Graph CNN for Learning on Point Clouds** | [arXiv 2018.01](https://www.alphaxiv.org/abs/1801.07829) | [Project](https://liuziwei7.github.io/projects/DGCNN)<br>[GitHub](https://github.com/WangYueFt/dgcnn) |
 | 2017 | **PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space** | [arXiv 2017.06](https://www.alphaxiv.org/abs/1706.02413) | [GitHub](https://github.com/charlesq34/pointnet2) |
 | 2016 | **PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation** | [arXiv 2016.12](https://www.alphaxiv.org/abs/1612.00593) | [GitHub](https://github.com/charlesq34/pointnet) |
+| 2016 | **Structure-from-Motion Revisited** | [Paper 2016.06](https://doi.org/10.1109/CVPR.2016.445) | [Project](https://colmap.github.io/)<br>[GitHub](https://github.com/colmap/colmap) |
 | 2008 | **MeshLab: an Open-Source Mesh Processing Tool** | [Paper 2008.01](https://doi.org/10.2312/localchapterevents/italchap/italianchapconf2008/129-136) | [Project](https://www.meshlab.net)<br>[GitHub](https://github.com/cnr-isti-vclab/meshlab) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
 
@@ -1232,6 +1238,7 @@
 | 2020 | **BayesRace: Learning to race autonomously using prior experience** | [arXiv 2020.05](https://www.alphaxiv.org/abs/2005.04755) | [GitHub](https://github.com/jainachin/bayesrace) |
 | 2019 | **Learning by Cheating** | [arXiv 2019.12](https://www.alphaxiv.org/abs/1912.12294) | [GitHub](https://github.com/dotchen/LearningByCheating) |
 | 2019 | **SUMMIT: A Simulator for Urban Driving in Massive Mixed Traffic** | [arXiv 2019.11](https://www.alphaxiv.org/abs/1911.04074) | [Project](https://adacompnus.github.io/summit-docs/getting_started/setting_up/)<br>[GitHub](https://github.com/AdaCompNUS/summit) |
+| 2019 | **MuSHR: A Low-Cost, Open-Source Robotic Racecar for Education and Research** | [arXiv 2019.08](https://www.alphaxiv.org/abs/1908.08031) | [Project](https://mushr.io)<br>[GitHub](https://github.com/prl-mushr/mushr) |
 | 2018 | **Learning to Drive in a Day** | [arXiv 2018.07](https://www.alphaxiv.org/abs/1807.00412) | [GitHub](https://github.com/r7vme/learning-to-drive-in-a-day) |
 | 2017 | **CARLA: An Open Urban Driving Simulator** | [arXiv 2017.11](https://www.alphaxiv.org/abs/1711.03938) | [GitHub](https://github.com/carla-simulator/carla) |
 | 2017 | **End-to-end Driving via Conditional Imitation Learning** | [arXiv 2017.10](https://www.alphaxiv.org/abs/1710.02410) | [GitHub](https://github.com/carla-simulator/imitation-learning) |
@@ -1257,6 +1264,7 @@
 | 2024 | **NavRL: Learning Safe Flight in Dynamic Environments** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.15634) | [GitHub](https://github.com/Zhefan-Xu/NavRL) |
 | 2024 | **Intent Prediction-Driven Model Predictive Control for UAV Planning and Navigation in Dynamic Environments** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.15633) | [GitHub](https://github.com/Zhefan-Xu/Intent-MPC) |
 | 2024 | **A Learning-based Quadcopter Controller with Extreme Adaptation** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.12949) | [GitHub](https://github.com/muellerlab/xadapt_ctrl) |
+| 2024 | **Back to Newton's Laws: Learning Vision-based Agile Flight via Differentiable Physics** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.10648) | [GitHub](https://github.com/HenryHuYu/DiffPhysDrone) |
 | 2024 | **Safe Low-Altitude Navigation in Steep Terrain With Fixed-Wing Aerial Vehicles** | [arXiv 2024.01](https://www.alphaxiv.org/abs/2401.04831) | [GitHub](https://github.com/ethz-asl/terrain-navigation2) |
 | 2024 | **Pegasus Simulator: An Isaac Sim Framework for Multiple Aerial Vehicles Simulation** | [Paper 2024](https://doi.org/10.1109/ICUAS60882.2024.10556959) | [GitHub](https://github.com/PegasusSimulator/PegasusSimulator) |
 | 2023 | **FAPP: Fast and Adaptive Perception and Planning for UAVs in Dynamic Cluttered Environments** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.08743) | [GitHub](https://github.com/arclab-hku/FAPP) |
@@ -1306,5 +1314,6 @@
 | 2018 | **PythonRobotics: a Python code collection of robotics algorithms** | [arXiv 2018.08](https://www.alphaxiv.org/abs/1808.10703) | [GitHub](https://github.com/AtsushiSakai/PythonRobotics) |
 | 2018 | **Neural Ordinary Differential Equations** | [arXiv 2018.06](https://www.alphaxiv.org/abs/1806.07366) | [GitHub](https://github.com/rtqichen/torchdiffeq) |
 | 2018 | **The Control Toolbox - An Open-Source C++ Library for Robotics, Optimal and Model Predictive Control** | [arXiv 2018.01](https://www.alphaxiv.org/abs/1801.04290) | [GitHub](https://github.com/ethz-adrl/control-toolbox) |
+| 2017 | **OSQP: An Operator Splitting Solver for Quadratic Programs** | [arXiv 2017.11](https://www.alphaxiv.org/abs/1711.08013) | [Project](https://osqp.org/)<br>[GitHub](https://github.com/osqp/osqp) |
 | 2017 | **Robotics Library: An Object-Oriented Approach to Robot Applications** | [Paper 2017.09](https://doi.org/10.1109/iros.2017.8202232) | [GitHub](https://github.com/roboticslibrary/rl) |
 |   |   |   | [Back to top ↑](#table-of-contents) |
