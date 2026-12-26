@@ -31,7 +31,12 @@ def fetch(url, token="", body=None):
 
 
 def mcp(method, params):
-    raw = fetch(ALPHA, os.environ["ALPHAXIV_API_KEY"], dict(jsonrpc="2.0",id=1,method=method,params=params))
+    key = os.environ["ALPHAXIV_API_KEY"].strip()
+    key = re.sub(r"^(?:export\s+)?ALPHAXIV_API_KEY\s*=\s*", "", key, flags=re.I).strip("\"' ")
+    key = re.sub(r"^(?:Authorization:\s*)?Bearer\s+", "", key, flags=re.I).strip()
+    if not key or any(c.isspace() for c in key):
+        raise ValueError("Check alphaXiv secret formatting")
+    raw = fetch(ALPHA, key, dict(jsonrpc="2.0",id=1,method=method,params=params))
     for line in raw.splitlines():
         if line.startswith("data:") or line.startswith("{"):
             obj = json.loads(line.removeprefix("data:").strip())
