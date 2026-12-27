@@ -24,6 +24,7 @@ const expanded=new Set(),pending=new Map();
 // Table IDs stay stable for the reports and owner workflow. Number the visible tree in reading order.
 const groupOrder=['6','7','2','1','3','4','5','8'];
 const displayNumber=new Map();
+const topicPath=new Map();
 let editing;
 const icons={all:'all',papers:'day',projects:'github'};
 let monthly=new URLSearchParams(location.search).get('period')==='2026-12', onlyNew=false;
@@ -61,14 +62,17 @@ function buildTree(){
     }
   }
   const ordered=groupOrder.map(k=>nodes[k]).filter(n=>n.children.length||db.topics[n.id]);
-  function numberTree(items,prefix=''){
+  function numberTree(items,prefix='',parents=[]){
     items.forEach((n,i)=>{
       const code=prefix+(i+1);
       displayNumber.set(n.id,code);
-      numberTree(n.children,code+'.');
+      const path=parents.at(-1)===n.name?parents:[...parents,n.name];
+      topicPath.set(n.id,code+' '+path.join(' › '));
+      numberTree(n.children,code+'.',path);
     });
   }
   displayNumber.clear();
+  topicPath.clear();
   numberTree(ordered);
   return ordered;
 }
@@ -174,9 +178,28 @@ const abstractSizing=new ResizeObserver(entries=>{
     else button.setAttribute('aria-expanded','false');
   }
 });
+function bookmark(p){
+  const request=pending.get(p.saveKey);
+  const saved=p.included||!!request;
+  // A move replaces just one membership, even while the server is catching up.
+  const current=p.included
+    ?p.sections.map(k=>k===request?.source?request.target:k)
+    :[request?.target||p.section];
+  const path=esc(current.map(k=>topicPath.get(k)).join(' · '));
+  const categories=current.map(k=>`<span class="bookmark-topic" data-membership="${esc(k)}"><span class="section-no">${displayNumber.get(k)}</span> ${esc(db.topics[k][0])}</span>`).join('');
+  const picker=`<span class="bookmark-picker">${saved?'':'<small>推荐</small>'}<span class="bookmark-topics">${categories}</span>${icon('chevron',14)}</span>`;
+  const status=`<span class="bookmark-state">${icon(saved?'check':'saved',16)}${request?'同步中':saved?'已收藏':'收藏'}</span>`;
+  if(saved){
+    const tip=(request?'同步中':'已收藏')+' · '+path+(request?.source?'':' · 修改分类');
+    return `<div class="bookmark"><button class="save" data-save="${p.saveKey}" title="${tip}" aria-label="${tip}" aria-haspopup="dialog" ${request?.source?'disabled':''}>${picker}${status}</button></div>`;
+  }
+  return `<div class="bookmark">
+    <button class="choose" data-choose="${p.saveKey}" title="选择收藏分类 · ${path}" aria-label="选择收藏分类，推荐 ${path}" aria-haspopup="dialog">${picker}</button>
+    <button class="save" data-save="${p.saveKey}" title="收藏到 ${path}" aria-label="收藏到 ${path}">${status}</button>
+  </div>`;
+}
 function card(p){
   const weekly=mode==='papers';
-  const saved=p.included, request=pending.get(p.saveKey);
   const title=esc(p.title.replace('$η_0$','η₀'));
   const heading=p.homepage?link(p.homepage,title+icon('external',16)):title;
   const urls=[];
@@ -186,18 +209,8 @@ function card(p){
     urls.push(link('https://www.alphaxiv.org/search?q='+encodeURIComponent(p.title),'alphaXiv 搜索'));
   }
   p.github.forEach((u,i)=>urls.push(link(u,icon('github',16)+'GitHub'+(i?' '+(i+1):''))));
-  const current=request?[request.target]:p.sections;
-  const tip=saved||request?'修改分类 · '+current.map(label).join(' / '):'收藏到 '+label(p.section);
-  const state=request?'同步中':saved?'已收藏':'收藏';
-  const save=`<div class="bookmark">
-    <button class="save" data-save="${p.saveKey}" title="${esc(tip)}" aria-label="${esc(tip)}" ${request?.source?'disabled':''}>
-      ${icon(saved||request?'check':'saved',16)}${state}${saved||request?icon('chevron',14):''}
-    </button>
-    ${saved||request?'':`<button class="choose" data-choose="${p.saveKey}" aria-label="选择收藏分类" title="选择收藏分类">${icon('chevron',15)}</button>`}
-  </div>`;
   return `<article><div class="paper-top"><div class="meta"><time>${esc(weekly?[p.date,p.basis].filter(Boolean).join(' '):p.month||'持续更新')}</time>${weekly?'<span>'+(p.kind==='Publication'?'出版与索引':kind[p.kind])+'</span>':''}
-  ${p.venue?'<span>'+esc(p.venue)+'</span>':''}
-  ${weekly?current.map(k=>'<span class="tag">'+esc(label(k))+'</span>').join(''):''}</div>${save}</div>
+  ${p.venue?'<span>'+esc(p.venue)+'</span>':''}</div>${bookmark(p)}</div>
   <h3>${heading}</h3>${weekly&&!monthly?abstractBlock(p):''}<div class="links">${urls.join('')}</div></article>`;
 }
 function matchesProject(r){
@@ -250,7 +263,7 @@ function refresh(requestedPage=1){
     const count=repos?db.projects.filter(p=>(!projectDate||projectDate===p.date)&&(!t||t===p.topic)).length:0;
     return `<button data-topic="${t}" aria-pressed="${filter===t}">${t||'全部方向'}${repos?' · '+number(count):''}</button>`;
   }).join('');
-  $('hint').textContent=repos?'仅显示近七天新建的仓库 · 北京时间 · 按 Star 数排序':section?'当前分类 · '+displayNumber.get(section)+' '+(family[section]||db.groups[Number(section)-1]||db.topics[section][0]):mode==='papers'?'点击「收藏」加入推荐分类，再次点击可修改。':'';
+  $('hint').textContent=repos?'仅显示近七天新建的仓库 · 北京时间 · 按 Star 数排序':section?'当前分类 · '+displayNumber.get(section)+' '+(family[section]||db.groups[Number(section)-1]||db.topics[section][0]):mode==='papers'?'点击「收藏」加入推荐分类，点击分类名可更换。':'';
   $('query').placeholder=repos?'搜索仓库、主题或项目用途':mode==='papers'&&!monthly?'搜索标题、摘要、主题或 arXiv ID':'搜索标题、arXiv ID、主题或仓库';
   const total=Math.ceil(rows.length/pageSize);
   currentPage=Math.max(1,Math.min(requestedPage,total));
@@ -268,7 +281,7 @@ function notice(message,timeout=0){
   $('notice').innerHTML=message;
   if(timeout)noticeExpiry=setTimeout(()=>{$('notice').hidden=true},timeout);
 }
-function chooseCategory(p){
+function chooseCategory(p,clicked){
   const request=pending.get(p.saveKey);
   const current=request?[request.target]:p.included?p.sections:[];
   editing={paper:p,current};
@@ -276,7 +289,7 @@ function chooseCategory(p){
   $('categoryPaper').textContent=p.title;
   $('membership').hidden=current.length<2;
   $('moveFrom').innerHTML=current.map(k=>`<option value="${k}">${esc(label(k))}</option>`).join('');
-  const membership=current.find(k=>section&&(k===section||k.startsWith(section+'.')));
+  const membership=current.includes(clicked)?clicked:current.find(k=>section&&(k===section||k.startsWith(section+'.')));
   if(membership)$('moveFrom').value=membership;
   $('categoryGroup').innerHTML=branches.map(n=>`<option value="${n.id}">${displayNumber.get(n.id)} ${esc(n.name)}</option>`).join('');
   $('applyCategory').textContent=current.length?'保存修改':'收藏到此分类';
@@ -437,7 +450,7 @@ async function start(){
     const key=b.dataset.save||b.dataset.choose;
     const p=(mode==='all'?db.items:db.papers).find(item=>item.saveKey===key);
     if(!p)return;
-    if(b.dataset.choose||p.included||pending.has(key))chooseCategory(p);
+    if(b.dataset.choose||p.included||pending.has(key))chooseCategory(p,e.target.closest('[data-membership]')?.dataset.membership);
     else collect(p);
   };
   document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('query')){e.preventDefault();$('query').focus()}});

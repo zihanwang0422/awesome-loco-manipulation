@@ -92,14 +92,23 @@ article:has(.abs-toggle){scroll-margin-top:12px}
 /* Bookmark controls and topic picker */
 .section-no{margin-right:.55em;color:var(--muted);font-size:.82em;font-weight:500;font-variant-numeric:tabular-nums}
 .tree.active .section-no{color:inherit}
-.paper-top{display:flex;align-items:flex-start;gap:10px;justify-content:space-between}
-.paper-top .meta{min-width:0;min-height:34px}
-.bookmark{display:inline-flex;flex:none}
-.bookmark button{margin:0;min-height:34px;height:auto;font-size:.84rem;gap:6px;line-height:1.3;color:var(--green);background:var(--chip);border-color:transparent}
-.bookmark .save:not(:only-child){border-radius:9px 0 0 9px}
-.bookmark .choose{border-left:1px solid var(--line);border-radius:0 9px 9px 0;padding:0 8px}
-.bookmark .save svg:nth-of-type(2),.bookmark .choose svg{transform:rotate(90deg)}
-.bookmark button:hover{background:var(--tint);border-color:#76afa5}
+.paper-top{display:flex;align-items:flex-start;flex-wrap:wrap;gap:6px 12px;justify-content:space-between}
+.paper-top .meta{min-width:0;min-height:34px;overflow-wrap:anywhere}
+.bookmark{display:inline-flex;max-width:100%;margin-left:auto}
+.bookmark button{margin:0;min-width:0;min-height:34px;height:auto;padding:0;font-size:.84rem;gap:0;line-height:1.35;color:var(--green);background:var(--surface);border-color:var(--line)}
+.bookmark .choose{border-radius:9px 0 0 9px}
+.bookmark .choose+.save{flex:none;border-left:0;border-radius:0 9px 9px 0}
+.bookmark-picker,.bookmark-state{display:flex;align-items:center;align-self:stretch;gap:6px;padding:6px 10px}
+.bookmark-picker{min-width:0;text-align:left}
+.bookmark-picker small{flex:none;font-size:.77rem;color:var(--muted)}
+.bookmark-picker svg{transform:rotate(90deg);margin-left:2px}
+.bookmark-topics{min-width:0;display:grid;gap:3px}
+.bookmark-topic{white-space:normal;overflow-wrap:anywhere;color:var(--ink);font-weight:550}
+.bookmark-topic .section-no{margin-right:.1em;font-size:.93em;color:var(--green);white-space:nowrap}
+.bookmark-state{flex:none;background:var(--chip);border-radius:0 8px 8px 0;font-weight:600}
+.save:only-child .bookmark-state{border-left:1px solid var(--line)}
+.bookmark button:enabled:hover{background:var(--hover);border-color:#76afa5}
+.bookmark button:enabled:hover .bookmark-state{background:var(--tint)}
 .bookmark button:focus-visible{z-index:1}
 #category{padding:0;width:min(460px,calc(100% - 24px));max-width:none;max-height:94dvh;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 60px #06202536}
 #category::backdrop{background:rgba(7,25,30,.42)}
@@ -128,7 +137,7 @@ article:has(.abs-toggle){scroll-margin-top:12px}
 @media(max-width:570px){
   #categoryForm{padding:14px}
   .paper-top{gap:6px}
-  .paper-top .meta{gap:4px 6px;font-size:.77rem;overflow-wrap:anywhere}
-  .bookmark button{font-size:.79rem;padding:0 8px;gap:4px;min-height:36px}
-  .bookmark .choose{padding:0 7px}
+  .paper-top .meta{gap:4px 6px;font-size:.77rem;min-height:0;align-self:center}
+  .bookmark button{font-size:.79rem;min-height:36px}
+  .bookmark-picker,.bookmark-state{padding:6px 8px;gap:4px}
 }
