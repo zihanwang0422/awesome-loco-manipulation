@@ -157,7 +157,6 @@
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
 | 2026 | **HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.36163) | [Project](https://tml.stanford.edu/homebody/)<br>[GitHub](https://github.com/Stanford-TML/homebody) |
-| 2026 | **Super Visual Mimic: Learning Perceptive Humanoid Control in Hours** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.23596) | [Project](https://supervisualmimic.github.io)<br>[GitHub](https://github.com/SuperVisualMimic/SuperVisualMimic) |
 | 2026 | **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.17239) | [Project](https://yuxuan-xue.com/upmimic/) |
 | 2026 | **Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.12774) | — |
 | 2026 | **BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.16422) | [GitHub](https://github.com/fuyichen0725/blinkmimic) |
@@ -628,6 +627,7 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **Super Visual Mimic: Learning Perceptive Humanoid Control in Hours** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.23596) | [Project](https://supervisualmimic.github.io)<br>[GitHub](https://github.com/SuperVisualMimic/SuperVisualMimic) |
 | 2026 | **Terrain-Indexed Motion Priors and Geometric Support for Extreme Humanoid Parkour** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.08056) | — |
 | 2026 | **MulDP: Multimodal Diffusion Policy for Autonomous Quadruped Parkour Navigation across Complex Terrains** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.03984) | — |
 | 2026 | **Echo in the Steps: Learning Perceptive Humanoid Parkour with Gated Memory** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.28960) | [Project](https://echo-in-the-steps.github.io/) |
