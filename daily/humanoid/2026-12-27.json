@@ -1,0 +1,69 @@
+[
+  {
+    "title": "Do Contact Cliffs Break Local Trajectory Optimisation? Non-Smoothness Anatomy, Exact Desaturation, and Event-Feasible SQP in MuJoCo",
+    "paper": "https://doi.org/10.6084/m9.figshare.35495011",
+    "github": [
+      "https://github.com/DenRakEiw/deft-sqp-mujoco"
+    ],
+    "projects": [],
+    "section": "8.4",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "AGI FLAVOR: A Hybrid Cognitive Architecture for General-Purpose Domestic Humanoid Robotics",
+    "section": "1.8",
+    "topic": "Humanoid",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "kind": "New",
+    "paper": "https://github.com/Hyawa/AGI-FLAVOR/blob/main/preprint.pdf",
+    "github": [],
+    "projects": []
+  },
+  {
+    "title": "面向人形机器人的仿真优先室内导览系统：语义地图、状态机与可插拔讲解",
+    "section": "3.3",
+    "topic": "Humanoid",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "kind": "New",
+    "paper": "https://github.com/YUYU20061107/humanoid-tour-guide/blob/main/manuscript.md",
+    "github": [
+      "https://github.com/YUYU20061107/humanoid-tour-guide"
+    ],
+    "projects": []
+  },
+  {
+    "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+    "section": "1.2.1",
+    "topic": "Humanoid",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "kind": "New",
+    "paper": "https://seochan99.github.io/RobotEtiquette/paper.pdf",
+    "github": [
+      "https://github.com/seochan99/RobotEtiquette"
+    ],
+    "projects": [
+      "https://seochan99.github.io/RobotEtiquette/"
+    ]
+  },
+  {
+    "title": "MujoLab-Bench",
+    "section": "6.1",
+    "topic": "Humanoid",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "kind": "Replacement",
+    "paper": "https://github.com/zujianzhao4-coder/MujoLab/blob/main/docs/paper/mujolab_bench_paper.pdf",
+    "github": [
+      "https://github.com/zujianzhao4-coder/MujoLab"
+    ],
+    "projects": [
+      "https://zujian-portfolio.vercel.app/projects/mujolab"
+    ]
+  }
+]
