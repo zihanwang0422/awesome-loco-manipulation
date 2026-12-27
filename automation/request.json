@@ -1,6 +1,5 @@
 {
-  "mode": "preview",
+  "mode": "daily",
   "run": "2026-12-27",
-  "target": "2026-12-26",
-  "attempt": 1
+  "target": "2026-12-26"
 }
