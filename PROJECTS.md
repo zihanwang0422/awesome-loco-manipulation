@@ -1,6 +1,6 @@
 # 每周开源项目
 
-2026-12-20 至 2026-12-26 · 北京时间 · 471 条
+2026-12-20 至 2026-12-26 · 北京时间 · 544 条
 
 [网页浏览](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects) · [正式清单](README.md)
 
@@ -32,7 +32,9 @@
 | 2026-12-24 | Dex Hand | [robbyant-research/Ego2Dex](https://github.com/robbyant-research/Ego2Dex) | 3 | 学习人手与机器人手共享的动作表示，把人类示范迁移到灵巧操作任务。 |
 | 2026-12-22 | Dex Hand | [cf2750714093/RoboBridge](https://github.com/cf2750714093/RoboBridge) | 3 | 通过 MCP、OpenAPI 或 WebSocket 将智能体接入宇树 G1、Go2、ROS 2 和 MuJoCo。 |
 | 2026-12-21 | Humanoid | [BSR-NIMI/BSR-KINEFORCE](https://github.com/BSR-NIMI/BSR-KINEFORCE) | 3 | 同步记录人体行走时的多模态数据，供生物力学分析和机器人运动学习使用。 |
-| 2026-12-26 | RUA | [openhe-hub/midact](https://github.com/openhe-hub/midact) | 2 | 基于 PyRUA 构建可边听边响应、允许用户用语音打断任务的机器人智能体。 |
+| 2026-12-26 | RUA | [openhe-hub/midact](https://github.com/openhe-hub/midact) | 2 | midact 在模型生成 Python 时同步执行机械臂动作，支持语音中断和从当前状态重规划。 |
+| 2026-12-26 | Manipulation | [bharathvenkate2006-coder/RBI_BOT_LYRICAL](https://github.com/bharathvenkate2006-coder/RBI_BOT_LYRICAL) | 2 | 面向 ROS 2 Lyrical 和 Gazebo Jetty 的仓储移动臂，提供导航和箱体抓放任务。 |
+| 2026-12-26 | Manipulation | [bharathvenkate2006-coder/RBI_BOT_HUMBLE](https://github.com/bharathvenkate2006-coder/RBI_BOT_HUMBLE) | 2 | 在 ROS 2 Humble 和 Gazebo Fortress 中完成仓库建图、避障与移动抓放。 |
 | 2026-12-24 | Humanoid | [pai-maty0505/3by3-soccer1](https://github.com/pai-maty0505/3by3-soccer1) | 2 | 在 MuJoCo 中模拟 Booster T1 的三对三足球比赛，可复现指定随机种子的对局。 |
 | 2026-12-24 | Dex Hand | [weiguangzhao/LV-Skydive](https://github.com/weiguangzhao/LV-Skydive) | 2 | 在灵巧操作中评测 Skydive 对触觉反馈的利用，并提供双语浏览器控制界面。 |
 | 2026-12-23 | RUA | [NeoZ-Lab/EasyEmbodied-Lab](https://github.com/NeoZ-Lab/EasyEmbodied-Lab) | 2 | 通过 MuJoCo 实验学习 JEPA、Fast-RUA 和视觉语言动作模型的失败恢复机制。 |
@@ -45,9 +47,14 @@
 | 2026-12-21 | Dex Hand | [yuzhench/yam_ultra_2-wuji_hand_2](https://github.com/yuzhench/yam_ultra_2-wuji_hand_2) | 2 | 控制 YAM Ultra 2 机械臂与 Wuji Hand 2，包含 MoveIt 2 规划、关节控制界面和安装配置。 |
 | 2026-12-20 | Humanoid | [yahello-hub/g1-r1a7-inference](https://github.com/yahello-hub/g1-r1a7-inference) | 2 | 用 ACT 和 OpenPI π0.5 控制宇树 G1 操作柜门，或与 R1 A7 协作分拣包裹。 |
 | 2026-12-20 | Dex Hand | [allwinlucious/verified-trajectories](https://github.com/allwinlucious/verified-trajectories) | 2 | 用 Lean 验证轨迹生成算法的数学性质，并与 Ruckig 的输出进行对照测试。 |
-| 2026-12-26 | RUA | [tsinghua-fib-lab/chamber](https://github.com/tsinghua-fib-lab/chamber) | 1 | 面向机器人智能体，用于在基准任务上评估不同策略的表现。 |
+| 2026-12-26 | RUA | [tsinghua-fib-lab/chamber](https://github.com/tsinghua-fib-lab/chamber) | 1 | 为具身智能体提供仿真评测、并行强化学习采样和任务评分，包含 LIBERO 接口。 |
+| 2026-12-26 | Manipulation | [Sarav217/posecraft-ur7-simulation](https://github.com/Sarav217/posecraft-ur7-simulation) | 1 | 用六维位姿估计引导仿真 UR7 拾取和分拣物体。 |
 | 2026-12-26 | Humanoid | [zackbrooks84/ori-sim](https://github.com/zackbrooks84/ori-sim) | 1 | 构建可感知身体状态和环境接触的 MuJoCo 人形仿真，提供 MCP 接口。 |
-| 2026-12-26 | RUA | [boss-server-ops/OmniRUA](https://github.com/boss-server-ops/OmniRUA) | 1 | 用统一模型实现机器人智能体的实时双向交互和动作执行。 |
+| 2026-12-26 | Manipulation | [shreshth218sharma-spec/KIRA-robotic-arm](https://github.com/shreshth218sharma-spec/KIRA-robotic-arm) | 1 | 提供 KIRA 机械臂的结构模型、电子设计和控制固件。 |
+| 2026-12-26 | RUA | [boss-server-ops/OmniRUA](https://github.com/boss-server-ops/OmniRUA) | 1 | OmniRUA 将连续视觉监测、双语语音打断和可执行操作规划结合，提供推理与评测代码。 |
+| 2026-12-26 | Manipulation | [harishreddy2728/Robot-Arm-RL](https://github.com/harishreddy2728/Robot-Arm-RL) | 1 | 在 Fetch 操作套件中比较强化学习、传统控制和分布外表现。 |
+| 2026-12-26 | Manipulation | [Minakanmi-Yuki/GenRe](https://github.com/Minakanmi-Yuki/GenRe) | 1 | 用等变异构图网络估计六自由度抓取质量，提供 GenRe 模型与评测实现。 |
+| 2026-12-26 | Manipulation | [ssdunit/so101-sim](https://github.com/ssdunit/so101-sim) | 1 | 在 MuJoCo 遥控 SO-101，支持手机或平板操作及示范录制。 |
 | 2026-12-26 | Humanoid | [hussainzia/FORGE-H1](https://github.com/hussainzia/FORGE-H1) | 1 | 固定基座双臂仿真，一手固定插座，另一手插接并检查锁止与保持力。 |
 | 2026-12-25 | RUA | [00starry00/RoboBenchMart](https://github.com/00starry00/RoboBenchMart) | 1 | 用大语言模型引导机器人智能体完成零售场景的多步操作任务。 |
 | 2026-12-25 | Humanoid | [ahmedyehia0906/humanoid-grip-control](https://github.com/ahmedyehia0906/humanoid-grip-control) | 1 | 在 MuJoCo 中为已有的人形机器人运动策略增加抓握控制，无需重新训练原策略。 |
@@ -88,66 +95,132 @@
 | 2026-12-20 | Humanoid | [yingjian-peng/humanoid_rl_locomotion](https://github.com/yingjian-peng/humanoid_rl_locomotion) | 1 | 提供人形机器人强化学习运动训练脚本、机器人模型和部署工具。 |
 | 2026-12-20 | RUA | [JiangDanJD/medicine-check](https://github.com/JiangDanJD/medicine-check) | 1 | 结合 SO-101 机械臂和 RUA 智能体复核已配发的药物。 |
 | 2026-12-20 | Humanoid | [vozz777/unity-humanoid-locomotion](https://github.com/vozz777/unity-humanoid-locomotion) | 1 | 在 Unity 中开发和测试人形角色的行走动作。 |
+| 2026-12-26 | Manipulation | [Evan-github-account/grasp-diffusion](https://github.com/Evan-github-account/grasp-diffusion) | 0 | 从单帧深度图预测杂乱场景中的双指抓取候选，附训练权重。 |
+| 2026-12-26 | Manipulation | [Project-Olivaw/so100-tools](https://github.com/Project-Olivaw/so100-tools) | 0 | 为 SO-100 设计可自动更换末端工具的机构，附模型、仿真和软件。 |
 | 2026-12-26 | Humanoid | [SecurityQQ/alphamini2-remote](https://github.com/SecurityQQ/alphamini2-remote) | 0 | 为优必选悟空 2 提供远程操作与动作控制工具。 |
 | 2026-12-26 | Humanoid | [mtorun0x7cd/nao-ball-pickup](https://github.com/mtorun0x7cd/nao-ball-pickup) | 0 | 用 NAO 6 下视相机找球、跟踪并执行固定抓取动作，球需在预设可达区内。 |
-| 2026-12-26 | RUA | [YichengDraw/RUA](https://github.com/YichengDraw/RUA) | 0 | 面向机器人智能体，用于规划和执行物体抓取动作。 |
+| 2026-12-26 | Manipulation | [Salaheddine-jaouhar/ros2-robotic-arm](https://github.com/Salaheddine-jaouhar/ros2-robotic-arm) | 0 | 用实体控制面板操纵 Gazebo 中的六轴机械臂和双指夹爪。 |
+| 2026-12-26 | Manipulation | [kkll-14/GripLoop](https://github.com/kkll-14/GripLoop) | 0 | 用固定相机和双指夹爪对照测试抓空后重新观察与再次抓取。 |
+| 2026-12-26 | RUA | [YichengDraw/RUA](https://github.com/YichengDraw/RUA) | 0 | 根据 URDF 或 MJCF、RGB-D 和编码器状态，为单臂系统生成抓放动作。 |
 | 2026-12-26 | Humanoid | [illiaovcharenko1/kineforge](https://github.com/illiaovcharenko1/kineforge) | 0 | 面向人形机器人，用于在物理仿真中测试机器人控制方法。 |
-| 2026-12-26 | Dex Hand | [sukeshjiwane/Hand-Tracking](https://github.com/sukeshjiwane/Hand-Tracking) | 0 | 面向ROS 2，用于通过远程输入实时控制机器人动作。 |
+| 2026-12-26 | Manipulation | [binghuatsai/mission-imbalanced](https://github.com/binghuatsai/mission-imbalanced) | 0 | 控制 JetAuto Pro 移动机械臂平衡自由滚动的乒乓球。 |
+| 2026-12-26 | Dex Hand | [sukeshjiwane/Hand-Tracking](https://github.com/sukeshjiwane/Hand-Tracking) | 0 | 将摄像头中的 21 个人手关键点转换为 LEAP Hand 的 16 个关节角，尚未接通实机。 |
 | 2026-12-26 | Humanoid | [mybirobot/Mybipedal-deploy](https://github.com/mybirobot/Mybipedal-deploy) | 0 | 提供十自由度 MyBipedal 双足运动策略的 C++ 部署工程。 |
 | 2026-12-26 | Humanoid | [mybirobot/mybipedal_rl_lab](https://github.com/mybirobot/mybipedal_rl_lab) | 0 | 在 Isaac Lab 中训练 MyBipedal 双足步行策略，与部署工程配套。 |
+| 2026-12-26 | Manipulation | [mybirobot/mybimanual_isaac_lab](https://github.com/mybirobot/mybimanual_isaac_lab) | 0 | 在 Isaac Lab 用 PPO 训练双七轴机械臂执行到达、抓取和抽屉操作。 |
+| 2026-12-26 | Dex Hand | [zzyt6/Tennis_wisp](https://github.com/zzyt6/Tennis_wisp) | 0 | 用 468 参数控制器让 GX16 四指手在 MuJoCo 中悬空转网球，附权重与扰动评测。 |
+| 2026-12-26 | Manipulation | [Avdhoot-Ukirde/Ai-powered-franka-panda-robot](https://github.com/Avdhoot-Ukirde/Ai-powered-franka-panda-robot) | 0 | 用视觉估计物体三维位置，驱动 Franka Panda 仿真抓放。 |
+| 2026-12-26 | Manipulation | [kirillTal/physical-ai-practice-2](https://github.com/kirillTal/physical-ai-practice-2) | 0 | 提供 PandaPickCube 的训练笔记本与实验实现。 |
+| 2026-12-26 | Manipulation | [CreaV/gello_tcb705](https://github.com/CreaV/gello_tcb705) | 0 | 为天链 TCB705 改造 GELLO 七轴示教装置，附 CAD 与 URDF。 |
 | 2026-12-26 | Humanoid | [123tthh/A3_smpl_encoder](https://github.com/123tthh/A3_smpl_encoder) | 0 | 将 SMPL 人体动作映射为 A3 Ultra 的 29 维策略动作，提供 50 Hz MuJoCo 回放、ONNX 权重及 PICO 全身追踪接口。 |
 | 2026-12-26 | Humanoid | [crowma27/Controlo_avancado_grupo05](https://github.com/crowma27/Controlo_avancado_grupo05) | 0 | 用 ESP32-C6 和 IMU 遥控仿真 G1，以俯仰和相对偏航分别调节前进与转向。 |
 | 2026-12-26 | Humanoid | [suljmlb/codex_mcp_unitree](https://github.com/suljmlb/codex_mcp_unitree) | 0 | 用 MCP 将 G1 的仿真动作与测试流程封装成智能体可调用工具。 |
+| 2026-12-26 | Manipulation | [JesseKayman/GlamBOT-KR1410-SonyA7IV](https://github.com/JesseKayman/GlamBOT-KR1410-SonyA7IV) | 0 | 为 Kassow KR1410 七轴协作臂设计高速摄影装配件。 |
+| 2026-12-26 | Manipulation | [Zhi-yong-Xu/Cooperative-Transportation-with-Mobile-Manipulators-mujoco-](https://github.com/Zhi-yong-Xu/Cooperative-Transportation-with-Mobile-Manipulators-mujoco-) | 0 | 四台麦克纳姆轮底盘搭载 Panda，在 MuJoCo 中协同搬运刚性板并评估内力。 |
+| 2026-12-26 | Manipulation | [wanglinjia162-cloud/mujoco-6dof-arm-control](https://github.com/wanglinjia162-cloud/mujoco-6dof-arm-control) | 0 | 实现六轴机械臂 MJCF 动力学及 500 Hz 闭环轨迹和力矩控制。 |
 | 2026-12-26 | Humanoid | [DineshwariA/Humanoid_AI_Prototype](https://github.com/DineshwariA/Humanoid_AI_Prototype) | 0 | 在仿真中搭建具有人形机器人交互能力的 AI 助手原型。 |
+| 2026-12-26 | Manipulation | [GeorgyGolosov/PandaPickCube](https://github.com/GeorgyGolosov/PandaPickCube) | 0 | 训练并重复评估 Franka Panda 将方块搬至目标位置的策略。 |
+| 2026-12-26 | Manipulation | [Aditya25032006/modular-robotic-arm](https://github.com/Aditya25032006/modular-robotic-arm) | 0 | 在 ROS 2 Jazzy 与 Gazebo 中模拟 SO-101 转运密封物品。 |
+| 2026-12-26 | RUA | [vishnu190806/sim2edge-agentic](https://github.com/vishnu190806/sim2edge-agentic) | 0 | 在 MuJoCo 中结合 UR5e、QP 逆运动学和 SAC 视点选择，执行闭环视觉检查。 |
 | 2026-12-26 | Humanoid | [hertahikaru15552-collab/g1-targeted-kick-him](https://github.com/hertahikaru15552-collab/g1-targeted-kick-him) | 0 | 用解析全身控制协调 G1 的迈步和定向踢球，采用浮动基座仿真。 |
 | 2026-12-26 | Humanoid | [Utsav92/robocare-vla](https://github.com/Utsav92/robocare-vla) | 0 | 用 MuJoCo 模拟 G1 医院物流，覆盖激光建图、行人避让和跨层电梯导航。 |
-| 2026-12-26 | RUA | [JayCheng113/Rehearse-4B](https://github.com/JayCheng113/Rehearse-4B) | 0 | 提供 Rehearse-4B 机器人操作智能体的快速训练方案。 |
+| 2026-12-26 | Dex Hand | [likeastaraugust-bit/dexterous-hand-studio](https://github.com/likeastaraugust-bit/dexterous-hand-studio) | 0 | 参数化生成 DH16 五指右手 CAD、关节树和装配图，并核查图纸一致性。 |
+| 2026-12-26 | Manipulation | [albertpod/variational-dynamics](https://github.com/albertpod/variational-dynamics) | 0 | 实现在线参数辨识与不确定性感知控制，用 MuJoCo 龙门吊负载转运验证。 |
+| 2026-12-26 | RUA | [JayCheng113/Rehearse-4B](https://github.com/JayCheng113/Rehearse-4B) | 0 | Rehearse-4B 用三阶段监督训练，把双视角、机器人状态和历史交互转为七维末端命令。 |
+| 2026-12-26 | Manipulation | [MahienSanklechaa/flowbot3d_obj_manipulation](https://github.com/MahienSanklechaa/flowbot3d_obj_manipulation) | 0 | 根据深度相机预测物体关节运动流，选择抓取位置并打开柜门或抽屉。 |
+| 2026-12-26 | Dex Hand | [Nefibata-dream-traveler/bionic-arm-rpi](https://github.com/Nefibata-dream-traveler/bionic-arm-rpi) | 0 | 浏览器跟踪双臂和手指，树莓派 5 控制选定侧的 12 路关节并处理失联和限速。 |
 | 2026-12-26 | Humanoid | [MeritonD/vid2mov](https://github.com/MeritonD/vid2mov) | 0 | 将单目人体视频经姿态估计、三维提升和约束 IK 转为 G1 的 29 自由度动作，支持力矩回放。 |
-| 2026-12-26 | RUA | [sachinkum0009/rig-bot](https://github.com/sachinkum0009/rig-bot) | 0 | 借助 Rust 的 Rig 框架实现智能体对机器人的控制。 |
+| 2026-12-26 | RUA | [sachinkum0009/rig-bot](https://github.com/sachinkum0009/rig-bot) | 0 | 基于 Rust 的 rig 框架组织机器人智能体控制模块。 |
+| 2026-12-26 | Manipulation | [tiancao84/plc-conveyor-system](https://github.com/tiancao84/plc-conveyor-system) | 0 | 用 S7-1200 控制三段传送带与两轴机械臂联动。 |
+| 2026-12-26 | Dex Hand | [ForthgoerGa/AgenDexGrasp](https://github.com/ForthgoerGa/AgenDexGrasp) | 0 | 用智能体在仿真反馈中迭代闭环抓取程序，涵盖 Wuji、Sharpa、Allegro、Shadow 等手型。 |
+| 2026-12-26 | Manipulation | [punitipatel03/dual-arm-visual-tracking-pybullet](https://github.com/punitipatel03/dual-arm-visual-tracking-pybullet) | 0 | 用 PyBullet 研究视觉引导下两台机械臂的分布式同步控制。 |
+| 2026-12-26 | Manipulation | [Kush99-ux/mobile_manipulator](https://github.com/Kush99-ux/mobile_manipulator) | 0 | 提供分布式嵌入式控制的移动操作臂设计、固件和 CAD。 |
 | 2026-12-26 | Humanoid | [23hoangkt/g1_ws](https://github.com/23hoangkt/g1_ws) | 0 | 在 MuJoCo 与 ROS 2 中让 23 关节 G1 搬运 3 kg 料箱，穿过有人和推车的厂房并在货架放置。 |
+| 2026-12-26 | Manipulation | [Arifcndr/mg996r-robot-arm](https://github.com/Arifcndr/mg996r-robot-arm) | 0 | 提供 MG996R 四轴桌面机械臂、平行夹爪及可制造结构文件。 |
 | 2026-12-26 | Humanoid | [langueinf137-sketch/embodied-control](https://github.com/langueinf137-sketch/embodied-control) | 0 | 用 MuJoCo 评测 G1 全身恢复，并提供 ManiSkill 双视角操作与安全检查。 |
 | 2026-12-26 | Humanoid | [timurgepard/HumanoidHardcore-v4](https://github.com/timurgepard/HumanoidHardcore-v4) | 0 | 提供带障碍物和两组 4×4 ToF 观测的人形仿真环境及测试脚本。 |
-| 2026-12-26 | RUA | [xxtentionTT/fast-rua-sft-rl](https://github.com/xxtentionTT/fast-rua-sft-rl) | 0 | 在单张 RTX 4090 上运行 Fast-RUA-27B，再通过监督微调和强化学习训练 9B 学生模型。 |
+| 2026-12-26 | RUA | [xxtentionTT/fast-rua-sft-rl](https://github.com/xxtentionTT/fast-rua-sft-rl) | 0 | 提供 Fast-RUA 量化推理、教师数据生成和 9B 模型监督及强化训练工具。 |
+| 2026-12-26 | Manipulation | [mohammedabdelrehim/so101-vision-teleop](https://github.com/mohammedabdelrehim/so101-vision-teleop) | 0 | 用 MediaPipe 跟踪双手，分别遥控两台 SO-101。 |
+| 2026-12-26 | Manipulation | [JayWangrobot/armrobot-visual-pick-sim-ROS2](https://github.com/JayWangrobot/armrobot-visual-pick-sim-ROS2) | 0 | 在 ROS 2、Gazebo 与 MoveIt 2 中用 UR5、腕部 RGB-D 和双指夹爪实现视觉抓取。 |
 | 2026-12-26 | Humanoid | [CZX-041122/fly7-round6-vibration-data](https://github.com/CZX-041122/fly7-round6-vibration-data) | 0 | 发布 Fly7 双足在吊架支撑、双脚触地、零速度指令下切换步行模式的振荡记录。 |
+| 2026-12-26 | Manipulation | [yolanda727805389-lgtm/desktop-vision-sorting-robot-arm](https://github.com/yolanda727805389-lgtm/desktop-vision-sorting-robot-arm) | 0 | 提供四自由度桌面分拣臂的视觉系统、STM32 固件与机械设计。 |
+| 2026-12-26 | RUA | [ZihengXu-Xukespear/FlowRUA](https://github.com/ZihengXu-Xukespear/FlowRUA) | 0 | FlowRUA 在语音开始时暂停动作，结合修正指令决定续做或改道，包含 PiPER 实机示例。 |
 | 2026-12-26 | Humanoid | [knaustry/h1-worker-takeover](https://github.com/knaustry/h1-worker-takeover) | 0 | 在工厂仿真中比较工人离岗后调度机器人接手质检与盖章的两种策略。 |
 | 2026-12-26 | Humanoid | [szara7678/roam](https://github.com/szara7678/roam) | 0 | 可用 G1 外形和传感器配置回放城市导航场景，运动基于平面模型，未模拟动态步态。 |
 | 2026-12-26 | Humanoid | [RodinaHasaan/Nova](https://github.com/RodinaHasaan/Nova) | 0 | 为手语人形机器人提供离线语音处理和关节角程序，完整舵机链路仍在开发。 |
 | 2026-12-26 | Humanoid | [anhduckkzz/robot-world-model-nvidia-cosmos](https://github.com/anhduckkzz/robot-world-model-nvidia-cosmos) | 0 | 用 GR1 人形操作画面微调 Cosmos，通过首帧和指令预测双臂操作视频。 |
-| 2026-12-26 | Dex Hand | [keng14/robotic-hand-mimic](https://github.com/keng14/robotic-hand-mimic) | 0 | 用视觉跟踪真实手指，让 3D 机械手模仿人手姿态。 |
-| 2026-12-26 | RUA | [voltyyyyyy/FastRUA-test](https://github.com/voltyyyyyy/FastRUA-test) | 0 | 用 MuJoCo 测试 Fast-RUA 控制 RM65 机械臂和 SG100 夹爪完成抓放。 |
+| 2026-12-26 | Manipulation | [Mrwired/6dof-robotic-arm-ros2](https://github.com/Mrwired/6dof-robotic-arm-ros2) | 0 | 提供六自由度工业机械臂网格、URDF 和 ROS 2 可视化配置。 |
+| 2026-12-26 | Dex Hand | [keng14/robotic-hand-mimic](https://github.com/keng14/robotic-hand-mimic) | 0 | 用摄像头捕捉手势并驱动浏览器三维手，附蓝牙控制固件。 |
+| 2026-12-26 | Manipulation | [why437/Smart-Vision-Sorting](https://github.com/why437/Smart-Vision-Sorting) | 0 | 结合 YOLOv8、OpenCV 和 PyQt5 实现机械臂视觉分拣。 |
+| 2026-12-26 | RUA | [voltyyyyyy/FastRUA-test](https://github.com/voltyyyyyy/FastRUA-test) | 0 | 在 MuJoCo 中使用 Fast-RUA 测试 RM65 单臂抓放及双臂开盖，可对照生成内容和控制调用。 |
+| 2026-12-26 | Manipulation | [GilGreenfield/robotic-arm-joystick](https://github.com/GilGreenfield/robotic-arm-joystick) | 0 | 用双摇杆和 Arduino 控制小型机械臂抓取物体。 |
 | 2026-12-26 | Humanoid | [Gen-aplha/HUMANOID-CONTROLLER](https://github.com/Gen-aplha/HUMANOID-CONTROLLER) | 0 | 用外部手机发送按住移动、松开停止及语音事件，电机执行需要配套控制端。 |
+| 2026-12-26 | Manipulation | [mohsen-naman/automated-labware-transfer](https://github.com/mohsen-naman/automated-labware-transfer) | 0 | 用 UR5e 和 Robotiq 2F-85 搬运实验室器具，提供控制与基准记录。 |
 | 2026-12-26 | Humanoid | [Gen-aplha/HUMANOID-ACCESS](https://github.com/Gen-aplha/HUMANOID-ACCESS) | 0 | 在机内手机显示机器人面部并接收语音状态，跨设备同步依赖中继。 |
+| 2026-12-26 | RUA | [rooper/rebot-stack](https://github.com/rooper/rebot-stack) | 0 | 为 reBot B601-DM 机械臂集成 ROS 2、手柄点动、MoveIt 和 MCP 工具。 |
 | 2026-12-26 | Humanoid | [dizui333-stack/Microduck-RUA](https://github.com/dizui333-stack/Microduck-RUA) | 0 | 在 Microduck 行走仿真中评测用户中途改口时智能体如何切换任务。 |
+| 2026-12-26 | Manipulation | [KaymasterTX/panda-sim](https://github.com/KaymasterTX/panda-sim) | 0 | 在 MuJoCo 中用 Panda 夹爪依靠摩擦和接触力搬运方块。 |
 | 2026-12-26 | Humanoid | [rumjar86/OpenDuck-Robotics-Studio](https://github.com/rumjar86/OpenDuck-Robotics-Studio) | 0 | 面向 OpenDuck 的本地 GPU 强化学习与 MuJoCo 仿真工作台。 |
+| 2026-12-26 | Manipulation | [TJLiA/RL-Arm-Obstacle-Avoidance](https://github.com/TJLiA/RL-Arm-Obstacle-Avoidance) | 0 | 用深度强化学习训练机械臂在障碍物之间规划到达轨迹。 |
+| 2026-12-26 | Manipulation | [malikwaqas077/mouldline](https://github.com/malikwaqas077/mouldline) | 0 | 模拟机器人喷涂、视觉检查和 PLC 协同作业。 |
+| 2026-12-26 | RUA | [kavehkamali/ActiveDx](https://github.com/kavehkamali/ActiveDx) | 0 | 用主动诊断实验区分机器人抓取失败来自感知、夹持还是环境变化。 |
 | 2026-12-26 | Humanoid | [monterey-ai-labs/a3](https://github.com/monterey-ai-labs/a3) | 0 | 提供 A3 人形机器人的可调姿态三维装配模型和零件成本清单。 |
-| 2026-12-26 | Manipulation | [howtrue317/regrip-lab](https://github.com/howtrue317/regrip-lab) | 0 | 用成对的 MuJoCo 实验比较机器人抓取失效后的恢复方法。 |
-| 2026-12-26 | Manipulation | [SENSIA814/Teleoperation-piper](https://github.com/SENSIA814/Teleoperation-piper) | 0 | 用 PICO 4 Ultra 的两个手柄分别控制两台 PiPER 机械臂。 |
+| 2026-12-26 | Manipulation | [927420095-bot/robot-arm-interaction-lab](https://github.com/927420095-bot/robot-arm-interaction-lab) | 0 | 在浏览器中检查机械臂工位可达性、避障和布局。 |
+| 2026-12-26 | RUA | [kavehkamali/PlayAnyWorld](https://github.com/kavehkamali/PlayAnyWorld) | 0 | 在生成的家庭场景中，将自然语言家务请求转换为机器人可执行技能。 |
+| 2026-12-26 | Manipulation | [howtrue317/regrip-lab](https://github.com/howtrue317/regrip-lab) | 0 | 在多物体操作中根据视觉反馈选择重新抓取对象，测试主动恢复。 |
+| 2026-12-26 | Manipulation | [SENSIA814/Teleoperation-piper](https://github.com/SENSIA814/Teleoperation-piper) | 0 | 用 PICO 4 Ultra 双手柄分别遥控两台 PiPER，并记录双臂示范。 |
+| 2026-12-26 | Manipulation | [helen512/robot-reward-shaping](https://github.com/helen512/robot-reward-shaping) | 0 | 在 Franka 到达任务中比较奖励塑形与控制屏障函数对安全约束的影响。 |
 | 2026-12-26 | Humanoid | [DenRakEiw/deft-sqp-mujoco](https://github.com/DenRakEiw/deft-sqp-mujoco) | 0 | 实现 DEFT-SQP 和执行器去饱和投影，提供双足、G1 与灵巧手的 MuJoCo 对照实验及基线权重。 |
 | 2026-12-26 | Humanoid | [tranphukhang/biped_locomotion](https://github.com/tranphukhang/biped_locomotion) | 0 | 实现双足 LIPM-MPC、接触调度、姿态 PD 与 Newton 执行器配置。 |
-| 2026-12-26 | Manipulation | [NithishNadumane/autonomous-mobile-manipulator](https://github.com/NithishNadumane/autonomous-mobile-manipulator) | 0 | 将机械臂与 TurtleBot3 Waffle Pi 移动底盘集成，用于自主移动操作。 |
-| 2026-12-26 | RUA | [watsonctl/embodiedpilot](https://github.com/watsonctl/embodiedpilot) | 0 | 复现机器人智能体丢失应答后的故障恢复过程，用于版本回归测试。 |
+| 2026-12-26 | Manipulation | [shenaoq/piper-act-grasping](https://github.com/shenaoq/piper-act-grasping) | 0 | 利用 LeRobot 与 ACT 在 PiPER 上完成遥操作采集、抓取训练和部署。 |
+| 2026-12-26 | Manipulation | [NithishNadumane/autonomous-mobile-manipulator](https://github.com/NithishNadumane/autonomous-mobile-manipulator) | 0 | 在移动操作仿真中用 TurtleBot3 Waffle Pi 搭载 OpenMANIPULATOR-X 完成取物。 |
+| 2026-12-26 | RUA | [watsonctl/embodiedpilot](https://github.com/watsonctl/embodiedpilot) | 0 | 测试机器人动作已完成但回执丢失时，智能体如何避免重复执行并恢复任务。 |
+| 2026-12-26 | Manipulation | [AJAXa239/ESP32-mobile-manipulator-](https://github.com/AJAXa239/ESP32-mobile-manipulator-) | 0 | 通过 Wi-Fi 与 micro-ROS 控制 ESP32 差速底盘及三自由度抓取臂。 |
 | 2026-12-26 | Humanoid | [reyuri/g1-santa-delivery](https://github.com/reyuri/g1-santa-delivery) | 0 | 在 mjlab 用 PPO 训练 G1 以同一残差策略搬起、运输和放下未知重量的礼物，附 ONNX 回放。 |
-| 2026-12-26 | RUA | [Myangsun/RUA_whiteboard_writing](https://github.com/Myangsun/RUA_whiteboard_writing) | 0 | 输入文字要求，让仿真机械臂拾取记号笔并在白板书写。 |
-| 2026-12-26 | Humanoid | [alsi-labs/alsi-gauntlet-public](https://github.com/alsi-labs/alsi-gauntlet-public) | 0 | 用多个仿真引擎交叉验证机器人策略向真机迁移时的表现。 |
-| 2026-12-26 | RUA | [OctantLab/Zoetic-Robotic-Harness](https://github.com/OctantLab/Zoetic-Robotic-Harness) | 0 | 连接 RoboDojo 仿真、模型接口与动作执行模块，测试机器人智能体。 |
-| 2026-12-26 | RUA | [mamuncseru/Embodied-Vision-Language-Action-Agent](https://github.com/mamuncseru/Embodied-Vision-Language-Action-Agent) | 0 | 将视觉感知、大模型规划和底层动作控制组成闭环机器人智能体。 |
+| 2026-12-26 | Dex Hand | [RLCL-EIT/xense_tac_driver](https://github.com/RLCL-EIT/xense_tac_driver) | 0 | 提供 Xense G1-WS 触觉指尖的 C++17 采集、SDK 推理及 ROS 2 接口。 |
+| 2026-12-26 | RUA | [Myangsun/RUA_whiteboard_writing](https://github.com/Myangsun/RUA_whiteboard_writing) | 0 | 将文字请求转换为模拟机械臂拿笔、写白板或擦除的动作。 |
+| 2026-12-26 | Dex Hand | [rhdmsrb/robot-hand-portfolio](https://github.com/rhdmsrb/robot-hand-portfolio) | 0 | 将摄像头提取的 21 个人手关键点重定向到浏览器中的多种机器人手模型。 |
+| 2026-12-26 | Manipulation | [yusbaby813-create/adeept-5dof-robotic-arm](https://github.com/yusbaby813-create/adeept-5dof-robotic-arm) | 0 | 提供 Arduino 五自由度机械臂的 Fusion 360 装配和运动学模型。 |
+| 2026-12-26 | Manipulation | [alsi-labs/alsi-gauntlet-public](https://github.com/alsi-labs/alsi-gauntlet-public) | 0 | 发布包括双臂抓取和搬运的仿真到实机基准记录、评分程序与复核材料。 |
+| 2026-12-26 | Manipulation | [AwabSuliman/kinetica](https://github.com/AwabSuliman/kinetica) | 0 | 用摄像头手势遥控虚拟机械臂末端。 |
+| 2026-12-26 | RUA | [OctantLab/Zoetic-Robotic-Harness](https://github.com/OctantLab/Zoetic-Robotic-Harness) | 0 | 在 RoboDojo 中用相机、状态和工具调用评测语言模型的双臂操作。 |
+| 2026-12-26 | RUA | [karandholiya/safe-robot-arm](https://github.com/karandholiya/safe-robot-arm) | 0 | 将自然语言机械臂请求交给确定性程序检查，验证允许执行的动作。 |
+| 2026-12-26 | Manipulation | [Ajaykola7/manipulator-dynamics](https://github.com/Ajaykola7/manipulator-dynamics) | 0 | 从七关节机械臂动力学出发实现控制和数值验证。 |
+| 2026-12-26 | Manipulation | [mamuncseru/Embodied-Vision-Language-Action-Agent](https://github.com/mamuncseru/Embodied-Vision-Language-Action-Agent) | 0 | 在三维桌面环境中循环执行视觉感知、动作规划和操作。 |
+| 2026-12-26 | Manipulation | [RobaLinan/workmate](https://github.com/RobaLinan/workmate) | 0 | 在 Isaac Lab 训练四轴桌面臂，通过 RK3588 和 ESP32-S3 部署 ONNX 策略。 |
 | 2026-12-26 | Humanoid | [seochan99/RobotEtiquette](https://github.com/seochan99/RobotEtiquette) | 0 | 提供人形机器人礼仪规划的评测数据、模型输出与统计脚本。 |
+| 2026-12-26 | Manipulation | [seanr0205/robot-arm-planner](https://github.com/seanr0205/robot-arm-planner) | 0 | 在浏览器中比较三种双关节机械臂避障路径规划方法。 |
+| 2026-12-26 | Manipulation | [Nrico/snap-arm-cyberbrick](https://github.com/Nrico/snap-arm-cyberbrick) | 0 | CyberBrick 版拼装桌面臂使用侧向闭合的齿轮联动夹爪。 |
+| 2026-12-26 | Manipulation | [Nrico/snap-arm-esp32](https://github.com/Nrico/snap-arm-esp32) | 0 | ESP32 版拼装机械臂使用四个舵机和上下开合夹爪。 |
 | 2026-12-26 | Humanoid | [advayc/vla-sim](https://github.com/advayc/vla-sim) | 0 | 在浏览器中用 ONNX 和 MuJoCo 测试共享视觉语言动作策略，覆盖双足及双臂任务。 |
+| 2026-12-26 | Manipulation | [FrancoReUc/ur5e-mujoco-dr-ros2](https://github.com/FrancoReUc/ur5e-mujoco-dr-ros2) | 0 | 在 MuJoCo 中用 UR5e 和 Robotiq 2F-85 抓放方块，集成 RGB-D、ONNX 和 ROS 2。 |
 | 2026-12-26 | Humanoid | [gamecutts-sketch/ULTRON](https://github.com/gamecutts-sketch/ULTRON) | 0 | 为自制人形机器人实现设备端程序与云端对话服务。 |
 | 2026-12-26 | Humanoid | [adityakamath/microduck_ros2](https://github.com/adityakamath/microduck_ros2) | 0 | 提供 Microduck 双足机器人的 ROS 2 桥接、运动控制与导航模块。 |
-| 2026-12-26 | Manipulation | [francescomarani/albert-mobile-manipulator](https://github.com/francescomarani/albert-mobile-manipulator) | 0 | 在 PyBullet 中为 Albert 移动操作机器人规划和控制运动。 |
-| 2026-12-26 | Dex Hand | [victorbezerra-dev/robot-manus](https://github.com/victorbezerra-dev/robot-manus) | 0 | 融合眼部动作与脑电 α 节律信号控制机械手。 |
+| 2026-12-26 | Manipulation | [francescomarani/albert-mobile-manipulator](https://github.com/francescomarani/albert-mobile-manipulator) | 0 | 在酒吧仿真中用轮式底盘和七关节机械臂跨桌搬运饮料。 |
+| 2026-12-26 | RUA | [rohitjg13/ropaca](https://github.com/rohitjg13/ropaca) | 0 | 提供统一机械臂技能运行接口，当前验证以仿真为主。 |
+| 2026-12-26 | Manipulation | [yr99032536-hue/go2-smolvla-elevator](https://github.com/yr99032536-hue/go2-smolvla-elevator) | 0 | 在 Isaac Sim 中研究 Go2 搭载 SO-Arm 利用腕部视觉操作电梯按钮。 |
+| 2026-12-26 | RUA | [TheCrackerSnacker/mujoco-studio-mcp](https://github.com/TheCrackerSnacker/mujoco-studio-mcp) | 0 | 通过 MCP 在 MuJoCo Studio 仿真线程处理工具请求，并采集当前视角图像。 |
+| 2026-12-26 | Dex Hand | [victorbezerra-dev/robot-manus](https://github.com/victorbezerra-dev/robot-manus) | 0 | 用眼部手势和脑电输入控制机械手，提供应用端及树莓派程序。 |
+| 2026-12-26 | Manipulation | [faberrobotics/teleop-view](https://github.com/faberrobotics/teleop-view) | 0 | 模拟双鱼眼相机到远端头显的链路，评测遥操作画面的稳定性和延迟。 |
 | 2026-12-26 | Humanoid | [solidSnakesado/Humanoid_AI-Sapiens-K1](https://github.com/solidSnakesado/Humanoid_AI-Sapiens-K1) | 0 | 用 Isaac Lab 为 ROBOTIS AI Sapiens K1 训练 23 自由度下蹲起立策略，含 50 Hz 参考动作。 |
+| 2026-12-26 | Manipulation | [alatekka-dev/alatekka-arm](https://github.com/alatekka-dev/alatekka-arm) | 0 | 提供可打印五轴机械臂及自适应夹爪的结构设计。 |
 | 2026-12-26 | Humanoid | [TamarHoory/unitree-g1-music-dance](https://github.com/TamarHoory/unitree-g1-music-dance) | 0 | 在 MuJoCo 中根据音乐节拍选择并回放 29 自由度 G1 舞蹈动作。 |
-| 2026-12-26 | Dex Hand | [githubanooprode/humanoid-robotic-hand](https://github.com/githubanooprode/humanoid-robotic-hand) | 0 | 提供可 3D 打印的人形机器人手臂与手部 Fusion 360 设计文件。 |
+| 2026-12-26 | Manipulation | [dinneyounes-stack/AR4-MK5-6DOF-Robotic-Arm](https://github.com/dinneyounes-stack/AR4-MK5-6DOF-Robotic-Arm) | 0 | 提供 AR4 MK5 六轴机械臂的 CAD 装配和运动学仿真材料。 |
+| 2026-12-26 | Dex Hand | [githubanooprode/humanoid-robotic-hand](https://github.com/githubanooprode/humanoid-robotic-hand) | 0 | 提供可打印的五指手与前臂结构，用八个舵机和腱绳驱动。 |
 | 2026-12-26 | Humanoid | [agamemnon4700/tonypi-parts-reference](https://github.com/agamemnon4700/tonypi-parts-reference) | 0 | 提供 TonyPi 双足机器人支架等结构件的尺寸参考。 |
+| 2026-12-26 | Manipulation | [caelinsutch/robot-simulation](https://github.com/caelinsutch/robot-simulation) | 0 | 提供带家具、可操作物体与腕部视角的 MuJoCo 家庭操作环境。 |
+| 2026-12-26 | Manipulation | [ubaidabbasi-ai/vision-guided-sorting-arm](https://github.com/ubaidabbasi-ai/vision-guided-sorting-arm) | 0 | 让模拟 Panda 识别不同颜色的方块并放入对应容器。 |
 | 2026-12-26 | Humanoid | [YUYU20061107/humanoid-tour-guide](https://github.com/YUYU20061107/humanoid-tour-guide) | 0 | 用语义地图、A* 与状态机模拟室内导览，支持动态封路和任务失败评测。 |
 | 2026-12-26 | Humanoid | [bti5aa/robotfoot-ros2-gazebo](https://github.com/bti5aa/robotfoot-ros2-gazebo) | 0 | 用 ROS 2 和 Gazebo 模拟 RobotFoot 找球、调整站位和踢球，附 ESP32 控制固件。 |
 | 2026-12-26 | Humanoid | [Relvixx/OTTO-Vision-Gesture-Control](https://github.com/Relvixx/OTTO-Vision-Gesture-Control) | 0 | 用视觉手势控制 OTTO 双足机器人，提供识别程序和固件。 |
 | 2026-12-26 | Humanoid | [srigan-s/baseball-humanoid-29DOF](https://github.com/srigan-s/baseball-humanoid-29DOF) | 0 | 为 29 自由度人形机器人实现双手挥棒、球路预测、平衡控制与 PPO 击球评测。 |
-| 2026-12-26 | Manipulation | [wafikwara2/Robust-RL-Robotic-Grasping](https://github.com/wafikwara2/Robust-RL-Robotic-Grasping) | 0 | 评测强化学习抓取策略在环境变化下的鲁棒性和泛化能力。 |
-| 2026-12-26 | Dex Hand | [strictcommander/JAKA-Vision-Grasping](https://github.com/strictcommander/JAKA-Vision-Grasping) | 0 | 用 JAKA 六轴机械臂和三指手视觉抓球，集成目标识别、五点标定和路径预检。 |
-| 2026-12-26 | RUA | [chenwudao/embodied-adapters](https://github.com/chenwudao/embodied-adapters) | 0 | 为视觉语言动作模型训练接入不同机械臂、相机和夹爪。 |
+| 2026-12-26 | Dex Hand | [AsilbekAsqarov17/robotic_arm](https://github.com/AsilbekAsqarov17/robotic_arm) | 0 | 用单目摄像头跟踪人手，通过 ESP32 和五个舵机驱动可打印手与前臂。 |
+| 2026-12-26 | Manipulation | [wafikwara2/Robust-RL-Robotic-Grasping](https://github.com/wafikwara2/Robust-RL-Robotic-Grasping) | 0 | 用 MuJoCo 对比 SAC、TD3 等策略的抓取、抬升及鲁棒性。 |
+| 2026-12-26 | Dex Hand | [strictcommander/JAKA-Vision-Grasping](https://github.com/strictcommander/JAKA-Vision-Grasping) | 0 | 用固定俯视相机定位球心，联合标定 JAKA 六轴机械臂与 DexHand-021S 三指手的抓取中心偏移。 |
+| 2026-12-26 | Manipulation | [john-g1t/physical-ai-practice-3](https://github.com/john-g1t/physical-ai-practice-3) | 0 | 以教师轨迹训练 Panda 搬运方块，研究夹爪相机观测下的模仿学习。 |
+| 2026-12-26 | Manipulation | [chenwudao/embodied-adapters](https://github.com/chenwudao/embodied-adapters) | 0 | 用合成数据离线检查相机、策略输入和机械臂动作坐标约定是否一致。 |
+| 2026-12-26 | Manipulation | [jolynxu/self-modeling-arm](https://github.com/jolynxu/self-modeling-arm) | 0 | 用随机运动与视觉反馈学习双关节机械臂的末端位置模型。 |
+| 2026-12-26 | Manipulation | [Sheldon2233/DepLoom](https://github.com/Sheldon2233/DepLoom) | 0 | 通过联合选择两块历史深度数据，在遮挡和时间限制下规划机械臂搬运路线。 |
 | 2026-12-25 | Humanoid | [yuichiro-yokote/wa-no-robot](https://github.com/yuichiro-yokote/wa-no-robot) | 0 | 模拟人形机器人逐步跟随周围人的节拍和动作参与集体舞蹈。 |
 | 2026-12-25 | Humanoid | [Venkat12349/g1_forward_kinematics](https://github.com/Venkat12349/g1_forward_kinematics) | 0 | 计算宇树 G1 的正向运动学，并在仿真中查看各关节和末端位姿。 |
 | 2026-12-25 | Humanoid | [Santhoshsrm/buddyos-robot-dashboard](https://github.com/Santhoshsrm/buddyos-robot-dashboard) | 0 | 演示如何通过 BuddyOS 控制面板查看人形机器人状态。 |
