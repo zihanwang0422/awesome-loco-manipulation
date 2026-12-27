@@ -5,6 +5,8 @@ const paths = {
   search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6',
   all:'M4 3v18M9 3v18M14 4l6 16',
   day:'M3 6h18v15H3zM7 3v6m10-6v6M3 11h18M7 15h2m4 0h2',
+  month:'M4 6h16v15H4zM8 3v5m8-5v5M4 11h16M8 14h1m3 0h1m3 0h.1M8 17h1m3 0h1m3 0h.1',
+  code:'m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16',
   saved:'M6 3h12v18l-6-4-6 4z',
   external:'M6 18 18 6M6 6h12v12',
   sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5',
@@ -19,15 +21,15 @@ const kind = {New:'新稿',Cross:'交叉投稿',Replacement:'修订',Code:'代�
 const number = n => n.toLocaleString('en-US');
 const link = (url,label) => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="${esc(url)}">${label}</a>` : label;
 const titles={all:'全部文献',papers:'每周 Paper',projects:'每周开源项目'};
-const repo='https://github.com/zihanwang0422/awesome-loco-manipulation';
-const expanded=new Set(),pending=new Map();
+const expanded=new Set();
 // Table IDs stay stable for the reports and owner workflow. Number the visible tree in reading order.
 const groupOrder=['6','7','2','1','3','4','5','8'];
 const displayNumber=new Map();
 const topicPath=new Map();
 let editing;
 const icons={all:'all',papers:'day',projects:'github'};
-let monthly=new URLSearchParams(location.search).get('period')==='2026-12', onlyNew=false;
+const initialPeriod=new URLSearchParams(location.search).get('period');
+let monthly=initialPeriod==='2026-12'||initialPeriod==='month', onlyNew=false;
 const pageSize=50;
 const topics=['','RUA','Manipulation','Dex Hand','Humanoid'];
 let mode='all', section='', filter='', currentPage=1, db, branches;
@@ -100,11 +102,11 @@ function navigation(){
   $('groups').innerHTML=branches.map(n=>branch(n)).join('');
 }
 function showPeriod(){
-  db.papers=monthly?db.december:db.week;
+  db.papers=monthly?db.month:db.week;
   $('periods').hidden=mode!=='papers';
   $('week').setAttribute('aria-pressed',!monthly);
   $('dec').setAttribute('aria-pressed',monthly);
-  const search=mode==='all'?'':'?view='+mode+(mode==='papers'&&monthly?'&period=2026-12':'');
+  const search=mode==='all'?'':'?view='+mode+(mode==='papers'&&monthly?'&period='+(db.monthKey==='2026-12'?'2026-12':'month'):'');
   history.replaceState(null,'',location.pathname+search);
   navigation();refresh();
 }
@@ -112,6 +114,7 @@ function change(tab){
   $('notice').hidden=true;
   mode=tab; section=filter=''; $('query').value='';
   $('code').setAttribute('aria-pressed','false');
+  document.querySelector(mode==='papers'?'.refine':'.tools').append($('code'));
   $('code').hidden=mode==='projects';
   $('projectDate').hidden=mode!=='projects';
   $('projectDate').value='';
@@ -179,19 +182,15 @@ const abstractSizing=new ResizeObserver(entries=>{
   }
 });
 function bookmark(p){
-  const request=pending.get(p.saveKey);
-  const saved=p.included||!!request;
-  // A move replaces just one membership, even while the server is catching up.
-  const current=p.included
-    ?p.sections.map(k=>k===request?.source?request.target:k)
-    :[request?.target||p.section];
+  const saved=p.included;
+  const current=saved?p.sections:[p.section];
   const path=esc(current.map(k=>topicPath.get(k)).join(' · '));
   const categories=current.map(k=>`<span class="bookmark-topic" data-membership="${esc(k)}"><span class="section-no">${displayNumber.get(k)}</span> ${esc(db.topics[k][0])}</span>`).join('');
   const picker=`<span class="bookmark-picker">${saved?'':'<small>推荐</small>'}<span class="bookmark-topics">${categories}</span>${icon('chevron',14)}</span>`;
-  const status=`<span class="bookmark-state">${icon(saved?'check':'saved',16)}${request?'同步中':saved?'已收藏':'收藏'}</span>`;
+  const status=`<span class="bookmark-state">${icon(saved?'check':'saved',16)}${saved?'已收藏':'收藏'}</span>`;
   if(saved){
-    const tip=(request?'同步中':'已收藏')+' · '+path+(request?.source?'':' · 修改分类');
-    return `<div class="bookmark"><button class="save" data-save="${p.saveKey}" title="${tip}" aria-label="${tip}" aria-haspopup="dialog" ${request?.source?'disabled':''}>${picker}${status}</button></div>`;
+    const tip='已收藏 · '+path+' · 修改分类';
+    return `<div class="bookmark"><button class="save" data-save="${p.saveKey}" title="${tip}" aria-label="${tip}" aria-haspopup="dialog">${picker}${status}</button></div>`;
   }
   return `<div class="bookmark">
     <button class="choose" data-choose="${p.saveKey}" title="选择收藏分类 · ${path}" aria-label="选择收藏分类，推荐 ${path}" aria-haspopup="dialog">${picker}</button>
@@ -247,11 +246,11 @@ function refresh(requestedPage=1){
   const code=$('code').getAttribute('aria-pressed')==='true';
   const repos=mode==='projects';
   const rows=(mode==='all'?db.items:db[mode]).filter(p=>
-    (repos?matchesProject(p):matches(p,section)&&(!code||p.github.length)&&(!filter||p.topic===filter))
+    (repos?matchesProject(p):matches(p,section)&&(!code||p.github.length))
     &&(mode!=='papers'||!onlyNew||!p.included)
     &&query.every(q=>p.text.includes(q)));
-  $('heading').textContent=titles[mode];
-  $('range').textContent=mode==='all'?'':repos?db.projectStart+' — '+db.projectEnd:mode==='papers'&&monthly?'2026 年 12 月汇总':db.start+' — '+db.end;
+  $('heading').textContent=mode==='papers'&&monthly?'每月 Paper':titles[mode];
+  $('range').textContent=mode==='all'?'':repos?db.projectStart+' — '+db.projectEnd:mode==='papers'&&monthly?db.monthKey.replace('-',' 年 ')+' 月汇总':db.start+' — '+db.end;
   const projectDate=$('projectDate').value;
   if(repos){
     const params=new URLSearchParams({view:'projects'});
@@ -259,11 +258,11 @@ function refresh(requestedPage=1){
     if(projectDate)params.set('date',projectDate);
     history.replaceState(null,'',location.pathname+'?'+params);
   }
-  $('filters').innerHTML=mode==='all'?'':topics.map(t=>{
-    const count=repos?db.projects.filter(p=>(!projectDate||projectDate===p.date)&&(!t||t===p.topic)).length:0;
-    return `<button data-topic="${t}" aria-pressed="${filter===t}">${t||'全部方向'}${repos?' · '+number(count):''}</button>`;
+  $('filters').innerHTML=!repos?'':topics.map(t=>{
+    const count=db.projects.filter(p=>(!projectDate||projectDate===p.date)&&(!t||t===p.topic)).length;
+    return `<button data-topic="${t}" aria-pressed="${filter===t}">${t||'全部方向'} · ${number(count)}</button>`;
   }).join('');
-  $('hint').textContent=repos?'仅显示近七天新建的仓库 · 北京时间 · 按 Star 数排序':section?'当前分类 · '+displayNumber.get(section)+' '+(family[section]||db.groups[Number(section)-1]||db.topics[section][0]):mode==='papers'?'点击「收藏」加入推荐分类，点击分类名可更换。':'';
+  $('hint').textContent=repos?'仅显示近七天新建的仓库 · 北京时间 · 按 Star 数排序':section?'当前分类 · '+topicPath.get(section):'';
   $('query').placeholder=repos?'搜索仓库、主题或项目用途':mode==='papers'&&!monthly?'搜索标题、摘要、主题或 arXiv ID':'搜索标题、arXiv ID、主题或仓库';
   const total=Math.ceil(rows.length/pageSize);
   currentPage=Math.max(1,Math.min(requestedPage,total));
@@ -278,12 +277,11 @@ let noticeExpiry;
 function notice(message,timeout=0){
   clearTimeout(noticeExpiry);
   $('notice').hidden=false;
-  $('notice').innerHTML=message;
+  $('notice').textContent=message;
   if(timeout)noticeExpiry=setTimeout(()=>{$('notice').hidden=true},timeout);
 }
 function chooseCategory(p,clicked){
-  const request=pending.get(p.saveKey);
-  const current=request?[request.target]:p.included?p.sections:[];
+  const current=p.included?p.sections:[];
   editing={paper:p,current};
   $('categoryHeading').textContent=current.length?'修改收藏分类':'选择收藏分类';
   $('categoryPaper').textContent=p.title;
@@ -339,52 +337,173 @@ $('categoryForm').onsubmit=e=>{
   $('category').close();
   collect(editing.paper,destination,$('moveFrom').value);
 };
-async function collect(p,destination='',source=''){
-  const key=p.saveKey;
-  const request={target:destination||p.section,source};
-  pending.set(key,request);
-  // Keep the second click available even while the recommended save is in flight.
-  refresh(currentPage);
-  const payload={paper:key};
-  if(destination)payload.destination=destination;
-  if(source)payload.source=source;
-  const active=()=>pending.get(key)===request;
-  try{
-    const reply=await fetch('http://127.0.0.1:18771/save',{method:'POST',headers:{'Content-Type':'application/json','X-Loco-Papers':'save'},referrerPolicy:'unsafe-url',signal:AbortSignal.timeout(18000),body:JSON.stringify(payload)});
-    if(reply.status!==202)throw Error();
-  }catch{
-    if(!active())return;
-    pending.delete(key);refresh(currentPage);
-    const subject=['[Loco Papers]',key,destination,source].filter(Boolean).join(' ');
-    const url=repo+'/issues/new?title='+encodeURIComponent(subject)+'&body='+encodeURIComponent('收藏到 '+label(request.target)+' · '+p.title);
-    notice('本机服务不可用。请用仓库所有者账号'+link(url,'在 GitHub 提交分类请求')+'，提交后自动归档。');
-    $('notice').scrollIntoView({block:'nearest'});
-    return;
-  }
-  if(!active())return;
-  notice('正在同步到 '+esc(label(request.target))+'。'+link(repo+'/actions/workflows/save.yml','查看进度'));
-  for(let i=0;i<24&&active();i++){
-    await new Promise(resolve=>setTimeout(resolve,8000));
-    if(!active())return;
-    try{
-      const data=await getData(true);
-      if(!active())return;
-      const item=data.items.find(r=>r.saveKey===key);
-      if(item?.sections.includes(request.target)&&(!source||!item.sections.includes(source))){
-        pending.delete(key);populate(data);navigation();refresh(currentPage);
-        notice('已收藏到 '+esc(label(request.target))+'。',6000);
-        return;
-      }
-    }catch{}
-  }
-  if(!active())return;
-  pending.delete(key);refresh(currentPage);
-  notice('尚未确认分类变更。'+link(repo+'/actions/workflows/save.yml','查看 GitHub 任务状态'));
+// Web edits take effect before any network access. Only identifiers and section
+// numbers leave the browser. Each operation has a stable ID for offline replay.
+const prefix='loco.library.v1.';
+const edits=new Map();
+const published=new Map();
+let syncing=false,retryTimer,storageFailed=false;
+const sameTopics=(a,b)=>a.length===b.length&&a.every(k=>b.includes(k));
+function indexPaper(p){
+  p.text=[p.title,p.id,p.abstract||p.brief||'',p.abstractOriginal||'',p.topic,p.venue||'',p.date||'',...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
 }
-async function getData(fresh=false){
-  const response=await fetch('index.json?schema=zhabstracts1'+(fresh?'&t='+Date.now():''),{cache:'no-cache'});
-  if(!response.ok)throw Error('Index unavailable');
-  return response.json();
+function stats(){
+  $('stats').innerHTML=`<span><strong>${number(db.items.length)}</strong> 条已收录</span><span>近七天 <strong>${db.week.length}</strong> 篇论文</span><span><strong>${db.projects.length}</strong> 个开源项目</span>`;
+}
+function persist(edit){
+  edits.set(edit.id,edit);
+  try{localStorage.setItem(prefix+edit.id,JSON.stringify(edit))}catch{storageFailed=true}
+}
+function applyEdit(edit,render){
+  const key=edit.paper;
+  let item=db.items.find(r=>r.saveKey===key);
+  if(!item){
+    // Keep enough metadata to display an offline selection after the week rolls over.
+    item={...edit.row,saveKey:key,stars:0};
+    sharePaperLinks([item]);
+    db.items.unshift(item);
+  }
+  for(const list of [db.items,db.week,db.month]){
+    for(const p of list)if(p.saveKey===key){
+      p.included=true;
+      p.sections=edit.sections.slice();
+      indexPaper(p);
+    }
+  }
+  if(!render)return;
+  stats();navigation();
+  if(mode==='projects')return;
+  if(section||(onlyNew&&mode==='papers')||$('query').value||(mode==='all'&&!edit.source)){
+    refresh(currentPage);
+  }else{
+    // Keep scroll, text selection and expanded abstracts intact.
+    const button=$('list').querySelector('[data-save="'+key+'"]');
+    if(button)button.closest('.bookmark').outerHTML=bookmark(item);
+  }
+}
+function collect(p,destination='',source=''){
+  const target=destination||p.section;
+  const sections=source?p.sections.map(k=>k===source?target:k):[target];
+  if(!db.topics[target]||!sections.includes(target))return;
+  const {id,title,paper,month,github,projects}=p;
+  const edit={id:crypto.randomUUID(),time:Date.now(),paper:p.saveKey,source,destination:target,
+    sections,row:{id,title,paper,month,github,projects},state:'local'};
+  persist(edit);
+  applyEdit(edit,true);
+  notice((source?'已移至 ':'已收藏到 ')+label(target),2200);
+  syncEdits();
+}
+function syncIndicator(){
+  const records=[...edits.values()];
+  const local=records.filter(e=>e.state==='local').length;
+  const delayed=records.filter(e=>e.state==='queued'&&Date.now()-e.time>45000).length;
+  const conflicts=records.filter(e=>e.state==='conflict').length;
+  $('sync').hidden=!storageFailed&&!local&&!delayed&&!conflicts;
+  $('sync').querySelector('span').textContent=[
+    storageFailed?'浏览器存储不可用，未同步的操作关闭页面后可能丢失。':'',
+    local?'已保存在此浏览器，'+local+' 项待同步。':'',
+    delayed?'本机已接收，'+delayed+' 项仍在后台同步。':'',
+    conflicts?conflicts+' 项与线上分类冲突，已保留本页修改。':''
+  ].join('');
+  $('retry').hidden=!local;
+  $('retry').disabled=syncing;
+}
+async function localPost(path,data){
+  const reply=await fetch('http://127.0.0.1:18771/'+path,{
+    method:'POST',headers:{'Content-Type':'application/json','X-Loco-Papers':'save'},
+    referrerPolicy:'unsafe-url',keepalive:true,signal:AbortSignal.timeout(5000),body:JSON.stringify(data)
+  });
+  if(!reply.ok)throw Error('Local sync unavailable');
+  return reply.json();
+}
+async function syncEdits(){
+  if(syncing)return;
+  clearTimeout(retryTimer);
+  syncing=true;
+  try{
+    for(const e of edits.values()){
+      if(e.state!=='local')continue;
+      const {id,paper,source,destination}=e;
+      const result=await localPost('save',{id,paper,source,destination});
+      if(!['queued','done','conflict'].includes(result.state))throw Error('Unexpected response');
+      persist({...e,state:result.state});
+    }
+    const queued=[...edits.values()].filter(e=>e.state==='queued');
+    for(let i=0;i<queued.length;i+=100){
+      const batch=queued.slice(i,i+100);
+      const states=await localPost('status',{ids:batch.map(e=>e.id)});
+      for(const e of batch){
+        const state=states[e.id]||'local';
+        if(state!==e.state)persist({...e,state});
+      }
+    }
+    reconcile();
+    const records=[...edits.values()];
+    if(records.some(e=>e.state==='local'))retryTimer=setTimeout(syncEdits,100);
+    else if(records.some(e=>e.state==='queued'))retryTimer=setTimeout(syncEdits,15000);
+  }catch{
+    // The owner service may be offline. Reconnect on demand or when the tab returns.
+  }finally{
+    syncing=false;syncIndicator();
+  }
+}
+function reconcile(){
+  const byPaper=new Map();
+  for(const edit of edits.values()){
+    if(!byPaper.has(edit.paper))byPaper.set(edit.paper,[]);
+    byPaper.get(edit.paper).push(edit);
+  }
+  for(const [key,history] of byPaper){
+    const last=history.at(-1);
+    if(last.state!=='done'||!sameTopics(published.get(key)||[],last.sections))continue;
+    for(const e of history){
+      edits.delete(e.id);
+      try{localStorage.removeItem(prefix+e.id)}catch{}
+    }
+  }
+}
+function restoreEdits(){
+  for(const p of db.items)published.set(p.saveKey,p.sections.slice());
+  const history=[];
+  try{
+    for(const key of Object.keys(localStorage).filter(k=>k.startsWith(prefix))){
+      const e=JSON.parse(localStorage.getItem(key));
+      if(e&&key===prefix+e.id&&/^[a-f0-9]{24}$/.test(e.paper)&&e.sections?.every(k=>db.topics[k]))history.push(e);
+    }
+  }catch{storageFailed=true}
+  for(const e of history.sort((a,b)=>a.time-b.time))edits.set(e.id,e);
+  reconcile();
+  for(const e of edits.values())applyEdit(e,false);
+}
+window.addEventListener('storage',event=>{
+  if(!db||!event.key?.startsWith(prefix))return;
+  if(!event.newValue){edits.delete(event.key.slice(prefix.length));syncIndicator();return}
+  const edit=JSON.parse(event.newValue);
+  if(!edits.has(edit.id))applyEdit(edit,true);
+  edits.set(edit.id,edit);
+  syncIndicator();
+});
+$('retry').onclick=syncEdits;
+window.addEventListener('online',syncEdits);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&db)syncEdits()});
+async function getData(){
+  // A slow connection must not erase locally saved selections. Keep a
+  // last-known-good snapshot of the public index for offline reloads.
+  const url='index.json?schema=webbookmarks1';
+  let cache;
+  try{cache=await caches.open('loco-public-index-v1')}catch{}
+  try{
+    const response=await fetch(url,{cache:'no-cache'});
+    if(!response.ok)throw Error('Index unavailable');
+    const data=await response.json();
+    if(cache&&data.items&&data.papers)cache.put(url,new Response(JSON.stringify(data))).catch(()=>{});
+    return data;
+  }catch(error){
+    const cached=await cache?.match(url);
+    if(!cached)throw error;
+    notice('当前离线，正在显示上次读取的论文库。',4000);
+    return cached.json();
+  }
 }
 function populate(data){
   db=data;
@@ -393,8 +512,9 @@ function populate(data){
   // Keep the exact seven complete days of the published snapshot until refresh.
   const recent=p=>p.date>=db.start&&p.date<=db.end;
   db.week=db.papers.filter(recent);
-  db.december=data.december||[];
-  db.papers=monthly?db.december:db.week;
+  db.monthKey=initialPeriod==='2026-12'?'2026-12':db.end.slice(0,7);
+  db.month=db.monthKey==='2026-12'?data.december:(data.currentMonth||[]);
+  db.papers=monthly?db.month:db.week;
   const offset=(iso,n)=>new Date(Date.parse(iso)+n*86400000).toISOString().slice(0,10);
   db.projectEnd=db.end;
   db.projectStart=db.start;
@@ -405,18 +525,18 @@ function populate(data){
     return '<option value="'+date+'">'+date.slice(5)+(date===now?' · 今天':date===offset(now,-1)?' · 昨天':'')+'</option>';
   }).join('');
   $('projectDate').value=selectedDate;
-  const rows=db.items.concat(db.week,db.december);
+  const rows=db.items.concat(db.week,db.month);
   sharePaperLinks(rows);
-  for(const p of rows){
-    p.text=[p.title,p.id,p.abstract||p.brief||'',p.abstractOriginal||'',p.topic,p.venue||'',p.date||'',...p.github,...p.sections.map(label),...p.sections.map(k=>db.groups[db.topics[k][1]-1])].join(' ').toLowerCase();
-  }
+  for(const p of rows)indexPaper(p);
+  restoreEdits();
   for(const p of db.projects)p.text=[p.repo,p.topic,p.summary].join(' ').toLowerCase();
   db.items.sort((a,b)=>b.month.localeCompare(a.month)||b.stars-a.stars);
-  $('stats').innerHTML=`<span><strong>${number(db.items.length)}</strong> 条已收录</span><span>近七天 <strong>${db.week.length}</strong> 篇论文</span><span><strong>${db.projects.length}</strong> 个开源项目</span>`;
+  stats();
 }
 async function start(){
   document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon));
   populate(await getData());
+  syncEdits();
   $('query').oninput=()=>refresh();
   $('projectDate').onchange=()=>refresh();
   $('week').onclick=()=>{monthly=false;showPeriod()};
@@ -450,7 +570,7 @@ async function start(){
     const key=b.dataset.save||b.dataset.choose;
     const p=(mode==='all'?db.items:db.papers).find(item=>item.saveKey===key);
     if(!p)return;
-    if(b.dataset.choose||p.included||pending.has(key))chooseCategory(p,e.target.closest('[data-membership]')?.dataset.membership);
+    if(b.dataset.choose||p.included)chooseCategory(p,e.target.closest('[data-membership]')?.dataset.membership);
     else collect(p);
   };
   document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('query')){e.preventDefault();$('query').focus()}});

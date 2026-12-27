@@ -1,4 +1,4 @@
-"""Only the owner-gated save workflow calls this entry point."""
+"""Shared selection entry point for the local web mirror and owner workflow."""
 import os
 import re
 from library import save
@@ -21,5 +21,9 @@ def request(paper,subject,destination='',source=''):
 
 
 if __name__=='__main__':
-    save(*request(os.getenv('PAPER',''),os.getenv('SUBJECT',''),
-                  os.getenv('DESTINATION',''),os.getenv('SOURCE','')))
+    try:
+        save(*request(os.getenv('PAPER',''),os.getenv('SUBJECT',''),
+                      os.getenv('DESTINATION',''),os.getenv('SOURCE','')))
+    except ValueError as exc:
+        print('Invalid selection:', exc)
+        raise SystemExit(2)

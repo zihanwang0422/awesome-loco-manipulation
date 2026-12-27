@@ -22,15 +22,20 @@
 <section class="content">
 <div class="heading"><h2 id="heading" tabindex="-1">全部文献</h2><span id="count" aria-live="polite"></span><span id="range"></span></div>
 <div id="periods" hidden>
-<div role="group" aria-label="论文时间范围"><button id="week" aria-pressed="true">近七天</button><button id="dec" aria-pressed="false">2026 年 12 月</button></div>
-<button id="unread" aria-pressed="false">仅看未收录</button>
+  <div class="interval" role="group" aria-label="论文时间范围">
+    <button id="week" aria-pressed="true"><span data-icon="day"></span>每周</button>
+    <button id="dec" aria-pressed="false"><span data-icon="month"></span>每月</button>
+  </div>
+  <div class="refine" role="group" aria-label="论文筛选">
+    <button class="switch" id="unread" aria-pressed="false"><span data-icon="saved"></span>仅看未收录</button>
+    <button class="switch" id="code" aria-pressed="false"><span data-icon="code"></span>有代码</button>
+  </div>
 </div>
 <div class="tools">
 <label class="search"><span data-icon="search"></span><input type="search" id="query" placeholder="搜索标题、arXiv ID、主题或仓库" aria-label="搜索文献与项目"><kbd>/</kbd></label>
-
 <select id="projectDate" aria-label="仓库创建日期" hidden></select>
-<button id="code" aria-pressed="false"><span data-icon="github"></span>有代码</button>
 </div>
+<div id="sync" hidden role="status"><span></span><button type="button" id="retry">重试同步</button></div>
 <div id="filters"></div><div id="hint"></div><div id="notice" role="status" hidden></div><div id="list"></div>
 <nav id="pagination" aria-label="结果分页" hidden></nav>
 </section></div>

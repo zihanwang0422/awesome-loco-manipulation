@@ -261,6 +261,18 @@ def december(end,tables):
     return paper_index(rows,tables)
 
 
+def month_feed(end, tables):
+    # December 2026 also has a dedicated archive and permanent deep link.
+    if str(end).startswith('2026-12'):
+        return december(end,tables)
+    start=str(end.replace(day=1))
+    rows=[]
+    for path in sorted(Path('daily').glob('**/*.json')):
+        if start<=path.stem<=str(end+timedelta(days=1)):
+            rows.extend(row for row in json.loads(path.read_text()) if start<=row['date']<=str(end))
+    return paper_index(rows,tables)
+
+
 def new_project(row):
     """Legacy activity records and misdated imports can never renew a repository."""
     stamp=row.get('createdAt','')
@@ -339,6 +351,8 @@ def selected(files, key, end, destination='', source=''):
     record=next((r for r in papers if r['saveKey']==key),None)
     if not record:
         record=next((r for r in december(end,tables) if r['saveKey']==key),None)
+    if not record:
+        record=next((r for r in month_feed(week_end(end),tables) if r['saveKey']==key),None)
     if not record:
         raise ValueError("Selection not present in the library or candidate feeds")
     existing=next((r for r in library.values() if normalized(r['title'])==normalized(record['title'])),None)
@@ -467,7 +481,8 @@ def build():
             item=library[p['id']]
             item['projects']=list(dict.fromkeys(item['projects']+p['projects']))
     month=december(end,tables)
-    bookmark_state(library,papers+month)
+    current=None if str(end).startswith('2026-12') else month_feed(end,tables)
+    bookmark_state(library,papers+month+(current or []))
     attach_abstracts(papers,abstract_cache())
     weekly_markdown(papers,projects,start,end,month)
     out=Path("dist")
@@ -480,7 +495,7 @@ def build():
         html=html.replace(f'"{asset}"', f'"{asset}?v={version}"')
     page.write_text(html)
     dataset=dict(groups=GROUPS,topics={k:v[-2:] for k,v in tables.items()},items=list(library.values()),
-                 papers=papers,december=month,projects=projects,projectEnd=str(end),start=str(start),end=str(end))
+                 papers=papers,december=month,currentMonth=current,projects=projects,projectEnd=str(end),start=str(start),end=str(end))
     (out/'index.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')))
     print(len(library),"curated entries,",len(tables),"tables,",len(papers),"weekly papers,",
           len(month),"December candidates,",len(projects),"weekly repositories")
