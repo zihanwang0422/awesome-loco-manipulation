@@ -495,6 +495,15 @@
     "summary": "为众包采集和整理抓握数据提供交互原型。"
   },
   {
+    "node": "R_kgDOWgOISQ",
+    "repo": "srivp365/BD-1-Wheeled-Biped",
+    "createdAt": "2026-12-24T13:48:55Z",
+    "date": "2026-12-24",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于设计机器人结构并制作实体零件。"
+  },
+  {
     "repo": "SunYuanJie2002/WB-DACR",
     "topic": "Dex Hand",
     "stars": 0,
@@ -542,7 +551,7 @@
   {
     "repo": "weiguangzhao/LV-Skydive",
     "topic": "Dex Hand",
-    "stars": 1,
+    "stars": 2,
     "createdAt": "2026-12-24T06:27:32Z",
     "date": "2026-12-24",
     "node": "R_kgDOWfxazw",

@@ -27,6 +27,15 @@
     "summary": "通过 ROS 2 监测、驾驶 Microduck 双足机器人并执行导航。"
   },
   {
+    "node": "R_kgDOWh41XQ",
+    "repo": "advayc/vla-sim",
+    "createdAt": "2026-12-25T23:56:21Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
     "repo": "agamemnon4700/tonypi-parts-reference",
     "topic": "Humanoid",
     "stars": 0,
@@ -56,7 +65,7 @@
   {
     "repo": "boss-server-ops/OmniRUA",
     "topic": "RUA",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-26T11:46:26Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiZ40Q",
@@ -189,6 +198,15 @@
     "summary": "模拟 31 自由度人形机器人用双手完成连接器装配。"
   },
   {
+    "node": "R_kgDOWikCnA",
+    "repo": "illiaovcharenko1/kineforge",
+    "createdAt": "2026-12-26T14:31:21Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
     "repo": "JayCheng113/Rehearse-4B",
     "topic": "RUA",
     "stars": 0,
@@ -261,6 +279,24 @@
     "summary": "输入文字要求，让仿真机械臂拾取记号笔并在白板书写。"
   },
   {
+    "node": "R_kgDOWijYYg",
+    "repo": "mybirobot/Mybipedal-deploy",
+    "createdAt": "2026-12-26T14:21:13Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWijK1Q",
+    "repo": "mybirobot/mybipedal_rl_lab",
+    "createdAt": "2026-12-26T14:17:58Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向Isaac Lab，用于训练和测试行走步态。"
+  },
+  {
     "repo": "NithishNadumane/autonomous-mobile-manipulator",
     "topic": "Manipulation",
     "stars": 0,
@@ -281,7 +317,7 @@
   {
     "repo": "openhe-hub/midact",
     "topic": "RUA",
-    "stars": 1,
+    "stars": 2,
     "createdAt": "2026-12-26T06:16:31Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiIdRw",
@@ -333,6 +369,15 @@
     "summary": "借助 Rust 的 Rig 框架实现智能体对机器人的控制。"
   },
   {
+    "node": "R_kgDOWim5cg",
+    "repo": "SecurityQQ/alphamini2-remote",
+    "createdAt": "2026-12-26T15:14:58Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于将舞蹈动作映射到机器人关节。"
+  },
+  {
     "repo": "SENSIA814/Teleoperation-piper",
     "topic": "Manipulation",
     "stars": 0,
@@ -378,6 +423,15 @@
     "summary": "用 JAKA 六轴机械臂和三指手视觉抓球，集成目标识别、五点标定和路径预检。"
   },
   {
+    "node": "R_kgDOWija4g",
+    "repo": "sukeshjiwane/Hand-Tracking",
+    "createdAt": "2026-12-26T14:21:51Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向ROS 2，用于通过远程输入实时控制机器人动作。"
+  },
+  {
     "repo": "suljmlb/codex_mcp_unitree",
     "node": "R_kgDOWifH5g",
     "topic": "Humanoid",
@@ -412,6 +466,15 @@
     "date": "2026-12-26",
     "node": "R_kgDOWiFKGQ",
     "summary": "提供双足运动研究的 USD 和 XML 仿真模型及实验记录。"
+  },
+  {
+    "node": "R_kgDOWipOeg",
+    "repo": "tsinghua-fib-lab/chamber",
+    "createdAt": "2026-12-26T15:50:41Z",
+    "date": "2026-12-26",
+    "stars": 1,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
   },
   {
     "repo": "USE-jx/Tiangong-LoNG",
@@ -475,6 +538,15 @@
     "date": "2026-12-26",
     "node": "R_kgDOWiUAqA",
     "summary": "在单张 RTX 4090 上运行 Fast-RUA-27B，再通过监督微调和强化学习训练 9B 学生模型。"
+  },
+  {
+    "node": "R_kgDOWikcmg",
+    "repo": "YichengDraw/RUA",
+    "createdAt": "2026-12-26T14:37:35Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于规划和执行物体抓取动作。"
   },
   {
     "repo": "YUYU20061107/humanoid-tour-guide",
