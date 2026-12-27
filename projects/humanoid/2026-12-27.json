@@ -1,0 +1,314 @@
+[
+  {
+    "repo": "USE-jx/Tiangong-LoNG",
+    "createdAt": "2026-12-26T06:37:06Z",
+    "date": "2026-12-26",
+    "stars": 3,
+    "topic": "Humanoid",
+    "summary": "将 LoNG 适配到天工 3.0，用头部深度和本体状态以 50 Hz 输出 31 维关节动作，附 Isaac Lab 训练与权重。"
+  },
+  {
+    "repo": "zackbrooks84/ori-sim",
+    "createdAt": "2026-12-26T14:36:13Z",
+    "date": "2026-12-26",
+    "stars": 1,
+    "topic": "Humanoid",
+    "summary": "构建可感知身体状态和环境接触的 MuJoCo 人形仿真，提供 MCP 接口。"
+  },
+  {
+    "repo": "hussainzia/FORGE-H1",
+    "createdAt": "2026-12-25T17:51:20Z",
+    "date": "2026-12-26",
+    "stars": 1,
+    "topic": "Humanoid",
+    "summary": "固定基座双臂仿真，一手固定插座，另一手插接并检查锁止与保持力。"
+  },
+  {
+    "repo": "SecurityQQ/alphamini2-remote",
+    "createdAt": "2026-12-26T15:14:58Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "为优必选悟空 2 提供远程操作与动作控制工具。"
+  },
+  {
+    "repo": "mtorun0x7cd/nao-ball-pickup",
+    "createdAt": "2026-12-26T14:59:43Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用 NAO 6 下视相机找球、跟踪并执行固定抓取动作，球需在预设可达区内。"
+  },
+  {
+    "repo": "mybirobot/Mybipedal-deploy",
+    "createdAt": "2026-12-26T14:21:13Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "提供十自由度 MyBipedal 双足运动策略的 C++ 部署工程。"
+  },
+  {
+    "repo": "mybirobot/mybipedal_rl_lab",
+    "createdAt": "2026-12-26T14:17:58Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "在 Isaac Lab 中训练 MyBipedal 双足步行策略，与部署工程配套。"
+  },
+  {
+    "repo": "123tthh/A3_smpl_encoder",
+    "createdAt": "2026-12-26T13:24:03Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "将 SMPL 人体动作映射为 A3 Ultra 的 29 维策略动作，提供 50 Hz MuJoCo 回放、ONNX 权重及 PICO 全身追踪接口。"
+  },
+  {
+    "repo": "crowma27/Controlo_avancado_grupo05",
+    "createdAt": "2026-12-26T13:20:27Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用 ESP32-C6 和 IMU 遥控仿真 G1，以俯仰和相对偏航分别调节前进与转向。"
+  },
+  {
+    "repo": "suljmlb/codex_mcp_unitree",
+    "createdAt": "2026-12-26T13:14:37Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用 MCP 将 G1 的仿真动作与测试流程封装成智能体可调用工具。"
+  },
+  {
+    "repo": "hertahikaru15552-collab/g1-targeted-kick-him",
+    "createdAt": "2026-12-26T12:17:53Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用解析全身控制协调 G1 的迈步和定向踢球，采用浮动基座仿真。"
+  },
+  {
+    "repo": "Utsav92/robocare-vla",
+    "createdAt": "2026-12-26T12:13:23Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用 MuJoCo 模拟 G1 医院物流，覆盖激光建图、行人避让和跨层电梯导航。"
+  },
+  {
+    "repo": "MeritonD/vid2mov",
+    "createdAt": "2026-12-26T11:44:36Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "将单目人体视频经姿态估计、三维提升和约束 IK 转为 G1 的 29 自由度动作，支持力矩回放。"
+  },
+  {
+    "repo": "23hoangkt/g1_ws",
+    "createdAt": "2026-12-26T10:33:03Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "在 MuJoCo 与 ROS 2 中让 23 关节 G1 搬运 3 kg 料箱，穿过有人和推车的厂房并在货架放置。"
+  },
+  {
+    "repo": "langueinf137-sketch/embodied-control",
+    "createdAt": "2026-12-26T10:05:33Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用 MuJoCo 评测 G1 全身恢复，并提供 ManiSkill 双视角操作与安全检查。"
+  },
+  {
+    "repo": "timurgepard/HumanoidHardcore-v4",
+    "createdAt": "2026-12-26T10:03:13Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "提供带障碍物和两组 4×4 ToF 观测的人形仿真环境及测试脚本。"
+  },
+  {
+    "repo": "CZX-041122/fly7-round6-vibration-data",
+    "createdAt": "2026-12-26T09:18:40Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "发布 Fly7 双足在吊架支撑、双脚触地、零速度指令下切换步行模式的振荡记录。"
+  },
+  {
+    "repo": "knaustry/h1-worker-takeover",
+    "createdAt": "2026-12-26T08:48:55Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "在工厂仿真中比较工人离岗后调度机器人接手质检与盖章的两种策略。"
+  },
+  {
+    "repo": "szara7678/roam",
+    "createdAt": "2026-12-26T08:41:04Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "可用 G1 外形和传感器配置回放城市导航场景，运动基于平面模型，未模拟动态步态。"
+  },
+  {
+    "repo": "RodinaHasaan/Nova",
+    "createdAt": "2026-12-26T08:12:52Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "为手语人形机器人提供离线语音处理和关节角程序，完整舵机链路仍在开发。"
+  },
+  {
+    "repo": "anhduckkzz/robot-world-model-nvidia-cosmos",
+    "createdAt": "2026-12-26T08:04:46Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用 GR1 人形操作画面微调 Cosmos，通过首帧和指令预测双臂操作视频。"
+  },
+  {
+    "repo": "Gen-aplha/HUMANOID-CONTROLLER",
+    "createdAt": "2026-12-26T06:51:59Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用外部手机发送按住移动、松开停止及语音事件，电机执行需要配套控制端。"
+  },
+  {
+    "repo": "Gen-aplha/HUMANOID-ACCESS",
+    "createdAt": "2026-12-26T06:47:14Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "在机内手机显示机器人面部并接收语音状态，跨设备同步依赖中继。"
+  },
+  {
+    "repo": "dizui333-stack/Microduck-RUA",
+    "createdAt": "2026-12-26T06:22:10Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "在 Microduck 行走仿真中评测用户中途改口时智能体如何切换任务。"
+  },
+  {
+    "repo": "rumjar86/OpenDuck-Robotics-Studio",
+    "createdAt": "2026-12-26T06:16:07Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向 OpenDuck 的本地 GPU 强化学习与 MuJoCo 仿真工作台。"
+  },
+  {
+    "repo": "monterey-ai-labs/a3",
+    "createdAt": "2026-12-26T05:52:39Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "提供 A3 人形机器人的可调姿态三维装配模型和零件成本清单。"
+  },
+  {
+    "repo": "DenRakEiw/deft-sqp-mujoco",
+    "createdAt": "2026-12-26T05:16:22Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "实现 DEFT-SQP 和执行器去饱和投影，提供双足、G1 与灵巧手的 MuJoCo 对照实验及基线权重。"
+  },
+  {
+    "repo": "tranphukhang/biped_locomotion",
+    "createdAt": "2026-12-26T05:02:38Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "实现双足 LIPM-MPC、接触调度、姿态 PD 与 Newton 执行器配置。"
+  },
+  {
+    "repo": "reyuri/g1-santa-delivery",
+    "createdAt": "2026-12-26T03:39:50Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "在 mjlab 用 PPO 训练 G1 以同一残差策略搬起、运输和放下未知重量的礼物，附 ONNX 回放。"
+  },
+  {
+    "repo": "seochan99/RobotEtiquette",
+    "createdAt": "2026-12-26T00:07:27Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "提供人形机器人礼仪规划的评测数据、模型输出与统计脚本。"
+  },
+  {
+    "repo": "advayc/vla-sim",
+    "createdAt": "2026-12-25T23:56:21Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "在浏览器中用 ONNX 和 MuJoCo 测试共享视觉语言动作策略，覆盖双足及双臂任务。"
+  },
+  {
+    "repo": "gamecutts-sketch/ULTRON",
+    "createdAt": "2026-12-25T23:19:46Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "为自制人形机器人实现设备端程序与云端对话服务。"
+  },
+  {
+    "repo": "adityakamath/microduck_ros2",
+    "createdAt": "2026-12-25T22:54:05Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "提供 Microduck 双足机器人的 ROS 2 桥接、运动控制与导航模块。"
+  },
+  {
+    "repo": "solidSnakesado/Humanoid_AI-Sapiens-K1",
+    "createdAt": "2026-12-25T21:26:54Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用 Isaac Lab 为 ROBOTIS AI Sapiens K1 训练 23 自由度下蹲起立策略，含 50 Hz 参考动作。"
+  },
+  {
+    "repo": "TamarHoory/unitree-g1-music-dance",
+    "createdAt": "2026-12-25T20:44:15Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "在 MuJoCo 中根据音乐节拍选择并回放 29 自由度 G1 舞蹈动作。"
+  },
+  {
+    "repo": "YUYU20061107/humanoid-tour-guide",
+    "createdAt": "2026-12-25T17:47:19Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用语义地图、A* 与状态机模拟室内导览，支持动态封路和任务失败评测。"
+  },
+  {
+    "repo": "bti5aa/robotfoot-ros2-gazebo",
+    "createdAt": "2026-12-25T17:24:32Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用 ROS 2 和 Gazebo 模拟 RobotFoot 找球、调整站位和踢球，附 ESP32 控制固件。"
+  },
+  {
+    "repo": "Relvixx/OTTO-Vision-Gesture-Control",
+    "createdAt": "2026-12-25T17:16:50Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用视觉手势控制 OTTO 双足机器人，提供识别程序和固件。"
+  },
+  {
+    "repo": "srigan-s/baseball-humanoid-29DOF",
+    "createdAt": "2026-12-25T17:14:10Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "为 29 自由度人形机器人实现双手挥棒、球路预测、平衡控制与 PPO 击球评测。"
+  }
+]
