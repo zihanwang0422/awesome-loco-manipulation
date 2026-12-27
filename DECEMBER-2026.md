@@ -1,6 +1,6 @@
 # 2026 年 12 月 · 每周 Paper
 
-共 1626 篇候选 · [网页筛选与收藏](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers&period=2026-12) · [近七天](WEEKLY.md)
+共 1627 篇候选 · [网页筛选与收藏](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers&period=2026-12) · [近七天](WEEKLY.md)
 
 包含 12 月首发、修订和期刊记录。部分论文的提交或更新早于 12 月，按 [arXiv 公告批次](https://info.arxiv.org/help/availability.html) 归档。DOI 登记日期仅代表索引时间。[回溯范围与来源](TOPICS.md#12-月回溯)
 
@@ -17,6 +17,7 @@
 | 2026-12-26 | Humanoid | [面向人形机器人的仿真优先室内导览系统：语义地图、状态机与可插拔讲解](https://github.com/YUYU20061107/humanoid-tour-guide/blob/main/manuscript.md) | — | [GitHub](https://github.com/YUYU20061107/humanoid-tour-guide) |
 | 2026-12-26 | Humanoid | [The Same Action in Every Country](https://seochan99.github.io/RobotEtiquette/paper.pdf) | [Project](https://seochan99.github.io/RobotEtiquette/) | [GitHub](https://github.com/seochan99/RobotEtiquette) |
 | 2026-12-26 | Humanoid | [Do Contact Cliffs Break Local Trajectory Optimisation? Non-Smoothness Anatomy, Exact Desaturation, and Event-Feasible SQP in MuJoCo](https://doi.org/10.6084/m9.figshare.35495011) | — | [GitHub](https://github.com/DenRakEiw/deft-sqp-mujoco) |
+| 2026-12-26 | Humanoid | [KineForge 2.1: a small vision-language-action model](https://huggingface.co/spaces/KineforgeLab/README/resolve/main/report.pdf) | [Project](https://huggingface.co/spaces/KineforgeLab/kineforge-walker) | [GitHub](https://github.com/illiaovcharenko1/kineforge) |
 | 2026-12-25 公告 | Manipulation | [Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning](https://www.alphaxiv.org/abs/2612.40455) | [Project](https://robotzld-lab.github.io/FLIT-DuoFuzzy/) | [GitHub](https://github.com/RobotzLd-lab/FLIT-DuoFuzzy) |
 | 2026-12-25 公告 | Manipulation | [PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects](https://www.alphaxiv.org/abs/2612.40383) | — | — |
 | 2026-12-25 公告 | Manipulation | [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](https://www.alphaxiv.org/abs/2612.39846) | [Project](https://ganwanshui.github.io/Spatial-Coding-First-Exam/) | [GitHub](https://github.com/GANWANSHUI/Spatial-Coding-First-Exam) |

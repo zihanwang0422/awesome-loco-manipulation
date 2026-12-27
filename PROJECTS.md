@@ -1,6 +1,6 @@
 # 每周开源项目
 
-2026-12-20 至 2026-12-26 · 北京时间 · 544 条
+2026-12-20 至 2026-12-26 · 北京时间 · 548 条
 
 [网页浏览](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects) · [正式清单](README.md)
 
@@ -97,12 +97,13 @@
 | 2026-12-20 | Humanoid | [vozz777/unity-humanoid-locomotion](https://github.com/vozz777/unity-humanoid-locomotion) | 1 | 在 Unity 中开发和测试人形角色的行走动作。 |
 | 2026-12-26 | Manipulation | [Evan-github-account/grasp-diffusion](https://github.com/Evan-github-account/grasp-diffusion) | 0 | 从单帧深度图预测杂乱场景中的双指抓取候选，附训练权重。 |
 | 2026-12-26 | Manipulation | [Project-Olivaw/so100-tools](https://github.com/Project-Olivaw/so100-tools) | 0 | 为 SO-100 设计可自动更换末端工具的机构，附模型、仿真和软件。 |
+| 2026-12-26 | Manipulation | [kenlau5678/Tennis-Robot](https://github.com/kenlau5678/Tennis-Robot) | 0 | 用 SG2002 和 YOLOv8n 引导移动机器人夹取网球并送入球桶。 |
 | 2026-12-26 | Humanoid | [SecurityQQ/alphamini2-remote](https://github.com/SecurityQQ/alphamini2-remote) | 0 | 为优必选悟空 2 提供远程操作与动作控制工具。 |
 | 2026-12-26 | Humanoid | [mtorun0x7cd/nao-ball-pickup](https://github.com/mtorun0x7cd/nao-ball-pickup) | 0 | 用 NAO 6 下视相机找球、跟踪并执行固定抓取动作，球需在预设可达区内。 |
 | 2026-12-26 | Manipulation | [Salaheddine-jaouhar/ros2-robotic-arm](https://github.com/Salaheddine-jaouhar/ros2-robotic-arm) | 0 | 用实体控制面板操纵 Gazebo 中的六轴机械臂和双指夹爪。 |
 | 2026-12-26 | Manipulation | [kkll-14/GripLoop](https://github.com/kkll-14/GripLoop) | 0 | 用固定相机和双指夹爪对照测试抓空后重新观察与再次抓取。 |
 | 2026-12-26 | RUA | [YichengDraw/RUA](https://github.com/YichengDraw/RUA) | 0 | 根据 URDF 或 MJCF、RGB-D 和编码器状态，为单臂系统生成抓放动作。 |
-| 2026-12-26 | Humanoid | [illiaovcharenko1/kineforge](https://github.com/illiaovcharenko1/kineforge) | 0 | 面向人形机器人，用于在物理仿真中测试机器人控制方法。 |
+| 2026-12-26 | Humanoid | [illiaovcharenko1/kineforge](https://github.com/illiaovcharenko1/kineforge) | 0 | 用冻结视觉语言骨干和目标定位头引导仿真人形机器人行走，提供推理示例与模型接口。 |
 | 2026-12-26 | Manipulation | [binghuatsai/mission-imbalanced](https://github.com/binghuatsai/mission-imbalanced) | 0 | 控制 JetAuto Pro 移动机械臂平衡自由滚动的乒乓球。 |
 | 2026-12-26 | Dex Hand | [sukeshjiwane/Hand-Tracking](https://github.com/sukeshjiwane/Hand-Tracking) | 0 | 将摄像头中的 21 个人手关键点转换为 LEAP Hand 的 16 个关节角，尚未接通实机。 |
 | 2026-12-26 | Humanoid | [mybirobot/Mybipedal-deploy](https://github.com/mybirobot/Mybipedal-deploy) | 0 | 提供十自由度 MyBipedal 双足运动策略的 C++ 部署工程。 |
@@ -198,6 +199,7 @@
 | 2026-12-26 | Humanoid | [adityakamath/microduck_ros2](https://github.com/adityakamath/microduck_ros2) | 0 | 提供 Microduck 双足机器人的 ROS 2 桥接、运动控制与导航模块。 |
 | 2026-12-26 | Manipulation | [francescomarani/albert-mobile-manipulator](https://github.com/francescomarani/albert-mobile-manipulator) | 0 | 在酒吧仿真中用轮式底盘和七关节机械臂跨桌搬运饮料。 |
 | 2026-12-26 | RUA | [rohitjg13/ropaca](https://github.com/rohitjg13/ropaca) | 0 | 提供统一机械臂技能运行接口，当前验证以仿真为主。 |
+| 2026-12-26 | Manipulation | [hronkrobotics/Cobot_Gripper](https://github.com/hronkrobotics/Cobot_Gripper) | 0 | 为两款低成本机械臂夹爪提供共享电机、电路和固件设计，尚未制造测试。 |
 | 2026-12-26 | Manipulation | [yr99032536-hue/go2-smolvla-elevator](https://github.com/yr99032536-hue/go2-smolvla-elevator) | 0 | 在 Isaac Sim 中研究 Go2 搭载 SO-Arm 利用腕部视觉操作电梯按钮。 |
 | 2026-12-26 | RUA | [TheCrackerSnacker/mujoco-studio-mcp](https://github.com/TheCrackerSnacker/mujoco-studio-mcp) | 0 | 通过 MCP 在 MuJoCo Studio 仿真线程处理工具请求，并采集当前视角图像。 |
 | 2026-12-26 | Dex Hand | [victorbezerra-dev/robot-manus](https://github.com/victorbezerra-dev/robot-manus) | 0 | 用眼部手势和脑电输入控制机械手，提供应用端及树莓派程序。 |
@@ -207,8 +209,9 @@
 | 2026-12-26 | Humanoid | [TamarHoory/unitree-g1-music-dance](https://github.com/TamarHoory/unitree-g1-music-dance) | 0 | 在 MuJoCo 中根据音乐节拍选择并回放 29 自由度 G1 舞蹈动作。 |
 | 2026-12-26 | Manipulation | [dinneyounes-stack/AR4-MK5-6DOF-Robotic-Arm](https://github.com/dinneyounes-stack/AR4-MK5-6DOF-Robotic-Arm) | 0 | 提供 AR4 MK5 六轴机械臂的 CAD 装配和运动学仿真材料。 |
 | 2026-12-26 | Dex Hand | [githubanooprode/humanoid-robotic-hand](https://github.com/githubanooprode/humanoid-robotic-hand) | 0 | 提供可打印的五指手与前臂结构，用八个舵机和腱绳驱动。 |
-| 2026-12-26 | Humanoid | [agamemnon4700/tonypi-parts-reference](https://github.com/agamemnon4700/tonypi-parts-reference) | 0 | 提供 TonyPi 双足机器人支架等结构件的尺寸参考。 |
+| 2026-12-26 | Humanoid | [agamemnon4700/tonypi-parts-reference](https://github.com/agamemnon4700/tonypi-parts-reference) | 0 | 从 DXF 图纸提取 TonyPi 人形机器人支架孔位，用于校验装配尺寸。 |
 | 2026-12-26 | Manipulation | [caelinsutch/robot-simulation](https://github.com/caelinsutch/robot-simulation) | 0 | 提供带家具、可操作物体与腕部视角的 MuJoCo 家庭操作环境。 |
+| 2026-12-26 | Manipulation | [TriumphK/elevator-robot-ros2](https://github.com/TriumphK/elevator-robot-ros2) | 0 | 在 ROS 2 仿真中实现移动机器人跨层乘梯，支持机械臂按键和通信两条路径。 |
 | 2026-12-26 | Manipulation | [ubaidabbasi-ai/vision-guided-sorting-arm](https://github.com/ubaidabbasi-ai/vision-guided-sorting-arm) | 0 | 让模拟 Panda 识别不同颜色的方块并放入对应容器。 |
 | 2026-12-26 | Humanoid | [YUYU20061107/humanoid-tour-guide](https://github.com/YUYU20061107/humanoid-tour-guide) | 0 | 用语义地图、A* 与状态机模拟室内导览，支持动态封路和任务失败评测。 |
 | 2026-12-26 | Humanoid | [bti5aa/robotfoot-ros2-gazebo](https://github.com/bti5aa/robotfoot-ros2-gazebo) | 0 | 用 ROS 2 和 Gazebo 模拟 RobotFoot 找球、调整站位和踢球，附 ESP32 控制固件。 |
@@ -217,6 +220,7 @@
 | 2026-12-26 | Dex Hand | [AsilbekAsqarov17/robotic_arm](https://github.com/AsilbekAsqarov17/robotic_arm) | 0 | 用单目摄像头跟踪人手，通过 ESP32 和五个舵机驱动可打印手与前臂。 |
 | 2026-12-26 | Manipulation | [wafikwara2/Robust-RL-Robotic-Grasping](https://github.com/wafikwara2/Robust-RL-Robotic-Grasping) | 0 | 用 MuJoCo 对比 SAC、TD3 等策略的抓取、抬升及鲁棒性。 |
 | 2026-12-26 | Dex Hand | [strictcommander/JAKA-Vision-Grasping](https://github.com/strictcommander/JAKA-Vision-Grasping) | 0 | 用固定俯视相机定位球心，联合标定 JAKA 六轴机械臂与 DexHand-021S 三指手的抓取中心偏移。 |
+| 2026-12-26 | Manipulation | [Rationaliser/smolvla-inference](https://github.com/Rationaliser/smolvla-inference) | 0 | 在 SO-101 录制数据上评测 SmolVLA 的动作预测，提供 MuJoCo 回放。 |
 | 2026-12-26 | Manipulation | [john-g1t/physical-ai-practice-3](https://github.com/john-g1t/physical-ai-practice-3) | 0 | 以教师轨迹训练 Panda 搬运方块，研究夹爪相机观测下的模仿学习。 |
 | 2026-12-26 | Manipulation | [chenwudao/embodied-adapters](https://github.com/chenwudao/embodied-adapters) | 0 | 用合成数据离线检查相机、策略输入和机械臂动作坐标约定是否一致。 |
 | 2026-12-26 | Manipulation | [jolynxu/self-modeling-arm](https://github.com/jolynxu/self-modeling-arm) | 0 | 用随机运动与视觉反馈学习双关节机械臂的末端位置模型。 |
