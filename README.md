@@ -156,7 +156,6 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
-| 2026 | **HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.36163) | [Project](https://tml.stanford.edu/homebody/)<br>[GitHub](https://github.com/Stanford-TML/homebody) |
 | 2026 | **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.17239) | [Project](https://yuxuan-xue.com/upmimic/) |
 | 2026 | **Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.12774) | — |
 | 2026 | **BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.16422) | [GitHub](https://github.com/fuyichen0725/blinkmimic) |
@@ -336,6 +335,7 @@
 
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
+| 2026 | **HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.36163) | [Project](https://tml.stanford.edu/homebody/)<br>[GitHub](https://github.com/Stanford-TML/homebody) |
 | 2026 | **PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.41247) | — |
 | 2026 | **Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.16207) | [Project](https://nangongyeee.github.io/Emelia/)<br>[GitHub](https://github.com/Nangongyeee/Emelia) |
 | 2026 | **OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.10940) | [Project](https://zhuikicn.github.io/OneExo-project-page/) |
