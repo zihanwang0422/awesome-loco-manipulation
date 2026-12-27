@@ -40,6 +40,14 @@
     "summary": "用 NAO 6 下视相机找球、跟踪并执行固定抓取动作，球需在预设可达区内。"
   },
   {
+    "repo": "illiaovcharenko1/kineforge",
+    "createdAt": "2026-12-26T14:31:21Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "用冻结视觉语言骨干和目标定位头引导仿真人形机器人行走，提供推理示例与模型接口。"
+  },
+  {
     "repo": "mybirobot/Mybipedal-deploy",
     "createdAt": "2026-12-26T14:21:13Z",
     "date": "2026-12-26",
@@ -278,6 +286,14 @@
     "stars": 0,
     "topic": "Humanoid",
     "summary": "在 MuJoCo 中根据音乐节拍选择并回放 29 自由度 G1 舞蹈动作。"
+  },
+  {
+    "repo": "agamemnon4700/tonypi-parts-reference",
+    "createdAt": "2026-12-25T19:35:52Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "从 DXF 图纸提取 TonyPi 人形机器人支架孔位，用于校验装配尺寸。"
   },
   {
     "repo": "YUYU20061107/humanoid-tour-guide",
