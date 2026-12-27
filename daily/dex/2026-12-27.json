@@ -1,0 +1,41 @@
+[
+  {
+    "title": "DepLoom: Choosing Two Cached Depth Tiles for Deadline-Constrained Transfers",
+    "paper": "https://github.com/Sheldon2233/DepLoom/blob/main/paper/DepLoom.pdf",
+    "github": [
+      "https://github.com/Sheldon2233/DepLoom"
+    ],
+    "projects": [],
+    "section": "1.1",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "Structured Variational Message Passing for Online Identification and Uncertainty-Aware Control",
+    "paper": "https://github.com/albertpod/variational-dynamics/blob/main/paper/main.pdf",
+    "github": [
+      "https://github.com/albertpod/variational-dynamics"
+    ],
+    "projects": [
+      "https://albertpod.github.io/variational-dynamics/"
+    ],
+    "section": "1.1",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "Grounding and Communication Effort in Human-Robot Collaboration: The Influence of Robot Response Strategies",
+    "paper": "https://doi.org/10.1145/3875572",
+    "github": [],
+    "projects": [],
+    "section": "4",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "topic": "Manipulation",
+    "kind": "Publication"
+  }
+]
