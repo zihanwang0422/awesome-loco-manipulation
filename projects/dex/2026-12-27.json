@@ -96,6 +96,14 @@
     "summary": "为 SO-100 设计可自动更换末端工具的机构，附模型、仿真和软件。"
   },
   {
+    "repo": "kenlau5678/Tennis-Robot",
+    "createdAt": "2026-12-26T15:41:31Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Manipulation",
+    "summary": "用 SG2002 和 YOLOv8n 引导移动机器人夹取网球并送入球桶。"
+  },
+  {
     "repo": "Salaheddine-jaouhar/ros2-robotic-arm",
     "createdAt": "2026-12-26T14:56:21Z",
     "date": "2026-12-26",
@@ -648,6 +656,14 @@
     "summary": "提供统一机械臂技能运行接口，当前验证以仿真为主。"
   },
   {
+    "repo": "hronkrobotics/Cobot_Gripper",
+    "createdAt": "2026-12-25T22:20:14Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Manipulation",
+    "summary": "为两款低成本机械臂夹爪提供共享电机、电路和固件设计，尚未制造测试。"
+  },
+  {
     "repo": "yr99032536-hue/go2-smolvla-elevator",
     "createdAt": "2026-12-25T21:50:58Z",
     "date": "2026-12-26",
@@ -712,6 +728,14 @@
     "summary": "提供带家具、可操作物体与腕部视角的 MuJoCo 家庭操作环境。"
   },
   {
+    "repo": "TriumphK/elevator-robot-ros2",
+    "createdAt": "2026-12-25T18:59:26Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Manipulation",
+    "summary": "在 ROS 2 仿真中实现移动机器人跨层乘梯，支持机械臂按键和通信两条路径。"
+  },
+  {
     "repo": "ubaidabbasi-ai/vision-guided-sorting-arm",
     "createdAt": "2026-12-25T18:34:24Z",
     "date": "2026-12-26",
@@ -742,6 +766,14 @@
     "stars": 0,
     "topic": "Dex Hand",
     "summary": "用固定俯视相机定位球心，联合标定 JAKA 六轴机械臂与 DexHand-021S 三指手的抓取中心偏移。"
+  },
+  {
+    "repo": "Rationaliser/smolvla-inference",
+    "createdAt": "2026-12-25T16:40:23Z",
+    "date": "2026-12-26",
+    "stars": 0,
+    "topic": "Manipulation",
+    "summary": "在 SO-101 录制数据上评测 SmolVLA 的动作预测，提供 MuJoCo 回放。"
   },
   {
     "repo": "john-g1t/physical-ai-practice-3",
