@@ -18,7 +18,7 @@
 </section>
 <div class="layout">
 <aside><button id="all" class="nav"></button><button id="papers" class="nav"></button><button id="projects" class="nav"></button>
-<h2 id="directions">研究方向</h2><nav id="groups"></nav></aside>
+<h2 id="directions">研究方向</h2><nav id="groups" aria-labelledby="directions"></nav></aside>
 <section class="content">
 <div class="heading"><h2 id="heading" tabindex="-1">全部文献</h2><span id="count" aria-live="polite"></span><span id="range"></span></div>
 <div id="periods" hidden>
@@ -31,12 +31,27 @@
     <button class="switch" id="code" aria-pressed="false"><span data-icon="code"></span>有代码</button>
   </div>
 </div>
+<div id="projectTools" hidden>
+  <div class="interval" role="group" aria-label="仓库创建日期（北京时间）">
+    <button id="projectWeek" aria-pressed="true"><span data-icon="day"></span>近七天</button>
+    <label class="project-select">
+      <select id="projectDate" aria-label="按创建日期筛选"></select><span data-icon="chevron"></span>
+    </label>
+  </div>
+  <label class="project-select order">
+    <span data-icon="sort"></span>
+    <select id="projectOrder" aria-label="项目排序">
+      <option value="stars">Star 优先</option>
+      <option value="new">最新创建</option>
+    </select>
+    <span data-icon="chevron"></span>
+  </label>
+</div>
 <div class="tools">
 <label class="search"><span data-icon="search"></span><input type="search" id="query" placeholder="搜索标题、arXiv ID、主题或仓库" aria-label="搜索文献与项目"><kbd>/</kbd></label>
-<select id="projectDate" aria-label="仓库创建日期" hidden></select>
 </div>
 <div id="sync" hidden role="status"><span></span><button type="button" id="retry">重试同步</button></div>
-<div id="filters"></div><div id="hint"></div><div id="notice" role="status" hidden></div><div id="list"></div>
+<div id="hint"></div><div id="notice" role="status" hidden></div><div id="list"></div>
 <nav id="pagination" aria-label="结果分页" hidden></nav>
 </section></div>
 <footer>Awesome Loco-Manipulation <a href="https://github.com/zihanwang0422/awesome-loco-manipulation/blob/main/PROJECTS.md">每周开源项目</a></footer>

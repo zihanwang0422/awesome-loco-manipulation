@@ -15,7 +15,9 @@
 
 ## 每周开源项目
 
-[全部仓库](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects) · [RUA](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=RUA) · [Dex Hand](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=Dex%20Hand) · [Humanoid](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=Humanoid)
+[全部仓库](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects) · [RUA / Manipulation](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=RUA%20%2F%20Manipulation) · [Dex Hand](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=Dex%20Hand) · [Humanoid](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=projects&topic=Humanoid)
+
+切到「每周开源项目」时，左侧显示项目分类。RUA 和 Manipulation 在网页中合并展示，原始记录和论文分类保持不变。左侧数量随所选日期和搜索词更新。默认按 Star 数排序，也可切换到「最新创建」。点击仓库名打开 GitHub。
 
 统一日报通过 GitHub API 查询前一日 00:00 至当日 00:00 之前首次创建的公开仓库，补查前六日新建的仓库。仅使用 GitHub 的 created 查询和 createdAt 字段，按北京时间归日。论文检索范围不变。
 

@@ -6,6 +6,11 @@ const paths = {
   all:'M4 3v18M9 3v18M14 4l6 16',
   day:'M3 6h18v15H3zM7 3v6m10-6v6M3 11h18M7 15h2m4 0h2',
   month:'M4 6h16v15H4zM8 3v5m8-5v5M4 11h16M8 14h1m3 0h1m3 0h.1M8 17h1m3 0h1m3 0h.1',
+  sort:'M4 6h16M4 12h11M4 18h6',
+  star:'m12 2 3 6.3 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1z',
+  arm:'M3 21h12M5 21v-4h8v4M7 17 4 9m7 8L8 9M4 6l9-3 2 4-7 3M8 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0ZM15 6l3 4m-3 3 3-3 4 1M15 13l2 3m5-5v3',
+  hand:'M7 12V5a1.5 1.5 0 0 1 3 0v5-7a1.5 1.5 0 0 1 3 0v7-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-12.4 4.5L2.5 14a1.7 1.7 0 0 1 2.6-2.2L7 14z',
+  humanoid:'M15 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM3 9l6 2h6l6-2M10 11v4l-3 7m7-11v4l3 7',
   code:'m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16',
   saved:'M6 3h12v18l-6-4-6 4z',
   external:'M6 18 18 6M6 6h12v12',
@@ -31,8 +36,11 @@ const icons={all:'all',papers:'day',projects:'github'};
 const initialPeriod=new URLSearchParams(location.search).get('period');
 let monthly=initialPeriod==='2026-12'||initialPeriod==='month', onlyNew=false;
 const pageSize=50;
-const topics=['','RUA','Manipulation','Dex Hand','Humanoid'];
-let mode='all', section='', filter='', currentPage=1, db, branches;
+// Keep source topics intact for search and existing links.
+const manipulationGroup='RUA / Manipulation';
+const projectGroups=[['','layers'],[manipulationGroup,'arm'],['Dex Hand','hand'],['Humanoid','humanoid']];
+const projectGroup=topic=>topic==='RUA'||topic==='Manipulation'?manipulationGroup:topic;
+let mode='all', section='', projectFilter='', currentPage=1, db, branches;
 const family={'1.2':'Dataset','1.3':'Learning-Based','1.5':'VLA','2.6':'Texture','6.2':'Loco-Manipulation','6.3':'Real2Sim & Parkour','7.4':'MimicGen'};
 const theme=()=>document.documentElement.dataset.theme==='dark'?'dark':'light';
 function themeButton(){
@@ -99,7 +107,12 @@ function navigation(){
     b.innerHTML=icon(icons[id])+'<span>'+title+'</span><small>'+number((id==='all'?db.items:db[id]).length)+'</small>';
     b.onclick=()=>change(id);
   }
-  $('groups').innerHTML=branches.map(n=>branch(n)).join('');
+  const projects=mode==='projects';
+  $('directions').textContent=projects?'项目分类':'研究方向';
+  $('groups').classList.toggle('project-groups',projects);
+  $('groups').innerHTML=projects?projectGroups.map(([name,symbol])=>
+    `<button class="nav" data-topic="${name}" aria-pressed="false">${icon(symbol)}<span>${name||'全部项目'}</span><small></small></button>`
+  ).join(''):branches.map(n=>branch(n)).join('');
 }
 function showPeriod(){
   db.papers=monthly?db.month:db.week;
@@ -112,17 +125,22 @@ function showPeriod(){
 }
 function change(tab){
   $('notice').hidden=true;
-  mode=tab; section=filter=''; $('query').value='';
+  mode=tab; section=projectFilter=''; $('query').value='';
   $('code').setAttribute('aria-pressed','false');
   document.querySelector(mode==='papers'?'.refine':'.tools').append($('code'));
   $('code').hidden=mode==='projects';
-  $('projectDate').hidden=mode!=='projects';
+  $('projectTools').hidden=mode!=='projects';
+  $('projectOrder').value='stars';
   $('projectDate').value='';
   showPeriod();
 }
 $('groups').onclick=e=>{
+  if(mode==='projects'){
+    const group=e.target.closest('[data-topic]');
+    if(group){projectFilter=group.dataset.topic;refresh()}
+    return;
+  }
   const b=e.target.closest('[data-section]'); if(!b)return;
-  if(mode==='projects')change('all');
   const key=b.dataset.section;
   $('notice').hidden=true;
   if(expanded.delete(key)){
@@ -212,17 +230,34 @@ function card(p){
   ${p.venue?'<span>'+esc(p.venue)+'</span>':''}</div>${bookmark(p)}</div>
   <h3>${heading}</h3>${weekly&&!monthly?abstractBlock(p):''}<div class="links">${urls.join('')}</div></article>`;
 }
-function matchesProject(r){
-  return (!filter||r.topic===filter)&&(!$('projectDate').value||r.date===$('projectDate').value);
+function projectRows(query){
+  const date=$('projectDate').value;
+  const newest=$('projectOrder').value==='new';
+  $('projectWeek').setAttribute('aria-pressed',!date);
+  const params=new URLSearchParams({view:'projects'});
+  if(projectFilter)params.set('topic',projectFilter);
+  if(date)params.set('date',date);
+  if(newest)params.set('sort','new');
+  history.replaceState(null,'',location.pathname+'?'+params);
+  const matching=db.projects.filter(p=>(!date||p.date===date)&&query.every(q=>p.text.includes(q)));
+  for(const b of $('groups').querySelectorAll('[data-topic]')){
+    const topic=b.dataset.topic;
+    b.setAttribute('aria-pressed',topic===projectFilter);
+    b.querySelector('small').textContent=number(topic?matching.filter(p=>p.group===topic).length:matching.length);
+  }
+  const rows=projectFilter?matching.filter(p=>p.group===projectFilter):matching;
+  // The published list is already ordered by stars. Sort the filtered copy only.
+  if(newest)rows.sort((a,b)=>b.createdAt.localeCompare(a.createdAt));
+  return rows;
 }
 function projectCard(p){
   const url='https://github.com/'+p.repo;
   return `<article class="project">
-    <div class="meta"><time datetime="${esc(p.createdAt)}">${esc(p.date)} 创建</time><span class="tag">${esc(p.topic)}</span>
-      <span class="stars" aria-label="${p.stars} Stars">★ ${number(p.stars)}</span></div>
-    <h3>${link(url,esc(p.repo))}</h3>
+    <div class="meta"><time datetime="${esc(p.createdAt)}" title="创建日期（北京时间）">${esc(p.date)}</time>
+      ${projectFilter?'':'<span class="tag">'+esc(p.group)+'</span>'}
+      <span class="stars" aria-label="${p.stars} Stars">${icon('star',15)}${number(p.stars)}</span></div>
+    <h3>${link(url,icon('github',18)+'<span>'+esc(p.repo)+'</span>'+icon('external',15))}</h3>
     <p>${esc(p.summary)}</p>
-    <div class="links">${link(url,icon('github',16)+'GitHub')}</div>
   </article>`;
 }
 function pagination(page,total){
@@ -245,25 +280,14 @@ function refresh(requestedPage=1){
   const query=$('query').value.trim().toLowerCase().split(/\s+/);
   const code=$('code').getAttribute('aria-pressed')==='true';
   const repos=mode==='projects';
-  const rows=(mode==='all'?db.items:db[mode]).filter(p=>
-    (repos?matchesProject(p):matches(p,section)&&(!code||p.github.length))
+  const rows=repos?projectRows(query):(mode==='all'?db.items:db.papers).filter(p=>
+    matches(p,section)&&(!code||p.github.length)
     &&(mode!=='papers'||!onlyNew||!p.included)
     &&query.every(q=>p.text.includes(q)));
   $('heading').textContent=mode==='papers'&&monthly?'每月 Paper':titles[mode];
   $('range').textContent=mode==='all'?'':repos?db.projectStart+' — '+db.projectEnd:mode==='papers'&&monthly?db.monthKey.replace('-',' 年 ')+' 月汇总':db.start+' — '+db.end;
-  const projectDate=$('projectDate').value;
-  if(repos){
-    const params=new URLSearchParams({view:'projects'});
-    if(filter)params.set('topic',filter);
-    if(projectDate)params.set('date',projectDate);
-    history.replaceState(null,'',location.pathname+'?'+params);
-  }
-  $('filters').innerHTML=!repos?'':topics.map(t=>{
-    const count=db.projects.filter(p=>(!projectDate||projectDate===p.date)&&(!t||t===p.topic)).length;
-    return `<button data-topic="${t}" aria-pressed="${filter===t}">${t||'全部方向'} · ${number(count)}</button>`;
-  }).join('');
-  $('hint').textContent=repos?'仅显示近七天新建的仓库 · 北京时间 · 按 Star 数排序':section?'当前分类 · '+topicPath.get(section):'';
-  $('query').placeholder=repos?'搜索仓库、主题或项目用途':mode==='papers'&&!monthly?'搜索标题、摘要、主题或 arXiv ID':'搜索标题、arXiv ID、主题或仓库';
+  $('hint').textContent=section?'当前分类 · '+topicPath.get(section):'';
+  $('query').placeholder=repos?'搜索仓库名称、作者或项目用途':mode==='papers'&&!monthly?'搜索标题、摘要、主题或 arXiv ID':'搜索标题、arXiv ID、主题或仓库';
   const total=Math.ceil(rows.length/pageSize);
   currentPage=Math.max(1,Math.min(requestedPage,total));
   const start=(currentPage-1)*pageSize;
@@ -519,17 +543,19 @@ function populate(data){
   db.projectEnd=db.end;
   db.projectStart=db.start;
   db.projects=db.projects.filter(p=>p.createdAt&&recent(p));
-  const selectedDate=$('projectDate').value;
-  $('projectDate').innerHTML='<option value="">全部 7 天</option>'+Array.from({length:7},(_,i)=>{
+  $('projectDate').innerHTML='<option value="">选择日期</option>'+Array.from({length:7},(_,i)=>{
     const date=offset(db.projectEnd,-i);
     return '<option value="'+date+'">'+date.slice(5)+(date===now?' · 今天':date===offset(now,-1)?' · 昨天':'')+'</option>';
   }).join('');
-  $('projectDate').value=selectedDate;
+
   const rows=db.items.concat(db.week,db.month);
   sharePaperLinks(rows);
   for(const p of rows)indexPaper(p);
   restoreEdits();
-  for(const p of db.projects)p.text=[p.repo,p.topic,p.summary].join(' ').toLowerCase();
+  for(const p of db.projects){
+    p.group=projectGroup(p.topic);
+    p.text=[p.repo,p.topic,p.summary].join(' ').toLowerCase();
+  }
   db.items.sort((a,b)=>b.month.localeCompare(a.month)||b.stars-a.stars);
   stats();
 }
@@ -538,7 +564,8 @@ async function start(){
   populate(await getData());
   syncEdits();
   $('query').oninput=()=>refresh();
-  $('projectDate').onchange=()=>refresh();
+  $('projectWeek').onclick=()=>{$('projectDate').value='';refresh()};
+  $('projectDate').onchange=$('projectOrder').onchange=()=>refresh();
   $('week').onclick=()=>{monthly=false;showPeriod()};
   $('dec').onclick=()=>{monthly=true;showPeriod()};
   $('unread').onclick=()=>{
@@ -546,7 +573,6 @@ async function start(){
     $('unread').setAttribute('aria-pressed',onlyNew);
     refresh();
   };
-  $('filters').onclick=e=>{const b=e.target.closest('[data-topic]');if(b){filter=b.dataset.topic;refresh()}};
   $('code').onclick=()=>{$('code').setAttribute('aria-pressed',$('code').getAttribute('aria-pressed')!=='true');refresh()};
   $('pagination').onclick=e=>{
     const b=e.target.closest('button[data-page]');
@@ -577,7 +603,9 @@ async function start(){
   const q=new URLSearchParams(location.search);
   change(q.has('day')?'papers':['papers','projects'].includes(q.get('view'))?q.get('view'):'all');
   if(mode==='projects'){
-    if(topics.includes(q.get('topic')))filter=q.get('topic');
+    const topic=projectGroup(q.get('topic'));
+    if(projectGroups.some(([name])=>name===topic))projectFilter=topic;
+    if(q.get('sort')==='new')$('projectOrder').value='new';
     const date=q.get('date');
     if([...$('projectDate').options].some(o=>o.value===date))$('projectDate').value=date;
     refresh();
