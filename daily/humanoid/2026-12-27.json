@@ -65,5 +65,20 @@
     "projects": [
       "https://zujian-portfolio.vercel.app/projects/mujolab"
     ]
+  },
+  {
+    "title": "KineForge 2.1: a small vision-language-action model",
+    "paper": "https://huggingface.co/spaces/KineforgeLab/README/resolve/main/report.pdf",
+    "github": [
+      "https://github.com/illiaovcharenko1/kineforge"
+    ],
+    "projects": [
+      "https://huggingface.co/spaces/KineforgeLab/kineforge-walker"
+    ],
+    "section": "3.3",
+    "month": "2026-12",
+    "date": "2026-12-26",
+    "topic": "Humanoid",
+    "kind": "New"
   }
 ]
