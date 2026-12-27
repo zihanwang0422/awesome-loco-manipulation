@@ -26,7 +26,7 @@
 |:----:|-------|-------|--------|
 | 2026 | **Neural Deformable Optimizer** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.31513) | [Project](https://zhoujingyu.com/nedo/)<br>[GitHub](https://github.com/zhojyu/nedo) |
 | 2026 | **RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.20185) | [Project](https://openrobokit.com/robokit/)<br>[GitHub](https://github.com/openrobokit/robokit) |
-| 2026 | **cuArms: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.36250) | [GitHub](https://github.com/NVlabs/cuarms) |
+| 2026 | **cuArms: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.36250) | [Project](https://cuarms.github.io/)<br>[GitHub](https://github.com/NVlabs/cuarms) |
 | 2026 | **Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.25785) | [Project](https://distilled-search.github.io)<br>[GitHub](https://github.com/kallol-saha/DISCO) |
 | 2026 | **frax: Fast Robot Kinematics and Dynamics in JAX** | [arXiv 2026.04](https://www.alphaxiv.org/abs/2604.04310) | [Project](https://stanfordasl.github.io/frax/)<br>[GitHub](https://github.com/StanfordASL/frax) |
 | 2026 | **Python Bindings for a Large C++ Robotics Library: The Case of OMPL** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.04668) | [GitHub](https://github.com/ompl/ompl) |
@@ -597,7 +597,7 @@
 | 2026 | **H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.06805) | [GitHub](https://github.com/kevinghst/H-JEPA) |
 | 2026 | **Agentic World Action Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.30136) | [Project](https://agentic-wam.github.io)<br>[GitHub](https://github.com/ZhuoyangLiu2005/agentic-wam) |
 | 2026 | **Dream What I Can: Sparse Visual Planning for Long-Horizon Robot Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.24981) | [Project](https://dreamcan.github.io)<br>[GitHub](https://github.com/HeegerGao/DreamCan) |
-| 2026 | **T2-z: Test-Time Optimization of Environment Latents for Robotic World Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22364) | [Project](https://t2-z-latent-optimization.github.io/) |
+| 2026 | **T2-z: Test-Time Optimization of Environment Latents for Robotic World Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22364) | [Project](https://t2-z-latent-optimization.github.io/)<br>[GitHub](https://github.com/T2-z-latent-optimization/T2-z) |
 | 2026 | **ForceWAM: Decoupling Future and Response Learning from Demo and Play Data for Contact-Rich Manipulation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.18852) | [Project](https://force-wam.github.io)<br>[GitHub](https://github.com/SII-ZijunX/ForceWAM) |
 | 2026 | **Diffusion-Steering-Based MPC with a JEPA World Action Model** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12407) | — |
 | 2026 | **RoboJEPA: Scaling Robotic Latent World Models** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.10515) | [Project](https://robojepa.github.io/)<br>[GitHub](https://github.com/facebookresearch/robo_jepa) |

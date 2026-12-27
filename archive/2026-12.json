@@ -35,8 +35,12 @@
     "topic": "Manipulation",
     "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
     "paper": "https://www.alphaxiv.org/abs/2612.39846",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/GANWANSHUI/Spatial-Coding-First-Exam"
+    ],
+    "projects": [
+      "https://ganwanshui.github.io/Spatial-Coding-First-Exam/"
+    ],
     "basis": "公告"
   },
   {
@@ -1213,8 +1217,12 @@
     "topic": "Humanoid",
     "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
     "paper": "https://www.alphaxiv.org/abs/2612.36163",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Stanford-TML/homebody"
+    ],
+    "projects": [
+      "https://tml.stanford.edu/homebody/"
+    ],
     "basis": "公告"
   },
   {
@@ -1363,8 +1371,12 @@
     "topic": "Manipulation",
     "title": "Neural Deformable Optimizer",
     "paper": "https://www.alphaxiv.org/abs/2612.31513",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/zhojyu/nedo"
+    ],
+    "projects": [
+      "https://zhoujingyu.com/nedo/"
+    ],
     "basis": "更新"
   },
   {
@@ -4594,7 +4606,9 @@
     "github": [
       "https://github.com/google-deepmind/mujoco_menagerie"
     ],
-    "projects": [],
+    "projects": [
+      "https://sinnnj.github.io/qcp/"
+    ],
     "basis": "更新"
   },
   {
@@ -5115,7 +5129,9 @@
     "topic": "Dex Hand",
     "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
     "paper": "https://www.alphaxiv.org/abs/2612.29337",
-    "github": [],
+    "github": [
+      "https://github.com/bulletphysics/metamorphysics"
+    ],
     "projects": [],
     "basis": "提交"
   },
@@ -5317,7 +5333,9 @@
     "topic": "RUA",
     "title": "CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic",
     "paper": "https://www.alphaxiv.org/abs/2610.40799",
-    "github": [],
+    "github": [
+      "https://github.com/waltstephen/CaPtain"
+    ],
     "projects": [],
     "basis": "更新"
   },
@@ -12125,8 +12143,12 @@
     "topic": "Dex Hand",
     "title": "ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control",
     "paper": "https://www.alphaxiv.org/abs/2603.12185",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/asu-iris/comfree_warp"
+    ],
+    "projects": [
+      "https://irislab.tech/comfree-sim/"
+    ],
     "basis": "更新"
   },
   {
@@ -12875,7 +12897,9 @@
     "topic": "Manipulation",
     "title": "Isaac 0.5: Percepts Scale Control",
     "paper": "https://www.alphaxiv.org/abs/2612.07098",
-    "github": [],
+    "github": [
+      "https://github.com/perceptron-ai-inc/isaac"
+    ],
     "projects": [],
     "basis": "更新"
   },
@@ -18725,7 +18749,9 @@
     "topic": "Manipulation",
     "title": "Evo-RL: Iterative Robot Reinforcement Learning from Selective Experience",
     "paper": "https://www.alphaxiv.org/abs/2610.13345",
-    "github": [],
+    "github": [
+      "https://github.com/MINT-SJTU/Evo-RL"
+    ],
     "projects": [],
     "basis": "更新"
   },
@@ -20333,8 +20359,12 @@
     "topic": "RUA",
     "title": "RoboHarness: Minimal Coding Harness, General Robot Agents",
     "paper": "https://www.alphaxiv.org/abs/2610.14018",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/BinceQu/RoboHarness"
+    ],
+    "projects": [
+      "https://roboharness-lab.github.io/"
+    ],
     "basis": "更新（12 月公告批次）"
   },
   {
@@ -20425,7 +20455,9 @@
     "topic": "Manipulation",
     "title": "RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning",
     "paper": "https://www.alphaxiv.org/abs/2611.20185",
-    "github": [],
+    "github": [
+      "https://github.com/openrobokit/robokit"
+    ],
     "projects": [
       "https://openrobokit.com/robokit/"
     ],

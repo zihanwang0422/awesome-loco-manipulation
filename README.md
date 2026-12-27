@@ -916,7 +916,7 @@
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
 | 2026 | **Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.35514) | [Project](https://simon-agentic-humanoid.github.io) |
-| 2026 | **Comet: Growing Full-Body Motion from Egocentric Observations** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.25656) | [Project](https://research.nvidia.com/labs/dair/comet/) |
+| 2026 | **Comet: Growing Full-Body Motion from Egocentric Observations** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.25656) | [Project](https://research.nvidia.com/labs/dair/comet/)<br>[GitHub](https://github.com/ViTAE-Transformer/ViTPose) |
 | 2026 | **Video Models are Excellent Motion Models** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.32432) | [Project](https://video-beats-motion.github.io/) |
 | 2026 | **Kimodo: Scaling Controllable Human Motion Generation** | [arXiv 2026.03](https://www.alphaxiv.org/abs/2603.15546) | [Project](https://research.nvidia.com/labs/sil/projects/kimodo/)<br>[GitHub](https://github.com/nv-tlabs/kimodo) |
 | 2025 | **HY-Motion 1.0: Scaling Flow Matching Models for Text-To-Motion Generation** | [arXiv 2025.12](https://www.alphaxiv.org/abs/2512.23464) | [GitHub](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) |

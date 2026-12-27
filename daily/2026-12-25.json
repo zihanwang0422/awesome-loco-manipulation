@@ -536,8 +536,12 @@
     "section": "6.2.3",
     "title": "EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2609.37181",
-    "github": [],
-    "projects": []
+    "github": [
+      "https://github.com/OpenDriveLab/EgoHumanoid-V2"
+    ],
+    "projects": [
+      "https://opendrivelab.com/EgoHumanoid-V2/"
+    ]
   },
   {
     "date": "2026-12-25",
@@ -583,7 +587,9 @@
     "github": [
       "https://github.com/DexForce/EmbodiChain"
     ],
-    "projects": []
+    "projects": [
+      "https://dexforce.github.io/embodichain-site/"
+    ]
   },
   {
     "date": "2026-12-25",
