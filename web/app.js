@@ -215,16 +215,24 @@ function bookmark(p){
     <button class="save" data-save="${p.saveKey}" title="收藏到 ${path}" aria-label="收藏到 ${path}">${status}</button>
   </div>`;
 }
+function paperLink(p){
+  if(/^\d{4}\.\d{4,5}$/.test(p.id)){
+    return link('https://www.alphaxiv.org/abs/'+p.id,'alphaXiv');
+  }
+  if(!/^https?:\/\//.test(p.paper)||p.paper===p.homepage||p.github.includes(p.paper))return '';
+  // Older entries sometimes store a title search instead of a paper URL.
+  try{
+    const {hostname,pathname}=new URL(p.paper);
+    const alpha=/(^|\.)alphaxiv\.org$/i.test(hostname);
+    if((alpha||/(^|\.)arxiv\.org$/i.test(hostname))&&/^\/search(?:\/|$)/i.test(pathname))return '';
+    return link(p.paper,alpha?'alphaXiv':'Paper');
+  }catch{return ''}
+}
 function card(p){
   const weekly=mode==='papers';
   const title=esc(p.title.replace('$η_0$','η₀'));
   const heading=p.homepage?link(p.homepage,title+icon('external',16)):title;
-  const urls=[];
-  if(/^\d{4}\.\d{4,5}$/.test(p.id)){
-    urls.push(link('https://www.alphaxiv.org/abs/'+p.id,'alphaXiv'));
-  }else if(p.paper){
-    urls.push(link('https://www.alphaxiv.org/search?q='+encodeURIComponent(p.title),'alphaXiv 搜索'));
-  }
+  const urls=[paperLink(p)];
   p.github.forEach((u,i)=>urls.push(link(u,icon('github',16)+'GitHub'+(i?' '+(i+1):''))));
   return `<article><div class="paper-top"><div class="meta"><time>${esc(weekly?[p.date,p.basis].filter(Boolean).join(' '):p.month||'持续更新')}</time>${weekly?'<span>'+(p.kind==='Publication'?'出版与索引':kind[p.kind])+'</span>':''}
   ${p.venue?'<span>'+esc(p.venue)+'</span>':''}</div>${bookmark(p)}</div>
