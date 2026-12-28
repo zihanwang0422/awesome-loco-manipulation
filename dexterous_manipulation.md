@@ -402,7 +402,7 @@
 | Year | Title | Paper | GitHub |
 |:----:|-------|-------|--------|
 | 2026 | **TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.14276) | [Project](https://jingliangli.com/TACT/)<br>[GitHub](https://github.com/Lorenzo-0-0/TACT) |
-| 2026 | **RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.08939) | [GitHub](https://github.com/BrainCoTech/RevoSim) |
+| 2026 | **RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.08939) | [Project](https://braincotech.github.io/RevoSim-web/)<br>[GitHub](https://github.com/BrainCoTech/RevoSim) |
 | 2026 | **RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.38170) | [Project](https://jxyjxyw.github.io/RT2C/) |
 | 2026 | **WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.21057) | [Project](https://wrist-informed-tactile-representations.github.io) |
 | 2026 | **Learning Heterogeneous Tactile Representation for General Dexterous Manipulation** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.12806) | [Project](https://technology.robbyant.com/lingbot-touch)<br>[GitHub](https://github.com/Robbyant/lingbot-touch) |

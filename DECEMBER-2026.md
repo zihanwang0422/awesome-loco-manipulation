@@ -1506,7 +1506,7 @@
 | 2026-12-02 更新 | Manipulation | [RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://www.alphaxiv.org/abs/2611.35306) | [Project](https://robotrack.allen.ai) | [GitHub](https://github.com/allenai/robotrack) |
 | 2026-12-02 更新 | RUA | [Self-Upgrading Embodied Agents](https://www.alphaxiv.org/abs/2611.31117) | — | — |
 | 2026-12-02 更新 | Humanoid | [BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight](https://www.alphaxiv.org/abs/2611.27047) | — | — |
-| 2026-12-02 更新 | Manipulation | [UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation](https://www.alphaxiv.org/abs/2611.26103) | — | — |
+| 2026-12-02 更新 | Manipulation | [UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation](https://www.alphaxiv.org/abs/2611.26103) | [Project](https://tutuliang904.github.io/UniVEP/) | — |
 | 2026-12-02 更新 | Humanoid | [Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority](https://www.alphaxiv.org/abs/2611.15928) | — | — |
 | 2026-12-02 更新 | Dex Hand | [Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation](https://www.alphaxiv.org/abs/2610.21180) | [Project](https://mint-sjtu.github.io/Evo-DexBench.io/) | [GitHub](https://github.com/MINT-SJTU/Evo-DexBench) |
 | 2026-12-02 更新 | Manipulation | [Evo-RL: Iterative Robot Reinforcement Learning from Selective Experience](https://www.alphaxiv.org/abs/2610.13345) | — | [GitHub](https://github.com/MINT-SJTU/Evo-RL) |

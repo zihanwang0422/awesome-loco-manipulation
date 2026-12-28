@@ -18710,7 +18710,9 @@
     "title": "UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2611.26103",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://tutuliang904.github.io/UniVEP/"
+    ],
     "basis": "更新"
   },
   {
