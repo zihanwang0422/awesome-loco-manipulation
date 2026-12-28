@@ -101,7 +101,7 @@
   {
     "repo": "DaoMeiDeXiaoZhu/T1-Shopping",
     "topic": "Humanoid",
-    "stars": 3,
+    "stars": 4,
     "createdAt": "2026-12-24T06:44:03Z",
     "date": "2026-12-24",
     "node": "R_kgDOWfyZmQ",
@@ -182,7 +182,7 @@
   {
     "repo": "FChaoXie/Fast_Practics_Robotics_Dual_Agent",
     "topic": "RUA",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-24T09:25:10Z",
     "date": "2026-12-24",
     "node": "R_kgDOWf8uag",
@@ -223,6 +223,15 @@
     "date": "2026-12-24",
     "node": "R_kgDOWgOEZA",
     "summary": "用 Docker 配置 Q1 机器人在 Isaac Sim 和 Isaac Lab 中的实验环境。"
+  },
+  {
+    "node": "R_kgDOWgBHTg",
+    "repo": "gianlucadenovi/esasim-g1-obstacle-walking-supermimic-vs-ppo",
+    "createdAt": "2026-12-24T10:31:29Z",
+    "date": "2026-12-24",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练上下楼梯的步态。"
   },
   {
     "repo": "Hu-xiao-max/agentic_robot",
@@ -308,7 +317,7 @@
   {
     "repo": "lightorigins/lightmanip-deploy",
     "topic": "Humanoid",
-    "stars": 5,
+    "stars": 8,
     "createdAt": "2026-12-24T07:53:14Z",
     "date": "2026-12-24",
     "node": "R_kgDOWf2uBA",
@@ -389,7 +398,7 @@
   {
     "repo": "Nolanwangth/agibot_G1_interface",
     "topic": "Dex Hand",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-24T10:37:10Z",
     "date": "2026-12-24",
     "node": "R_kgDOWgBemg",
@@ -452,7 +461,7 @@
   {
     "repo": "robbyant-research/Ego2Dex",
     "topic": "Dex Hand",
-    "stars": 3,
+    "stars": 4,
     "createdAt": "2026-12-24T03:40:20Z",
     "date": "2026-12-24",
     "node": "R_kgDOWfobVA",
@@ -493,6 +502,15 @@
     "date": "2026-12-24",
     "node": "R_kgDOWfxjzw",
     "summary": "为众包采集和整理抓握数据提供交互原型。"
+  },
+  {
+    "node": "R_kgDOWfZbfw",
+    "repo": "srimukha-sarma06/vision_aid",
+    "createdAt": "2026-12-23T22:31:15Z",
+    "date": "2026-12-24",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向ROS 2，用于在物理仿真中测试机器人控制方法。"
   },
   {
     "node": "R_kgDOWgOISQ",
@@ -574,6 +592,15 @@
     "date": "2026-12-24",
     "node": "R_kgDOWfQdVA",
     "summary": "让机械臂解开礼盒蝴蝶结并移除缎带。"
+  },
+  {
+    "node": "R_kgDOWfn5kA",
+    "repo": "xynova-tech/DexDojo",
+    "createdAt": "2026-12-24T03:29:36Z",
+    "date": "2026-12-24",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于跟踪和复现示范动作。"
   },
   {
     "repo": "Yomna-ashraf123/ROS2-Football_Kicking-Robot",

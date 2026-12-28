@@ -20,11 +20,20 @@
   {
     "repo": "ant-research/Touch-AoE",
     "topic": "Dex Hand",
-    "stars": 13,
+    "stars": 20,
     "createdAt": "2026-12-21T03:46:51Z",
     "date": "2026-12-21",
     "node": "R_kgDOWbYRqQ",
     "summary": "联合建模触觉信号和手部几何关系，用于分析第一视角下的手部操作。"
+  },
+  {
+    "node": "R_kgDOWblaSg",
+    "repo": "atharvb7/wonderduck",
+    "createdAt": "2026-12-21T07:58:20Z",
+    "date": "2026-12-21",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于设计机器人结构并制作实体零件。"
   },
   {
     "repo": "Atheon42/atheon-hand-atlas",
@@ -47,7 +56,7 @@
   {
     "repo": "bentaleb-toufik/g1-kick-motion-simulation",
     "topic": "Humanoid",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-20T17:34:22Z",
     "date": "2026-12-21",
     "node": "R_kgDOWa8bKg",
@@ -243,7 +252,7 @@
     "summary": "在仿真中用视觉语言模型分解子目标，控制人形机器人闭环移动操作。"
   },
   {
-    "repo": "lxdasrev/HexaShell",
+    "repo": "lxdasrev/HexaShell-1",
     "topic": "Dex Hand",
     "stars": 0,
     "createdAt": "2026-12-21T08:41:10Z",
@@ -470,7 +479,7 @@
   {
     "repo": "synsis/StreamRUA",
     "topic": "RUA",
-    "stars": 9,
+    "stars": 11,
     "createdAt": "2026-12-21T04:51:03Z",
     "date": "2026-12-21",
     "node": "R_kgDOWbbKsw",

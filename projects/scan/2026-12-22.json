@@ -128,7 +128,7 @@
   {
     "repo": "DLY-23221/LightRUA",
     "topic": "RUA",
-    "stars": 2,
+    "stars": 3,
     "createdAt": "2026-12-22T02:57:59Z",
     "date": "2026-12-22",
     "node": "R_kgDOWctCNA",
@@ -137,7 +137,7 @@
   {
     "repo": "fiue762/AnyRUA",
     "topic": "RUA",
-    "stars": 8,
+    "stars": 9,
     "createdAt": "2026-12-22T06:56:48Z",
     "date": "2026-12-22",
     "node": "R_kgDOWc6YwA",
@@ -200,7 +200,7 @@
   {
     "repo": "Hydrofoooil/OmniHOI-Physics",
     "topic": "Dex Hand",
-    "stars": 0,
+    "stars": 2,
     "createdAt": "2026-12-22T02:04:09Z",
     "date": "2026-12-22",
     "node": "R_kgDOWcqQfg",
@@ -281,7 +281,7 @@
   {
     "repo": "matthewhamilton3141/humanoid-volleyball",
     "topic": "Humanoid",
-    "stars": 4,
+    "stars": 5,
     "createdAt": "2026-12-21T18:02:41Z",
     "date": "2026-12-22",
     "node": "R_kgDOWcP-TQ",
@@ -360,6 +360,15 @@
     "summary": "设计并仿真能够自主平衡的轮足双足机器人。"
   },
   {
+    "node": "R_kgDOWdTLpA",
+    "repo": "reasoningtrace/humanoid-robot-leert-fietsen",
+    "createdAt": "2026-12-22T12:44:06Z",
+    "date": "2026-12-22",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于用强化学习训练运动控制策略。"
+  },
+  {
     "repo": "RishiMadduluri/robot-use-agent",
     "topic": "RUA",
     "stars": 0,
@@ -434,7 +443,7 @@
   {
     "repo": "Shenzhaolong1330/dex_dual_arm_teleop",
     "topic": "Dex Hand",
-    "stars": 2,
+    "stars": 5,
     "createdAt": "2026-12-22T13:19:43Z",
     "date": "2026-12-22",
     "node": "R_kgDOWdV7rw",
@@ -506,7 +515,7 @@
   {
     "repo": "worldEngineDev/WEDex-Harness",
     "topic": "Dex Hand",
-    "stars": 12,
+    "stars": 15,
     "createdAt": "2026-12-21T17:38:27Z",
     "date": "2026-12-22",
     "node": "R_kgDOWcOWDw",
@@ -560,7 +569,7 @@
   {
     "repo": "ziadatef861/axon",
     "topic": "Humanoid",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-22T02:17:24Z",
     "date": "2026-12-22",
     "node": "R_kgDOWcq7cA",

@@ -209,7 +209,7 @@
   {
     "repo": "Cirquar-Tech/Rehearsal",
     "topic": "Humanoid",
-    "stars": 42,
+    "stars": 58,
     "createdAt": "2026-12-23T04:17:37Z",
     "date": "2026-12-23",
     "node": "R_kgDOWePPmQ",
@@ -268,6 +268,15 @@
     "date": "2026-12-23",
     "node": "R_kgDOWd4Vaw",
     "summary": "基于 Qwen3-VL-2B 实现可随时打断的机器人操作控制。"
+  },
+  {
+    "node": "R_kgDOWd4YLA",
+    "repo": "DORLR/HomeLoop",
+    "createdAt": "2026-12-22T20:53:21Z",
+    "date": "2026-12-23",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于在基准任务上评估不同策略的表现。"
   },
   {
     "repo": "Evan-wyl/anchor1_calibration",
@@ -484,6 +493,15 @@
     "date": "2026-12-23",
     "node": "R_kgDOWdk85Q",
     "summary": "为宇树机器人提供基于 ROS 2 的 Python 控制客户端。"
+  },
+  {
+    "node": "R_kgDOWd9B1Q",
+    "repo": "MahediIslamNadim/Part-10-Robotics-Mechanics-Control",
+    "createdAt": "2026-12-22T22:13:40Z",
+    "date": "2026-12-23",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于研究运动中的姿态与平衡控制。"
   },
   {
     "repo": "MaximeCstb/ClawBot-Hackathon-IA-Code4SudxOreus",

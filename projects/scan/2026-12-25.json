@@ -9,6 +9,15 @@
     "summary": "用大语言模型引导机器人智能体完成零售场景的多步操作任务。"
   },
   {
+    "node": "R_kgDOWgwZSA",
+    "repo": "aaronkoolkoder/g1-freekick",
+    "createdAt": "2026-12-24T23:44:49Z",
+    "date": "2026-12-25",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于模拟机器人足球比赛中的运动和决策。"
+  },
+  {
     "repo": "ahmedyehia0906/humanoid-grip-control",
     "topic": "Humanoid",
     "stars": 1,
@@ -182,7 +191,7 @@
   {
     "repo": "Jokejoker-designer/real2dsim",
     "topic": "Humanoid",
-    "stars": 7,
+    "stars": 8,
     "createdAt": "2026-12-25T01:52:53Z",
     "date": "2026-12-25",
     "node": "R_kgDOWg1e3g",
@@ -414,6 +423,15 @@
     "summary": "通过人脸识别驱动人形机器人问候和头部跟随。"
   },
   {
+    "node": "R_kgDOWhf2FA",
+    "repo": "Thinklab-SJTU/MoveAnyX",
+    "createdAt": "2026-12-25T15:24:44Z",
+    "date": "2026-12-25",
+    "stars": 3,
+    "topic": "Humanoid",
+    "summary": "面向Isaac Sim，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
     "repo": "Tian-CASIA/VT-WAM",
     "topic": "Dex Hand",
     "stars": 0,
@@ -430,6 +448,15 @@
     "date": "2026-12-25",
     "node": "R_kgDOWgwXIg",
     "summary": "通过刚体仿真计算精确梯度，在 CPU 上训练 Booster T1 的 23 关节行走策略。"
+  },
+  {
+    "node": "R_kgDOWhTBRQ",
+    "repo": "unitreerobotics/unitree_dex5s_vision_teleop",
+    "createdAt": "2026-12-25T11:40:54Z",
+    "date": "2026-12-25",
+    "stars": 9,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于通过远程输入实时控制机器人动作。"
   },
   {
     "repo": "Venkat12349/g1_forward_kinematics",
