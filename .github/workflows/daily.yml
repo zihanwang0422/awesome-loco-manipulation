@@ -1,5 +1,8 @@
 name: Robotics daily
 on:
+  # 09:00 Beijing. The report's push and this trigger share one daily run.
+  schedule:
+    - cron: '0 1 * * *'
   push:
     branches: [main]
     paths: ['automation/request.json']
@@ -18,7 +21,11 @@ jobs:
   request:
     if: github.ref == 'refs/heads/main' && github.actor_id == '115009604'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
     outputs:
+      execute: ${{ steps.check.outputs.execute }}
       preview: ${{ steps.check.outputs.preview }}
     steps:
       - uses: actions/checkout@v4
@@ -27,10 +34,12 @@ jobs:
       - id: check
         name: Validate the previous Beijing calendar day
         env:
+          GH_TOKEN: ${{ github.token }}
           PREVIEW: ${{ inputs.preview }}
         run: python3 scripts/daily_request.py
   projects:
     needs: request
+    if: needs.request.outputs.execute == 'true'
     uses: ./.github/workflows/projects.yml
     permissions:
       contents: write
@@ -38,6 +47,7 @@ jobs:
       preview: ${{ needs.request.outputs.preview == 'true' }}
   bookmarks:
     needs: request
+    if: needs.request.outputs.execute == 'true'
     uses: ./.github/workflows/bookmarks.yml
     permissions:
       contents: write
@@ -47,7 +57,7 @@ jobs:
       ALPHAXIV_API_KEY: ${{ secrets.ALPHAXIV_API_KEY }}
   library:
     needs: [request, projects, bookmarks]
-    if: "!cancelled() && needs.request.result == 'success'"
+    if: "!cancelled() && needs.request.result == 'success' && needs.request.outputs.execute == 'true'"
     uses: ./.github/workflows/library.yml
     permissions:
       contents: write

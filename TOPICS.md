@@ -6,12 +6,12 @@
 
 ## 统一日报
 
-唯一的时钟是 ChatGPT 云端的「机器人论文、开源项目与收藏日报」，计划在北京时间每天 09:00 启动。主报覆盖昨天 00:00（含）到今天 00:00（不含）。例如 12 月 27 日的日报报道 12 月 26 日，周报覆盖 12 月 20 日至 26 日。每天补查前七天，每周一在本次任务内回查 30 天的论文，补漏按原日期列出。检索失败或分页不全要标注缺口。
+ChatGPT 云端的「机器人论文、开源项目与收藏日报」与 GitHub 的 Robotics daily 均设在北京时间每天 09:00。主报覆盖昨天 00:00（含）到今天 00:00（不含）。例如 12 月 27 日的日报报道 12 月 26 日，周报覆盖 12 月 20 日至 26 日。每天补查前七天，每周一在本次任务内回查 30 天的论文，补漏按原日期列出。检索失败或分页不全要标注缺口。
 
-1. 日报使用仓库所有者身份在 main 单独更新 `automation/request.json`，传入 mode 为 daily、run 为北京运行日、target 为前一天。只有日期校验通过才执行 [Robotics daily](https://github.com/zihanwang0422/awesome-loco-manipulation/actions/workflows/daily.yml)。GitHub Actions 没有独立的定时器。
+1. 日报使用仓库所有者身份在 main 单独更新 `automation/request.json`，传入 mode 为 daily、run 为北京运行日、target 为前一天。只有日期校验通过才执行 [Robotics daily](https://github.com/zihanwang0422/awesome-loco-manipulation/actions/workflows/daily.yml)。GitHub Actions 还会独立定时触发同一工作流。两种触发串行执行，当天已有成功发布的正式日报则跳过重复同步。预览和失败记录不阻止补跑。
 2. 云端并行检查公开仓库和已收藏论文，再核对公告、补查链接、翻译每周摘要、生成 Markdown 和发布 Pages。一个来源失败时继续处理可用数据，失败项在运行日志中核查。清理收藏另需导入、发布成功且两边收录一致。
 3. 同一份聊天日报分 Humanoid、RUA / Manipulation、Dex Hand 三部分。写入的候选、用户主动收藏和改分类仍可触发增量发布。构建依次排队，网页展示上次发布的数据范围。
-4. 如果连接器未写入请求，GitHub 不会自行启动。可在当天手动运行 Robotics daily 补跑。默认 preview 只在临时目录核验，链接抽查五篇，不提交、发布或清理。正式补跑需取消 preview。聊天报告和候选文件由云端日报生成，缺失时重跑该日报。RobotLearning_Notes 保持手动同步。
+4. 如果聊天日报未启动，GitHub 仍会执行仓库扫描、收藏同步和站点发布。可在当天手动运行 Robotics daily 补跑。默认 preview 只在临时目录核验，链接抽查五篇，不提交、发布或清理。正式补跑需取消 preview。聊天报告和候选文件由云端日报生成，缺失时重跑该日报。RobotLearning_Notes 保持手动同步。
 
 ## 每周开源项目
 
