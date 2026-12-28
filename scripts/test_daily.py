@@ -27,8 +27,15 @@ class TestDaily(unittest.TestCase):
         self.assertEqual(daily_request.plan('schedule', run), (False, 4))
         self.assertIn('2026-12-31T16:00:00Z', api.call_args_list[0].args[0])
 
+    @patch('daily_request.time.sleep')
+    @patch('daily_request.published_today', side_effect=[None, 42])
+    def test_delayed_deployment_record(self, published, sleep):
+        self.assertEqual(daily_request.plan('schedule', date(2027, 1, 1)), (False, 42))
+        sleep.assert_called_once_with(30)
+
+    @patch('daily_request.time.sleep')
     @patch('daily_request.api', return_value={'workflow_runs': []})
-    def test_missing_report_still_runs(self, api):
+    def test_missing_report_still_runs(self, api, sleep):
         run = date(2027, 1, 1)
         self.assertEqual(daily_request.plan('schedule', run), (False, None))
         with patch.dict('os.environ', PREVIEW='true'):

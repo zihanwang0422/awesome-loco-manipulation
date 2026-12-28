@@ -2,6 +2,7 @@
 import json
 import os
 import subprocess
+import time
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -44,11 +45,17 @@ def plan(event, run):
             return True, None
     elif event != 'schedule':
         raise ValueError('Unexpected daily trigger')
-    try:
-        return False, published_today(run)
-    except (subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:
-        print(f'::warning::Cannot check prior deployments, proceeding with daily sync: {exc}')
-        return False, None
+    # A completed run can take a few seconds to appear in the success filter.
+    for delay in (0, 30):
+        if delay:
+            time.sleep(delay)
+        try:
+            previous = published_today(run)
+            if previous:
+                return False, previous
+        except (subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:
+            print(f'::warning::Cannot check prior deployments: {exc}')
+    return False, None
 
 
 if __name__ == '__main__':
