@@ -28,7 +28,7 @@ const link = (url,label) => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" ta
 const titles={all:'全部文献',papers:'每周 Paper',projects:'每周开源项目'};
 const expanded=new Set();
 // Table IDs stay stable for the reports and owner workflow. Number the visible tree in reading order.
-const groupOrder=['6','7','2','1','3','4','5','8'];
+const groupOrder=['6','7','2','1','3','8'];
 const displayNumber=new Map();
 const topicPath=new Map();
 let editing;
@@ -71,6 +71,8 @@ function buildTree(){
       parent=nodes[id];
     }
   }
+  // Keep legacy section IDs for saved bookmarks and daily feeds.
+  nodes[3].children.push(nodes[4],nodes[5]);
   const ordered=groupOrder.map(k=>nodes[k]).filter(n=>n.children.length||db.topics[n.id]);
   function numberTree(items,prefix='',parents=[]){
     items.forEach((n,i)=>{
@@ -86,8 +88,11 @@ function buildTree(){
   numberTree(ordered);
   return ordered;
 }
+function withinTopic(key,id){
+  return key===id||displayNumber.get(key)?.startsWith(displayNumber.get(id)+'.');
+}
 function matches(p,id){
-  return !id||p.sections.some(k=>k===id||k.startsWith(id+'.'));
+  return !id||p.sections.some(k=>withinTopic(k,id));
 }
 function branch(n,depth=0){
   const selected=n.id===section;
@@ -144,7 +149,7 @@ $('groups').onclick=e=>{
   const key=b.dataset.section;
   $('notice').hidden=true;
   if(expanded.delete(key)){
-    if(section===key||section.startsWith(key+'.'))section='';
+    if(withinTopic(section,key))section='';
   }else{
     if(b.hasAttribute('aria-expanded'))expanded.add(key);
     section=section===key?'':key;
@@ -319,7 +324,7 @@ function chooseCategory(p,clicked){
   $('categoryPaper').textContent=p.title;
   $('membership').hidden=current.length<2;
   $('moveFrom').innerHTML=current.map(k=>`<option value="${k}">${esc(label(k))}</option>`).join('');
-  const membership=current.includes(clicked)?clicked:current.find(k=>section&&(k===section||k.startsWith(section+'.')));
+  const membership=current.includes(clicked)?clicked:current.find(k=>section&&(withinTopic(k,section)));
   if(membership)$('moveFrom').value=membership;
   $('categoryGroup').innerHTML=branches.map(n=>`<option value="${n.id}">${displayNumber.get(n.id)} ${esc(n.name)}</option>`).join('');
   $('applyCategory').textContent=current.length?'保存修改':'收藏到此分类';
@@ -330,14 +335,14 @@ function resetCategory(){
   const source=$('moveFrom').value;
   const initial=source||editing.paper.section;
   $('currentCategory').textContent=editing.current.length>1?'其他已收藏的分类将保留。':(source?'当前分类 · ':'推荐分类 · ')+label(initial);
-  $('categoryGroup').value=initial.split('.')[0];
+  $('categoryGroup').value=branches.find(n=>withinTopic(initial,n.id)).id;
   listCategories();
 }
 function listCategories(){
   const group=$('categoryGroup').value;
   const source=$('moveFrom').value;
   const recommended=editing.paper.section;
-  const ids=[...displayNumber.keys()].filter(k=>db.topics[k]&&k.split('.')[0]===group);
+  const ids=[...displayNumber.keys()].filter(k=>db.topics[k]&&withinTopic(k,group));
   $('categoryOptions').innerHTML=ids.map(k=>{
     const current=editing.current.includes(k);
     const selected=k===(source||recommended);

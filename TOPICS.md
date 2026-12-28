@@ -33,7 +33,7 @@ ChatGPT 云端的「机器人论文、开源项目与收藏日报」与 GitHub �
 
 在每周 Paper 或月度候选中，点「收藏」写入推荐分类，点旁边的分类名可以先选其他分类。已收藏的论文在所有视图中显示实际归档分类，悬停可查看完整路径。点「已收藏」可修改分类。多分类论文会列出所有分类，直接点要替换的分类名即可选中它，其余分类保持原样。
 
-网页按 Whole-Body Control、Motion Synthesis、Dexterous Hand、Manipulation、Locomotion、Mobile Manipulation、Legged Loco-Manipulation、Supporting Methods 的顺序连续编号。日报、Markdown 表格和工作流沿用下方的固定主题编号。网页会自动转换编号。
+网页按 Whole-Body Control、Motion Synthesis、Dexterous Hand、Manipulation、Locomotion、Supporting Methods 的顺序连续编号。Mobile Manipulation 和 Legged Loco-Manipulation 归入 Locomotion 下的两个二级分类，存储编号仍分别为 4 和 5。日报、Markdown 表格和工作流沿用下方的固定主题编号。网页会自动转换编号。
 
 网页先在当前浏览器保存修改，并立即更新各视图、左侧分类计数和「仅看未收录」结果。无需打开 GitHub 或等待网页发布。已展开的摘要在原列表中保留，已收藏论文不会随候选过期而清空。
 
