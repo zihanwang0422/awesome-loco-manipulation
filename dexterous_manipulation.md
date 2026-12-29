@@ -286,6 +286,7 @@
 | 2026 | **Gen2Dex: Learning Dexterous Manipulation from Simulation-Initialized Generated Video Demonstrations** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.24392) | — |
 | 2026 | **PlayPolicy: Dexterity from Supervised Play** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.22340) | [Project](https://play-policy.github.io)<br>[GitHub](https://github.com/play-policy/play_policy) |
 | 2026 | **Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.12470) | [Project](https://dex-one2many.github.io) |
+| 2026 | **Learning In-Hand Object Reaching to General 6D Poses** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.13761) | [Project](https://junxiaolin.github.io/poise-website/)<br>[GitHub](https://github.com/junxiaolin/Poise) |
 | 2026 | **X-Reset: Scaling Object-Centric Reinforcement Learning via Cross-Embodiment Resets** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.35715) | — |
 | 2026 | **FINGR: Learning Dexterous Hand Control for Real-World Rubik's Cube Solving** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.33973) | [Project](https://www.lyt0112.com/projects/FINGR)<br>[GitHub](https://github.com/EmptyBlueBox/FINGR) |
 | 2026 | **Assembling Two Parts in One Hand** | [arXiv 2026.09](https://www.alphaxiv.org/abs/2609.10137) | [Project](https://ltbgbird.github.io/in-hand-assembly-page/)<br>[GitHub](https://github.com/LTBGbird/in-hand-assembly) |
