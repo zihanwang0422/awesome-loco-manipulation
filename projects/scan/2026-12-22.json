@@ -110,7 +110,7 @@
   {
     "repo": "cf2750714093/RoboBridge",
     "topic": "Dex Hand",
-    "stars": 3,
+    "stars": 4,
     "createdAt": "2026-12-22T13:24:57Z",
     "date": "2026-12-22",
     "node": "R_kgDOWdWWxg",
@@ -137,7 +137,7 @@
   {
     "repo": "fiue762/AnyRUA",
     "topic": "RUA",
-    "stars": 9,
+    "stars": 10,
     "createdAt": "2026-12-22T06:56:48Z",
     "date": "2026-12-22",
     "node": "R_kgDOWc6YwA",
@@ -288,6 +288,15 @@
     "summary": "在 mjlab 中用 PPO 训练宇树 G1 发球、接球和扣球。"
   },
   {
+    "node": "R_kgDOWctb-Q",
+    "repo": "maxinewu5/smolvla-piano-rl",
+    "createdAt": "2026-12-22T03:05:57Z",
+    "date": "2026-12-22",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向Shadow Hand，用于整理和读取机器人实验数据。"
+  },
+  {
     "repo": "MiangChen/agibot-g1-ryh5-embodiment",
     "topic": "Dex Hand",
     "stars": 0,
@@ -331,6 +340,15 @@
     "date": "2026-12-22",
     "node": "R_kgDOWc1KLA",
     "summary": "将语音转换成手语姿态，再把手部动作映射到机器人关节。"
+  },
+  {
+    "node": "R_kgDOWcoNEw",
+    "repo": "parthtr9/crossemb-humanoid",
+    "createdAt": "2026-12-22T01:24:09Z",
+    "date": "2026-12-22",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
   },
   {
     "repo": "Pool2502/unitree_rl_mjlab",
@@ -425,7 +443,7 @@
   {
     "repo": "ruili3/auro-rua",
     "topic": "RUA",
-    "stars": 9,
+    "stars": 10,
     "createdAt": "2026-12-22T05:21:35Z",
     "date": "2026-12-22",
     "node": "R_kgDOWc0izQ",
@@ -443,7 +461,7 @@
   {
     "repo": "Shenzhaolong1330/dex_dual_arm_teleop",
     "topic": "Dex Hand",
-    "stars": 5,
+    "stars": 6,
     "createdAt": "2026-12-22T13:19:43Z",
     "date": "2026-12-22",
     "node": "R_kgDOWdV7rw",
@@ -515,7 +533,7 @@
   {
     "repo": "worldEngineDev/WEDex-Harness",
     "topic": "Dex Hand",
-    "stars": 15,
+    "stars": 16,
     "createdAt": "2026-12-21T17:38:27Z",
     "date": "2026-12-22",
     "node": "R_kgDOWcOWDw",

@@ -1,5 +1,14 @@
 [
   {
+    "node": "R_kgDOWja7Zw",
+    "repo": "14H034160212/chamber",
+    "createdAt": "2026-12-27T09:02:28Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
     "node": "R_kgDOWjns0w",
     "repo": "akarshgopal/remotion",
     "createdAt": "2026-12-27T12:47:44Z",
@@ -238,7 +247,7 @@
     "repo": "LogosIntelligenceLab/OpenHumaniom",
     "createdAt": "2026-12-27T12:20:23Z",
     "date": "2026-12-27",
-    "stars": 12,
+    "stars": 13,
     "topic": "Humanoid",
     "summary": "面向人形机器人，用于在基准任务上评估不同策略的表现。"
   },
@@ -382,7 +391,7 @@
     "repo": "SipingZhen/zsp-motion-viewer",
     "createdAt": "2026-12-26T16:49:18Z",
     "date": "2026-12-27",
-    "stars": 0,
+    "stars": 2,
     "topic": "Humanoid",
     "summary": "面向宇树 G1，用于训练和测试行走步态。"
   },

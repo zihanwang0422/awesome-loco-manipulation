@@ -144,6 +144,15 @@
     "summary": "让机器人智能体结合场景信息规划和执行操作。"
   },
   {
+    "node": "R_kgDOWhHtnA",
+    "repo": "hasini-m06/H2R",
+    "createdAt": "2026-12-25T08:14:45Z",
+    "date": "2026-12-25",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于通过远程输入实时控制机器人动作。"
+  },
+  {
     "repo": "hemavardhanjuvvi/g1-guard",
     "topic": "Humanoid",
     "stars": 0,
@@ -189,9 +198,18 @@
     "summary": "在 Isaac Sim 中让宇树 G1 完成温室巡检和采摘任务。"
   },
   {
+    "node": "R_kgDOWgaFyw",
+    "repo": "iselinecastel-source/Two-Wheeled-Bipedal-Robot",
+    "createdAt": "2026-12-24T16:38:47Z",
+    "date": "2026-12-25",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于研究运动中的姿态与平衡控制。"
+  },
+  {
     "repo": "Jokejoker-designer/real2dsim",
     "topic": "Humanoid",
-    "stars": 8,
+    "stars": 9,
     "createdAt": "2026-12-25T01:52:53Z",
     "date": "2026-12-25",
     "node": "R_kgDOWg1e3g",
@@ -223,6 +241,15 @@
     "date": "2026-12-25",
     "node": "R_kgDOWhTB2Q",
     "summary": "用 Arduino 控制人形机器人的头部，模拟自然转头动作。"
+  },
+  {
+    "node": "R_kgDOWg1iMw",
+    "repo": "kzahedi/POLAR",
+    "createdAt": "2026-12-25T01:54:09Z",
+    "date": "2026-12-25",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于用强化学习训练运动控制策略。"
   },
   {
     "repo": "lmmb851-design/G1-Dexterous-Grasping-Public",
@@ -454,7 +481,7 @@
     "repo": "unitreerobotics/unitree_dex5s_vision_teleop",
     "createdAt": "2026-12-25T11:40:54Z",
     "date": "2026-12-25",
-    "stars": 9,
+    "stars": 21,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于通过远程输入实时控制机器人动作。"
   },

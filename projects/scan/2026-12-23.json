@@ -209,7 +209,7 @@
   {
     "repo": "Cirquar-Tech/Rehearsal",
     "topic": "Humanoid",
-    "stars": 58,
+    "stars": 67,
     "createdAt": "2026-12-23T04:17:37Z",
     "date": "2026-12-23",
     "node": "R_kgDOWePPmQ",
@@ -349,6 +349,15 @@
     "date": "2026-12-23",
     "node": "R_kgDOWdvESA",
     "summary": "在宇树 G1 机载端闭环执行自主搬箱任务。"
+  },
+  {
+    "node": "R_kgDOWeDmFw",
+    "repo": "Henry-Sky/GripRecover",
+    "createdAt": "2026-12-23T00:26:38Z",
+    "date": "2026-12-23",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于用强化学习训练运动控制策略。"
   },
   {
     "repo": "HoangQuan23112004/G1-Unitrees-robot-move-according-to-a-random-map",
@@ -605,7 +614,7 @@
   {
     "repo": "rua-index/starRUA",
     "topic": "RUA",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-23T09:22:29Z",
     "date": "2026-12-23",
     "node": "R_kgDOWeiVIg",

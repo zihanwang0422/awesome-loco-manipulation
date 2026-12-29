@@ -74,7 +74,7 @@
   {
     "repo": "boss-server-ops/OmniRUA",
     "topic": "RUA",
-    "stars": 5,
+    "stars": 10,
     "createdAt": "2026-12-26T11:46:26Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiZ40Q",
@@ -227,7 +227,7 @@
   {
     "repo": "JayCheng113/Rehearse-4B",
     "topic": "RUA",
-    "stars": 0,
+    "stars": 2,
     "createdAt": "2026-12-26T11:55:30Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiaaXw",
@@ -515,7 +515,7 @@
   {
     "repo": "USE-jx/Tiangong-LoNG",
     "topic": "Humanoid",
-    "stars": 5,
+    "stars": 7,
     "createdAt": "2026-12-26T06:37:06Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiJcwg",
@@ -598,7 +598,7 @@
     "repo": "zk-yue/DuplexRUA",
     "createdAt": "2026-12-26T14:55:35Z",
     "date": "2026-12-26",
-    "stars": 1,
+    "stars": 2,
     "topic": "RUA",
     "summary": "面向Isaac Lab，用于通过智能体规划和执行机器人任务。"
   }

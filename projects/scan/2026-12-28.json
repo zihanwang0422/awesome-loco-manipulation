@@ -1,0 +1,479 @@
+[
+  {
+    "node": "R_kgDOWk-nbQ",
+    "repo": "121400-cheng/g1-sdk2-motion-control",
+    "createdAt": "2026-12-28T13:27:14Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于测试受推后的平衡恢复能力。"
+  },
+  {
+    "node": "R_kgDOWkeFPw",
+    "repo": "AakashBirla/MiniTRON-6",
+    "createdAt": "2026-12-28T04:58:00Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向Isaac Lab，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "node": "R_kgDOWj8x1Q",
+    "repo": "aaryadevchandra/g1-apple-harvest-ppo",
+    "createdAt": "2026-12-27T18:00:25Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于控制机械臂抓取物体并放到指定位置。"
+  },
+  {
+    "node": "R_kgDOWkXGHw",
+    "repo": "aez2227084765-gif/g1-h2-teleop",
+    "createdAt": "2026-12-28T02:37:09Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向宇树 G1，用于通过远程输入实时控制机器人动作。"
+  },
+  {
+    "node": "R_kgDOWk0dtw",
+    "repo": "anmolahmed/kura-nhrc-striker",
+    "createdAt": "2026-12-28T11:02:10Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向Booster T1，用于开发硬件驱动和底层控制固件。"
+  },
+  {
+    "node": "R_kgDOWkzGog",
+    "repo": "arthurson/matthew-xiaobai-learn-body-zh",
+    "createdAt": "2026-12-28T10:41:20Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "《智慧機器人系統》系列叢書規劃（全十卷）：機器人/AI 演算法/自動化/機電跨學科，含每章詳細提示詞。"
+  },
+  {
+    "node": "R_kgDOWkbNvA",
+    "repo": "Dominic12012006/Eva_Humanoid_Final",
+    "createdAt": "2026-12-28T04:00:11Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向ROS 2，用于规划机器人到达目标位置的移动路线。"
+  },
+  {
+    "node": "R_kgDOWkrYpw",
+    "repo": "duopeng1999/LightRUA",
+    "createdAt": "2026-12-28T08:44:15Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "基于多模态Agent与长期空间记忆的具身长程视觉语言导航系统。使用宇树As2-W机器狗，融合VLM、符号规划、单目视觉建图、LightNav等，实现自然语言指令理解、多目标长程导航、跨任务重定位、目标重访、自主返程及持续人物跟随。"
+  },
+  {
+    "node": "R_kgDOWj3Xqg",
+    "repo": "DYHAI/Q1-MimicNow-Community",
+    "createdAt": "2026-12-27T16:39:02Z",
+    "date": "2026-12-28",
+    "stars": 3,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "node": "R_kgDOWkEouw",
+    "repo": "DYHAI/t1-mimicnow-community",
+    "createdAt": "2026-12-27T20:10:56Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于跟踪和复现示范动作。"
+  },
+  {
+    "node": "R_kgDOWkg6iQ",
+    "repo": "DYHAI/Uni-MimicNow-Community",
+    "createdAt": "2026-12-28T05:52:01Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 H1，用于将人体动作映射到机器人关节。"
+  },
+  {
+    "node": "R_kgDOWkh72w",
+    "repo": "FCCLab/video-to-robot-dance",
+    "createdAt": "2026-12-28T06:09:41Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于将舞蹈动作映射到机器人关节。"
+  },
+  {
+    "node": "R_kgDOWkcYvQ",
+    "repo": "GoalImageBench/goal-image-bench",
+    "createdAt": "2026-12-28T04:24:08Z",
+    "date": "2026-12-28",
+    "stars": 1,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "node": "R_kgDOWkeW3g",
+    "repo": "hx23840/ZM-01",
+    "createdAt": "2026-12-28T05:03:27Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "node": "R_kgDOWk2mxA",
+    "repo": "IbrahimXfuego/emg-controlled-robotic-hand",
+    "createdAt": "2026-12-28T11:34:16Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于用肌电信号控制手指运动。"
+  },
+  {
+    "node": "R_kgDOWk9nFA",
+    "repo": "inematds/treine-seu-humanoide",
+    "createdAt": "2026-12-28T13:13:18Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "node": "R_kgDOWkgCfg",
+    "repo": "Inha-united-soccer/RoboCup2026-CodeRelease",
+    "createdAt": "2026-12-28T05:35:56Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向Booster K1，用于模拟机器人足球比赛中的运动和决策。"
+  },
+  {
+    "node": "R_kgDOWkRP3g",
+    "repo": "itsdanielshalom/mars-robot",
+    "createdAt": "2026-12-28T00:32:23Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWkyUYw",
+    "repo": "jason-wjs/MimicPlayground",
+    "createdAt": "2026-12-28T10:29:17Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于跟踪和复现示范动作。"
+  },
+  {
+    "node": "R_kgDOWkk-NQ",
+    "repo": "keep-ly/fast-rua-lumos-touch-r1",
+    "createdAt": "2026-12-28T07:00:39Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "本项目为fast-rua在lumos touch r1机械臂上的部署项目。"
+  },
+  {
+    "node": "R_kgDOWkxNzA",
+    "repo": "KUMAVINI/Physical-AI-for-Anyone",
+    "createdAt": "2026-12-28T10:12:40Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于跟踪和复现示范动作。"
+  },
+  {
+    "node": "R_kgDOWkueGg",
+    "repo": "Leandersteffan/Humanoid-ML-Lab",
+    "createdAt": "2026-12-28T09:31:22Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWke_iA",
+    "repo": "lms199909/oli-snowfield-conductor",
+    "createdAt": "2026-12-28T05:15:39Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "雪地机器人指挥合唱团：LimX Oli 人形机器人指挥动作、MuJoCo 仿真、视频复刻与项目文档。"
+  },
+  {
+    "node": "R_kgDOWkVxqg",
+    "repo": "lxdasrev/HexaShell",
+    "createdAt": "2026-12-28T02:10:14Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "node": "R_kgDOWk5bvQ",
+    "repo": "M1ckeey/work",
+    "createdAt": "2026-12-28T12:15:21Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于规划机器人到达目标位置的移动路线。"
+  },
+  {
+    "node": "R_kgDOWk3N7g",
+    "repo": "MasteryRobot/RUA",
+    "createdAt": "2026-12-28T11:43:09Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于规划和执行物体抓取动作。"
+  },
+  {
+    "node": "R_kgDOWko21Q",
+    "repo": "Monica309/manipulation",
+    "createdAt": "2026-12-28T08:03:59Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于将人体动作映射到机器人关节。"
+  },
+  {
+    "node": "R_kgDOWk4VUw",
+    "repo": "nidramu/carrygen",
+    "createdAt": "2026-12-28T11:59:24Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWks97A",
+    "repo": "OpenDriveLab/SoftSkill",
+    "createdAt": "2026-12-28T09:08:43Z",
+    "date": "2026-12-28",
+    "stars": 1,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于跟踪和复现示范动作。"
+  },
+  {
+    "node": "R_kgDOWk63vg",
+    "repo": "Ruyi231/piper_X-RUA",
+    "createdAt": "2026-12-28T12:35:35Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向MuJoCo，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "node": "R_kgDOWj45yQ",
+    "repo": "samiylo/robotics-sim",
+    "createdAt": "2026-12-27T17:01:33Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于测试受推后的平衡恢复能力。"
+  },
+  {
+    "node": "R_kgDOWk6WZQ",
+    "repo": "Samwise-Potato-Gamgee/griff",
+    "createdAt": "2026-12-28T12:28:12Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "node": "R_kgDOWk0cuQ",
+    "repo": "Satyajit-147/g1-blind-walking",
+    "createdAt": "2026-12-28T11:01:53Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWkc1EQ",
+    "repo": "sca7r/HX1",
+    "createdAt": "2026-12-28T04:33:12Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于训练跌倒后的起身动作。"
+  },
+  {
+    "node": "R_kgDOWkcxHQ",
+    "repo": "shutongliu-dev/RoboAReaL",
+    "createdAt": "2026-12-28T04:31:59Z",
+    "date": "2026-12-28",
+    "stars": 6,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于用强化学习训练运动控制策略。"
+  },
+  {
+    "node": "R_kgDOWkQxRA",
+    "repo": "sifeddine-mekroud13/g1-punch-slip",
+    "createdAt": "2026-12-28T00:20:51Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于通过语音与机器人交互。"
+  },
+  {
+    "node": "R_kgDOWkde-w",
+    "repo": "skywalkertzh/agent-humanoid-retargeter",
+    "createdAt": "2026-12-28T04:46:27Z",
+    "date": "2026-12-28",
+    "stars": 4,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于将人体动作映射到机器人关节。"
+  },
+  {
+    "node": "R_kgDOWk-8gg",
+    "repo": "SouthString-K/RL_Humanoid",
+    "createdAt": "2026-12-28T13:31:43Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWkoDsA",
+    "repo": "SZTU-OpenHardWare/robot_land",
+    "createdAt": "2026-12-28T07:50:53Z",
+    "date": "2026-12-28",
+    "stars": 1,
+    "topic": "Humanoid",
+    "summary": "基于 RDK 和 ROS 2 的双足机器人，支持强化学习步态控制、人脸识别和语音交互。"
+  },
+  {
+    "node": "R_kgDOWlIZvQ",
+    "repo": "TheMavel/sk2-humanoid",
+    "createdAt": "2026-12-28T15:35:08Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "node": "R_kgDOWkS6OA",
+    "repo": "Tian599/aerohand-wrist-extension",
+    "createdAt": "2026-12-28T01:09:25Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "基于 Aero Hand Open 的课程项目：五指/16 关节腱驱动灵巧手复现，新增腕部旋转驱动、定制外壳、R1 控制板、手势遥操作与期末报告（Group 01 团队项目）。"
+  },
+  {
+    "node": "R_kgDOWlIksw",
+    "repo": "tranbinhminh0112/synthetic_robotics_project_v1",
+    "createdAt": "2026-12-28T15:37:21Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于规划机器人到达目标位置的移动路线。"
+  },
+  {
+    "node": "R_kgDOWk7yOA",
+    "repo": "UNITYIIPP/xsupermimic",
+    "createdAt": "2026-12-28T12:48:22Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向Isaac Lab，用于跟踪和复现示范动作。"
+  },
+  {
+    "node": "R_kgDOWk5xwA",
+    "repo": "wangshifu72-boop/gripflip",
+    "createdAt": "2026-12-28T12:20:11Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于规划和执行物体抓取动作。"
+  },
+  {
+    "node": "R_kgDOWklzjA",
+    "repo": "wdzjl-123/pi05-rua-feeding-robot",
+    "createdAt": "2026-12-28T07:14:31Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "node": "R_kgDOWk_vwg",
+    "repo": "WhiteCodeLabbyZQF/MicroDuck-S288-OpenHardware",
+    "createdAt": "2026-12-28T13:42:09Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向Microduck，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "node": "R_kgDOWk0GNw",
+    "repo": "wxy1118/DexDiffuser_inspire12_14",
+    "createdAt": "2026-12-28T10:56:32Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于规划和执行物体抓取动作。"
+  },
+  {
+    "node": "R_kgDOWk0Kww",
+    "repo": "wxy1118/DexGraspNet-inspire-26-12-9",
+    "createdAt": "2026-12-28T10:57:36Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于规划和执行物体抓取动作。"
+  },
+  {
+    "node": "R_kgDOWkohGQ",
+    "repo": "wxyAlkl/aelos-craic-mujoco",
+    "createdAt": "2026-12-28T07:58:21Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "2025 CRAIC AELOS 开源鸿蒙版仿真 · MuJoCo 双足控制、RGB 视觉导航、17 舵机限扭和场地数据。"
+  },
+  {
+    "node": "R_kgDOWk_Q8Q",
+    "repo": "YEZQin/GraspAudit",
+    "createdAt": "2026-12-28T13:35:55Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向Shadow Hand，用于规划和执行物体抓取动作。"
+  },
+  {
+    "node": "R_kgDOWknhew",
+    "repo": "yubin0813/holoboxing-rl",
+    "createdAt": "2026-12-28T07:42:25Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于用强化学习训练运动控制策略。"
+  },
+  {
+    "node": "R_kgDOWk0iEg",
+    "repo": "zddkjmuner/DexSpin",
+    "createdAt": "2026-12-28T11:03:15Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向无极灵巧手，用于控制手指调整手中物体的朝向。"
+  },
+  {
+    "node": "R_kgDOWk_ReQ",
+    "repo": "zzzq629/microduck-workshop",
+    "createdAt": "2026-12-28T13:36:01Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "围绕 Microduck 开源双足机器人的“技能训练与仿真评估工具”。"
+  }
+]
