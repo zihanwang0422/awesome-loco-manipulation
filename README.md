@@ -131,7 +131,7 @@
 | 2024 | **Learning to Open and Traverse Doors with a Legged Manipulator** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.04882) | [GitHub](https://github.com/danisotelo/qm_door) |
 | 2024 | 🌟️ **Jacta: A Versatile Planner for Learning Dexterous and Whole-body Manipulation** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.01258) | [Project](https://jacta-manipulation.github.io/)<br>[GitHub](https://github.com/rai-opensource/jacta-manipulation) |
 | 2024 | 🌟️ **UMI on Legs: Making Manipulation Policies Mobile with Manipulation-Centric Whole-body Controllers** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.10353) | [Project](https://umi-on-legs.github.io/)<br>[GitHub](https://github.com/real-stanford/umi-on-legs) |
-| 2024 | 🌟️ **Learning Force Control for Legged Manipulation** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.01402) | [GitHub](https://github.com/Improbable-AI/learning-compliance) |
+| 2024 | 🌟️ **Learning Force Control for Legged Manipulation** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.01402) | [Project](https://tif-twirl-13.github.io/learning-compliance)<br>[GitHub](https://github.com/Improbable-AI/learning-compliance) |
 | 2024 | **Learning Visual Quadrupedal Loco-Manipulation from Demonstrations** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.20328) | [Project](https://zhengmaohe.github.io/leg-manip/) |
 | 2024 | **LocoMan: Advancing Versatile Quadrupedal Dexterity with Lightweight Loco-Manipulators** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.18197) | [Project](https://linchangyi1.github.io/LocoMan/)<br>[GitHub](https://github.com/linchangyi1/LocoMan) |
 | 2024 | 🌟️ **RoboDuet: Learning a Cooperative Policy for Whole-body Legged Loco-Manipulation** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.17367) | [Project](https://locomanip-duet.github.io/)<br>[GitHub](https://github.com/locomanip-duet/RoboDuet) |
@@ -1056,7 +1056,7 @@
 | 2024 | **gsplat: An Open-Source Library for Gaussian Splatting** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.06765) | [GitHub](https://github.com/nerfstudio-project/gsplat) |
 | 2024 | **Sapiens: Foundation for Human Vision Models** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.12569) | [GitHub](https://github.com/facebookresearch/sapiens) |
 | 2024 | **SAM 2: Segment Anything in Images and Videos** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.00714) | [Project](https://ronghanghu.com/)<br>[GitHub](https://github.com/facebookresearch/sam2) |
-| 2024 | **3D Gaussian Ray Tracing: Fast Tracing of Particle Scenes** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.07090) | [GitHub](https://github.com/nv-tlabs/3dgrut) |
+| 2024 | **3D Gaussian Ray Tracing: Fast Tracing of Particle Scenes** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.07090) | [Project](https://gaussiantracer.github.io/)<br>[GitHub](https://github.com/nv-tlabs/3dgrut) |
 | 2024 | **Point-SAM: Promptable 3D Segmentation Model for Point Clouds** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.17741) | [Project](https://point-sam.github.io)<br>[GitHub](https://github.com/zyc00/Point-SAM) |
 | 2024 | **Grounding Image Matching in 3D with MASt3R** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.09756) | [GitHub](https://github.com/naver/mast3r) |
 | 2024 | **Depth Anything V2** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.09414) | [Project](https://depth-anything-v2.github.io)<br>[GitHub](https://github.com/DepthAnything/Depth-Anything-V2) |
@@ -1126,7 +1126,7 @@
 | 2024 | **HybridFlow: A Flexible and Efficient RLHF Framework** | [arXiv 2024.09](https://www.alphaxiv.org/abs/2409.19256) | [GitHub](https://github.com/verl-project/verl) |
 | 2024 | **LongVILA: Scaling Long-Context Visual Language Models for Long Videos** | [arXiv 2024.08](https://www.alphaxiv.org/abs/2408.10188) | [GitHub](https://github.com/NVlabs/VILA) |
 | 2024 | **Theia: Distilling Diverse Vision Foundation Models for Robot Learning** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.20179) | [Project](https://theia.theaiinstitute.com/)<br>[GitHub](https://github.com/rai-opensource/theia) |
-| 2024 | **OpenRLHF: An Easy-to-use, Scalable and High-performance RLHF Framework** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.11143) | [GitHub](https://github.com/OpenRLHF/OpenRLHF) |
+| 2024 | **OpenRLHF: An Easy-to-use, Scalable and High-performance RLHF Framework** | [arXiv 2024.05](https://www.alphaxiv.org/abs/2405.11143) | [Project](https://openrlhf.readthedocs.io/en/latest/)<br>[GitHub](https://github.com/OpenRLHF/OpenRLHF) |
 | 2023 | **VILA: On Pre-training for Visual Language Models** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.07533) | [GitHub](https://github.com/NVlabs/VILA) |
 | 2023 | **Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.12966) | [GitHub](https://github.com/QwenLM/Qwen-VL) |
 | 2023 | **OpenFlamingo: An Open-Source Framework for Training Large Autoregressive Vision-Language Models** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.01390) | [GitHub](https://github.com/mlfoundations/open_flamingo) |
@@ -1250,7 +1250,7 @@
 | 2025 | **MuJoCo Playground** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.08844) | [Project](https://playground.mujoco.org)<br>[GitHub](https://github.com/google-deepmind/mujoco_playground) |
 | 2024 | **Enabling Novel Mission Operations and Interactions with ROSA: The Robot Operating System Agent** | [arXiv 2024.10](https://www.alphaxiv.org/abs/2410.06472) | [GitHub](https://github.com/nasa-jpl/rosa) |
 | 2024 | **GRUtopia: Dream General Robots in a City at Scale** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.10943) | [GitHub](https://github.com/Sage-PhysicalAI/InternUtopia) |
-| 2023 | **RoboHive: A Unified Framework for Robot Learning** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.06828) | [GitHub](https://github.com/vikashplus/robohive) |
+| 2023 | **RoboHive: A Unified Framework for Robot Learning** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.06828) | [Project](https://sites.google.com/view/robohive)<br>[GitHub](https://github.com/vikashplus/robohive) |
 | 2023 | **FluidLab: A Differentiable Environment for Benchmarking Complex Fluid Manipulation** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.02346) | [Project](https://fluidlab2023.github.io/)<br>[GitHub](https://github.com/zhouxian/FluidLab) |
 | 2023 | **Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments** | [arXiv 2023.01](https://www.alphaxiv.org/abs/2301.04195) | [Project](https://isaac-orbit.github.io)<br>[GitHub](https://github.com/isaac-sim/IsaacLab) |
 | 2022 | **MyoSuite -- A contact-rich simulation suite for musculoskeletal motor control** | [arXiv 2022.05](https://www.alphaxiv.org/abs/2205.13600) | [Project](https://www.myosuite.org)<br>[GitHub](https://github.com/MyoHub/myosuite) |

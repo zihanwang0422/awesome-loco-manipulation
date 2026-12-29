@@ -47,7 +47,7 @@
 | 2025 | **FACET: Force-Adaptive Control via Impedance Reference Tracking for Legged Robots** | [arXiv 2025.05](https://www.alphaxiv.org/abs/2505.06883) | [Project](https://facet.pages.dev/) |
 | 2025 | **SATA: Safe and Adaptive Torque-Based Locomotion Policies Inspired by Animal Learning** | [arXiv 2025.02](https://www.alphaxiv.org/abs/2502.12674) | [GitHub](https://github.com/marmotlab/SATA) |
 | 2024 | **On the Benefits of GPU Sample-Based Stochastic Predictive Controllers for Legged Locomotion** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.11383) | [GitHub](https://github.com/iit-DLSLab/Quadruped-PyMPC) |
-| 2024 | **Accelerating Model Predictive Control for Legged Robots through Distributed Optimization** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.11742) | [GitHub](https://github.com/iit-DLSLab/DWMPC) |
+| 2024 | **Accelerating Model Predictive Control for Legged Robots through Distributed Optimization** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.11742) | [Project](https://sites.google.com/view/dwmpc/home)<br>[GitHub](https://github.com/iit-DLSLab/DWMPC) |
 | 2024 | **Integrating model-based footstep planning with model-free reinforcement learning for dynamic legged locomotion** | [Paper 2024](https://ieeexplore.ieee.org/abstract/document/10801468) | [GitHub](https://github.com/hojae-io/ModelBasedFootstepPlanning-IROS2024) |
 | 2023 | **Generalized Animal Imitator: Agile Locomotion with Versatile Motion Prior** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.01408) | [Project](https://rchalyang.github.io/VIM/) |
 | 2025 | **Robust Humanoid Walking on Compliant and Uneven Terrain with Deep Reinforcement Learning** | [arXiv 2025.04](https://www.alphaxiv.org/abs/2504.13619) | [GitHub](https://github.com/rohanpsingh/LearningHumanoidWalking) |
@@ -70,18 +70,18 @@
 | 2024 | **Learning Bipedal Walking on a Quadruped Robot via Adversarial Motion Priors** | [arXiv 2024.07](https://www.alphaxiv.org/abs/2407.02282) | — |
 | 2024 | **Learning H-Infinity Locomotion Control** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.14405) | [Project](https://junfenglong.com/HINF/)<br>[GitHub](https://github.com/Sage-PhysicalAI/HIMLoco) |
 | 2024 | **DrEureka: Language Model Guided Sim-To-Real Transfer** | [arXiv 2024.06](https://www.alphaxiv.org/abs/2406.01967) | [Project](https://eureka-research.github.io/dr-eureka/)<br>[GitHub](https://github.com/eureka-research/DrEureka) |
-| 2024 | 🌟️ **Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.05695) | [GitHub](https://github.com/roboterax/humanoid-gym) |
-| 2023 | **Learning Risk-Aware Quadrupedal Locomotion using Distributional Reinforcement Learning** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.14246) | — |
+| 2024 | 🌟️ **Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer** | [arXiv 2024.04](https://www.alphaxiv.org/abs/2404.05695) | [Project](https://sites.google.com/view/humanoid-gym/)<br>[GitHub](https://github.com/roboterax/humanoid-gym) |
+| 2023 | **Learning Risk-Aware Quadrupedal Locomotion using Distributional Reinforcement Learning** | [arXiv 2023.09](https://www.alphaxiv.org/abs/2309.14246) | [Project](https://sites.google.com/leggedrobotics.com/risk-aware-locomotion) |
 | 2024 | **Symmetry Considerations for Learning Task Symmetric Robot Policies** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.04359) | — |
 | 2024 | **Dexterous Legged Locomotion in Confined 3D Spaces with Reinforcement Learning** | [arXiv 2024.03](https://www.alphaxiv.org/abs/2403.03848) | — |
-| 2023 | **Learning Agile Bipedal Motions on a Quadrupedal Robot** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.05818) | — |
-| 2024 | **FLD: Fourier Latent Dynamics for Structured Motion Representation and Learning** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.13820) | [GitHub](https://github.com/mit-biomimetics/fld) |
+| 2023 | **Learning Agile Bipedal Motions on a Quadrupedal Robot** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.05818) | [Project](https://sites.google.com/view/bipedal-motions-quadruped)<br>[GitHub](https://github.com/IrisLi17/legged_stand_dance) |
+| 2024 | **FLD: Fourier Latent Dynamics for Structured Motion Representation and Learning** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.13820) | [Project](https://sites.google.com/view/iclr2024-fld/home)<br>[GitHub](https://github.com/mit-biomimetics/fld) |
 | 2024 | **Reinforcement Learning for Blind Stair Climbing with Legged and Wheeled-Legged Robots** | [arXiv 2024.02](https://www.alphaxiv.org/abs/2402.06143) | — |
 | 2023 | 🌟️ **Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response** | [arXiv 2023.12](https://www.alphaxiv.org/abs/2312.11460) | [Project](https://junfenglong.com/HIMLoco/)<br>[GitHub](https://github.com/InternRobotics/HIMLoco)<br>[go2w](https://github.com/TrackinBIT/HIMLoco-for-Go2W) |
 | 2023 | **Real-World Humanoid Locomotion with Reinforcement Learning** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.03381) | [Project](https://learning-humanoid-locomotion.github.io) |
 | 2023 | **LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Locomotion** | [arXiv 2023.11](https://www.alphaxiv.org/abs/2311.02496) | [Project](https://loco-mujoco.readthedocs.io/en/latest/)<br>[GitHub](https://github.com/robfiras/loco-mujoco) |
-| 2023 | **Grow Your Limits: Continuous Improvement with Real-World RL for Robotic Locomotion** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.17634) | — |
-| 2023 | **Guardians as You Fall: Active Mode Transition for Safe Falling** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.04828) | [GitHub](https://github.com/ykwang20/Guardians_as_You_Fall) |
+| 2023 | **Grow Your Limits: Continuous Improvement with Real-World RL for Robotic Locomotion** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.17634) | [Project](https://sites.google.com/berkeley.edu/aprl)<br>[GitHub](https://github.com/realquantumcookie/APRL) |
+| 2023 | **Guardians as You Fall: Active Mode Transition for Safe Falling** | [arXiv 2023.10](https://www.alphaxiv.org/abs/2310.04828) | [Project](https://sites.google.com/view/guardians-as-you-fall/)<br>[GitHub](https://github.com/ykwang20/Guardians_as_You_Fall) |
 | 2023 | **Learning Robust, Agile, Natural Legged Locomotion Skills in the Wild** | [arXiv 2023.04](https://www.alphaxiv.org/abs/2304.10888) | — |
 | 2023 | **Learning Bipedal Walking for Humanoids with Current Feedback** | [arXiv 2023.03](https://www.alphaxiv.org/abs/2303.03724) | — |
 | 2023 | **Learning Multiple Gaits within Latent Space for Quadruped Robots** | [arXiv 2023.08](https://www.alphaxiv.org/abs/2308.03014) | — |
