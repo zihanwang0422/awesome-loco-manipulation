@@ -1,0 +1,74 @@
+[
+  {
+    "repo": "DavidLXu/revo3-heuristic-learning",
+    "createdAt": "2026-12-27T22:42:44Z",
+    "date": "2026-12-28",
+    "stars": 20,
+    "topic": "Dex Hand",
+    "summary": "BrainCo Revo3 21-DoF 灵巧手在 MuJoCo 中进行手内球体旋转；提供由 CMA-ES 教师蒸馏出的 103-byte、无神经网络控制器和权重；许可证标为 Other。"
+  },
+  {
+    "repo": "lean-retarget/retarget-gallery",
+    "createdAt": "2026-12-27T20:59:52Z",
+    "date": "2026-12-28",
+    "stars": 11,
+    "topic": "Dex Hand",
+    "summary": "收集并展示人类演示重定向到机器人手的案例，统一经过运动学重定向、动作重定向和仿真 RL，覆盖 Sharpa Wave、Wuji Hand 等；许可证标为 Other。"
+  },
+  {
+    "repo": "Chujie-Wang/S2Ctrl",
+    "createdAt": "2026-12-27T19:35:32Z",
+    "date": "2026-12-28",
+    "stars": 3,
+    "topic": "RUA",
+    "summary": "S²Ctrl 非阻塞式 VLA 控制的 speculative steering 实现；用异步 VLM 前瞻信号干预连续执行；MIT。"
+  },
+  {
+    "repo": "LaiLi-L/Sim2Hand",
+    "createdAt": "2026-12-27T17:54:52Z",
+    "date": "2026-12-28",
+    "stars": 2,
+    "topic": "Dex Hand",
+    "summary": "低显存采集机器人演示，在线保留输入、离线渲染训练视角，并包含 MuJoCo 采集流程；MIT。"
+  },
+  {
+    "repo": "LaiLi-L/COLORS",
+    "createdAt": "2026-12-27T19:33:40Z",
+    "date": "2026-12-28",
+    "stars": 1,
+    "topic": "Manipulation",
+    "summary": "语言引导的桌面操作 benchmark，覆盖物体属性、空间关系和动作序列；MIT。"
+  },
+  {
+    "repo": "OpenDriveLab/SoftSkill",
+    "createdAt": "2026-12-28T09:08:43Z",
+    "date": "2026-12-28",
+    "stars": 1,
+    "topic": "Dex Hand",
+    "summary": "通过软手上的真实世界在线学习提升灵巧操作可靠性；Apache-2.0。"
+  },
+  {
+    "repo": "G-know/mujoco-grasp-rl",
+    "createdAt": "2026-12-28T12:35:13Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "MuJoCo 中的抓取强化学习项目，提供 SAC、ONNX 和 sim-to-real 相关代码；MIT。"
+  },
+  {
+    "repo": "khalilchen292/humanoid-cabinet-opening",
+    "createdAt": "2026-12-28T14:56:49Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Manipulation",
+    "summary": "MuJoCo 中人形与 LEAP Hand 完成抓把手开柜门的操作示例；许可证未核实。"
+  },
+  {
+    "repo": "Hareeka/robot-manipulation-agent",
+    "createdAt": "2026-12-28T15:18:17Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "机器人操作智能体仓库；公开元数据尚不足以核实具体工具调用、任务和执行流程，保留为待复核候选。"
+  }
+]
