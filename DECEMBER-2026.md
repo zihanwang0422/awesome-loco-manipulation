@@ -1,6 +1,6 @@
 # 2026 年 12 月 · 每周 Paper
 
-共 1627 篇候选 · [网页筛选与收藏](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers&period=2026-12) · [近七天](WEEKLY.md)
+共 1701 篇候选 · [网页筛选与收藏](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers&period=2026-12) · [近七天](WEEKLY.md)
 
 包含 12 月首发、修订和期刊记录。部分论文的提交或更新早于 12 月，按 [arXiv 公告批次](https://info.arxiv.org/help/availability.html) 归档。DOI 登记日期仅代表索引时间。[回溯范围与来源](TOPICS.md#12-月回溯)
 
@@ -9,6 +9,88 @@
 
 | 日期 | 方向 | 论文 | 项目 | 代码 |
 |---|---|---|---|---|
+| 2026-12-28 更新 | Manipulation | [GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors](https://www.alphaxiv.org/abs/2611.15659) | [Project](https://minakanmi-yuki.github.io/GraSLA/) | — |
+| 2026-12-28 更新 | Manipulation | [Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning](https://www.alphaxiv.org/abs/2610.26507) | [Project](https://mint-sjtu.github.io/CTR/) | [GitHub](https://github.com/MINT-SJTU/CTR) |
+| 2026-12-28 更新 | Manipulation | [Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation](https://www.alphaxiv.org/abs/2612.33436) | [Project1](https://sii-liulab.github.io/Demo2Eval/) · [Project2](https://OpenManiHub.github.io/Demo2Eval/) | [GitHub1](https://github.com/SII-LiuLab/Demo2Eval) · [GitHub2](https://github.com/OpenManiHub/Demo2Eval) |
+| 2026-12-28 更新 | Manipulation | [Train Harder, Transfer Easier: Hidden Force-Regime Coverage in Contact-Rich Bimanual Extraction](https://www.alphaxiv.org/abs/2612.32913) | [Project1](https://force-regime.github.io/Force-Regime/) · [Project2](https://force-regime.github.io/Force-Regime) | — |
+| 2026-12-28 提交 | Manipulation | [One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering](https://www.alphaxiv.org/abs/2612.43752) | [Project](https://suchenl.github.io/ManyWorlds/) | [GitHub](https://github.com/Suchenl/ManyWorlds) |
+| 2026-12-28 提交 | Manipulation | [RIVE: Can Image Editors Learn to Act Across Worlds?](https://www.alphaxiv.org/abs/2612.43755) | — | [GitHub](https://github.com/S1inetzz/RIVE) |
+| 2026-12-28 提交 | RUA | [REGAIN: Understanding Failure Handling in Robot Foundation Models](https://www.alphaxiv.org/abs/2612.43849) | [Project](https://regain-robotics.github.io/) | — |
+| 2026-12-28 提交 | Manipulation | [SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation](https://www.alphaxiv.org/abs/2612.44077) | — | — |
+| 2026-12-28 提交 | Manipulation | [Where to Stand for Manipulation: Affordance Prediction and Feasibility-Guided Standing Refinement for Last-Meter Mobile Manipulation](https://www.alphaxiv.org/abs/2612.44096) | — | — |
+| 2026-12-28 提交 | Dex Hand | [EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid](https://www.alphaxiv.org/abs/2612.44148) | — | — |
+| 2026-12-28 提交 | Manipulation | [Real-Time Action Chunking for Relative-Action Robot Policies](https://www.alphaxiv.org/abs/2612.44153) | — | — |
+| 2026-12-28 提交 | Manipulation | [Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images](https://www.alphaxiv.org/abs/2612.44319) | — | — |
+| 2026-12-28 提交 | Dex Hand | [Paidex: Dense Interaction Caption is All You Need](https://www.alphaxiv.org/abs/2612.44304) | [Project](https://primotion-ai.github.io/Paidex/) | [GitHub](https://github.com/primotion-ai/Paidex) |
+| 2026-12-28 提交 | Dex Hand | [Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting](https://www.alphaxiv.org/abs/2612.44305) | — | — |
+| 2026-12-28 提交 | Dex Hand | [DM1-Flash: Towards Dexterous Intelligence](https://www.alphaxiv.org/abs/2612.44337) | — | [GitHub](https://github.com/dexmal/opendm) |
+| 2026-12-28 提交 | RUA | [ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation](https://www.alphaxiv.org/abs/2612.44558) | — | [GitHub](https://github.com/yaowu-ai/actbridge-robodojo-submission) |
+| 2026-12-28 提交 | RUA | [GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](https://www.alphaxiv.org/abs/2612.44628) | — | — |
+| 2026-12-28 提交 | Dex Hand | [MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents](https://www.alphaxiv.org/abs/2612.44851) | — | — |
+| 2026-12-28 提交 | Manipulation | [VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation](https://www.alphaxiv.org/abs/2612.44968) | — | — |
+| 2026-12-28 提交 | RUA | [Versal: Generalizable, Language-Steerable Control Across Every Robot](https://www.alphaxiv.org/abs/2612.44211) | [Project](https://latentversetech.com/blog/versal.html) | [GitHub1](https://github.com/LatentVerseTech/Versal) · [GitHub2](https://github.com/LatentVerseTech/VersalScope) |
+| 2026-12-28 提交 | Manipulation | [Discrete-Time Energy-Tank Gating for Variable-Stiffness and Variable-Inertia Admittance Control](https://www.alphaxiv.org/abs/2612.44872) | — | — |
+| 2026-12-28 提交 | Manipulation | [Configuration Control of Underactuated Soft Manipulators Using Discrete Elastic Rod Dynamics](https://www.alphaxiv.org/abs/2612.44085) | — | — |
+| 2026-12-28 提交 | Manipulation | [Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks](https://www.alphaxiv.org/abs/2612.44017) | — | — |
+| 2026-12-28 提交 | Manipulation | [RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI](https://www.alphaxiv.org/abs/2612.44705) | — | — |
+| 2026-12-28 提交 | Dex Hand | [HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings](https://www.alphaxiv.org/abs/2612.44630) | — | — |
+| 2026-12-28 提交 | Dex Hand | [TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose](https://www.alphaxiv.org/abs/2612.44071) | [Project](https://reaganwu.github.io/TouchOrPose) | [GitHub](https://github.com/ReaganWu/TouchOrPose) |
+| 2026-12-28 提交 | Manipulation | [RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation](https://www.alphaxiv.org/abs/2612.44596) | [Project](https://blog.yanghai.xyz/RoboNCAP-Project/) | [GitHub](https://github.com/coco401/RoboNCAP) |
+| 2026-12-28 提交 | Manipulation | [Do We Still Need Grasp Detectors? Investigating the Capabilities and Expert Overreliance of Multimodal Foundation Models](https://www.alphaxiv.org/abs/2612.44553) | — | — |
+| 2026-12-28 提交 | Manipulation | [Autonomous Guiding of Crane-Suspended Loads Using a General-Purpose Mobile Robot during Transport and Placement](https://www.alphaxiv.org/abs/2612.44533) | — | — |
+| 2026-12-28 提交 | Manipulation | [Collaborative Human-Robot Manipulation for Composite Layup Applications](https://www.alphaxiv.org/abs/2612.44311) | — | [GitHub](https://github.com/burakaksoy/deformable_manipulations) |
+| 2026-12-28 提交 | Manipulation | [Human-Guided Local Robotic Polishing via Joint Motion-Force Representation and Force-Conditioned Imitation Learning](https://www.alphaxiv.org/abs/2612.44221) | — | — |
+| 2026-12-28 提交 | Manipulation | [Progressive Motion Fluency in Imitation Learning through MPC-Accelerated Execution and Continual Learning](https://www.alphaxiv.org/abs/2612.44065) | — | — |
+| 2026-12-28 提交 | Manipulation | [Training Action-Chunked Policies for Variable Replanning Horizons](https://www.alphaxiv.org/abs/2612.43891) | — | — |
+| 2026-12-28 更新 | Manipulation | [Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining](https://www.alphaxiv.org/abs/2611.01565) | [Project](https://zhanyisun.github.io/robot-policy-learning-dynamics/) | — |
+| 2026-12-28 更新 | Manipulation | [FreqPolicy: Frequency Autoregressive Visuomotor Policy with Continuous Tokens](https://www.alphaxiv.org/abs/2506.01583) | [Project](https://freq-policy.github.io/) | [GitHub](https://github.com/4DVLab/Freqpolicy) |
+| 2026-12-28 更新 | Dex Hand | [NDPP-Grasp: Non-Differentiable Physical Plausibility Constraint-Guided Task-Oriented Dexterous Grasp Generation](https://www.alphaxiv.org/abs/2606.02432) | — | — |
+| 2026-12-28 更新 | Dex Hand | [Tacinf: A Unified Tactile Infrastructure for Robot Manipulation](https://www.alphaxiv.org/abs/2611.29240) | [Project](https://tacinf.github.io/) | — |
+| 2026-12-28 更新 | Manipulation | [Lyapunov-Guided Learning of Interpretable Policies for Human-Robot Collaboration Under Shared Safety Constraints](https://www.alphaxiv.org/abs/2609.21130) | — | — |
+| 2026-12-28 在线发表 | Manipulation | [RoboBPP: Benchmarking robotic online bin packing with physics-based simulation](https://doi.org/10.1177/02783649261511599) | [Project](https://robot-bin-packing-benchmark.github.io/) | — |
+| 2026-12-28 提交 | Humanoid | [BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence](https://www.alphaxiv.org/abs/2612.44088) | [Project](https://behavior-humanoid.stanford.edu/) | — |
+| 2026-12-28 提交 | Humanoid | [Gamma-Zero (γ₀): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation](https://www.alphaxiv.org/abs/2612.44265) | [Project](https://gamma0-robotics.github.io) | [GitHub](https://github.com/Gamma-Robot/Gamma-Zero) |
+| 2026-12-28 提交 | Humanoid | [Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation](https://www.alphaxiv.org/abs/2612.44425) | [Project](https://hi-am.github.io) | — |
+| 2026-12-28 提交 | Humanoid | [Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation](https://www.alphaxiv.org/abs/2612.44446) | [Project](https://humanoid-fdm.github.io) | — |
+| 2026-12-28 提交 | Humanoid | [XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation](https://www.alphaxiv.org/abs/2612.44350) | — | — |
+| 2026-12-28 提交 | Humanoid | [HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation](https://www.alphaxiv.org/abs/2612.44790) | — | [GitHub](https://github.com/Noetix-Robotics/HERON-E0) |
+| 2026-12-28 提交 | Humanoid | [PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition](https://www.alphaxiv.org/abs/2612.44993) | [Project](https://yoontaecho.github.io/pact/) | — |
+| 2026-12-28 提交 | Humanoid | [Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion](https://www.alphaxiv.org/abs/2612.45000) | [Project](https://biham2027.github.io/) | — |
+| 2026-12-28 提交 | Humanoid | [PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis](https://www.alphaxiv.org/abs/2612.44575) | — | — |
+| 2026-12-28 提交 | Humanoid | [A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users](https://www.alphaxiv.org/abs/2612.44241) | [Project](https://eth-pbl.github.io/quadruped-guide-robot/) | [GitHub](https://github.com/ETH-PBL/quadruped-guide-robot) |
+| 2026-12-28 提交 | Humanoid | [Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence](https://www.alphaxiv.org/abs/2612.44398) | [Project](https://www.genmo.ai/blog/mochi2) | — |
+| 2026-12-28 提交 | Humanoid | [Slope-Aware Resistive Force Theory for Learning Quadruped Locomotion on Loose Granular Slopes](https://www.alphaxiv.org/abs/2612.43811) | — | — |
+| 2026-12-28 更新 | Humanoid | [CompliantBot: Learning Whole-Body Compliance across Task Interfaces for Humanoid Control](https://www.alphaxiv.org/abs/2611.01748) | — | — |
+| 2026-12-27 更新 | Humanoid | [SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection](https://www.alphaxiv.org/abs/2612.21978) | [Project](https://zhaw-ema.github.io/soloxr-page/) | — |
+| 2026-12-27 更新 | RUA | [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](https://www.alphaxiv.org/abs/2612.26417) | [Project](https://x2robot.com/pages/xr-harness) | [GitHub](https://github.com/X-Square-Robot/xr-harness) |
+| 2026-12-27 更新 | Dex Hand | [AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills](https://www.alphaxiv.org/abs/2612.37328) | [Project](https://nus-lins-lab.github.io/AgenDexGraspWeb/) | — |
+| 2026-12-27 提交 | RUA | [SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](https://www.alphaxiv.org/abs/2612.43622) | — | — |
+| 2026-12-27 提交 | RUA | [E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents](https://www.alphaxiv.org/abs/2612.43366) | [Project](https://e5prit.github.io) | — |
+| 2026-12-27 提交 | RUA | [Feedback-Aware Task Grounding for Embodied Robots under Incomplete Human Guidance](https://www.alphaxiv.org/abs/2612.43354) | — | — |
+| 2026-12-27 提交 | RUA | [RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://www.alphaxiv.org/abs/2612.43061) | [Project](https://RUA-RSI.github.io) | — |
+| 2026-12-27 提交 | RUA | [MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents](https://www.alphaxiv.org/abs/2612.43021) | [Project](https://humyushi.github.io/MidRobo/) | [GitHub](https://github.com/HumyuShi/MidRobo) |
+| 2026-12-27 提交 | RUA | [CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object](https://www.alphaxiv.org/abs/2612.42946) | — | [GitHub](https://github.com/sunnyraj10411/CRANE) |
+| 2026-12-27 提交 | Manipulation | [Which Object Comes First? How Vision-Language Models Follow Action Order in Robot Instructions](https://www.alphaxiv.org/abs/2612.43446) | — | — |
+| 2026-12-27 提交 | Manipulation | [What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators](https://www.alphaxiv.org/abs/2612.43010) | [Project](https://brsrikrishna.github.io/HRI2027) | — |
+| 2026-12-27 提交 | Manipulation | [TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction](https://www.alphaxiv.org/abs/2612.42928) | [Project](https://spatialagentlab.github.io/TACER/) | — |
+| 2026-12-27 提交 | Manipulation | [Value Sim-to-Real: Simulation Values for Efficient Real-World RL](https://www.alphaxiv.org/abs/2612.43279) | [Project](https://value-sim2real.github.io) | — |
+| 2026-12-27 提交 | Manipulation | [Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics](https://www.alphaxiv.org/abs/2612.42910) | — | — |
+| 2026-12-27 提交 | Dex Hand | [DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling](https://www.alphaxiv.org/abs/2612.43260) | [Project](https://hybdxxw.github.io/DexTacMimic/) | — |
+| 2026-12-27 更新 | Manipulation | [ContactKernels: Adaptive Proposals using Geometry-Conditioned Wrenches for Contact-Rich Manipulation](https://www.alphaxiv.org/abs/2610.23887) | — | — |
+| 2026-12-27 更新 | Dex Hand | [Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice](https://www.alphaxiv.org/abs/2412.10694) | — | — |
+| 2026-12-27 更新 | Dex Hand | [BayesContact: Uncertain Pose Estimation via Visuo-Tactile Proposals and Simulation-based Inference](https://www.alphaxiv.org/abs/2607.16123) | — | — |
+| 2026-12-27 更新 | Dex Hand | [ViTaS: Visual Tactile Soft Fusion Contrastive Learning for Visuomotor Learning](https://www.alphaxiv.org/abs/2602.11643) | [Project](https://skyrainwind.github.io/ViTaS/index.html) | — |
+| 2026-12-27 更新 | Manipulation | [ManiLong-Shot: Interaction-Aware One-Shot Imitation Learning for Long-Horizon Manipulation](https://www.alphaxiv.org/abs/2512.16302) | — | — |
+| 2026-12-27 更新 | Manipulation | [STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization](https://www.alphaxiv.org/abs/2506.03863) | — | [GitHub](https://github.com/iLearn-Lab/ICML-STAR) |
+| 2026-12-27 更新 | Manipulation | [Bilinear Flow Policy: Distributional Extrapolation for Goal-Conditioned Visuomotor Imitation](https://www.alphaxiv.org/abs/2610.05765) | [Project](https://bilinearflow.netlify.app/) | — |
+| 2026-12-27 更新 | Dex Hand | [AlloTele: Control Authority Allocation for Robotic Teleoperation](https://www.alphaxiv.org/abs/2502.09960) | — | — |
+| 2026-12-27 更新 | Manipulation | [V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors](https://www.alphaxiv.org/abs/2603.18811) | [Project](https://jia-handsome.github.io/v-Dreamer/) | — |
+| 2026-12-27 更新 | RUA | [ConceptBot: Knowledge-Graph-Grounded Commonsense for Task Decomposition in LLM Robot Planning](https://www.alphaxiv.org/abs/2509.00570) | [Project](https://alessandro-leanza.github.io/projects/conceptbot/) | [GitHub](https://github.com/alessandro-leanza/ConceptBot) |
+| 2026-12-27 提交 | Humanoid | [VGN: Value-Guided Navigation from RGB for Robot Motion Planning](https://www.alphaxiv.org/abs/2612.43132) | [Project](https://masrur02.github.io/VGN-ProjectPage/) | [GitHub](https://github.com/Masrur02/VGN) |
+| 2026-12-27 提交 | Humanoid | [Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies](https://www.alphaxiv.org/abs/2612.43538) | — | — |
+| 2026-12-27 提交 | Humanoid | [The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots](https://www.alphaxiv.org/abs/2612.43528) | [Project](https://seochan99.github.io/RobotEtiquette/) | [GitHub](https://github.com/seochan99/RobotEtiquette) |
+| 2026-12-27 提交 | Humanoid | [Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots](https://www.alphaxiv.org/abs/2612.43096) | — | — |
+| 2026-12-27 提交 | Humanoid | [TurnMimic: Preserving Hand Trajectories During Humanoid Turns](https://www.alphaxiv.org/abs/2612.43292) | — | — |
 | 2026-12-26 | Manipulation | [DepLoom: Choosing Two Cached Depth Tiles for Deadline-Constrained Transfers](https://github.com/Sheldon2233/DepLoom/blob/main/paper/DepLoom.pdf) | — | [GitHub](https://github.com/Sheldon2233/DepLoom) |
 | 2026-12-26 | Manipulation | [Structured Variational Message Passing for Online Identification and Uncertainty-Aware Control](https://github.com/albertpod/variational-dynamics/blob/main/paper/main.pdf) | [Project](https://albertpod.github.io/variational-dynamics/) | [GitHub](https://github.com/albertpod/variational-dynamics) |
 | 2026-12-26 | Manipulation | [Grounding and Communication Effort in Human-Robot Collaboration: The Influence of Robot Response Strategies](https://doi.org/10.1145/3875572) | — | — |
@@ -149,7 +231,6 @@
 | 2026-12-23 公告 | Manipulation | [PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction](https://www.alphaxiv.org/abs/2612.37531) | [Project](https://hea1or.github.io/PER/) | [GitHub](https://github.com/HEA1OR/PER) |
 | 2026-12-23 公告 | Manipulation | [Roll-JEPA: Compressing the World Without Losing Control](https://www.alphaxiv.org/abs/2612.37438) | [Project](https://teee000.github.io/Roll-JEPA/) | [GitHub](https://github.com/teee000/Roll-JEPA) |
 | 2026-12-23 提交 | Manipulation | [CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy](https://www.alphaxiv.org/abs/2612.37408) | [Project](https://beileicui.github.io/CARE3R/) | [GitHub](https://github.com/BeileiCui/CARE3R) |
-| 2026-12-23 公告 | Dex Hand | [AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills](https://www.alphaxiv.org/abs/2612.37328) | — | — |
 | 2026-12-23 公告 | Manipulation | [Ego4Wrist: What the Wrist Sees from Egocentric Videos](https://www.alphaxiv.org/abs/2612.37306) | [Project](https://ego4wrist.github.io) | — |
 | 2026-12-23 公告 | RUA | [Agentic Robotic Ultrasound with an LLM Coding Agent](https://www.alphaxiv.org/abs/2612.37225) | — | — |
 | 2026-12-23 公告 | Manipulation | [Physical intelligence through interaction and unified belief-grounded reasoning](https://www.alphaxiv.org/abs/2612.37187) | — | — |
@@ -270,7 +351,6 @@
 | 2026-12-22 公告 | Humanoid | [A Crane-Suspended Endpoint Robot for Stabilized Bimanual Physical Interaction](https://www.alphaxiv.org/abs/2612.33612) | — | — |
 | 2026-12-22 公告 | RUA | [Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation](https://www.alphaxiv.org/abs/2612.33569) | [Project](https://ys-imtech.github.io/projects/EmbodiedStudio/) | [GitHub](https://github.com/YS-IMTech/EmbodiedStudio) |
 | 2026-12-22 公告 | Manipulation | [Teleoperate What You See through Everyday Screens for Robot Manipulators](https://www.alphaxiv.org/abs/2612.33465) | — | — |
-| 2026-12-22 公告 | Manipulation | [Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation](https://www.alphaxiv.org/abs/2612.33436) | [Project](https://sii-liulab.github.io/Demo2Eval/) | [GitHub](https://github.com/SII-LiuLab/Demo2Eval) |
 | 2026-12-22 公告 | Humanoid | [Lagrange: Topology-Aware Compilation and Adaptive Contact-Pool Isolation for Heterogeneous GPU Robot Learning](https://www.alphaxiv.org/abs/2612.33284) | — | [GitHub](https://github.com/PoirotJin/Lagrange) |
 | 2026-12-22 公告 | Humanoid | [RITE: Reference Interrupts for Time-Critical Evasion in Humanoids](https://www.alphaxiv.org/abs/2612.33269) | — | — |
 | 2026-12-22 公告 | Humanoid | [Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation](https://www.alphaxiv.org/abs/2612.33252) | [Project](https://gepetto.github.io/robot-motion/certified-sysid/) | — |
@@ -278,7 +358,6 @@
 | 2026-12-22 公告 | Manipulation | [Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot](https://www.alphaxiv.org/abs/2612.33169) | — | — |
 | 2026-12-22 公告 | Manipulation | [CLEAR: Combining Scene Changes and Action Trajectories for Robot Control](https://www.alphaxiv.org/abs/2612.33052) | — | [GitHub](https://github.com/Jason2Wang07/CLEAR) |
 | 2026-12-22 公告 | RUA | [Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding](https://www.alphaxiv.org/abs/2612.32974) | — | — |
-| 2026-12-22 公告 | Manipulation | [Train Harder, Transfer Easier: Hidden Force-Regime Coverage in Contact-Rich Bimanual Extraction](https://www.alphaxiv.org/abs/2612.32913) | [Project](https://force-regime.github.io/Force-Regime/) | — |
 | 2026-12-22 公告 | Manipulation | [Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation](https://www.alphaxiv.org/abs/2612.32909) | [Project](https://think-slow-act-fast.github.io) | — |
 | 2026-12-22 公告 | RUA | [InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use](https://www.alphaxiv.org/abs/2612.32891) | — | — |
 | 2026-12-22 公告 | Humanoid | [Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation](https://www.alphaxiv.org/abs/2612.32859) | — | — |
@@ -454,7 +533,6 @@
 | 2026-12-19 提交 | Humanoid | [What goals are ahead? Kerl: Kernel Mean Embedding to scale RL](https://www.alphaxiv.org/abs/2612.31531) | [Project](https://simple-robotics.github.io/publications/kerl/) | [GitHub](https://github.com/Simple-Robotics/kerl) |
 | 2026-12-19 提交 | Manipulation | [Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts](https://www.alphaxiv.org/abs/2612.31204) | [Project](https://contact-co.github.io) | — |
 | 2026-12-19 更新 | Dex Hand | [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://www.alphaxiv.org/abs/2612.29351) | — | — |
-| 2026-12-19 更新 | Manipulation | [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](https://www.alphaxiv.org/abs/2612.26417) | [Project](https://x2robot.com/pages/xr-harness) | [GitHub](https://github.com/X-Square-Robot/xr-harness) |
 | 2026-12-19 更新 | Manipulation | [Perception First or Language First? A Sample-Complexity Theory of Visually Grounded Language Learning](https://www.alphaxiv.org/abs/2612.25935) | — | — |
 | 2026-12-19 更新 | Humanoid | [SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients](https://www.alphaxiv.org/abs/2612.18505) | — | — |
 | 2026-12-19 更新 | RUA | [R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](https://www.alphaxiv.org/abs/2612.11024) | — | — |
@@ -490,7 +568,6 @@
 | 2026-12-18 更新 | Humanoid | [EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming](https://www.alphaxiv.org/abs/2611.16728) | [Project](https://egox-dream.github.io/) | [GitHub](https://github.com/egox-dream/egox) |
 | 2026-12-18 更新 | RUA | [Diagnosis-Guided Adaptive Recovery for Robot-Use Agents](https://www.alphaxiv.org/abs/2611.04226) | [Project](https://akonluse.github.io/diagnosis-guided-adaptive-recovery-website/) | — |
 | 2026-12-18 更新 | RUA | [CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic](https://www.alphaxiv.org/abs/2610.40799) | — | [GitHub](https://github.com/waltstephen/CaPtain) |
-| 2026-12-18 更新 | Manipulation | [Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning](https://www.alphaxiv.org/abs/2610.26507) | [Project](https://mint-sjtu.github.io/CTR/) | [GitHub](https://github.com/MINT-SJTU/CTR) |
 | 2026-12-18 更新 | RUA | [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://www.alphaxiv.org/abs/2610.23479) | — | [GitHub](https://github.com/HexaFuture/HexaShell) |
 | 2026-12-18 更新 | Manipulation | [Task-Prototype Guided Flow Matching for Few-Shot Generalization in Vision-Language Robot Manipulation](https://www.alphaxiv.org/abs/2609.27780) | — | — |
 | 2026-12-18 更新 | Humanoid | [HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments](https://www.alphaxiv.org/abs/2609.25363) | [Project](https://toannguyen1904.github.io/HOTICE/index.html) | — |
@@ -629,7 +706,6 @@
 | 2026-12-16 更新 | Humanoid | [HoloBrain-0.5 Technical Report](https://www.alphaxiv.org/abs/2611.34449) | — | — |
 | 2026-12-16 更新 | RUA | [SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents](https://www.alphaxiv.org/abs/2611.33915) | [Project](https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/) | [GitHub](https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation) |
 | 2026-12-16 更新 | RUA | [Generalizing Robot-Use Agents via Multi-Teacher On-Policy Distillation](https://www.alphaxiv.org/abs/2611.30997) | — | — |
-| 2026-12-16 更新 | Manipulation | [GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors](https://www.alphaxiv.org/abs/2611.15659) | — | — |
 | 2026-12-16 更新 | RUA | [EMHO: EMbodied Agent Harness Optimization via Experience Traces](https://www.alphaxiv.org/abs/2610.08432) | [Project](https://hyunjung00.github.io/emho/) | — |
 | 2026-12-16 更新 | Humanoid | [WBI-Arena: Benchmarking Humanoid Whole-Body Intelligence in Physical Interaction](https://www.alphaxiv.org/abs/2607.06052) | — | — |
 | 2026-12-16 更新 | Humanoid | [MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens](https://www.alphaxiv.org/abs/2606.20705) | — | — |
@@ -752,7 +828,6 @@
 | 2026-12-14 提交 | Manipulation | [SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning](https://www.alphaxiv.org/abs/2612.22048) | — | [GitHub](https://github.com/aysukaplan/SumDiff) |
 | 2026-12-14 提交 | Manipulation | [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](https://www.alphaxiv.org/abs/2612.22023) | — | — |
 | 2026-12-14 提交 | Manipulation | [FunFrame: Function-Centric Role Frames for Embodied Interaction](https://www.alphaxiv.org/abs/2612.21997) | — | — |
-| 2026-12-14 提交 | Humanoid | [SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection](https://www.alphaxiv.org/abs/2612.21978) | — | — |
 | 2026-12-14 提交 | Manipulation | [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://www.alphaxiv.org/abs/2612.21930) | — | — |
 | 2026-12-14 提交 | Manipulation | [Antaedon - React Like a Human, Act One Step at a Time - From Next-Token Prediction to Closed-Loop Robot Manipulation](https://www.alphaxiv.org/abs/2612.21894) | — | — |
 | 2026-12-14 提交 | RUA | [Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents](https://www.alphaxiv.org/abs/2612.21840) | — | — |
@@ -1025,7 +1100,6 @@
 | 2026-12-10 DOI 登记 | Manipulation | [AEA: Alleviating Execution Ambiguity Through Dual-Timescale Visual Memory for Robotic Manipulation](https://doi.org/10.1109/lra.2026.3762824) | — | — |
 | 2026-12-10 DOI 登记 | Manipulation | [TriPer: Active Perception for Robotic Manipulation via Trifunctional and Persistent Scene Modeling](https://doi.org/10.1109/lra.2026.3761216) | — | — |
 | 2026-12-10 DOI 登记 | Manipulation | [Design and Experimental Validation of an Adaptive Motion Control Framework for Underwater Manipulator Grasping](https://doi.org/10.1109/lra.2026.3761660) | — | — |
-| 2026-12-10 DOI 登记 | Manipulation | [V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis Via Video Generation Priors](https://doi.org/10.1109/lra.2026.3762843) | — | — |
 | 2026-12-10 DOI 登记 | Manipulation | [IRIS: Inverse Dynamics From Random Exploration With Eye-in-Hand Sensing](https://doi.org/10.1109/lra.2026.3761646) | — | — |
 | 2026-12-09 提交 | Manipulation | [Contact Mechanics of Highly Deformable and Dynamic Robots via Strain-Based Modeling](https://www.alphaxiv.org/abs/2612.15202) | [Project](https://gvsrobotics.github.io/sorosimpp/) | [GitHub](https://github.com/GVSRobotics/sorosimpp) |
 | 2026-12-09 提交 | Humanoid | [AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots](https://www.alphaxiv.org/abs/2612.15111) | — | [GitHub](https://github.com/Algoryx/agxcave) |
