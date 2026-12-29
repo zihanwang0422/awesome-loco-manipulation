@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "LogosIntelligenceLab/Humaniom-WBC",
+    "createdAt": "2026-12-27T17:19:19Z",
+    "date": "2026-12-28",
+    "stars": 8,
+    "topic": "Humanoid",
+    "summary": "在 MuJoCo Warp 中训练 Unitree G1、R1、H2 的全身运动跟踪控制器，支持 PPO、SuperMimic、ONNX 导出和 MuJoCo 闭环评估；Apache-2.0。"
+  },
+  {
+    "repo": "LogosIntelligenceLab/Sim2real-Workbench",
+    "createdAt": "2026-12-27T17:25:31Z",
+    "date": "2026-12-28",
+    "stars": 5,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人的全身遥操作、仿真和数据采集工作台；支持把遥操作流程接入仿真与实机部署；Apache-2.0。"
+  },
+  {
+    "repo": "humanoid-fdm/humanoid-fdm",
+    "createdAt": "2026-12-28T07:30:46Z",
+    "date": "2026-12-28",
+    "stars": 7,
+    "topic": "Humanoid",
+    "summary": "仓库简介和许可证尚未核实，名称指向人形机器人前向动力学实现，保留为待复核候选。"
+  },
+  {
+    "repo": "skywalkertzh/agent-humanoid-retargeter",
+    "createdAt": "2026-12-28T04:46:27Z",
+    "date": "2026-12-28",
+    "stars": 4,
+    "topic": "Humanoid",
+    "summary": "纯代码、无神经网络的人形动作重定向工具，把 LAFAN1 BVH 动作映射到 Unitree G1；MIT。"
+  },
+  {
+    "repo": "Samwise-Potato-Gamgee/griff",
+    "createdAt": "2026-12-28T12:28:12Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "Unitree G1 抓取放置仿真项目，包含 Isaac Lab PPO teacher-student、YOLO 感知、ROS 2 C++ ONNX runtime 和鲁棒性基准；许可证未核实。"
+  },
+  {
+    "repo": "SouthString-K/RL_Humanoid",
+    "createdAt": "2026-12-28T13:31:43Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "Unitree G1 13-DoF 盲行走 RL 项目，含 Isaac Lab 训练代码和 MuJoCo 部署；Apache-2.0。"
+  },
+  {
+    "repo": "khalilchen292/humanoid-cabinet-opening",
+    "createdAt": "2026-12-28T14:56:49Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "MuJoCo 中 DR02 Pro 人形使用 LEAP Hand 抓住把手并拉开柜门的示例；许可证未核实。"
+  }
+]
