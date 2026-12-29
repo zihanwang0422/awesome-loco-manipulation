@@ -221,6 +221,13 @@ def paper_index(rows, tables):
     for row in sorted(rows,key=lambda r:r["date"]):
         if excluded(row['title'],identity(row),row['section']):
             continue
+        # A publisher may advertise an HTTP-only project site. Never expose it
+        # or guess that HTTPS works. The required paper URL stays strict.
+        projects = row.get('projects', [])
+        secure = [url for url in projects if not url.lower().startswith('http://')]
+        if len(secure) != len(projects):
+            print('Ignoring HTTP project link for', identity(row))
+            row = dict(row, projects=secure)
         check(row)
         if row["section"] not in tables:
             raise ValueError("Unknown section "+row["section"])

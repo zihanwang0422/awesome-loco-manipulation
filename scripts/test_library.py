@@ -65,6 +65,15 @@ class TestLibrary(unittest.TestCase):
             with self.assertRaises(ValueError):
                 library.merge(self.files,[dict(self.record,**change)])
 
+    def test_optional_http_project_does_not_block_publication(self):
+        tables,_=library.curated(self.files)
+        record=dict(self.record,projects=['http://example.com/', 'https://example.org/'])
+        paper,=library.paper_index([record],tables)
+        self.assertEqual(paper['projects'],['https://example.org/'])
+        self.assertEqual(len(record['projects']),2)
+        with self.assertRaises(ValueError):
+            library.paper_index([dict(record,paper='http://example.org/paper')],tables)
+
     def test_week_boundaries(self):
         from datetime import date
         end=date(2026,12,26)
