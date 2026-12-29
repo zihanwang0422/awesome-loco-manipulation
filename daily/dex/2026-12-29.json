@@ -1,0 +1,169 @@
+[
+  {
+    "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+    "paper": "https://www.alphaxiv.org/abs/2612.43752",
+    "github": [],
+    "projects": [],
+    "section": "1.2.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "RIVE: Can Image Editors Learn to Act Across Worlds?",
+    "paper": "https://www.alphaxiv.org/abs/2612.43755",
+    "github": [],
+    "projects": [],
+    "section": "1.6",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "REGAIN: Understanding Failure Handling in Robot Foundation Models",
+    "paper": "https://www.alphaxiv.org/abs/2612.43849",
+    "github": [],
+    "projects": [],
+    "section": "1.2.1",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44077",
+    "github": [],
+    "projects": [],
+    "section": "1.2.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "Where to Stand for Manipulation: Affordance Prediction and Feasibility-Guided Standing Refinement for Last-Meter Mobile Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44096",
+    "github": [],
+    "projects": [],
+    "section": "4",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid",
+    "paper": "https://www.alphaxiv.org/abs/2612.44148",
+    "github": [],
+    "projects": [],
+    "section": "2.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "Real-Time Action Chunking for Relative-Action Robot Policies",
+    "paper": "https://www.alphaxiv.org/abs/2612.44153",
+    "github": [],
+    "projects": [],
+    "section": "1.4",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images",
+    "paper": "https://www.alphaxiv.org/abs/2612.44319",
+    "github": [],
+    "projects": [],
+    "section": "1.5.2",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "Paidex: Dense Interaction Caption is All You Need",
+    "paper": "https://www.alphaxiv.org/abs/2612.44304",
+    "github": [],
+    "projects": [],
+    "section": "2.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting",
+    "paper": "https://www.alphaxiv.org/abs/2612.44305",
+    "github": [],
+    "projects": [],
+    "section": "2.2",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "DM1-Flash: Towards Dexterous Intelligence",
+    "paper": "https://www.alphaxiv.org/abs/2612.44337",
+    "github": [],
+    "projects": [],
+    "section": "2.5",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44558",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.44628",
+    "github": [
+      "https://github.com/Peng-Cui-2003/Safe-Anchored-Relocation"
+    ],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
+    "paper": "https://www.alphaxiv.org/abs/2612.44851",
+    "github": [],
+    "projects": [],
+    "section": "2.6.1",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44968",
+    "github": [],
+    "projects": [],
+    "section": "1.5.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  }
+]
