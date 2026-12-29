@@ -1,0 +1,94 @@
+[
+  {
+    "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence",
+    "paper": "https://www.alphaxiv.org/abs/2612.44088",
+    "github": [],
+    "projects": [
+      "http://behavior-humanoid.stanford.edu/"
+    ],
+    "section": "6.6",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Gamma-Zero (γ₀): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44265",
+    "github": [
+      "https://github.com/Gamma-Robot/Gamma-Zero"
+    ],
+    "projects": [],
+    "section": "6.2.6",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44425",
+    "github": [],
+    "projects": [],
+    "section": "6.2.6",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44446",
+    "github": [],
+    "projects": [],
+    "section": "3.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44350",
+    "github": [],
+    "projects": [],
+    "section": "6.2.5",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44790",
+    "github": [],
+    "projects": [],
+    "section": "6.2.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition",
+    "paper": "https://www.alphaxiv.org/abs/2612.44993",
+    "github": [],
+    "projects": [],
+    "section": "6.3.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
+    "paper": "https://www.alphaxiv.org/abs/2612.45000",
+    "github": [],
+    "projects": [],
+    "section": "3.1",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Humanoid",
+    "kind": "New"
+  }
+]
