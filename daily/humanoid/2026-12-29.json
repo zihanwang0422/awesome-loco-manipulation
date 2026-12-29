@@ -10,7 +10,8 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Humanoid",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Gamma-Zero (γ₀): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
@@ -18,34 +19,43 @@
     "github": [
       "https://github.com/Gamma-Robot/Gamma-Zero"
     ],
-    "projects": [],
+    "projects": [
+      "https://gamma0-robotics.github.io"
+    ],
     "section": "6.2.6",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Humanoid",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.44425",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://hi-am.github.io"
+    ],
     "section": "6.2.6",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Humanoid",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation",
     "paper": "https://www.alphaxiv.org/abs/2612.44446",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://humanoid-fdm.github.io"
+    ],
     "section": "3.3",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Humanoid",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation",
@@ -56,39 +66,115 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Humanoid",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.44790",
-    "github": [],
+    "github": [
+      "https://github.com/Noetix-Robotics/HERON-E0"
+    ],
     "projects": [],
     "section": "6.2.3",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Humanoid",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition",
     "paper": "https://www.alphaxiv.org/abs/2612.44993",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://yoontaecho.github.io/pact/"
+    ],
     "section": "6.3.3",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Humanoid",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
     "paper": "https://www.alphaxiv.org/abs/2612.45000",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://biham2027.github.io/"
+    ],
     "section": "3.1",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Humanoid",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
+  },
+  {
+    "title": "PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis",
+    "paper": "https://www.alphaxiv.org/abs/2612.44575",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "6.5.1",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users",
+    "paper": "https://www.alphaxiv.org/abs/2612.44241",
+    "projects": [
+      "https://eth-pbl.github.io/quadruped-guide-robot/"
+    ],
+    "github": [
+      "https://github.com/ETH-PBL/quadruped-guide-robot"
+    ],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "3.3",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence",
+    "paper": "https://www.alphaxiv.org/abs/2612.44398",
+    "projects": [
+      "https://www.genmo.ai/blog/mochi2"
+    ],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "6.2.6",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "Slope-Aware Resistive Force Theory for Learning Quadruped Locomotion on Loose Granular Slopes",
+    "paper": "https://www.alphaxiv.org/abs/2612.43811",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "3.5",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "CompliantBot: Learning Whole-Body Compliance across Task Interfaces for Humanoid Control",
+    "paper": "https://www.alphaxiv.org/abs/2611.01748",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-11",
+    "kind": "Replacement",
+    "section": "6.2.4",
+    "topic": "Humanoid",
+    "basis": "更新"
   }
 ]

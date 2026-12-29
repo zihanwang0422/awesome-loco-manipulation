@@ -1,0 +1,714 @@
+[
+  {
+    "repo": "ColinYu1/omnitactune-sim",
+    "createdAt": "2026-12-27T10:00:29Z",
+    "date": "2026-12-27",
+    "stars": 2,
+    "summary": "在冻结视觉策略的基础上学习触觉残差控制，用于仿真插销装配。",
+    "topic": "Dex Hand"
+  },
+  {
+    "repo": "sige0002/jointprobe",
+    "createdAt": "2026-12-27T15:29:12Z",
+    "date": "2026-12-27",
+    "stars": 1,
+    "summary": "通过关节运动测试定位 URDF 转 MuJoCo 模型时出现的关节顺序和手部位置误差。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "m-wzx-crypto/STRIDAWN",
+    "createdAt": "2026-12-27T15:06:43Z",
+    "date": "2026-12-27",
+    "stars": 1,
+    "summary": "面向宇树 Go2 的本地运动控制工作台，集成 MuJoCo 和控制器搜索。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "peeyushkumarmisra/Physics-Aware-VLM-Packing",
+    "createdAt": "2026-12-27T12:03:40Z",
+    "date": "2026-12-27",
+    "stars": 1,
+    "summary": "用 Gemini 规划购物物品的装箱顺序，逐步进行物理检查后由 UR5e 执行摆放。",
+    "topic": "RUA"
+  },
+  {
+    "repo": "iLearn-Lab/ICML-STAR",
+    "stars": 1,
+    "topic": "Manipulation",
+    "createdAt": "2026-12-27T11:22:36Z",
+    "date": "2026-12-27",
+    "summary": "提供 STAR 的机器人技能抽象实现，附 MetaWorld 数据生成和评测脚本。"
+  },
+  {
+    "repo": "mbrq13/LiteWorld",
+    "createdAt": "2026-12-27T01:41:56Z",
+    "date": "2026-12-27",
+    "stars": 1,
+    "summary": "在 MuJoCo 中对固定的 Go2 行走策略做短时干预，比较扰动后的恢复表现。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "abdumutalipabay0/what-moved",
+    "createdAt": "2026-12-26T17:27:40Z",
+    "date": "2026-12-27",
+    "stars": 1,
+    "summary": "检查相机是否发生位移，帮助排查机器人策略在部署时失效的原因。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "MANIPULATOR-PROJECTS/Dobot_magician_color-sorting",
+    "createdAt": "2026-12-26T16:13:36Z",
+    "date": "2026-12-27",
+    "stars": 1,
+    "summary": "提供 Dobot Magician 按颜色分拣物体的实现与测试脚本。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "AnKu-02/Active-Diagnosis-and-Decision-Aware-Recovery-for-Robotic-Manipulation",
+    "createdAt": "2026-12-27T15:52:07Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "为机械臂操作故障采集 ROS 轨迹和诊断证据，支持评估恢复决策。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "medhansh2808/cleo-yam",
+    "createdAt": "2026-12-27T15:51:06Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 I2RT YAM 双臂平台上结合实机标定、MuJoCo 仿真与 KARMA 做操作学习。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "rakibnuist/PI-CLAW-Hidden-CUP",
+    "createdAt": "2026-12-27T15:33:43Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "针对遮挡下的机械臂操作，在给定成本内主动选择观测，并判断何时应安全中止。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "VIKSIT-GARG/cyberwave-cohort",
+    "createdAt": "2026-12-27T15:31:19Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在数字孪生中模拟机械臂的纠错过程，预演修正动作。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "S1inetzz/RIVE",
+    "createdAt": "2026-12-27T14:11:15Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供 RIVE 论文的推理实现，利用图像编辑模型推断操作后的场景并指导机器人动作。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "hiteshvhitu/OpenSCARA",
+    "createdAt": "2026-12-27T14:09:22Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供视觉引导的 SCARA 机械臂平台设计和控制实现。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "gunhocho-coder/go2-quadruped-navigation",
+    "createdAt": "2026-12-27T14:06:53Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 仿真中为 Unitree Go2 测试四足导航。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Saleha-Daraan/KUKA-KR5-Robot-Arm-Simulation",
+    "createdAt": "2026-12-27T14:04:05Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供 KUKA KR5 六轴机械臂的模型、运动学计算和仿真程序。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Surya00-hack/mujoco-gesture-pick",
+    "createdAt": "2026-12-27T13:52:08Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 里用手势交互控制机械臂完成抓取和放置。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "ujjwalks/towel-fold-sim",
+    "createdAt": "2026-12-27T13:45:54Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中模拟双臂协同叠毛巾，并将示范保存成 LeRobot 数据集。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Krist21a/argos-quadruped",
+    "createdAt": "2026-12-27T13:23:15Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "研究主动探测在何种情况下能帮助四足机器人恢复运动。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Krist21a/THREADLOCK",
+    "createdAt": "2026-12-27T13:23:14Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中模拟两台 Panda 协作装配柔性排线，测试释放顺序、锁扣闭合和受拉保持效果。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Krist21a/davinci-deformable-manipulation",
+    "createdAt": "2026-12-27T13:23:10Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "模拟达芬奇多臂系统协同操作可变形物体。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Evan-github-account/pick-filter",
+    "createdAt": "2026-12-27T12:14:35Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "根据单张深度图分析物体堆叠与接触关系，筛选尽量不扰动周围物体的夹取或吸取动作。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "kanishkt0227/Gesture-Controlled-Robotic-Arm",
+    "createdAt": "2026-12-27T12:12:49Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用两块 ESP32 传输手势指令，无线控制机械臂。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "sangyeol-park9735/heft",
+    "createdAt": "2026-12-27T11:26:24Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在仿真中控制 SO-101 区分空罐和装满的罐子并分拣。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "cadbuildr/so-arm101-cad",
+    "createdAt": "2026-12-27T11:07:01Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供 SO-101 主从机械臂的参数化 CAD 结构，支持改型。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "VibeZoo-World/VibeZoo_SDK",
+    "createdAt": "2026-12-27T10:59:30Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 Python 运行、评估和回放 UnrealZoo 及 MuJoCo 中的具身智能实验。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "shahnawaz05/arm-kinematics",
+    "createdAt": "2026-12-27T10:59:04Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 C++17 实现三种迭代式逆运动学求解方法，便于对比机械臂关节解。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "chenzx1300/flex-contact-bench",
+    "createdAt": "2026-12-27T10:35:38Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中构建柔性体接触测试场景，比较可变形物体的接触表现。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "arnavdev01-coder/RL-Pick-Place",
+    "createdAt": "2026-12-27T10:22:30Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中用 PPO 训练 SO-101 从传送带抓取不同朝向的方块并装箱。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Jasonpeng01/mycobot-command-studio",
+    "createdAt": "2026-12-27T10:02:43Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "解析 myCobot 280 的语音和文字命令，组织动作队列并连接 Qt 与 MuJoCo。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "hedy23/so101-keypose-sensing-extended",
+    "createdAt": "2026-12-27T09:59:47Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 SO-101 上评测热感、触觉和声音等多模态信息对关键位姿感知的作用。",
+    "topic": "Dex Hand"
+  },
+  {
+    "repo": "zxy518/Fold90",
+    "createdAt": "2026-12-27T09:58:05Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 LingBot-VLA 的深度输入方案控制双臂协作叠毛巾。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "dmohammad-dx/ThatsAReach",
+    "createdAt": "2026-12-27T09:23:10Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供带全关节仿人五指手的 27 自由度机械臂模型。",
+    "topic": "Dex Hand"
+  },
+  {
+    "repo": "raspberrypirogrt/robot-arm-storage-platform",
+    "createdAt": "2026-12-27T09:17:21Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "搭建用于仓储原型的机械臂测试平台，测试滑轨与吸盘控制。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "14H034160212/chamber-hub",
+    "createdAt": "2026-12-27T08:54:14Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供 Chamber 具身评测的任务注册和配置，连接 LIBERO、RoboCasa、RoboTwin 等不同环境。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "StipeKabic/robot-arm",
+    "createdAt": "2026-12-27T08:38:49Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供六轴摄影机械臂的 CAD 结构和运动控制程序。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "hattoir/so101-bimanual-jenga",
+    "createdAt": "2026-12-27T08:36:07Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中模拟两台 SO-101 机械臂协作操作叠叠乐积木，提供场景和关键帧。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "KJH-ADI/PiPER-IsaacSim",
+    "createdAt": "2026-12-27T08:32:14Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 Isaac Sim 和 Isaac Lab 中搭建 PiPER 左臂操作实验。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "xinxin-wang1219/two-dof-arm-mujoco",
+    "createdAt": "2026-12-27T08:18:05Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中实现双关节机械臂的 PD 控制和阻尼最小二乘逆运动学。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Tian599/stm32-mecanum-vision-arm",
+    "createdAt": "2026-12-27T08:14:26Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在麦克纳姆轮底盘上结合 OpenMV 视觉伺服与 STM32 控制，驱动机械臂自动取放。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "xinxin-wang1219/go2-trot-lab",
+    "createdAt": "2026-12-27T08:10:57Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中复现 Go2 站立、起步、对角小跑和落地流程，记录关节 PD 与足端逆解结果。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "harshahemanth/faultline-research",
+    "createdAt": "2026-12-27T07:43:20Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 SmolVLA 对照不同 MuJoCo 版本下 500 个 LIBERO-Object 布局的策略表现。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Armand-Chine/isaaclab-tactile-grasping",
+    "createdAt": "2026-12-27T07:41:17Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 Isaac Lab 中模拟可变形物体抓取，根据滑移反馈重新抓取并逐次评估。",
+    "topic": "Dex Hand"
+  },
+  {
+    "repo": "Armand-Chine/mv-bmr-mujoco",
+    "createdAt": "2026-12-27T07:41:17Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中复现羽毛球机器人的双目感知与拦截预测，提供 PyTorch 消融实验。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Jeffaaay/peg-entry-simulation",
+    "createdAt": "2026-12-27T07:22:58Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 MuJoCo 研究插销入孔前的姿态对齐及传感延迟带来的影响。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "sober25/robot-arm-mujoco",
+    "createdAt": "2026-12-27T06:44:56Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 环境中训练机械臂运动策略。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "jiscop85/mobile-manipulation",
+    "createdAt": "2026-12-27T05:57:58Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "让移动机器人按一句话指令探索、建图、找物并抓取搬运。",
+    "topic": "RUA"
+  },
+  {
+    "repo": "RCSGalileo/K15-Reel-Handling-Simulation",
+    "createdAt": "2026-12-27T05:15:02Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中模拟 K15 双臂搬运料盘，评估轮足布局对可达性和运动规划的影响。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Therasabetina/ROBOTIC-ARM-CONTROLLER",
+    "createdAt": "2026-12-27T04:59:10Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供 Flutter 双摇杆遥控界面，用于向机械臂发送运动指令。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Zikryzubair/ESP32-Smart-Vision-Robotic-Arm",
+    "createdAt": "2026-12-27T04:51:41Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 ESP32 结合视觉识别实现机械臂自动抓取与放置。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Nima-Zamanpour/mobile-manipulation-mujoco",
+    "createdAt": "2026-12-27T04:51:40Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中模拟移动机器人更换灯泡的操作过程。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "terrense/aubo-rua-mujoco-bench",
+    "createdAt": "2026-12-27T03:47:00Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中对遨博 i10H 和 i5H 做机器人智能体闭环评测，验证失败恢复和记忆机制。",
+    "topic": "RUA"
+  },
+  {
+    "repo": "aravinds1610/mezzhound",
+    "createdAt": "2026-12-27T03:20:25Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用四足机器人搭载机械臂，执行移动物体操作。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "vijay-vrishu/fr3-conveyor-sorter",
+    "createdAt": "2026-12-27T03:11:11Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "针对传送带上的汽车电子控制单元，用 Franka FR3 实现分拣。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "johnhuasheng/welding-robot-public",
+    "createdAt": "2026-12-27T03:01:59Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供六轴焊接机械臂的轨迹、驱动和电路仿真材料，可检查焊枪位姿。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "FelixW1020/so101-ball-balance",
+    "createdAt": "2026-12-27T02:55:26Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "控制 SO-101 机械臂颠乒乓球，用于动态平衡实验。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "chenzx1300/nist-atb1-contact-bench",
+    "createdAt": "2026-12-27T02:53:54Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中复现 NIST ATB1 插孔任务，比较接触模型对装配过程的影响。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Haojae/TVWLA-Harness",
+    "createdAt": "2026-12-27T02:47:29Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "为 EmbodiGrade 零样本测试实现双臂操作智能体，利用多视角图像在没有深度输入时估计三维位置。",
+    "topic": "RUA"
+  },
+  {
+    "repo": "sige0002/qddstop",
+    "createdAt": "2026-12-27T02:19:28Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "仿真机械臂收到停止命令后仍会移动多远，用于分析制动距离。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "seungeon-l/language-guided-mobile-manipulator",
+    "createdAt": "2026-12-27T01:31:39Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "按自然语言指令定位、抓取和搬运方块，使用 YOLOv8 姿态估计与 PnP 定位。",
+    "topic": "RUA"
+  },
+  {
+    "repo": "NapatzZ/mujoco-household",
+    "createdAt": "2026-12-27T01:12:07Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "为 MuJoCo 提供 YCB 家居物体模型及识别模拟图像中物体的检测器权重。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Krist21a/AutoStitch-Sim",
+    "createdAt": "2026-12-27T00:38:45Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 里离线模拟双臂缝合动作，并提供验证工具。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "KartikKandpal/joystick-robotic-arm",
+    "createdAt": "2026-12-27T00:33:12Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 Arduino Mega 读取摇杆信号并驱动机械臂。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "imarfat/failure-aware-control",
+    "createdAt": "2026-12-27T00:13:12Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中用学习到的动力学预测操作结果，检测失败后调整机械臂的动作计划。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "hapole0n/a1x-mac-driver",
+    "createdAt": "2026-12-26T21:38:48Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供在 macOS 上控制星海图 A1X 机械臂的 Python 驱动。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "samuelp4065/mujoco_robots",
+    "createdAt": "2026-12-26T21:29:19Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供七自由度机械臂的 MuJoCo 模型及逆运动学实现。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Kaiserunix/kaiser-sim-workstation-01",
+    "createdAt": "2026-12-26T21:28:21Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供参数化桌面操作工作台，含三种结构和 MuJoCo、URDF 等仿真资产。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "SamisLife/hove",
+    "createdAt": "2026-12-26T21:21:40Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "为 AI 控制的机械臂增加动作安全检查。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "dinneyounes-stack/ar4-mk5-studio",
+    "createdAt": "2026-12-26T21:20:44Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "交互式查看 AR4-MK5 六轴机械臂的关节运动和末端位姿。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "FrancoReUc/mobile-manipulator-wbc-cpp",
+    "createdAt": "2026-12-26T20:54:29Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "实现移动机械臂实时全身二次规划控制，结合 Pinocchio、ProxQP 和二阶控制屏障函数，支持 MuJoCo 与 ROS 2。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "LookOutItsABird/six-axis_robotic_arm_bartender",
+    "createdAt": "2026-12-26T20:25:59Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "实现用六轴机械臂执行调酒动作的控制程序。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "ahmdalslammdlosh-ux/3dof-ppp-control",
+    "createdAt": "2026-12-26T20:23:20Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MATLAB 和 Simulink 中模拟三自由度直线关节机械臂并测试控制器。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "johnhuasheng/robotic-arm",
+    "createdAt": "2026-12-26T20:15:24Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供从单关节验证到六轴机械臂的实验模型，可在 CAD 和 Simscape 中比对运动。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "johnhuasheng/material-handling-robot",
+    "createdAt": "2026-12-26T20:15:04Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供五轴搬运机械臂的 STM32 控制程序和装配模型，可复查工作空间与轨迹误差。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "r800360/grasp-under-light",
+    "createdAt": "2026-12-26T19:31:14Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在仿真中改变光照，比较机器人抓取抽屉把手的表现。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "golddiggerx/robot-arm-on-a-laptop",
+    "createdAt": "2026-12-26T19:25:13Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 Python 在仿真中控制 SO-101 机械臂，无需实体硬件。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Mojgan-arch/Robotic-Inspection-VLM-Scan-to-BIM",
+    "createdAt": "2026-12-26T18:44:48Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "为 Go2 工业巡检整合 ROS 2、Gazebo、视觉语言模型和激光雷达，生成建筑信息模型。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "cadbuildr/koch-v1-1-cad",
+    "createdAt": "2026-12-26T18:33:23Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 Python 参数化建模 Koch v1.1 主从机械臂，支持修改连杆尺寸与六关节位姿。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "md-jawad-117/PhysGrasp",
+    "createdAt": "2026-12-26T18:18:59Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "仿真夹爪抬起物体所需的抓取力。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "ShaoTH-C/handiwork",
+    "createdAt": "2026-12-26T18:13:13Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中用力反馈实现插销、齿轮啮合和拧螺母，提供 Rust 控制器和 Python 接口。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "roky717/ESP8266-4DOF-Robotic-Arm.",
+    "createdAt": "2026-12-26T18:04:47Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 ESP8266 驱动四自由度机械臂，通过网页交互控制。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "ShaoTH-C/grasp6d",
+    "createdAt": "2026-12-26T18:03:33Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "根据深度图和几何约束为平行夹爪规划六自由度抓取位姿。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "ShaoTH-C/rigcal",
+    "createdAt": "2026-12-26T17:34:16Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "估计手眼和机器人世界坐标系间的标定参数，并量化不确定性。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "eandras12/barytwin",
+    "createdAt": "2026-12-26T17:29:00Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供桌面 Real2Sim 扫描设备的结构、固件和软件，用于将实物转换为 MuJoCo 数字模型。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "PrinceP/so101-paddle-ball-balance",
+    "createdAt": "2026-12-26T17:23:13Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 中用强化学习控制 SO-101，使球在球拍上保持平衡。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "trad0v/robot-arm",
+    "createdAt": "2026-12-26T17:15:24Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供桌面机械臂 STM32 固件及 ROS 2 动作接口。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "Evan-github-account/grasp-rl",
+    "createdAt": "2026-12-26T17:06:50Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "从单张深度图出发，用强化学习为双指夹爪选择抓取位置。",
+    "topic": "Manipulation"
+  },
+  {
+    "repo": "yumety/embodied_ai",
+    "createdAt": "2026-12-26T16:48:56Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "结合双视角 RGB 图像和 Qwen3-VL，在 MuJoCo 中闭环控制 Franka Panda 执行桌面操作。",
+    "topic": "RUA"
+  },
+  {
+    "repo": "lokeshkumaryadavsuddula/mujoco-robot-arm",
+    "createdAt": "2026-12-26T16:23:32Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 MuJoCo 仿真机械臂的抓取和放置动作。",
+    "topic": "Manipulation"
+  }
+]

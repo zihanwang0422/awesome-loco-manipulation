@@ -2,35 +2,46 @@
   {
     "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
     "paper": "https://www.alphaxiv.org/abs/2612.43752",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Suchenl/ManyWorlds"
+    ],
+    "projects": [
+      "https://suchenl.github.io/ManyWorlds/"
+    ],
     "section": "1.2.3",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Manipulation",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "RIVE: Can Image Editors Learn to Act Across Worlds?",
     "paper": "https://www.alphaxiv.org/abs/2612.43755",
-    "github": [],
+    "github": [
+      "https://github.com/S1inetzz/RIVE"
+    ],
     "projects": [],
     "section": "1.6",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Manipulation",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "REGAIN: Understanding Failure Handling in Robot Foundation Models",
     "paper": "https://www.alphaxiv.org/abs/2612.43849",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://regain-robotics.github.io/"
+    ],
     "section": "1.2.1",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "RUA",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation",
@@ -41,7 +52,8 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Manipulation",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Where to Stand for Manipulation: Affordance Prediction and Feasibility-Guided Standing Refinement for Last-Meter Mobile Manipulation",
@@ -52,7 +64,8 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Manipulation",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid",
@@ -63,7 +76,8 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Dex Hand",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Real-Time Action Chunking for Relative-Action Robot Policies",
@@ -74,7 +88,8 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Manipulation",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images",
@@ -85,18 +100,24 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Manipulation",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Paidex: Dense Interaction Caption is All You Need",
     "paper": "https://www.alphaxiv.org/abs/2612.44304",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/primotion-ai/Paidex"
+    ],
+    "projects": [
+      "https://primotion-ai.github.io/Paidex/"
+    ],
     "section": "2.3",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Dex Hand",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting",
@@ -107,42 +128,48 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Dex Hand",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "DM1-Flash: Towards Dexterous Intelligence",
     "paper": "https://www.alphaxiv.org/abs/2612.44337",
-    "github": [],
+    "github": [
+      "https://github.com/dexmal/opendm"
+    ],
     "projects": [],
     "section": "2.5",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Dex Hand",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.44558",
-    "github": [],
-    "projects": [],
-    "section": "1.8",
-    "month": "2026-12",
-    "date": "2026-12-28",
-    "topic": "RUA",
-    "kind": "New"
-  },
-  {
-    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-    "paper": "https://www.alphaxiv.org/abs/2612.44628",
     "github": [
-      "https://github.com/Peng-Cui-2003/Safe-Anchored-Relocation"
+      "https://github.com/yaowu-ai/actbridge-robodojo-submission"
     ],
     "projects": [],
     "section": "1.8",
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "RUA",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
+  },
+  {
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.44628",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
@@ -153,7 +180,8 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Dex Hand",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
   },
   {
     "title": "VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation",
@@ -164,6 +192,333 @@
     "month": "2026-12",
     "date": "2026-12-28",
     "topic": "Manipulation",
-    "kind": "New"
+    "kind": "New",
+    "basis": "提交"
+  },
+  {
+    "title": "Versal: Generalizable, Language-Steerable Control Across Every Robot",
+    "paper": "https://www.alphaxiv.org/abs/2612.44211",
+    "projects": [
+      "https://latentversetech.com/blog/versal.html"
+    ],
+    "github": [
+      "https://github.com/LatentVerseTech/Versal",
+      "https://github.com/LatentVerseTech/VersalScope"
+    ],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "提交"
+  },
+  {
+    "title": "Discrete-Time Energy-Tank Gating for Variable-Stiffness and Variable-Inertia Admittance Control",
+    "paper": "https://www.alphaxiv.org/abs/2612.44872",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "8.4",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Configuration Control of Underactuated Soft Manipulators Using Discrete Elastic Rod Dynamics",
+    "paper": "https://www.alphaxiv.org/abs/2612.44085",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "8.4",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks",
+    "paper": "https://www.alphaxiv.org/abs/2612.44017",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "8.4",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI",
+    "paper": "https://www.alphaxiv.org/abs/2612.44705",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.2.2",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings",
+    "paper": "https://www.alphaxiv.org/abs/2612.44630",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "2.6.1",
+    "topic": "Dex Hand",
+    "basis": "提交"
+  },
+  {
+    "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+    "paper": "https://www.alphaxiv.org/abs/2612.44071",
+    "projects": [
+      "https://reaganwu.github.io/TouchOrPose"
+    ],
+    "github": [
+      "https://github.com/ReaganWu/TouchOrPose"
+    ],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "2.6.1",
+    "topic": "Dex Hand",
+    "basis": "提交"
+  },
+  {
+    "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.44596",
+    "projects": [
+      "https://blog.yanghai.xyz/RoboNCAP-Project/"
+    ],
+    "github": [
+      "https://github.com/coco401/RoboNCAP"
+    ],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.2.1",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Do We Still Need Grasp Detectors? Investigating the Capabilities and Expert Overreliance of Multimodal Foundation Models",
+    "paper": "https://www.alphaxiv.org/abs/2612.44553",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.4",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Autonomous Guiding of Crane-Suspended Loads Using a General-Purpose Mobile Robot during Transport and Placement",
+    "paper": "https://www.alphaxiv.org/abs/2612.44533",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "4",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Collaborative Human-Robot Manipulation for Composite Layup Applications",
+    "paper": "https://www.alphaxiv.org/abs/2612.44311",
+    "projects": [],
+    "github": [
+      "https://github.com/burakaksoy/deformable_manipulations"
+    ],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.1",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Human-Guided Local Robotic Polishing via Joint Motion-Force Representation and Force-Conditioned Imitation Learning",
+    "paper": "https://www.alphaxiv.org/abs/2612.44221",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.3.2",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Progressive Motion Fluency in Imitation Learning through MPC-Accelerated Execution and Continual Learning",
+    "paper": "https://www.alphaxiv.org/abs/2612.44065",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.3.2",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Training Action-Chunked Policies for Variable Replanning Horizons",
+    "paper": "https://www.alphaxiv.org/abs/2612.43891",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.3.2",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation",
+    "paper": "https://www.alphaxiv.org/abs/2612.33436",
+    "projects": [
+      "https://OpenManiHub.github.io/Demo2Eval/"
+    ],
+    "github": [
+      "https://github.com/OpenManiHub/Demo2Eval"
+    ],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "Replacement",
+    "section": "1.2.1",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors",
+    "paper": "https://www.alphaxiv.org/abs/2611.15659",
+    "projects": [
+      "https://minakanmi-yuki.github.io/GraSLA/"
+    ],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-11",
+    "kind": "Replacement",
+    "section": "1.4",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
+    "paper": "https://www.alphaxiv.org/abs/2611.01565",
+    "projects": [
+      "https://zhanyisun.github.io/robot-policy-learning-dynamics/"
+    ],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-11",
+    "kind": "Replacement",
+    "section": "1.4",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "FreqPolicy: Frequency Autoregressive Visuomotor Policy with Continuous Tokens",
+    "paper": "https://www.alphaxiv.org/abs/2506.01583",
+    "projects": [
+      "https://freq-policy.github.io/"
+    ],
+    "github": [
+      "https://github.com/4DVLab/Freqpolicy"
+    ],
+    "date": "2026-12-28",
+    "month": "2025-06",
+    "kind": "Replacement",
+    "section": "1.4",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "NDPP-Grasp: Non-Differentiable Physical Plausibility Constraint-Guided Task-Oriented Dexterous Grasp Generation",
+    "paper": "https://www.alphaxiv.org/abs/2606.02432",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-06",
+    "kind": "Replacement",
+    "section": "2.4",
+    "topic": "Dex Hand",
+    "basis": "更新"
+  },
+  {
+    "title": "Tacinf: A Unified Tactile Infrastructure for Robot Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2611.29240",
+    "projects": [
+      "https://tacinf.github.io/"
+    ],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-11",
+    "kind": "Replacement",
+    "section": "2.6.1",
+    "topic": "Dex Hand",
+    "basis": "更新"
+  },
+  {
+    "title": "Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning",
+    "paper": "https://www.alphaxiv.org/abs/2610.26507",
+    "projects": [
+      "https://mint-sjtu.github.io/CTR/"
+    ],
+    "github": [
+      "https://github.com/MINT-SJTU/CTR"
+    ],
+    "date": "2026-12-28",
+    "month": "2026-10",
+    "kind": "Replacement",
+    "section": "1.3.2",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "Train Harder, Transfer Easier: Hidden Force-Regime Coverage in Contact-Rich Bimanual Extraction",
+    "paper": "https://www.alphaxiv.org/abs/2612.32913",
+    "projects": [
+      "https://force-regime.github.io/Force-Regime"
+    ],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "kind": "Replacement",
+    "section": "1.2.2",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "Lyapunov-Guided Learning of Interpretable Policies for Human-Robot Collaboration Under Shared Safety Constraints",
+    "paper": "https://www.alphaxiv.org/abs/2609.21130",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-28",
+    "month": "2026-09",
+    "kind": "Replacement",
+    "section": "8.4",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "RoboBPP: Benchmarking robotic online bin packing with physics-based simulation",
+    "paper": "https://doi.org/10.1177/02783649261511599",
+    "section": "1.2.1",
+    "topic": "Manipulation",
+    "kind": "Publication",
+    "basis": "在线发表",
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "github": [],
+    "projects": [
+      "https://robot-bin-packing-benchmark.github.io/"
+    ],
+    "venue": "IJRR"
   }
 ]

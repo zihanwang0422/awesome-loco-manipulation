@@ -1,0 +1,84 @@
+[
+  {
+    "title": "VGN: Value-Guided Navigation from RGB for Robot Motion Planning",
+    "paper": "https://www.alphaxiv.org/abs/2612.43132",
+    "projects": [
+      "https://masrur02.github.io/VGN-ProjectPage/"
+    ],
+    "github": [
+      "https://github.com/Masrur02/VGN"
+    ],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "3.3",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies",
+    "paper": "https://www.alphaxiv.org/abs/2612.43538",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "8.4",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+    "paper": "https://www.alphaxiv.org/abs/2612.43528",
+    "projects": [
+      "https://seochan99.github.io/RobotEtiquette/"
+    ],
+    "github": [
+      "https://github.com/seochan99/RobotEtiquette"
+    ],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots",
+    "paper": "https://www.alphaxiv.org/abs/2612.43096",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "TurnMimic: Preserving Hand Trajectories During Humanoid Turns",
+    "paper": "https://www.alphaxiv.org/abs/2612.43292",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "6.1",
+    "topic": "Humanoid",
+    "basis": "提交"
+  },
+  {
+    "title": "SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection",
+    "paper": "https://www.alphaxiv.org/abs/2612.21978",
+    "projects": [
+      "https://zhaw-ema.github.io/soloxr-page/"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "Replacement",
+    "section": "6.2.1",
+    "topic": "Humanoid",
+    "basis": "更新"
+  }
+]

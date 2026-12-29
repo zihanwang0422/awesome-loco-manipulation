@@ -1,0 +1,326 @@
+[
+  {
+    "title": "SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control",
+    "paper": "https://www.alphaxiv.org/abs/2612.43622",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "提交"
+  },
+  {
+    "title": "E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.43366",
+    "projects": [
+      "https://e5prit.github.io"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "提交"
+  },
+  {
+    "title": "Feedback-Aware Task Grounding for Embodied Robots under Incomplete Human Guidance",
+    "paper": "https://www.alphaxiv.org/abs/2612.43354",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "提交"
+  },
+  {
+    "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
+    "paper": "https://www.alphaxiv.org/abs/2612.43061",
+    "projects": [
+      "https://RUA-RSI.github.io"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "提交"
+  },
+  {
+    "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.43021",
+    "projects": [
+      "https://humyushi.github.io/MidRobo/"
+    ],
+    "github": [
+      "https://github.com/HumyuShi/MidRobo"
+    ],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "提交"
+  },
+  {
+    "title": "CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object",
+    "paper": "https://www.alphaxiv.org/abs/2612.42946",
+    "projects": [],
+    "github": [
+      "https://github.com/sunnyraj10411/CRANE"
+    ],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "提交"
+  },
+  {
+    "title": "Which Object Comes First? How Vision-Language Models Follow Action Order in Robot Instructions",
+    "paper": "https://www.alphaxiv.org/abs/2612.43446",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.2.1",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators",
+    "paper": "https://www.alphaxiv.org/abs/2612.43010",
+    "projects": [
+      "https://brsrikrishna.github.io/HRI2027"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.1",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction",
+    "paper": "https://www.alphaxiv.org/abs/2612.42928",
+    "projects": [
+      "https://spatialagentlab.github.io/TACER/"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.2.3",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Value Sim-to-Real: Simulation Values for Efficient Real-World RL",
+    "paper": "https://www.alphaxiv.org/abs/2612.43279",
+    "projects": [
+      "https://value-sim2real.github.io"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.3.1",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics",
+    "paper": "https://www.alphaxiv.org/abs/2612.42910",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "1.3.1",
+    "topic": "Manipulation",
+    "basis": "提交"
+  },
+  {
+    "title": "DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling",
+    "paper": "https://www.alphaxiv.org/abs/2612.43260",
+    "projects": [
+      "https://hybdxxw.github.io/DexTacMimic/"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "New",
+    "section": "2.5",
+    "topic": "Dex Hand",
+    "basis": "提交"
+  },
+  {
+    "title": "ContactKernels: Adaptive Proposals using Geometry-Conditioned Wrenches for Contact-Rich Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2610.23887",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-09",
+    "kind": "Replacement",
+    "section": "1.4",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills",
+    "paper": "https://www.alphaxiv.org/abs/2612.37328",
+    "projects": [
+      "https://nus-lins-lab.github.io/AgenDexGraspWeb/"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "Replacement",
+    "section": "2.4",
+    "topic": "Dex Hand",
+    "basis": "更新"
+  },
+  {
+    "title": "Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice",
+    "paper": "https://www.alphaxiv.org/abs/2412.10694",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2024-12",
+    "kind": "Replacement",
+    "section": "2.4",
+    "topic": "Dex Hand",
+    "basis": "更新"
+  },
+  {
+    "title": "BayesContact: Uncertain Pose Estimation via Visuo-Tactile Proposals and Simulation-based Inference",
+    "paper": "https://www.alphaxiv.org/abs/2607.16123",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-07",
+    "kind": "Replacement",
+    "section": "2.6.1",
+    "topic": "Dex Hand",
+    "basis": "更新"
+  },
+  {
+    "title": "ViTaS: Visual Tactile Soft Fusion Contrastive Learning for Visuomotor Learning",
+    "paper": "https://www.alphaxiv.org/abs/2602.11643",
+    "projects": [
+      "https://skyrainwind.github.io/ViTaS/index.html"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-02",
+    "kind": "Replacement",
+    "section": "2.6.1",
+    "topic": "Dex Hand",
+    "basis": "更新"
+  },
+  {
+    "title": "ManiLong-Shot: Interaction-Aware One-Shot Imitation Learning for Long-Horizon Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2512.16302",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2025-12",
+    "kind": "Replacement",
+    "section": "1.3.2",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization",
+    "paper": "https://www.alphaxiv.org/abs/2506.03863",
+    "projects": [],
+    "github": [
+      "https://github.com/iLearn-Lab/ICML-STAR"
+    ],
+    "date": "2026-12-27",
+    "month": "2025-06",
+    "kind": "Replacement",
+    "section": "1.3.2",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "Bilinear Flow Policy: Distributional Extrapolation for Goal-Conditioned Visuomotor Imitation",
+    "paper": "https://www.alphaxiv.org/abs/2610.05765",
+    "projects": [
+      "https://bilinearflow.netlify.app/"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-10",
+    "kind": "Replacement",
+    "section": "1.3.2",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "AlloTele: Control Authority Allocation for Robotic Teleoperation",
+    "paper": "https://www.alphaxiv.org/abs/2502.09960",
+    "projects": [],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2025-02",
+    "kind": "Replacement",
+    "section": "2.2",
+    "topic": "Dex Hand",
+    "basis": "更新"
+  },
+  {
+    "title": "V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors",
+    "paper": "https://www.alphaxiv.org/abs/2603.18811",
+    "projects": [
+      "https://jia-handsome.github.io/v-Dreamer/"
+    ],
+    "github": [],
+    "date": "2026-12-27",
+    "month": "2026-03",
+    "kind": "Replacement",
+    "section": "1.2.3",
+    "topic": "Manipulation",
+    "basis": "更新"
+  },
+  {
+    "title": "XR-Harness: Unified Embodiment Primitives for Physical Foundation Models",
+    "paper": "https://www.alphaxiv.org/abs/2612.26417",
+    "projects": [
+      "https://x2robot.com/pages/xr-harness"
+    ],
+    "github": [
+      "https://github.com/X-Square-Robot/xr-harness"
+    ],
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "kind": "Replacement",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "更新"
+  },
+  {
+    "title": "ConceptBot: Knowledge-Graph-Grounded Commonsense for Task Decomposition in LLM Robot Planning",
+    "paper": "https://www.alphaxiv.org/abs/2509.00570",
+    "projects": [
+      "https://alessandro-leanza.github.io/projects/conceptbot/"
+    ],
+    "github": [
+      "https://github.com/alessandro-leanza/ConceptBot"
+    ],
+    "date": "2026-12-27",
+    "month": "2025-08",
+    "kind": "Replacement",
+    "section": "1.8",
+    "topic": "RUA",
+    "basis": "更新"
+  }
+]

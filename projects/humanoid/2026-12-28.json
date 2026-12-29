@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "wmxbesokuse/DSD-DGS",
+    "createdAt": "2026-12-27T15:37:40Z",
+    "date": "2026-12-27",
+    "stars": 1,
+    "summary": "对稳态视觉诱发电位做双流解码与平滑，连续控制人形机器人。",
+    "topic": "Humanoid"
+  },
+  {
+    "repo": "bobaaaai/g1-joints",
+    "createdAt": "2026-12-27T15:20:50Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在浏览器中拆解人形机器人，交互查看 G1 关节结构。",
+    "topic": "Humanoid"
+  },
+  {
+    "repo": "modigmd/animeroid",
+    "createdAt": "2026-12-27T13:08:44Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供动漫造型人形机器人原型的实现文件。",
+    "topic": "Humanoid"
+  },
+  {
+    "repo": "QLQ1412/G1D_Skills",
+    "createdAt": "2026-12-27T11:19:41Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "提供 G1-D 的机器人技能、仿真环境和基于传感器的导航程序。",
+    "topic": "Humanoid"
+  },
+  {
+    "repo": "silentmomo03/quest-g01-teleop",
+    "createdAt": "2026-12-27T09:57:37Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 Quest 3 遥操作智元 G01，平滑双臂动作并将示范导出为 LeRobot v3 数据。",
+    "topic": "Humanoid"
+  },
+  {
+    "repo": "ABOYL-AIS/Xbotics-SuperMimic-MOZI-Release",
+    "createdAt": "2026-12-27T07:43:08Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "在 MuJoCo 和 MotrixSim 中用 SuperMimic 与 PPO 训练 19 自由度 MOZI，提供基准实验和展示配置。",
+    "topic": "Humanoid"
+  },
+  {
+    "repo": "WANG-Pei777/g1-yoga-ball",
+    "createdAt": "2026-12-27T01:33:06Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "summary": "用 mjlab 和 PPO 训练 Unitree G1 在滚动瑜伽球上保持平衡，并在 MuJoCo 与 Isaac Lab 测试迁移。",
+    "topic": "Humanoid"
+  }
+]
