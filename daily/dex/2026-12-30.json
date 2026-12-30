@@ -1,0 +1,114 @@
+[
+  {
+    "title": "Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.45315",
+    "github": [],
+    "projects": [],
+    "section": "1.3.1",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "S²Ctrl: Speculative Steering for Non-Blocking VLA Control",
+    "paper": "https://www.alphaxiv.org/abs/2612.45130",
+    "github": [],
+    "projects": [],
+    "section": "1.5.2",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "Feedback Controller Design for Camera-Guided Precision Insertion Task for an Industrial Robot Arm for Robust Performance",
+    "paper": "https://www.alphaxiv.org/abs/2612.45141",
+    "github": [],
+    "projects": [],
+    "section": "1.1",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.45193",
+    "github": [
+      "https://github.com/fast-rua/ORA"
+    ],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.45239",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "paper": "https://www.alphaxiv.org/abs/2612.45266",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "η₀-RL Towards General Embodied Intelligence",
+    "paper": "https://www.alphaxiv.org/abs/2612.45317",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.45318",
+    "github": [],
+    "projects": [],
+    "section": "1.2.3",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.45377",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.45387",
+    "github": [],
+    "projects": [],
+    "section": "1.2.1",
+    "month": "2026-12",
+    "date": "2026-12-28",
+    "topic": "Manipulation",
+    "kind": "New"
+  }
+]
