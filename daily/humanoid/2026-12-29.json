@@ -2,7 +2,9 @@
   {
     "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence",
     "paper": "https://www.alphaxiv.org/abs/2612.44088",
-    "github": [],
+    "github": [
+      "https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid"
+    ],
     "projects": [
       "https://behavior-humanoid.stanford.edu/"
     ],
@@ -46,7 +48,9 @@
   {
     "title": "Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation",
     "paper": "https://www.alphaxiv.org/abs/2612.44446",
-    "github": [],
+    "github": [
+      "https://github.com/humanoid-fdm/humanoid-fdm"
+    ],
     "projects": [
       "https://humanoid-fdm.github.io"
     ],

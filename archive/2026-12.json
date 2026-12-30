@@ -917,8 +917,12 @@
     "topic": "Dex Hand",
     "title": "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills",
     "paper": "https://www.alphaxiv.org/abs/2612.37328",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/ForthgoerGa/AgenDexGrasp"
+    ],
+    "projects": [
+      "https://nus-lins-lab.github.io/AgenDexGraspWeb/"
+    ],
     "basis": "公告"
   },
   {
@@ -6251,8 +6255,12 @@
     "topic": "RUA",
     "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
     "paper": "https://www.alphaxiv.org/abs/2612.18627",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/RLinf/RPent"
+    ],
+    "projects": [
+      "https://lento-1.github.io"
+    ],
     "basis": "更新"
   },
   {
@@ -6292,7 +6300,9 @@
     "title": "Large Language Models Can Edit Robot Policies in Weight Space",
     "paper": "https://www.alphaxiv.org/abs/2612.14417",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://edit-policy.github.io/"
+    ],
     "basis": "更新"
   },
   {
@@ -7211,8 +7221,12 @@
     "topic": "Manipulation",
     "title": "GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors",
     "paper": "https://www.alphaxiv.org/abs/2611.15659",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Minakanmi-Yuki/GraSLA"
+    ],
+    "projects": [
+      "https://minakanmi-yuki.github.io/GraSLA/"
+    ],
     "basis": "更新"
   },
   {
@@ -8785,7 +8799,9 @@
     "title": "SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection",
     "paper": "https://www.alphaxiv.org/abs/2612.21978",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://zhaw-ema.github.io/soloxr-page/"
+    ],
     "basis": "提交"
   },
   {
@@ -10905,8 +10921,12 @@
     "topic": "Manipulation",
     "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
     "paper": "https://www.alphaxiv.org/abs/2612.17324",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/PhysHow/PhysHow"
+    ],
+    "projects": [
+      "https://physhow.github.io/"
+    ],
     "basis": "提交"
   },
   {
@@ -11911,8 +11931,12 @@
     "topic": "RUA",
     "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
     "paper": "https://www.alphaxiv.org/abs/2612.15352",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/tapeo-ai/robot-daily-exam"
+    ],
+    "projects": [
+      "https://www.robot-daily-exam.com/"
+    ],
     "basis": "提交"
   },
   {

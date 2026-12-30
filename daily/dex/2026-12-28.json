@@ -43,7 +43,9 @@
     "projects": [
       "https://RUA-RSI.github.io"
     ],
-    "github": [],
+    "github": [
+      "https://github.com/RUA-RSI/RUA-RSI"
+    ],
     "date": "2026-12-27",
     "month": "2026-12",
     "kind": "New",
@@ -153,7 +155,9 @@
     "projects": [
       "https://hybdxxw.github.io/DexTacMimic/"
     ],
-    "github": [],
+    "github": [
+      "https://github.com/hybdxxw/DexTacMimic"
+    ],
     "date": "2026-12-27",
     "month": "2026-12",
     "kind": "New",
@@ -179,7 +183,9 @@
     "projects": [
       "https://nus-lins-lab.github.io/AgenDexGraspWeb/"
     ],
-    "github": [],
+    "github": [
+      "https://github.com/ForthgoerGa/AgenDexGrasp"
+    ],
     "date": "2026-12-27",
     "month": "2026-12",
     "kind": "Replacement",
@@ -217,7 +223,9 @@
     "projects": [
       "https://skyrainwind.github.io/ViTaS/index.html"
     ],
-    "github": [],
+    "github": [
+      "https://github.com/SkyRainWind/ViTaS"
+    ],
     "date": "2026-12-27",
     "month": "2026-02",
     "kind": "Replacement",
@@ -257,7 +265,9 @@
     "projects": [
       "https://bilinearflow.netlify.app/"
     ],
-    "github": [],
+    "github": [
+      "https://github.com/goldenhazard/bilinear-flow-policy"
+    ],
     "date": "2026-12-27",
     "month": "2026-10",
     "kind": "Replacement",
