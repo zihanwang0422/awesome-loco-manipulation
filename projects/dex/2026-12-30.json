@@ -1,0 +1,170 @@
+[
+  {
+    "repo": "aftersyy/embodied-agent-lab",
+    "createdAt": "2026-12-29T07:22:03Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于处理接触时的触觉信号。"
+  },
+  {
+    "repo": "aga1nstmachine/robot-hand-codesign",
+    "createdAt": "2026-12-29T01:21:50Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于跟踪和复现示范动作。"
+  },
+  {
+    "repo": "albertnew2012/robot-use-agent",
+    "createdAt": "2026-12-29T05:15:41Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于通过智能体规划和执行机器人任务。"
+  },
+  {
+    "repo": "ch-lab-hub/rescue-robot-lab-v1.2",
+    "createdAt": "2026-12-29T07:12:21Z",
+    "date": "2026-12-29",
+    "stars": 1,
+    "topic": "RUA",
+    "summary": "面向ROS 2，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "repo": "FIZZ-AI/piper-sim2real-kit",
+    "createdAt": "2026-12-29T11:04:16Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向MuJoCo，用于规划和执行物体抓取动作。"
+  },
+  {
+    "repo": "GrayM8/bob-the-duck",
+    "createdAt": "2026-12-28T23:46:53Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "jahnavi-yelamanchi/vt-wm",
+    "createdAt": "2026-12-28T20:30:55Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于处理接触时的触觉信号。"
+  },
+  {
+    "repo": "jinw00ch01/glove-teleop-bench",
+    "createdAt": "2026-12-29T14:29:25Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于通过远程输入实时控制机器人动作。"
+  },
+  {
+    "repo": "jixinyan/dexband",
+    "createdAt": "2026-12-28T19:17:24Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "junweiy/rua-data-platform",
+    "createdAt": "2026-12-29T06:31:29Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "repo": "leticiarampim/mao_robotica",
+    "createdAt": "2026-12-28T22:32:09Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于识别手势并映射为控制指令。"
+  },
+  {
+    "repo": "link020312/rover-RUA",
+    "createdAt": "2026-12-29T06:12:54Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "repo": "m-usman-k/push-worlds",
+    "createdAt": "2026-12-28T22:47:58Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "mengwEX/rcl",
+    "createdAt": "2026-12-29T14:42:47Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向MuJoCo，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "repo": "modaxiansheng/VegaRUA",
+    "createdAt": "2026-12-28T23:48:41Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "repo": "Motphys/wuji-mxlab",
+    "createdAt": "2026-12-29T03:41:49Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向无极灵巧手，用于控制手指调整手中物体的朝向。"
+  },
+  {
+    "repo": "os-till-go/Wuji-Hand-Library",
+    "createdAt": "2026-12-29T03:26:16Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向无极灵巧手，用于规划和执行物体抓取动作。"
+  },
+  {
+    "repo": "Promethe-us/OpenRobotHarness",
+    "createdAt": "2026-12-29T11:32:51Z",
+    "date": "2026-12-29",
+    "stars": 5,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "repo": "TomerDavidian/Bionic-Hand",
+    "createdAt": "2026-12-29T08:32:22Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于规划机器人到达目标位置的移动路线。"
+  },
+  {
+    "repo": "VGDXHan/XR-RUA",
+    "createdAt": "2026-12-29T03:21:50Z",
+    "date": "2026-12-29",
+    "stars": 14,
+    "topic": "RUA",
+    "summary": "面向ROS 2，用于通过智能体规划和执行机器人任务。"
+  },
+  {
+    "repo": "Zheng-Lu-CS/GraspSteady",
+    "createdAt": "2026-12-29T12:18:48Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于规划和执行物体抓取动作。"
+  }
+]
