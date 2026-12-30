@@ -1,0 +1,330 @@
+[
+  {
+    "repo": "00irfan971/world-model-control-study",
+    "createdAt": "2026-12-29T12:31:01Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "2dianban/FZMotion-copy",
+    "createdAt": "2026-12-28T18:46:42Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "amar3012005/g1-harness",
+    "createdAt": "2026-12-29T07:26:48Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于研究运动中的姿态与平衡控制。"
+  },
+  {
+    "repo": "amar3012005/virtual-matrix-sandbox",
+    "createdAt": "2026-12-29T08:00:10Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "Austin-0116/UnitreeG1_ImitateHumanActions",
+    "createdAt": "2026-12-29T10:13:54Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于将人体动作映射到机器人关节。"
+  },
+  {
+    "repo": "chaurasiapalak/PPO-Robot-Walker-from-scratch",
+    "createdAt": "2026-12-28T18:36:08Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "connorbrooks18/humanoid-truck-loading",
+    "createdAt": "2026-12-28T20:34:14Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于将舞蹈动作映射到机器人关节。"
+  },
+  {
+    "repo": "Davidgithub2000/robot-sim-lab",
+    "createdAt": "2026-12-29T15:47:59Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于规划和执行物体抓取动作。"
+  },
+  {
+    "repo": "fxyas/g1_navigation",
+    "createdAt": "2026-12-29T09:27:12Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于规划机器人到达目标位置的移动路线。"
+  },
+  {
+    "repo": "Gaemoon2/alice-m1-can-pick-place",
+    "createdAt": "2026-12-29T09:06:59Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于跟踪和复现示范动作。"
+  },
+  {
+    "repo": "Gamma-Robot/Gamma-Zero",
+    "createdAt": "2026-12-29T06:40:35Z",
+    "date": "2026-12-29",
+    "stars": 4,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "repo": "gangpragyan-debug/robot_v1",
+    "createdAt": "2026-12-29T05:51:49Z",
+    "date": "2026-12-29",
+    "stars": 2,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于通过语音与机器人交互。"
+  },
+  {
+    "repo": "iliyasking/humanoid-mujoco-learning",
+    "createdAt": "2026-12-29T11:28:48Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "inematds/formacao-fth-treinar-kit",
+    "createdAt": "2026-12-29T06:43:08Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "repo": "injunc23/robot-policy-eval",
+    "createdAt": "2026-12-29T07:17:28Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向Isaac Lab，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "jakeklassen/mannequin-playground",
+    "createdAt": "2026-12-29T15:29:03Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "jixinyan/humanoid-dance",
+    "createdAt": "2026-12-28T18:58:33Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于将舞蹈动作映射到机器人关节。"
+  },
+  {
+    "repo": "jordanboyce/meridian-world-economy-atlas",
+    "createdAt": "2026-12-28T18:50:04Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于整理和读取机器人实验数据。"
+  },
+  {
+    "repo": "KIM-WAN-TAE/k1-mujoco-fetchman-xr1",
+    "createdAt": "2026-12-29T12:34:36Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "Living-Proof-Labs/livingproof-unitree-g1-scout",
+    "createdAt": "2026-12-29T06:47:56Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于规划机器人到达目标位置的移动路线。"
+  },
+  {
+    "repo": "MTG1053/humanoid-g1-public",
+    "createdAt": "2026-12-29T10:20:27Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "OpenG1Humanoid/OpenG1_torso_control",
+    "createdAt": "2026-12-29T13:56:54Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于计算各关节与末端执行器的位姿关系。"
+  },
+  {
+    "repo": "ottoctrl/g1-gmt-impl",
+    "createdAt": "2026-12-29T09:19:56Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于跟踪和复现示范动作。"
+  },
+  {
+    "repo": "ottoctrl/g1-super-psm",
+    "createdAt": "2026-12-29T08:40:58Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "ottoctrl/h2-anybody",
+    "createdAt": "2026-12-29T09:20:23Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 H2，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "ottoctrl/h2-gmt-impl",
+    "createdAt": "2026-12-29T09:20:09Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 H2，用于跟踪和复现示范动作。"
+  },
+  {
+    "repo": "ottoctrl/h2-metatron",
+    "createdAt": "2026-12-29T09:20:37Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 H2，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "ottoctrl/zero-nn-humanoid",
+    "createdAt": "2026-12-29T08:26:22Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练跌倒后的起身动作。"
+  },
+  {
+    "repo": "ping58972/2d-walking-robot-with-reinforcement-learning",
+    "createdAt": "2026-12-28T22:24:30Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "ping58972/locomotion-control-walking-with-model-predictive-control",
+    "createdAt": "2026-12-28T22:25:27Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "princegamer35293-art/Baaatchit",
+    "createdAt": "2026-12-29T02:56:36Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于通过语音与机器人交互。"
+  },
+  {
+    "repo": "rejoansardar620-lang/doc-of-mechine",
+    "createdAt": "2026-12-29T02:25:14Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于通过语音与机器人交互。"
+  },
+  {
+    "repo": "SafeAutonomousIntelligence/pain-policy",
+    "createdAt": "2026-12-29T09:46:56Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "SatoriYoukai/RoboHatchery",
+    "createdAt": "2026-12-29T07:37:28Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "Shrreya-k07/Humanoid-robot",
+    "createdAt": "2026-12-29T12:10:57Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于识别手势并映射为控制指令。"
+  },
+  {
+    "repo": "Sinopalamedes/g1-mujoco-control",
+    "createdAt": "2026-12-29T02:43:42Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "VishwaVenkatesh/g1-safe-runtime",
+    "createdAt": "2026-12-29T11:15:39Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "wellrccity/3d-humanoid-character-creator",
+    "createdAt": "2026-12-28T18:31:24Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "repo": "wikieden/mlp-from-scratch",
+    "createdAt": "2026-12-29T15:13:33Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "从零读懂 MLP：从一个神经元到人形机器人控制器（中文图解讲义）。"
+  },
+  {
+    "repo": "Will-est/humanoid_retargeting_with_expression",
+    "createdAt": "2026-12-29T04:04:20Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于将人体动作映射到机器人关节。"
+  },
+  {
+    "repo": "yuval-robotics/g1-gazebo-sim",
+    "createdAt": "2026-12-28T22:29:01Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于在物理仿真中测试机器人控制方法。"
+  }
+]
