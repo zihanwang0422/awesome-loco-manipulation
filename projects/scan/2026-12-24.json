@@ -38,7 +38,7 @@
   {
     "repo": "arpbiswas04-coder/Humanoid",
     "topic": "Humanoid",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-24T12:08:04Z",
     "date": "2026-12-24",
     "node": "R_kgDOWgHRmQ",
@@ -540,7 +540,7 @@
     "summary": "在 MuJoCo 中让人形机器人接收语音指令并执行动作。"
   },
   {
-    "repo": "szwedk/viam-agent-h2-install",
+    "repo": "szwedk/viam-robot-installer",
     "topic": "Humanoid",
     "stars": 0,
     "createdAt": "2026-12-23T16:09:03Z",
@@ -598,7 +598,7 @@
     "repo": "xynova-tech/DexDojo",
     "createdAt": "2026-12-24T03:29:36Z",
     "date": "2026-12-24",
-    "stars": 0,
+    "stars": 1,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于跟踪和复现示范动作。"
   },

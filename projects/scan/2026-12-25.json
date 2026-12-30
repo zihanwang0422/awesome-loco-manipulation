@@ -18,6 +18,15 @@
     "summary": "面向宇树 G1，用于模拟机器人足球比赛中的运动和决策。"
   },
   {
+    "node": "R_kgDOWhQvPQ",
+    "repo": "abhi1228-DAM/nova-1",
+    "createdAt": "2026-12-25T10:58:13Z",
+    "date": "2026-12-25",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于研究运动中的姿态与平衡控制。"
+  },
+  {
     "repo": "ahmedyehia0906/humanoid-grip-control",
     "topic": "Humanoid",
     "stars": 1,
@@ -182,7 +191,7 @@
   {
     "repo": "Hopper617/skydive-wuji-mujoco",
     "topic": "Dex Hand",
-    "stars": 1,
+    "stars": 2,
     "createdAt": "2026-12-25T07:27:59Z",
     "date": "2026-12-25",
     "node": "R_kgDOWhFJGA",
@@ -209,7 +218,7 @@
   {
     "repo": "Jokejoker-designer/real2dsim",
     "topic": "Humanoid",
-    "stars": 9,
+    "stars": 11,
     "createdAt": "2026-12-25T01:52:53Z",
     "date": "2026-12-25",
     "node": "R_kgDOWg1e3g",
@@ -481,7 +490,7 @@
     "repo": "unitreerobotics/unitree_dex5s_vision_teleop",
     "createdAt": "2026-12-25T11:40:54Z",
     "date": "2026-12-25",
-    "stars": 21,
+    "stars": 30,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于通过远程输入实时控制机器人动作。"
   },

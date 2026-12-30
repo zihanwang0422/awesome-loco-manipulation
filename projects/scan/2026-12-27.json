@@ -459,6 +459,15 @@
     "summary": "面向机器人智能体，用于通过智能体规划和执行机器人任务。"
   },
   {
+    "node": "R_kgDOWjHDCQ",
+    "repo": "WANG-Pei777/g1-yoga-ball",
+    "createdAt": "2026-12-27T01:33:06Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于研究运动中的姿态与平衡控制。"
+  },
+  {
     "node": "R_kgDOWix99Q",
     "repo": "whyismynamerudy/duplex-robot-harness",
     "createdAt": "2026-12-26T18:08:28Z",

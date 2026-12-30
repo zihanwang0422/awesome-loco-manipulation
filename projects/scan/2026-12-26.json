@@ -74,7 +74,7 @@
   {
     "repo": "boss-server-ops/OmniRUA",
     "topic": "RUA",
-    "stars": 10,
+    "stars": 14,
     "createdAt": "2026-12-26T11:46:26Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiZ40Q",
@@ -225,7 +225,7 @@
     "summary": "面向人形机器人，用于在物理仿真中测试机器人控制方法。"
   },
   {
-    "repo": "JayCheng113/Rehearse-4B",
+    "repo": "JayCheng113/RUA-RunUp",
     "topic": "RUA",
     "stars": 2,
     "createdAt": "2026-12-26T11:55:30Z",
@@ -515,7 +515,7 @@
   {
     "repo": "USE-jx/Tiangong-LoNG",
     "topic": "Humanoid",
-    "stars": 7,
+    "stars": 9,
     "createdAt": "2026-12-26T06:37:06Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiJcwg",
