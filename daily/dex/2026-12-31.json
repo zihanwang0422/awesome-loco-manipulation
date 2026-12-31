@@ -1,0 +1,15 @@
+[
+  {
+    "title": "DexJuggle: Learning Dexterous Bimanual Manipulation for Continuous Throwing and Catching",
+    "paper": "https://www.alphaxiv.org/abs/2612.dexjuggle-bimanual-throwing-catching",
+    "github": [],
+    "projects": [
+      "https://dexjuggle.github.io/"
+    ],
+    "section": "2.5",
+    "month": "2026-12",
+    "date": "2026-12-30",
+    "topic": "Dex Hand",
+    "kind": "New"
+  }
+]
