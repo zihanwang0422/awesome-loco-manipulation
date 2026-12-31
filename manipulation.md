@@ -317,6 +317,7 @@
 | Year | Title | Paper | github |
 |:----:|-------|-------|--------|
 | 2026 | **Isaac 0.5: Percepts Scale Control** | [arXiv 2026.12](https://www.alphaxiv.org/abs/2612.07098) | [GitHub](https://github.com/perceptron-ai-inc/isaac) |
+| 2026 | **AsymEEF: Bimanual Manipulation with Asymmetric End Effectors** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.20557) | — |
 | 2026 | **HandUMI: A Modular Hand-Worn Parallel-Jaw Interface for Robot-Free Bimanual Data Capture** | [arXiv 2026.11](https://www.alphaxiv.org/abs/2611.22146) | [Project](https://murobotics.ai/research/handumi)<br>[GitHub](https://github.com/murobotics-ai/handumi-sw)<br>[GitHub](https://github.com/murobotics-ai/handumi-hw) |
 | 2026 | **Cross-Controller Transfer via In-Context Behavior Adaptation** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.39280) | [Project](https://controller-transfer.github.io) |
 | 2026 | **When Do Discrete Actions Make Good Continuous Controllers?** | [arXiv 2026.10](https://www.alphaxiv.org/abs/2610.20429) | [Project](https://iscoyizj.github.io/discrete-action-website/) |
