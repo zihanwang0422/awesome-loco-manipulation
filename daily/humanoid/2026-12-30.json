@@ -3,7 +3,9 @@
     "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
     "paper": "https://www.alphaxiv.org/abs/2612.45358",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://mimicduo.github.io"
+    ],
     "section": "6.1",
     "month": "2026-12",
     "date": "2026-12-28",

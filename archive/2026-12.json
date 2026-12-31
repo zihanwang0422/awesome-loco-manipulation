@@ -4929,7 +4929,9 @@
     "topic": "Manipulation",
     "title": "Benchmarking and Enhancing Skill-Level Memory for Partially Observable Robotic Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2609.38886",
-    "github": [],
+    "github": [
+      "https://github.com/nanamma/HIDE-SEEK"
+    ],
     "projects": [
       "https://nanamma.github.io/HIDE-SEEK/"
     ],
@@ -5393,7 +5395,9 @@
     "topic": "Humanoid",
     "title": "HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments",
     "paper": "https://www.alphaxiv.org/abs/2609.25363",
-    "github": [],
+    "github": [
+      "https://github.com/toannguyen1904/HOTICE"
+    ],
     "projects": [
       "https://toannguyen1904.github.io/HOTICE/index.html"
     ],

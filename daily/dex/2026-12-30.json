@@ -13,8 +13,12 @@
   {
     "title": "S²Ctrl: Speculative Steering for Non-Blocking VLA Control",
     "paper": "https://www.alphaxiv.org/abs/2612.45130",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/Chujie-Wang/S2Ctrl"
+    ],
+    "projects": [
+      "https://chujie-wang.github.io/S2Ctrl/"
+    ],
     "section": "1.5.2",
     "month": "2026-12",
     "date": "2026-12-28",
@@ -48,8 +52,12 @@
   {
     "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
     "paper": "https://www.alphaxiv.org/abs/2612.45239",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/boss-server-ops/OmniRUA"
+    ],
+    "projects": [
+      "https://boss-server-ops.github.io/OmniRUA-Page/"
+    ],
     "section": "1.8",
     "month": "2026-12",
     "date": "2026-12-28",
@@ -93,7 +101,9 @@
     "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
     "paper": "https://www.alphaxiv.org/abs/2612.45377",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://chongyu-fan.netlify.app/posts/poderua/"
+    ],
     "section": "1.8",
     "month": "2026-12",
     "date": "2026-12-28",
@@ -103,8 +113,12 @@
   {
     "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.45387",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally"
+    ],
+    "projects": [
+      "https://look-ahead-together.github.io"
+    ],
     "section": "1.2.1",
     "month": "2026-12",
     "date": "2026-12-28",
