@@ -74,7 +74,7 @@
   {
     "repo": "boss-server-ops/OmniRUA",
     "topic": "RUA",
-    "stars": 14,
+    "stars": 17,
     "createdAt": "2026-12-26T11:46:26Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiZ40Q",
@@ -90,7 +90,7 @@
     "summary": "在 ROS 2 Jazzy 和 Gazebo Harmonic 中模拟 RobotFoot 人形机器人。"
   },
   {
-    "repo": "chenwudao/embodied-adapters",
+    "repo": "chenwudao/Embodied-Adapters",
     "topic": "RUA",
     "stars": 0,
     "createdAt": "2026-12-25T16:33:30Z",
@@ -227,7 +227,7 @@
   {
     "repo": "JayCheng113/RUA-RunUp",
     "topic": "RUA",
-    "stars": 2,
+    "stars": 5,
     "createdAt": "2026-12-26T11:55:30Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiaaXw",
@@ -371,7 +371,7 @@
   {
     "repo": "reyuri/g1-santa-delivery",
     "topic": "Humanoid",
-    "stars": 2,
+    "stars": 4,
     "createdAt": "2026-12-26T03:39:50Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiBsMw",
@@ -598,7 +598,7 @@
     "repo": "zk-yue/DuplexRUA",
     "createdAt": "2026-12-26T14:55:35Z",
     "date": "2026-12-26",
-    "stars": 2,
+    "stars": 4,
     "topic": "RUA",
     "summary": "面向Isaac Lab，用于通过智能体规划和执行机器人任务。"
   }

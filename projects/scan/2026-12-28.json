@@ -94,9 +94,18 @@
     "repo": "DYHAI/Uni-MimicNow-Community",
     "createdAt": "2026-12-28T05:52:01Z",
     "date": "2026-12-28",
-    "stars": 1,
+    "stars": 3,
     "topic": "Humanoid",
     "summary": "面向宇树 H1，用于将人体动作映射到机器人关节。"
+  },
+  {
+    "node": "R_kgDOWk3f-w",
+    "repo": "FAlijUn/common_motion_manager",
+    "createdAt": "2026-12-28T11:47:24Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向宇树 G1，用于在物理仿真中测试机器人控制方法。"
   },
   {
     "node": "R_kgDOWkh72w",
@@ -112,7 +121,7 @@
     "repo": "GoalImageBench/goal-image-bench",
     "createdAt": "2026-12-28T04:24:08Z",
     "date": "2026-12-28",
-    "stars": 1,
+    "stars": 2,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
   },
@@ -256,7 +265,7 @@
     "repo": "OpenDriveLab/SoftSkill",
     "createdAt": "2026-12-28T09:08:43Z",
     "date": "2026-12-28",
-    "stars": 1,
+    "stars": 7,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于跟踪和复现示范动作。"
   },
@@ -306,6 +315,15 @@
     "summary": "面向MuJoCo，用于训练跌倒后的起身动作。"
   },
   {
+    "node": "R_kgDOWlBiDw",
+    "repo": "SebasAndres/dy-robot",
+    "createdAt": "2026-12-28T14:05:37Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于设计机器人结构并制作实体零件。"
+  },
+  {
     "node": "R_kgDOWkcxHQ",
     "repo": "shutongliu-dev/RoboAReaL",
     "createdAt": "2026-12-28T04:31:59Z",
@@ -351,6 +369,15 @@
     "summary": "基于 RDK 和 ROS 2 的双足机器人，支持强化学习步态控制、人脸识别和语音交互。"
   },
   {
+    "node": "R_kgDOWkk55A",
+    "repo": "TablesSquared/Grabby",
+    "createdAt": "2026-12-28T06:59:32Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于控制机械臂抓取物体并放到指定位置。"
+  },
+  {
     "node": "R_kgDOWk7wnQ",
     "repo": "terrense/rua-crossbench",
     "createdAt": "2026-12-28T12:47:59Z",
@@ -364,7 +391,7 @@
     "repo": "TheMavel/sk2-humanoid",
     "createdAt": "2026-12-28T15:35:08Z",
     "date": "2026-12-28",
-    "stars": 0,
+    "stars": 2,
     "topic": "Humanoid",
     "summary": "面向人形机器人，用于设计机器人结构并制作实体零件。"
   },
@@ -418,7 +445,7 @@
     "repo": "WhiteCodeLabbyZQF/MicroDuck-S288-OpenHardware",
     "createdAt": "2026-12-28T13:42:09Z",
     "date": "2026-12-28",
-    "stars": 2,
+    "stars": 3,
     "topic": "Humanoid",
     "summary": "面向Microduck，用于设计机器人结构并制作实体零件。"
   },

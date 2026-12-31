@@ -317,7 +317,7 @@
   {
     "repo": "lightorigins/lightmanip-deploy",
     "topic": "Humanoid",
-    "stars": 11,
+    "stars": 13,
     "createdAt": "2026-12-24T07:53:14Z",
     "date": "2026-12-24",
     "node": "R_kgDOWf2uBA",
@@ -344,7 +344,7 @@
   {
     "repo": "loopkok/xhand-reorient-mjlab",
     "topic": "Dex Hand",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-24T04:44:00Z",
     "date": "2026-12-24",
     "node": "R_kgDOWfrpUA",
@@ -558,6 +558,15 @@
     "summary": "用 Rust 规划宇树 H2 的跳跃、跳箱和翻转动作，并在仿真中控制落地。"
   },
   {
+    "node": "R_kgDOWfkTMw",
+    "repo": "wangsy1999/HighTorque-sim2real-inference_code",
+    "createdAt": "2026-12-24T02:18:43Z",
+    "date": "2026-12-24",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于用强化学习训练运动控制策略。"
+  },
+  {
     "repo": "Wavy-Hec/taekwondo-g1",
     "topic": "Humanoid",
     "stars": 0,
@@ -569,7 +578,7 @@
   {
     "repo": "weiguangzhao/LV-Skydive",
     "topic": "Dex Hand",
-    "stars": 2,
+    "stars": 3,
     "createdAt": "2026-12-24T06:27:32Z",
     "date": "2026-12-24",
     "node": "R_kgDOWfxazw",
@@ -623,7 +632,7 @@
   {
     "repo": "YuanKJing/Drill-code",
     "topic": "RUA",
-    "stars": 0,
+    "stars": 2,
     "createdAt": "2026-12-24T07:03:48Z",
     "date": "2026-12-24",
     "node": "R_kgDOWfznBA",

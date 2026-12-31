@@ -81,6 +81,15 @@
     "summary": "面向灵巧手，用于在物理仿真中测试机器人控制方法。"
   },
   {
+    "node": "R_kgDOWjGvCw",
+    "repo": "danielhryn1120-cmyk/Internal-Cycloidal-l-Actuator",
+    "createdAt": "2026-12-27T01:24:45Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于设计机器人结构并制作实体零件。"
+  },
+  {
     "node": "R_kgDOWjcrmw",
     "repo": "devbhai120021-source/ALYA-JARVIS",
     "createdAt": "2026-12-27T09:35:33Z",
@@ -103,7 +112,7 @@
     "repo": "fighting-all-life/InternNav-self",
     "createdAt": "2026-12-27T06:59:36Z",
     "date": "2026-12-27",
-    "stars": 0,
+    "stars": 1,
     "topic": "Humanoid",
     "summary": "面向宇树 G1，用于训练上下楼梯的步态。"
   },
@@ -274,7 +283,7 @@
     "repo": "Michaelmikesllg/esp32-local-ai-robot",
     "createdAt": "2026-12-27T01:34:35Z",
     "date": "2026-12-27",
-    "stars": 1,
+    "stars": 3,
     "topic": "RUA",
     "summary": "97元手搓 ESP32-S3 本地 AI 桌面机器人（小唛）：含 ESP32-S3-CAM 固件、本地多模态大模型服务端与配套 Antigravity 零代码烧录部署 Skill。"
   },

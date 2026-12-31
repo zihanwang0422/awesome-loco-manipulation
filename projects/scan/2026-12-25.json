@@ -101,7 +101,7 @@
   {
     "repo": "departureNow/nedo-multilayer-dexterous",
     "topic": "Dex Hand",
-    "stars": 1,
+    "stars": 2,
     "createdAt": "2026-12-25T07:53:32Z",
     "date": "2026-12-25",
     "node": "R_kgDOWhGiSw",
@@ -182,7 +182,7 @@
   {
     "repo": "hopcan/DuckMind",
     "topic": "RUA",
-    "stars": 0,
+    "stars": 1,
     "createdAt": "2026-12-25T07:41:56Z",
     "date": "2026-12-25",
     "node": "R_kgDOWhF5Yg",
@@ -218,7 +218,7 @@
   {
     "repo": "Jokejoker-designer/real2dsim",
     "topic": "Humanoid",
-    "stars": 11,
+    "stars": 15,
     "createdAt": "2026-12-25T01:52:53Z",
     "date": "2026-12-25",
     "node": "R_kgDOWg1e3g",
@@ -277,6 +277,15 @@
     "date": "2026-12-25",
     "node": "R_kgDOWhHPtA",
     "summary": "使用网络摄像头、ESP8266 和舵机控制机械手。"
+  },
+  {
+    "node": "R_kgDOWhUTWQ",
+    "repo": "MHKhan50/humanoid-payload-robustness",
+    "createdAt": "2026-12-25T12:04:14Z",
+    "date": "2026-12-25",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于训练和测试行走步态。"
   },
   {
     "repo": "Muhammad540/differential-simulator",
@@ -490,7 +499,7 @@
     "repo": "unitreerobotics/unitree_dex5s_vision_teleop",
     "createdAt": "2026-12-25T11:40:54Z",
     "date": "2026-12-25",
-    "stars": 30,
+    "stars": 36,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于通过远程输入实时控制机器人动作。"
   },
@@ -556,6 +565,15 @@
     "date": "2026-12-25",
     "node": "R_kgDOWhK3iQ",
     "summary": "通过 ROS 2 串联人形导览机器人的语音和任务模块，并抑制重复播报。"
+  },
+  {
+    "node": "R_kgDOWhSLeQ",
+    "repo": "xwjhhh/LCLD-HMT",
+    "createdAt": "2026-12-25T11:25:13Z",
+    "date": "2026-12-25",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于跟踪和复现示范动作。"
   },
   {
     "repo": "xxann27xx-dev/kura-nhrc-striker",

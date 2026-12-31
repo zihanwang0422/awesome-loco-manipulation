@@ -9,6 +9,15 @@
     "summary": "面向人形机器人，用于在物理仿真中测试机器人控制方法。"
   },
   {
+    "node": "R_kgDOWmkqfw",
+    "repo": "1248cappee/Adaptive-Fast-RUA",
+    "createdAt": "2026-12-29T15:49:55Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
     "node": "R_kgDOWlWZ-Q",
     "repo": "2dianban/FZMotion-copy",
     "createdAt": "2026-12-28T18:46:42Z",
@@ -70,6 +79,24 @@
     "stars": 0,
     "topic": "Humanoid",
     "summary": "面向宇树 G1，用于将人体动作映射到机器人关节。"
+  },
+  {
+    "node": "R_kgDOWmOcZg",
+    "repo": "BEHAVIOR-Humanoid/BEHAVIOR-Humanoid-Policy",
+    "createdAt": "2026-12-29T10:53:30Z",
+    "date": "2026-12-29",
+    "stars": 1,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于整理和读取机器人实验数据。"
+  },
+  {
+    "node": "R_kgDOWmbNTA",
+    "repo": "bin24cup/G1-Soccer",
+    "createdAt": "2026-12-29T13:52:36Z",
+    "date": "2026-12-29",
+    "stars": 1,
+    "topic": "Humanoid",
+    "summary": "面向宇树 G1，用于模拟机器人足球比赛中的运动和决策。"
   },
   {
     "node": "R_kgDOWl_g_w",
@@ -139,7 +166,7 @@
     "repo": "Gamma-Robot/Gamma-Zero",
     "createdAt": "2026-12-29T06:40:35Z",
     "date": "2026-12-29",
-    "stars": 4,
+    "stars": 18,
     "topic": "Humanoid",
     "summary": "面向人形机器人，用于在基准任务上评估不同策略的表现。"
   },
@@ -160,6 +187,15 @@
     "stars": 0,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWl1KXw",
+    "repo": "HagimiLeBot/b601-rua-pnp",
+    "createdAt": "2026-12-29T04:15:14Z",
+    "date": "2026-12-29",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于控制机械臂抓取物体并放到指定位置。"
   },
   {
     "node": "R_kgDOWmQzig",
@@ -319,7 +355,7 @@
     "repo": "Motphys/wuji-mxlab",
     "createdAt": "2026-12-29T03:41:49Z",
     "date": "2026-12-29",
-    "stars": 0,
+    "stars": 2,
     "topic": "Dex Hand",
     "summary": "面向无极灵巧手，用于控制手指调整手中物体的朝向。"
   },
@@ -436,7 +472,7 @@
     "repo": "Promethe-us/OpenRobotHarness",
     "createdAt": "2026-12-29T11:32:51Z",
     "date": "2026-12-29",
-    "stars": 5,
+    "stars": 9,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于在基准任务上评估不同策略的表现。"
   },
@@ -499,7 +535,7 @@
     "repo": "VGDXHan/XR-RUA",
     "createdAt": "2026-12-29T03:21:50Z",
     "date": "2026-12-29",
-    "stars": 14,
+    "stars": 22,
     "topic": "RUA",
     "summary": "面向ROS 2，用于通过智能体规划和执行机器人任务。"
   },
