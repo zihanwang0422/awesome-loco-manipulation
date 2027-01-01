@@ -1,0 +1,118 @@
+[
+  {
+    "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.47800",
+    "github": [],
+    "projects": [
+      "https://tower-benchmark.com"
+    ],
+    "section": "1.2.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
+    "paper": "https://www.alphaxiv.org/abs/2612.47689",
+    "github": [],
+    "projects": [
+      "https://robotzld-lab.github.io"
+    ],
+    "section": "1.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps",
+    "paper": "https://www.alphaxiv.org/abs/2612.47970",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "paper": "https://www.alphaxiv.org/abs/2612.47935",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent",
+    "paper": "https://www.alphaxiv.org/abs/2612.47702",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.47921",
+    "github": [],
+    "projects": [
+      "https://premo-motion.github.io"
+    ],
+    "section": "1.5.3",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos",
+    "paper": "https://www.alphaxiv.org/abs/2612.48047",
+    "github": [],
+    "projects": [],
+    "section": "1.7",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
+    "paper": "https://www.alphaxiv.org/abs/2612.47917",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "Computational Design of Visuotactile Lattices",
+    "paper": "https://www.alphaxiv.org/abs/2612.47772",
+    "github": [],
+    "projects": [],
+    "section": "2.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "Calibration-free fabric wearable motion capture across users and body scales",
+    "paper": "https://www.alphaxiv.org/abs/2612.477?utm_source=alphaxiv-mcp&utm_medium=mcp",
+    "github": [],
+    "projects": [],
+    "section": "2.2",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  }
+]
