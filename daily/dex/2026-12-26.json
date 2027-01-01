@@ -74,7 +74,9 @@
     "kind": "New",
     "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.40603",
-    "github": [],
+    "github": [
+      "https://github.com/zhongyingji/gram"
+    ],
     "projects": [
       "https://xpeng-robotics.github.io/gram/"
     ]

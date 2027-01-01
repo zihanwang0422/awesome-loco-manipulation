@@ -15,7 +15,9 @@
   {
     "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
     "paper": "https://www.alphaxiv.org/abs/2612.49114",
-    "github": [],
+    "github": [
+      "https://github.com/thomasbi1/qmimic"
+    ],
     "projects": [
       "https://thomasbi.me/qmimic"
     ],
@@ -89,7 +91,9 @@
   {
     "title": "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
     "paper": "https://www.alphaxiv.org/abs/2612.48879",
-    "github": [],
+    "github": [
+      "https://github.com/thomasbi1/hefastsac"
+    ],
     "projects": [
       "https://thomasbi.me"
     ],

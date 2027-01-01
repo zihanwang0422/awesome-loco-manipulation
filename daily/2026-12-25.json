@@ -143,7 +143,9 @@
     "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
     "paper": "https://www.alphaxiv.org/abs/2612.40549",
     "github": [],
-    "projects": []
+    "projects": [
+      "https://jiaming.im/looprua/"
+    ]
   },
   {
     "date": "2026-12-25",

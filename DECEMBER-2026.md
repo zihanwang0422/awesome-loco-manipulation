@@ -19,13 +19,13 @@
 | 2026-12-31 | RUA | [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://www.alphaxiv.org/abs/2612.47917) | — | — |
 | 2026-12-31 | Dex Hand | [Computational Design of Visuotactile Lattices](https://www.alphaxiv.org/abs/2612.47772) | — | — |
 | 2026-12-31 | Humanoid | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://www.alphaxiv.org/abs/2612.49157) | [Project](https://galaxygeneralrobotics.github.io/anthrovla/) | — |
-| 2026-12-31 | Humanoid | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://www.alphaxiv.org/abs/2612.49114) | [Project](https://thomasbi.me/qmimic) | — |
+| 2026-12-31 | Humanoid | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://www.alphaxiv.org/abs/2612.49114) | [Project](https://thomasbi.me/qmimic) | [GitHub](https://github.com/thomasbi1/qmimic) |
 | 2026-12-31 | Humanoid | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://www.alphaxiv.org/abs/2612.47654) | — | — |
 | 2026-12-31 | Humanoid | [OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers](https://www.alphaxiv.org/abs/2612.47947) | [Project](https://fortuneailab.com) | [GitHub](https://github.com/Philip-Niu/OpenMotion) |
 | 2026-12-31 | Humanoid | [Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations](https://www.alphaxiv.org/abs/2612.47680) | — | — |
 | 2026-12-31 | Humanoid | [Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients](https://www.alphaxiv.org/abs/2612.47591) | [Project](https://ai4ce.github.io) | — |
 | 2026-12-31 | Humanoid | [Test-Time Morphology Adaptation for Shared Model-Based Control](https://www.alphaxiv.org/abs/2612.48252) | — | — |
-| 2026-12-31 | Humanoid | [HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning](https://www.alphaxiv.org/abs/2612.48879) | [Project](https://thomasbi.me) | — |
+| 2026-12-31 | Humanoid | [HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning](https://www.alphaxiv.org/abs/2612.48879) | [Project](https://thomasbi.me) | [GitHub](https://github.com/thomasbi1/hefastsac) |
 | 2026-12-30 | Dex Hand | [DexJuggle: Learning Dexterous Bimanual Manipulation for Continuous Throwing and Catching](https://www.alphaxiv.org/abs/2612.dexjuggle-bimanual-throwing-catching) | [Project](https://dexjuggle.github.io/) | — |
 
 ## 12 月 22 日至 28 日
@@ -157,7 +157,7 @@
 | 2026-12-25 | Manipulation | [Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions](https://www.alphaxiv.org/abs/2612.40520) | [Project](https://semi-supervised-idm.github.io/) | — |
 | 2026-12-25 | Manipulation | [Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement](https://www.alphaxiv.org/abs/2612.40531) | — | — |
 | 2026-12-25 | Dex Hand | [WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://www.alphaxiv.org/abs/2612.40532) | [Project](https://worldengine.ai/wedex/) | [GitHub](https://github.com/worldEngineDev/WEDex-Harness) |
-| 2026-12-25 | RUA | [LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://www.alphaxiv.org/abs/2612.40549) | — | — |
+| 2026-12-25 | RUA | [LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://www.alphaxiv.org/abs/2612.40549) | [Project](https://jiaming.im/looprua/) | — |
 | 2026-12-25 | Dex Hand | [LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?](https://www.alphaxiv.org/abs/2612.40583) | [Project](https://lean-retarget.github.io/) | [GitHub](https://github.com/lean-retarget/lean-retarget) |
 | 2026-12-25 | RUA | [Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation](https://www.alphaxiv.org/abs/2612.40608) | — | — |
 | 2026-12-25 | Humanoid | [SteerWBC: Precise and Steerable Whole-Body Control for Humanoids](https://www.alphaxiv.org/abs/2612.40660) | — | — |
@@ -204,7 +204,7 @@
 | 2026-12-25 | Manipulation | [Screw Attention: Rigid-Body Algebra Inside a Transformer](https://www.alphaxiv.org/abs/2610.00904) | [Project1](https://www.alymagassouba.com/screw-attention/) · [Project2](https://amagasso.github.io/screw-attention/) | — |
 | 2026-12-25 | Manipulation | [Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification](https://www.alphaxiv.org/abs/2612.35689) | — | — |
 | 2026-12-25 | RUA | [Qumus: Realization of An Embodied AI Quantum Material Experimentalist](https://www.alphaxiv.org/abs/2605.18407) | [Project](https://qumus.ai) | — |
-| 2026-12-25 | Manipulation | [GRAM: Geometric Relational Action Model for Robotic Manipulation](https://www.alphaxiv.org/abs/2612.40603) | [Project](https://xpeng-robotics.github.io/gram/) | — |
+| 2026-12-25 | Manipulation | [GRAM: Geometric Relational Action Model for Robotic Manipulation](https://www.alphaxiv.org/abs/2612.40603) | [Project](https://xpeng-robotics.github.io/gram/) | [GitHub](https://github.com/zhongyingji/gram) |
 | 2026-12-24 提交 | RUA | [Manicraft: Agentic Manipulation of Articulated Objects](https://www.alphaxiv.org/abs/2612.41040) | [Project](https://manicraft-agent.github.io) | — |
 | 2026-12-24 公告 | Humanoid | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://www.alphaxiv.org/abs/2612.39768) | — | — |
 | 2026-12-24 公告 | Humanoid | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://www.alphaxiv.org/abs/2612.39744) | — | — |
@@ -269,7 +269,7 @@
 | 2026-12-23 公告 | RUA | [Agentic Robotic Ultrasound with an LLM Coding Agent](https://www.alphaxiv.org/abs/2612.37225) | — | — |
 | 2026-12-23 公告 | Manipulation | [Physical intelligence through interaction and unified belief-grounded reasoning](https://www.alphaxiv.org/abs/2612.37187) | — | — |
 | 2026-12-23 公告 | Dex Hand | [Linker-IRIS: Imagined References for Interaction Synthesis](https://www.alphaxiv.org/abs/2612.37123) | — | — |
-| 2026-12-23 公告 | Manipulation | [Parallelizing Flows for One-Pass Action Generation](https://www.alphaxiv.org/abs/2612.37079) | — | — |
+| 2026-12-23 公告 | Manipulation | [Parallelizing Flows for One-Pass Action Generation](https://www.alphaxiv.org/abs/2612.37079) | [Project](https://ky-ji.github.io/oneflow/) | [GitHub](https://github.com/ky-ji/OneFlow) |
 | 2026-12-23 公告 | RUA | [TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation](https://www.alphaxiv.org/abs/2612.37035) | [Project](https://jeffry-wen.github.io/TouchICL-Project-Page/) | [GitHub](https://github.com/Jeffry-wen/TouchICL) |
 | 2026-12-23 公告 | Manipulation | [JEPA Dots 2: Toward General Physical Intelligence](https://www.alphaxiv.org/abs/2612.36972) | — | — |
 | 2026-12-23 公告 | RUA | [VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation](https://www.alphaxiv.org/abs/2612.36946) | [Project](https://vsap-robot.github.io) | — |

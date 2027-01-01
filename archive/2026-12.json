@@ -983,8 +983,12 @@
     "topic": "Manipulation",
     "title": "Parallelizing Flows for One-Pass Action Generation",
     "paper": "https://www.alphaxiv.org/abs/2612.37079",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/ky-ji/OneFlow"
+    ],
+    "projects": [
+      "https://ky-ji.github.io/oneflow/"
+    ],
     "basis": "公告"
   },
   {
