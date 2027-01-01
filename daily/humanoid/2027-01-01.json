@@ -39,7 +39,9 @@
   {
     "title": "OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers",
     "paper": "https://www.alphaxiv.org/abs/2612.47947",
-    "github": [],
+    "github": [
+      "https://github.com/Philip-Niu/OpenMotion"
+    ],
     "projects": [
       "https://fortuneailab.com"
     ],
