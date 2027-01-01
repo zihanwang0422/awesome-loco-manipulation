@@ -218,7 +218,7 @@
   {
     "repo": "Jokejoker-designer/real2dsim",
     "topic": "Humanoid",
-    "stars": 15,
+    "stars": 14,
     "createdAt": "2026-12-25T01:52:53Z",
     "date": "2026-12-25",
     "node": "R_kgDOWg1e3g",
@@ -499,7 +499,7 @@
     "repo": "unitreerobotics/unitree_dex5s_vision_teleop",
     "createdAt": "2026-12-25T11:40:54Z",
     "date": "2026-12-25",
-    "stars": 36,
+    "stars": 39,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于通过远程输入实时控制机器人动作。"
   },

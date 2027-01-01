@@ -36,6 +36,15 @@
     "summary": "面向宇树 G1，用于通过远程输入实时控制机器人动作。"
   },
   {
+    "node": "R_kgDOWkWw4A",
+    "repo": "Agn4869/RUA-G1",
+    "createdAt": "2026-12-28T02:30:17Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "RUA G1 工作台、Orin 部署、机器人仿真与训练工具。"
+  },
+  {
     "node": "R_kgDOWk0dtw",
     "repo": "anmolahmed/kura-nhrc-striker",
     "createdAt": "2026-12-28T11:02:10Z",
@@ -121,7 +130,7 @@
     "repo": "GoalImageBench/goal-image-bench",
     "createdAt": "2026-12-28T04:24:08Z",
     "date": "2026-12-28",
-    "stars": 2,
+    "stars": 3,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
   },
@@ -207,6 +216,15 @@
     "summary": "面向宇树 G1，用于训练和测试行走步态。"
   },
   {
+    "node": "R_kgDOWlD3Og",
+    "repo": "Leesangoh/ex-nihilo",
+    "createdAt": "2026-12-28T14:36:21Z",
+    "date": "2026-12-28",
+    "stars": 3,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
     "node": "R_kgDOWke_iA",
     "repo": "lms199909/oli-snowfield-conductor",
     "createdAt": "2026-12-28T05:15:39Z",
@@ -265,7 +283,7 @@
     "repo": "OpenDriveLab/SoftSkill",
     "createdAt": "2026-12-28T09:08:43Z",
     "date": "2026-12-28",
-    "stars": 7,
+    "stars": 14,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于跟踪和复现示范动作。"
   },

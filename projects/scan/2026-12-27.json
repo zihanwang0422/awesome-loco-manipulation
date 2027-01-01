@@ -256,7 +256,7 @@
     "repo": "LogosIntelligenceLab/OpenHumaniom",
     "createdAt": "2026-12-27T12:20:23Z",
     "date": "2026-12-27",
-    "stars": 13,
+    "stars": 14,
     "topic": "Humanoid",
     "summary": "面向人形机器人，用于在基准任务上评估不同策略的表现。"
   },
@@ -439,6 +439,15 @@
     "stars": 0,
     "topic": "Humanoid",
     "summary": "面向MuJoCo，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWjlEiw",
+    "repo": "Violestrange/chamber",
+    "createdAt": "2026-12-27T12:04:24Z",
+    "date": "2026-12-27",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
   },
   {
     "node": "R_kgDOWjACMg",

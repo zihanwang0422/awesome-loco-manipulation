@@ -74,7 +74,7 @@
   {
     "repo": "boss-server-ops/OmniRUA",
     "topic": "RUA",
-    "stars": 17,
+    "stars": 19,
     "createdAt": "2026-12-26T11:46:26Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiZ40Q",
@@ -112,7 +112,7 @@
     "repo": "CumulusAlpha/Controller-bench",
     "createdAt": "2026-12-26T04:14:58Z",
     "date": "2026-12-26",
-    "stars": 0,
+    "stars": 1,
     "topic": "Dex Hand",
     "summary": "面向无极灵巧手，用于规划和执行物体抓取动作。"
   },
@@ -225,15 +225,6 @@
     "summary": "面向人形机器人，用于在物理仿真中测试机器人控制方法。"
   },
   {
-    "repo": "JayCheng113/RUA-RunUp",
-    "topic": "RUA",
-    "stars": 5,
-    "createdAt": "2026-12-26T11:55:30Z",
-    "date": "2026-12-26",
-    "node": "R_kgDOWiaaXw",
-    "summary": "提供 Rehearse-4B 机器人操作智能体的快速训练方案。"
-  },
-  {
     "node": "R_kgDOWh8Eig",
     "repo": "JerryPlain/RecoveryLadder",
     "createdAt": "2026-12-26T01:20:35Z",
@@ -241,6 +232,15 @@
     "stars": 1,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "node": "R_kgDOWiFoww",
+    "repo": "juxingyiwan/rebot-b601-rs-stack",
+    "createdAt": "2026-12-26T05:14:05Z",
+    "date": "2026-12-26",
+    "stars": 1,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于通过智能体规划和执行机器人任务。"
   },
   {
     "repo": "keng14/robotic-hand-mimic",
@@ -371,7 +371,7 @@
   {
     "repo": "reyuri/g1-santa-delivery",
     "topic": "Humanoid",
-    "stars": 4,
+    "stars": 5,
     "createdAt": "2026-12-26T03:39:50Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiBsMw",
@@ -515,7 +515,7 @@
   {
     "repo": "USE-jx/Tiangong-LoNG",
     "topic": "Humanoid",
-    "stars": 9,
+    "stars": 10,
     "createdAt": "2026-12-26T06:37:06Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiJcwg",
@@ -592,6 +592,15 @@
     "date": "2026-12-26",
     "node": "R_kgDOWhn2AA",
     "summary": "用 Python 标准库模拟人形机器人在室内引导访客的工作流程。"
+  },
+  {
+    "repo": "zhl-new-wave/RUA-RunUp",
+    "topic": "RUA",
+    "stars": 7,
+    "createdAt": "2026-12-26T11:55:30Z",
+    "date": "2026-12-26",
+    "node": "R_kgDOWiaaXw",
+    "summary": "提供 Rehearse-4B 机器人操作智能体的快速训练方案。"
   },
   {
     "node": "R_kgDOWiloTQ",

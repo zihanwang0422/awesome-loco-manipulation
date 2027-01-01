@@ -13,7 +13,7 @@
     "repo": "1248cappee/Adaptive-Fast-RUA",
     "createdAt": "2026-12-29T15:49:55Z",
     "date": "2026-12-29",
-    "stars": 0,
+    "stars": 1,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于在物理仿真中测试机器人控制方法。"
   },
@@ -85,7 +85,7 @@
     "repo": "BEHAVIOR-Humanoid/BEHAVIOR-Humanoid-Policy",
     "createdAt": "2026-12-29T10:53:30Z",
     "date": "2026-12-29",
-    "stars": 1,
+    "stars": 5,
     "topic": "Humanoid",
     "summary": "面向宇树 G1，用于整理和读取机器人实验数据。"
   },
@@ -144,6 +144,15 @@
     "summary": "面向MuJoCo，用于规划和执行物体抓取动作。"
   },
   {
+    "node": "R_kgDOWmdxYw",
+    "repo": "FudanCVL/RoboMurphy",
+    "createdAt": "2026-12-29T14:24:40Z",
+    "date": "2026-12-29",
+    "stars": 1,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
     "node": "R_kgDOWmIiPA",
     "repo": "fxyas/g1_navigation",
     "createdAt": "2026-12-29T09:27:12Z",
@@ -166,7 +175,7 @@
     "repo": "Gamma-Robot/Gamma-Zero",
     "createdAt": "2026-12-29T06:40:35Z",
     "date": "2026-12-29",
-    "stars": 18,
+    "stars": 49,
     "topic": "Humanoid",
     "summary": "面向人形机器人，用于在基准任务上评估不同策略的表现。"
   },
@@ -193,7 +202,7 @@
     "repo": "HagimiLeBot/b601-rua-pnp",
     "createdAt": "2026-12-29T04:15:14Z",
     "date": "2026-12-29",
-    "stars": 0,
+    "stars": 4,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于控制机械臂抓取物体并放到指定位置。"
   },
@@ -355,7 +364,7 @@
     "repo": "Motphys/wuji-mxlab",
     "createdAt": "2026-12-29T03:41:49Z",
     "date": "2026-12-29",
-    "stars": 2,
+    "stars": 4,
     "topic": "Dex Hand",
     "summary": "面向无极灵巧手，用于控制手指调整手中物体的朝向。"
   },
@@ -535,7 +544,7 @@
     "repo": "VGDXHan/XR-RUA",
     "createdAt": "2026-12-29T03:21:50Z",
     "date": "2026-12-29",
-    "stars": 22,
+    "stars": 28,
     "topic": "RUA",
     "summary": "面向ROS 2，用于通过智能体规划和执行机器人任务。"
   },
