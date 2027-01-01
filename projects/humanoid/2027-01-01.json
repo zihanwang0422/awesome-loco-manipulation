@@ -8,6 +8,14 @@
     "summary": "面向宇树 G1，用于在物理仿真中测试机器人控制方法。"
   },
   {
+    "repo": "Optimax14/robotics-in-977-bytes",
+    "createdAt": "2026-12-31T05:44:54Z",
+    "date": "2026-12-31",
+    "stars": 2,
+    "topic": "Humanoid",
+    "summary": "面向 MuJoCo，用于训练和测试行走步态。"
+  },
+  {
     "repo": "gonnent-cmd/Cerebellum-2ms",
     "createdAt": "2026-12-31T15:46:02Z",
     "date": "2026-12-31",
@@ -22,14 +30,6 @@
     "stars": 1,
     "topic": "Humanoid",
     "summary": "面向 MuJoCo，用于训练和测试人形行走步态。"
-  },
-  {
-    "repo": "Optimax14/robotics-in-977-bytes",
-    "createdAt": "2026-12-31T05:44:54Z",
-    "date": "2026-12-31",
-    "stars": 2,
-    "topic": "Humanoid",
-    "summary": "面向 MuJoCo，用于训练和测试行走步态。"
   },
   {
     "repo": "AlexWUrobot/humanoid-loco-manip-demo",
@@ -48,7 +48,7 @@
     "summary": "面向宇树 G1，用于训练和测试家具搬运相关的行走—操作行为。"
   },
   {
-    "repo": "Han-xudong/HeuristicMimic",
+    "repo": "han-xudong/HeuristicMimic",
     "createdAt": "2026-12-31T15:20:53Z",
     "date": "2026-12-31",
     "stars": 0,
