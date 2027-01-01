@@ -1,14 +1,31 @@
 # 2026 年 12 月 · 每周 Paper
 
-共 1713 篇候选 · [网页筛选与收藏](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers&period=2026-12) · [近七天](WEEKLY.md)
+共 1730 篇候选 · [网页筛选与收藏](https://zihanwang0422.github.io/awesome-loco-manipulation/?view=papers&period=2026-12) · [近七天](WEEKLY.md)
 
 包含 12 月首发、修订和期刊记录。部分论文的提交或更新早于 12 月，按 [arXiv 公告批次](https://info.arxiv.org/help/availability.html) 归档。DOI 登记日期仅代表索引时间。[回溯范围与来源](TOPICS.md#12-月回溯)
 
 
-## 12 月 29 日至 30 日
+## 12 月 29 日至 31 日
 
 | 日期 | 方向 | 论文 | 项目 | 代码 |
 |---|---|---|---|---|
+| 2026-12-31 | Manipulation | [TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://www.alphaxiv.org/abs/2612.47800) | [Project](https://tower-benchmark.com) | [GitHub](https://github.com/tower-benchmark/TOWER) |
+| 2026-12-31 | Manipulation | [Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces](https://www.alphaxiv.org/abs/2612.47689) | [Project](https://robotzld-lab.github.io) | [GitHub](https://github.com/RobotzLd-lab/HoneyBee_Tree) |
+| 2026-12-31 | RUA | [RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps](https://www.alphaxiv.org/abs/2612.47970) | — | — |
+| 2026-12-31 | RUA | [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://www.alphaxiv.org/abs/2612.47935) | — | — |
+| 2026-12-31 | RUA | [Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent](https://www.alphaxiv.org/abs/2612.47702) | — | [GitHub](https://github.com/NorwegianSmokedSalmon/Second-Nature) |
+| 2026-12-31 | Manipulation | [PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation](https://www.alphaxiv.org/abs/2612.47921) | [Project](https://premo-motion.github.io) | — |
+| 2026-12-31 | Manipulation | [ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos](https://www.alphaxiv.org/abs/2612.48047) | — | — |
+| 2026-12-31 | RUA | [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://www.alphaxiv.org/abs/2612.47917) | — | — |
+| 2026-12-31 | Dex Hand | [Computational Design of Visuotactile Lattices](https://www.alphaxiv.org/abs/2612.47772) | — | — |
+| 2026-12-31 | Humanoid | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://www.alphaxiv.org/abs/2612.49157) | [Project](https://galaxygeneralrobotics.github.io/anthrovla/) | — |
+| 2026-12-31 | Humanoid | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://www.alphaxiv.org/abs/2612.49114) | [Project](https://thomasbi.me/qmimic) | — |
+| 2026-12-31 | Humanoid | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://www.alphaxiv.org/abs/2612.47654) | — | — |
+| 2026-12-31 | Humanoid | [OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers](https://www.alphaxiv.org/abs/2612.47947) | [Project](https://fortuneailab.com) | [GitHub](https://github.com/Philip-Niu/OpenMotion) |
+| 2026-12-31 | Humanoid | [Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations](https://www.alphaxiv.org/abs/2612.47680) | — | — |
+| 2026-12-31 | Humanoid | [Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients](https://www.alphaxiv.org/abs/2612.47591) | [Project](https://ai4ce.github.io) | — |
+| 2026-12-31 | Humanoid | [Test-Time Morphology Adaptation for Shared Model-Based Control](https://www.alphaxiv.org/abs/2612.48252) | — | — |
+| 2026-12-31 | Humanoid | [HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning](https://www.alphaxiv.org/abs/2612.48879) | [Project](https://thomasbi.me) | — |
 | 2026-12-30 | Dex Hand | [DexJuggle: Learning Dexterous Bimanual Manipulation for Continuous Throwing and Catching](https://www.alphaxiv.org/abs/2612.dexjuggle-bimanual-throwing-catching) | [Project](https://dexjuggle.github.io/) | — |
 
 ## 12 月 22 日至 28 日
