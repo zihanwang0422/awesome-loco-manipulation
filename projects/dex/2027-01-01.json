@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "repo": "LyLyTM/robomurphy-lab",
+    "createdAt": "2026-12-31T08:40:56Z",
+    "date": "2026-12-31",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向 Isaac Sim，用于机器人使用智能体在基准任务上的评估。"
+  },
+  {
+    "repo": "dcsnkj/kinex-astra-qwen-distill",
+    "createdAt": "2026-12-31T01:30:18Z",
+    "date": "2026-12-31",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于评估策略与模型蒸馏。"
+  },
+  {
+    "repo": "zero-cheat-rua-g1-kitchen",
+    "createdAt": "2026-12-31T04:31:29Z",
+    "date": "2026-12-31",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向宇树 G1，用于通过智能体规划和执行厨房机器人任务。"
+  },
+  {
+    "repo": "Dox45/vjepa2-mujoco-dexterous-manipulation",
+    "createdAt": "2026-12-31T07:29:55Z",
+    "date": "2026-12-31",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向 MuJoCo，用于测试灵巧操作与接触信号处理。"
+  },
+  {
+    "repo": "EXPSIN/feasibleset_shaping",
+    "createdAt": "2026-12-31T02:45:23Z",
+    "date": "2026-12-31",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于在物理仿真中测试可行域塑形控制。"
+  },
+  {
+    "repo": "krishnamore606-cell/Smart-Prosthetic-Hand-",
+    "createdAt": "2026-12-31T10:22:49Z",
+    "date": "2026-12-31",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于用肌电信号控制手指运动。"
+  },
+  {
+    "repo": "Lloyd-P93/Dexterous-Robotic-Hand",
+    "createdAt": "2026-12-30T21:03:40Z",
+    "date": "2026-12-31",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "repo": "tantansir/policy-golf",
+    "createdAt": "2026-12-30T23:37:56Z",
+    "date": "2026-12-31",
+    "stars": 2,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于在基准任务上评估不同策略的表现。"
+  }
+]
