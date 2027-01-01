@@ -2,7 +2,9 @@
   {
     "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
     "paper": "https://www.alphaxiv.org/abs/2612.47800",
-    "github": [],
+    "github": [
+      "https://github.com/tower-benchmark/TOWER"
+    ],
     "projects": [
       "https://tower-benchmark.com"
     ],
@@ -15,7 +17,9 @@
   {
     "title": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
     "paper": "https://www.alphaxiv.org/abs/2612.47689",
-    "github": [],
+    "github": [
+      "https://github.com/RobotzLd-lab/HoneyBee_Tree"
+    ],
     "projects": [
       "https://robotzld-lab.github.io"
     ],
@@ -50,7 +54,9 @@
   {
     "title": "Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent",
     "paper": "https://www.alphaxiv.org/abs/2612.47702",
-    "github": [],
+    "github": [
+      "https://github.com/NorwegianSmokedSalmon/Second-Nature"
+    ],
     "projects": [],
     "section": "1.8",
     "month": "2026-12",
@@ -99,17 +105,6 @@
     "github": [],
     "projects": [],
     "section": "2.1",
-    "month": "2026-12",
-    "date": "2026-12-31",
-    "topic": "Dex Hand",
-    "kind": "New"
-  },
-  {
-    "title": "Calibration-free fabric wearable motion capture across users and body scales",
-    "paper": "https://www.alphaxiv.org/abs/2612.477?utm_source=alphaxiv-mcp&utm_medium=mcp",
-    "github": [],
-    "projects": [],
-    "section": "2.2",
     "month": "2026-12",
     "date": "2026-12-31",
     "topic": "Dex Hand",
