@@ -1,0 +1,100 @@
+[
+  {
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "paper": "https://www.alphaxiv.org/abs/2612.49157",
+    "github": [],
+    "projects": [
+      "https://galaxygeneralrobotics.github.io/anthrovla/"
+    ],
+    "section": "6.2.5",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+    "paper": "https://www.alphaxiv.org/abs/2612.49114",
+    "github": [],
+    "projects": [
+      "https://thomasbi.me/qmimic"
+    ],
+    "section": "6.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.47654",
+    "github": [],
+    "projects": [],
+    "section": "6.2.5",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers",
+    "paper": "https://www.alphaxiv.org/abs/2612.47947",
+    "github": [],
+    "projects": [
+      "https://fortuneailab.com"
+    ],
+    "section": "6.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations",
+    "paper": "https://www.alphaxiv.org/abs/2612.47680",
+    "github": [],
+    "projects": [],
+    "section": "6.2.2",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients",
+    "paper": "https://www.alphaxiv.org/abs/2612.47591",
+    "github": [],
+    "projects": [
+      "https://ai4ce.github.io"
+    ],
+    "section": "8.4",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Test-Time Morphology Adaptation for Shared Model-Based Control",
+    "paper": "https://www.alphaxiv.org/abs/2612.48252",
+    "github": [],
+    "projects": [],
+    "section": "3.5",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
+    "paper": "https://www.alphaxiv.org/abs/2612.48879",
+    "github": [],
+    "projects": [
+      "https://thomasbi.me"
+    ],
+    "section": "8.4",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  }
+]
