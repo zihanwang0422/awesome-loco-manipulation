@@ -489,7 +489,8 @@ def build():
             item['projects']=list(dict.fromkeys(item['projects']+p['projects']))
     month=december(end,tables)
     current=None if str(end).startswith('2026-12') else month_feed(end,tables)
-    bookmark_state(library,papers+month+(current or []))
+    january=month_feed(date(2027,1,31),tables) if end>date(2027,1,31) else None
+    bookmark_state(library,papers+month+(current or [])+(january or []))
     attach_abstracts(papers,abstract_cache())
     weekly_markdown(papers,projects,start,end,month)
     out=Path("dist")
@@ -502,7 +503,7 @@ def build():
         html=html.replace(f'"{asset}"', f'"{asset}?v={version}"')
     page.write_text(html)
     dataset=dict(groups=GROUPS,topics={k:v[-2:] for k,v in tables.items()},items=list(library.values()),
-                 papers=papers,december=month,currentMonth=current,projects=projects,projectEnd=str(end),start=str(start),end=str(end))
+                 papers=papers,december=month,january=january,currentMonth=current,projects=projects,projectEnd=str(end),start=str(start),end=str(end))
     (out/'index.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')))
     print(len(library),"curated entries,",len(tables),"tables,",len(papers),"weekly papers,",
           len(month),"December candidates,",len(projects),"weekly repositories")
