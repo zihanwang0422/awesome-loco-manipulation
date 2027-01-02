@@ -34,7 +34,7 @@ const topicPath=new Map();
 let editing;
 const icons={all:'all',papers:'day',projects:'github'};
 const initialPeriod=new URLSearchParams(location.search).get('period');
-let monthly=initialPeriod==='2026-12'||initialPeriod==='month', onlyNew=false;
+let monthly=/^\d{4}-\d{2}$/.test(initialPeriod)||initialPeriod==='month', onlyNew=false;
 const pageSize=50;
 // Keep source topics intact for search and existing links.
 const manipulationGroup='RUA / Manipulation';
@@ -123,8 +123,10 @@ function showPeriod(){
   db.papers=monthly?db.month:db.week;
   $('periods').hidden=mode!=='papers';
   $('week').setAttribute('aria-pressed',!monthly);
-  $('dec').setAttribute('aria-pressed',monthly);
-  const search=mode==='all'?'':'?view='+mode+(mode==='papers'&&monthly?'&period='+(db.monthKey==='2026-12'?'2026-12':'month'):'');
+  for(const button of $('periods').querySelectorAll('[data-month]')){
+    button.setAttribute('aria-pressed',monthly&&button.dataset.month===db.monthKey);
+  }
+  const search=mode==='all'?'':'?view='+mode+(mode==='papers'&&monthly?'&period='+db.monthKey:'');
   history.replaceState(null,'',location.pathname+search);
   navigation();refresh();
 }
@@ -400,7 +402,7 @@ function applyEdit(edit,render){
     sharePaperLinks([item]);
     db.items.unshift(item);
   }
-  for(const list of [db.items,db.week,db.month]){
+  for(const list of [db.items,db.week,...Object.values(db.months)]){
     for(const p of list)if(p.saveKey===key){
       p.included=true;
       p.sections=edit.sections.slice();
@@ -549,8 +551,12 @@ function populate(data){
   // Keep the exact seven complete days of the published snapshot until refresh.
   const recent=p=>p.date>=db.start&&p.date<=db.end;
   db.week=db.papers.filter(recent);
-  db.monthKey=initialPeriod==='2026-12'?'2026-12':db.end.slice(0,7);
-  db.month=db.monthKey==='2026-12'?data.december:(data.currentMonth||[]);
+  const current=db.end.slice(0,7);
+  db.months={'2026-12':data.december||[]};
+  if(data.january)db.months['2027-01']=data.january;
+  if(current!=='2026-12')db.months[current]=data.currentMonth||[];
+  db.monthKey=Object.hasOwn(db.months,initialPeriod)?initialPeriod:current;
+  db.month=db.months[db.monthKey];
   db.papers=monthly?db.month:db.week;
   const offset=(iso,n)=>new Date(Date.parse(iso)+n*86400000).toISOString().slice(0,10);
   db.projectEnd=db.end;
@@ -561,7 +567,7 @@ function populate(data){
     return '<option value="'+date+'">'+date.slice(5)+(date===now?' · 今天':date===offset(now,-1)?' · 昨天':'')+'</option>';
   }).join('');
 
-  const rows=db.items.concat(db.week,db.month);
+  const rows=db.items.concat(db.week,...Object.values(db.months));
   sharePaperLinks(rows);
   for(const p of rows)indexPaper(p);
   restoreEdits();
@@ -580,7 +586,21 @@ async function start(){
   $('projectWeek').onclick=()=>{$('projectDate').value='';refresh()};
   $('projectDate').onchange=$('projectOrder').onchange=()=>refresh();
   $('week').onclick=()=>{monthly=false;showPeriod()};
-  $('dec').onclick=()=>{monthly=true;showPeriod()};
+  const template=$('dec');
+  template.parentElement.style.flexWrap='wrap';
+  const buttons=Object.keys(db.months).sort().reverse().map(key=>{
+    const button=document.createElement('button');
+    button.dataset.month=key;
+    button.textContent=key.replace('-',' 年 ')+' 月';
+    button.onclick=()=>{
+      db.monthKey=key;
+      db.month=db.months[key];
+      monthly=true;
+      showPeriod();
+    };
+    return button;
+  });
+  template.replaceWith(...buttons);
   $('unread').onclick=()=>{
     onlyNew=!onlyNew;
     $('unread').setAttribute('aria-pressed',onlyNew);
