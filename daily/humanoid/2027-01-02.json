@@ -1,0 +1,134 @@
+[
+  {
+    "title": "Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion",
+    "paper": "https://www.alphaxiv.org/abs/2612.50214",
+    "github": [],
+    "projects": [],
+    "section": "3.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
+    "paper": "https://www.alphaxiv.org/abs/2612.50194",
+    "github": [],
+    "projects": [],
+    "section": "6.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.51062",
+    "github": [],
+    "projects": [],
+    "section": "5",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+    "paper": "https://www.alphaxiv.org/abs/2612.50021",
+    "github": [],
+    "projects": [],
+    "section": "6.2.3",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions",
+    "paper": "https://www.alphaxiv.org/abs/2612.50642",
+    "github": [],
+    "projects": [],
+    "section": "6.6",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
+    "paper": "https://www.alphaxiv.org/abs/2612.50307",
+    "github": [],
+    "projects": [],
+    "section": "6.6",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
+    "paper": "https://www.alphaxiv.org/abs/2612.49972",
+    "github": [],
+    "projects": [],
+    "section": "6.3.3",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "AutoStriking: Agile and Autonomous Robot Tennis with Onboard Perception",
+    "paper": "https://www.alphaxiv.org/abs/2612.50881",
+    "github": [],
+    "projects": [],
+    "section": "6.5.2",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "From Reaction to Participation: Designing Embodied Social Participation in Human-Humanoid Co-viewing",
+    "paper": "https://www.alphaxiv.org/abs/2612.49688",
+    "github": [],
+    "projects": [],
+    "section": "6.6",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+    "paper": "https://www.alphaxiv.org/abs/2612.50975",
+    "github": [],
+    "projects": [],
+    "section": "6.6",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens",
+    "paper": "https://www.alphaxiv.org/abs/2612.51037",
+    "github": [],
+    "projects": [],
+    "section": "6.2.6",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  },
+  {
+    "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+    "paper": "https://www.alphaxiv.org/abs/2612.49708",
+    "github": [],
+    "projects": [],
+    "section": "6.6",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Humanoid",
+    "kind": "New"
+  }
+]
