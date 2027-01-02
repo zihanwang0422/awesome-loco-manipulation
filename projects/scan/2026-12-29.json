@@ -100,7 +100,7 @@
   },
   {
     "node": "R_kgDOWl_g_w",
-    "repo": "ch-lab-hub/rescue-robot-lab-v1.2",
+    "repo": "ch-haoran/rescue-robot-lab-v1.2",
     "createdAt": "2026-12-29T07:12:21Z",
     "date": "2026-12-29",
     "stars": 1,
@@ -148,7 +148,7 @@
     "repo": "FudanCVL/RoboMurphy",
     "createdAt": "2026-12-29T14:24:40Z",
     "date": "2026-12-29",
-    "stars": 1,
+    "stars": 3,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
   },
@@ -175,7 +175,7 @@
     "repo": "Gamma-Robot/Gamma-Zero",
     "createdAt": "2026-12-29T06:40:35Z",
     "date": "2026-12-29",
-    "stars": 49,
+    "stars": 68,
     "topic": "Humanoid",
     "summary": "面向人形机器人，用于在基准任务上评估不同策略的表现。"
   },
@@ -544,7 +544,7 @@
     "repo": "VGDXHan/XR-RUA",
     "createdAt": "2026-12-29T03:21:50Z",
     "date": "2026-12-29",
-    "stars": 28,
+    "stars": 29,
     "topic": "RUA",
     "summary": "面向ROS 2，用于通过智能体规划和执行机器人任务。"
   },

@@ -103,7 +103,7 @@
     "repo": "DYHAI/Uni-MimicNow-Community",
     "createdAt": "2026-12-28T05:52:01Z",
     "date": "2026-12-28",
-    "stars": 3,
+    "stars": 4,
     "topic": "Humanoid",
     "summary": "面向宇树 H1，用于将人体动作映射到机器人关节。"
   },
@@ -124,6 +124,15 @@
     "stars": 0,
     "topic": "Humanoid",
     "summary": "面向宇树 G1，用于将舞蹈动作映射到机器人关节。"
+  },
+  {
+    "node": "R_kgDOWkuFMQ",
+    "repo": "genglyu/Astra-hand",
+    "createdAt": "2026-12-28T09:25:40Z",
+    "date": "2026-12-28",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "Wave 灵巧手与 T800 仿真、感知及端侧控制实验。"
   },
   {
     "node": "R_kgDOWkcYvQ",
@@ -283,7 +292,7 @@
     "repo": "OpenDriveLab/SoftSkill",
     "createdAt": "2026-12-28T09:08:43Z",
     "date": "2026-12-28",
-    "stars": 14,
+    "stars": 15,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于跟踪和复现示范动作。"
   },

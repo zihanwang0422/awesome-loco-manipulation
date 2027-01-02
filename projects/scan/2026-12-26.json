@@ -220,7 +220,7 @@
     "repo": "illiaovcharenko1/kineforge",
     "createdAt": "2026-12-26T14:31:21Z",
     "date": "2026-12-26",
-    "stars": 0,
+    "stars": 1,
     "topic": "Humanoid",
     "summary": "面向人形机器人，用于在物理仿真中测试机器人控制方法。"
   },
@@ -371,7 +371,7 @@
   {
     "repo": "reyuri/g1-santa-delivery",
     "topic": "Humanoid",
-    "stars": 5,
+    "stars": 6,
     "createdAt": "2026-12-26T03:39:50Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiBsMw",
@@ -596,7 +596,7 @@
   {
     "repo": "zhl-new-wave/RUA-RunUp",
     "topic": "RUA",
-    "stars": 7,
+    "stars": 8,
     "createdAt": "2026-12-26T11:55:30Z",
     "date": "2026-12-26",
     "node": "R_kgDOWiaaXw",

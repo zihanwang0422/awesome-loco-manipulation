@@ -76,7 +76,7 @@
     "repo": "Everloom-129/heuristic-learning-index",
     "createdAt": "2026-12-31T08:36:14Z",
     "date": "2026-12-31",
-    "stars": 0,
+    "stars": 1,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于训练和测试行走步态。"
   },
@@ -139,9 +139,18 @@
     "repo": "hangtianxia/O1-Heuristic-Learning",
     "createdAt": "2026-12-31T09:34:25Z",
     "date": "2026-12-31",
-    "stars": 1,
+    "stars": 2,
     "topic": "Humanoid",
     "summary": "面向MuJoCo，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWoCUVw",
+    "repo": "hsz0403/adaptive-program-distillation",
+    "createdAt": "2026-12-30T16:49:26Z",
+    "date": "2026-12-31",
+    "stars": 1,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于在基准任务上评估不同策略的表现。"
   },
   {
     "node": "R_kgDOWohE-Q",
@@ -184,7 +193,7 @@
     "repo": "kk-wjl/g1-snowboard",
     "createdAt": "2026-12-30T22:44:41Z",
     "date": "2026-12-31",
-    "stars": 0,
+    "stars": 1,
     "topic": "Humanoid",
     "summary": "面向宇树 G1，用于在基准任务上评估不同策略的表现。"
   },
@@ -241,6 +250,15 @@
     "stars": 0,
     "topic": "Dex Hand",
     "summary": "面向灵巧手，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "node": "R_kgDOWpMpZg",
+    "repo": "lucidrains/URA-pytorch",
+    "createdAt": "2026-12-31T14:52:07Z",
+    "date": "2026-12-31",
+    "stars": 1,
+    "topic": "Humanoid",
+    "summary": "面向人形机器人，用于跟踪和复现示范动作。"
   },
   {
     "node": "R_kgDOWo2E3A",
@@ -310,7 +328,7 @@
     "repo": "Optimax14/robotics-in-977-bytes",
     "createdAt": "2026-12-31T05:44:54Z",
     "date": "2026-12-31",
-    "stars": 2,
+    "stars": 13,
     "topic": "Humanoid",
     "summary": "面向MuJoCo，用于训练和测试行走步态。"
   },
@@ -385,6 +403,15 @@
     "stars": 0,
     "topic": "Humanoid",
     "summary": "実機の観測データから重心、質量、慣性、粘性摩擦などの物理パラメータを推定し、シミュレーションモデルの精度を向上させるプロジェクト。"
+  },
+  {
+    "node": "R_kgDOWoyUTw",
+    "repo": "syf-TuT/RUA-Feedback",
+    "createdAt": "2026-12-31T07:36:55Z",
+    "date": "2026-12-31",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于通过智能体规划和执行机器人任务。"
   },
   {
     "node": "R_kgDOWoaosw",

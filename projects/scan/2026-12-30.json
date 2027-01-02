@@ -162,6 +162,15 @@
     "summary": "面向MuJoCo，用于研究运动中的姿态与平衡控制。"
   },
   {
+    "node": "R_kgDOWncijw",
+    "repo": "flagos-ai/FlagDive",
+    "createdAt": "2026-12-30T07:44:27Z",
+    "date": "2026-12-30",
+    "stars": 9,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
     "node": "R_kgDOWm-0Rw",
     "repo": "FrancoReUc/humanoid-tote-carry-ros2",
     "createdAt": "2026-12-29T22:10:28Z",
@@ -247,7 +256,7 @@
     "repo": "Huy-Quang-Dao/codeTrack",
     "createdAt": "2026-12-30T11:27:18Z",
     "date": "2026-12-30",
-    "stars": 2,
+    "stars": 3,
     "topic": "Humanoid",
     "summary": "面向宇树 G1，用于跟踪和复现示范动作。"
   },
@@ -355,7 +364,7 @@
     "repo": "NanguangChou/unitree-pen-spin-reproduction",
     "createdAt": "2026-12-30T12:36:20Z",
     "date": "2026-12-30",
-    "stars": 0,
+    "stars": 1,
     "topic": "Dex Hand",
     "summary": "365 字节转笔：翁家翌 Heuristic Learning 实验的事件复盘（HTML）、MuJoCo 重跑压测与从零复现尝试（含演示视频）。"
   },
@@ -367,6 +376,15 @@
     "stars": 0,
     "topic": "Humanoid",
     "summary": "面向人形机器人，用于训练和测试行走步态。"
+  },
+  {
+    "node": "R_kgDOWnUNkw",
+    "repo": "pauljt/duck-training",
+    "createdAt": "2026-12-30T05:23:27Z",
+    "date": "2026-12-30",
+    "stars": 0,
+    "topic": "Humanoid",
+    "summary": "面向MuJoCo，用于研究运动中的姿态与平衡控制。"
   },
   {
     "node": "R_kgDOWnRP1Q",
@@ -391,7 +409,7 @@
     "repo": "primorLee/Game2Sim",
     "createdAt": "2026-12-30T14:42:54Z",
     "date": "2026-12-30",
-    "stars": 1,
+    "stars": 12,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于通过智能体规划和执行机器人任务。"
   },
@@ -481,7 +499,7 @@
     "repo": "thr-0731/ActAhead",
     "createdAt": "2026-12-30T06:54:14Z",
     "date": "2026-12-30",
-    "stars": 15,
+    "stars": 19,
     "topic": "RUA",
     "summary": "面向机器人智能体，用于通过智能体规划和执行机器人任务。"
   },
@@ -544,7 +562,7 @@
     "repo": "wangjingbo1219/Code-General-Tracking",
     "createdAt": "2026-12-30T02:26:05Z",
     "date": "2026-12-30",
-    "stars": 19,
+    "stars": 20,
     "topic": "Humanoid",
     "summary": "面向宇树 G1，用于在物理仿真中测试机器人控制方法。"
   },
