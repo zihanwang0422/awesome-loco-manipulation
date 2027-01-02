@@ -2180,7 +2180,9 @@
     "title": "RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments",
     "paper": "https://www.alphaxiv.org/abs/2612.34494",
     "github": [],
-    "projects": [],
+    "projects": [
+      "https://sites.google.com/view/rtsp-net/"
+    ],
     "basis": "公告"
   },
   {
@@ -2345,8 +2347,12 @@
     "topic": "Manipulation",
     "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
     "paper": "https://www.alphaxiv.org/abs/2612.34004",
-    "github": [],
-    "projects": [],
+    "github": [
+      "https://github.com/meituan-longcat/EmbodiGrade"
+    ],
+    "projects": [
+      "https://meituan-longcat.github.io/EmbodiGrade/"
+    ],
     "basis": "公告"
   },
   {
@@ -3562,7 +3568,9 @@
     "topic": "RUA",
     "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
     "paper": "https://www.alphaxiv.org/abs/2612.31345",
-    "github": [],
+    "github": [
+      "https://github.com/ruili3/auro-rua"
+    ],
     "projects": [
       "https://auro-rua.github.io"
     ],
@@ -5099,7 +5107,9 @@
     "topic": "Manipulation",
     "title": "hudini: Recovering da Vinci Xi System State from the Heads-Up Display in Surgical Video",
     "paper": "https://www.alphaxiv.org/abs/2612.30969",
-    "github": [],
+    "github": [
+      "https://github.com/claasdeboer/hudini"
+    ],
     "projects": [],
     "basis": "提交"
   },
