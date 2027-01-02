@@ -1,0 +1,160 @@
+[
+  {
+    "title": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.50100",
+    "github": [],
+    "projects": [],
+    "section": "2.5",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.49599",
+    "github": [],
+    "projects": [],
+    "section": "2.5",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation",
+    "paper": "https://www.alphaxiv.org/abs/2612.49752",
+    "github": [],
+    "projects": [],
+    "section": "2.4",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations",
+    "paper": "https://www.alphaxiv.org/abs/2612.51071",
+    "github": [],
+    "projects": [],
+    "section": "2.6.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "DUO: Doubling Dexterity with Double the DoFs",
+    "paper": "https://www.alphaxiv.org/abs/2612.50302",
+    "github": [],
+    "projects": [],
+    "section": "2.1",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most",
+    "paper": "https://www.alphaxiv.org/abs/2612.50477",
+    "github": [],
+    "projects": [],
+    "section": "2.4",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
+    "paper": "https://www.alphaxiv.org/abs/2612.50692",
+    "github": [],
+    "projects": [],
+    "section": "2.4",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent",
+    "paper": "https://www.alphaxiv.org/abs/2612.49932",
+    "github": [
+      "https://github.com/AsakiSamaa/InsertHarness"
+    ],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations",
+    "paper": "https://www.alphaxiv.org/abs/2612.49828",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+    "paper": "https://www.alphaxiv.org/abs/2612.49995",
+    "github": [],
+    "projects": [
+      "https://memowrist.github.io"
+    ],
+    "section": "1.3.2",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.50682",
+    "github": [],
+    "projects": [],
+    "section": "1.3.2",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Manipulation",
+    "kind": "New"
+  },
+  {
+    "title": "KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation",
+    "paper": "https://www.alphaxiv.org/abs/2612.50234",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "RUA",
+    "kind": "New"
+  },
+  {
+    "title": "Data-Driven Approach to Detecting Operator Distractions in VR-Based Teleoperation",
+    "paper": "https://www.alphaxiv.org/abs/2612.49546",
+    "github": [],
+    "projects": [],
+    "section": "2.2",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "Dex Hand",
+    "kind": "New"
+  },
+  {
+    "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+    "paper": "https://www.alphaxiv.org/abs/2612.51095",
+    "github": [],
+    "projects": [],
+    "section": "1.8",
+    "month": "2026-12",
+    "date": "2026-12-31",
+    "topic": "RUA",
+    "kind": "New"
+  }
+]
