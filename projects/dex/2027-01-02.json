@@ -1,0 +1,146 @@
+[
+  {
+    "repo": "Acerola-OvO/Cube-Sim",
+    "createdAt": "2027-01-01T11:45:14Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于用强化学习训练运动控制策略。"
+  },
+  {
+    "repo": "AliouneDiouf/home-robot-agent",
+    "createdAt": "2027-01-01T01:39:42Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "Alkhasyyatulloh/grok-skill-robot-agent-cost-planner",
+    "createdAt": "2027-01-01T08:08:15Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于训练和测试行走步态。"
+  },
+  {
+    "repo": "awsalgharaibeh/robot-hand",
+    "createdAt": "2027-01-01T14:32:31Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "repo": "GautamThapa-07/3D-Printed-Robotic-3-Arm-Gripper",
+    "createdAt": "2027-01-01T13:32:48Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于设计机器人结构并制作实体零件。"
+  },
+  {
+    "repo": "ishyjtk93/EMG-Robotic-Hand",
+    "createdAt": "2026-12-31T20:47:22Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于用肌电信号控制手指运动。"
+  },
+  {
+    "repo": "jiojio2026/rl-dexterous-course",
+    "createdAt": "2027-01-01T11:33:16Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向机器人灵巧手抓握的交互式强化学习课程（网页交互实验 + Python/PyTorch 训练轨道）。"
+  },
+  {
+    "repo": "lifengqingF/TonyBot",
+    "createdAt": "2026-12-31T21:47:21Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "LyLyTM/taskjev-lab",
+    "createdAt": "2027-01-01T07:23:58Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向机器人智能体，用于在基准任务上评估不同策略的表现。"
+  },
+  {
+    "repo": "pengwei07/Code2Control",
+    "createdAt": "2027-01-01T07:43:36Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "polaris2039/AeroHand-Integration",
+    "createdAt": "2027-01-01T05:12:39Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "AeroHand 腱驱灵巧手联调工具。手背 PCB 装配尺寸、ESP32 触觉判断示例与七路舵机电流温度回放。"
+  },
+  {
+    "repo": "polaris2039/LinkHand-Index",
+    "createdAt": "2027-01-01T05:12:39Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "连杆灵巧手的四指行程校核、食指参数化 CAD 和 MuJoCo 双指夹持实验。"
+  },
+  {
+    "repo": "richa-mandal/physical-ai-data-pipeline",
+    "createdAt": "2026-12-31T19:58:35Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于识别手势并映射为控制指令。"
+  },
+  {
+    "repo": "shbm-vyas/agentic-robotics-arc-01",
+    "createdAt": "2027-01-01T11:47:20Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向MuJoCo，用于整理和读取机器人实验数据。"
+  },
+  {
+    "repo": "Soon-T/a-simple-mechanic-arm-control-project",
+    "createdAt": "2027-01-01T12:37:34Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向MuJoCo，用于用强化学习训练运动控制策略。"
+  },
+  {
+    "repo": "xbx61/geometric-world-coordinates-dex5s",
+    "createdAt": "2027-01-01T09:31:53Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "zysilm/heuristic-learning-lab",
+    "createdAt": "2026-12-31T19:26:48Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "Dex Hand",
+    "summary": "面向灵巧手，用于在物理仿真中测试机器人控制方法。"
+  },
+  {
+    "repo": "zzw-rgb/xinglan-robot-agent",
+    "createdAt": "2026-12-31T18:02:58Z",
+    "date": "2027-01-01",
+    "stars": 0,
+    "topic": "RUA",
+    "summary": "面向Franka 机械臂，用于通过智能体规划和执行机器人任务。"
+  }
+]
